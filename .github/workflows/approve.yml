@@ -36,7 +36,8 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
-          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          YT_REFRESH_TOKEN: ${{ vars.YT_CHANNEL == 'new' && secrets.YT_REFRESH_TOKEN_2 || secrets.YT_REFRESH_TOKEN }}
+          YT_LEDGER: ${{ vars.YT_CHANNEL == 'new' && 'uploads/youtube_ome.json' || 'uploads/youtube.json' }}
         run: |
           pip install -q google-api-python-client google-auth
           python3 scripts/yt_upload.py ${{ steps.ok.outputs.episode }} --slots "${{ vars.UPLOAD_SLOTS || '19:30' }}" --privacy scheduled | tee up.log
@@ -45,6 +46,6 @@ jobs:
         env: { GH_TOKEN: "${{ github.token }}" }
         run: |
           git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add uploads/youtube.json; git diff --cached --quiet || { git commit -m "YouTube uploads: ${{ steps.ok.outputs.episode }} (approved)" && git pull --rebase -q && git push; }
+          git add uploads/youtube*.json; git diff --cached --quiet || { git commit -m "YouTube uploads: ${{ steps.ok.outputs.episode }} (approved)" && git pull --rebase -q && git push; }
           gh issue comment ${{ github.event.issue.number }} --body "Scheduled: $(grep -m1 '^#' up.log | cut -c1-200)"
           gh issue close ${{ github.event.issue.number }}

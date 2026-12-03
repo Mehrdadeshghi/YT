@@ -23,6 +23,12 @@ on:
         default: "scheduled"
         type: choice
         options: [scheduled, private, unlisted, public]
+      channel:
+        description: "old = Wiki Roulette, new = One More Episode (default: repo variable YT_CHANNEL)"
+        required: false
+        default: ""
+        type: choice
+        options: ["", old, new]
       force:
         description: "Upload again even if already in uploads/youtube.json"
         required: false
@@ -48,7 +54,8 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
-          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          YT_REFRESH_TOKEN: ${{ (inputs.channel || vars.YT_CHANNEL) == 'new' && secrets.YT_REFRESH_TOKEN_2 || secrets.YT_REFRESH_TOKEN }}
+          YT_LEDGER: ${{ (inputs.channel || vars.YT_CHANNEL) == 'new' && 'uploads/youtube_ome.json' || 'uploads/youtube.json' }}
         run: |
           if [ "${{ github.event_name }}" = "schedule" ]; then
             python3 scripts/yt_upload.py --queue --slots "${{ vars.UPLOAD_SLOTS || '14:00,17:00,19:30,21:30,23:00' }}" --from "${{ vars.SLOTS_FROM || '2000-01-01' }}"
@@ -59,6 +66,6 @@ jobs:
         if: always()
         run: |
           git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add uploads/youtube.json uploads/retag_backup.json 2>/dev/null || git add uploads/youtube.json 2>/dev/null || exit 0
+          git add uploads/youtube*.json uploads/retag_backup.json 2>/dev/null || git add uploads/youtube*.json 2>/dev/null || exit 0
           git diff --cached --quiet && exit 0
           git commit -m "YouTube uploads: ${{ inputs.episodes || 'autopilot' }}" && git pull --rebase -q && git push

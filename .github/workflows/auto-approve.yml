@@ -41,17 +41,18 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
-          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          YT_REFRESH_TOKEN: ${{ vars.YT_CHANNEL == 'new' && secrets.YT_REFRESH_TOKEN_2 || secrets.YT_REFRESH_TOKEN }}
+          YT_LEDGER: ${{ vars.YT_CHANNEL == 'new' && 'uploads/youtube_ome.json' || 'uploads/youtube.json' }}
         run: |
           pip install -q google-api-python-client google-auth
           python3 scripts/yt_upload.py ${{ steps.pick.outputs.episode }} --slots "${{ vars.UPLOAD_SLOTS || '19:30' }}" --privacy scheduled | tee up.log
           # never close the issue unless the video really landed in the ledger (21.11.2026: missing GH_TOKEN → no upload, issue closed anyway)
-          python3 -c "import json,sys; sys.exit(0 if '${{ steps.pick.outputs.episode }}' in json.load(open('uploads/youtube.json')) else 1)"
+          python3 -c "import json,sys; sys.exit(0 if '${{ steps.pick.outputs.episode }}' in json.load(open('${{ vars.YT_CHANNEL == 'new' && 'uploads/youtube_ome.json' || 'uploads/youtube.json' }}')) else 1)"
       - name: Save ledger, close issue
         if: steps.pick.outputs.episode != ''
         env: { GH_TOKEN: "${{ github.token }}" }
         run: |
           git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add uploads/youtube.json; git diff --cached --quiet || { git commit -m "YouTube uploads: ${{ steps.pick.outputs.episode }} (auto-approved)" && git pull --rebase -q && git push; }
+          git add uploads/youtube*.json; git diff --cached --quiet || { git commit -m "YouTube uploads: ${{ steps.pick.outputs.episode }} (auto-approved)" && git pull --rebase -q && git push; }
           gh issue comment ${{ steps.pick.outputs.issue }} --body "Auto-scheduled (no objection): $(grep -m1 '^#' up.log | cut -c1-200)"
           gh issue close ${{ steps.pick.outputs.issue }}

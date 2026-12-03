@@ -14,7 +14,7 @@ from zoneinfo import ZoneInfo
 REPO = os.environ.get('GITHUB_REPOSITORY', 'Mehrdadeshghi/YT')
 BERLIN = ZoneInfo('Europe/Berlin')
 CATEGORIES = {'film & animation': '1', 'sports': '17', 'people & blogs': '22', 'entertainment': '24', 'education': '27', 'science & technology': '28'}
-LEDGER = 'uploads/youtube.json'
+LEDGER = os.environ.get('YT_LEDGER') or 'uploads/youtube.json'   # channel "One More Episode": uploads/youtube_ome.json (YT_CHANNEL=new)
 QUEUE = 'upload_queue.txt'
 MAX_PER_RUN = 6                     # hard safety cap: never more than 6 uploads per run (= one day of slots), whatever the input says
 args = sys.argv[1:]
