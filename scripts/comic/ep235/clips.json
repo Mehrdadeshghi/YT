@@ -1,0 +1,67 @@
+{
+ "clips": [
+  {
+   "name": "grab",
+   "image": "scripts/comic/ep235/grab.jpg",
+   "frames": 121,
+   "prompts": [
+    "2D hand-drawn anime style animation, fast. The old woman yanks the boy in the green bomber jacket back into the subway car by his collar, he stumbles backward, the sliding doors close behind him. They stay in frame.",
+    "2D hand-drawn anime style animation, The doors are shut, the boy stares out of the window in shock, breathing hard, the old woman keeps holding his collar. Camera still."
+   ]
+  },
+  {
+   "name": "tiles",
+   "image": "scripts/comic/ep235/tiles.jpg",
+   "frames": 121,
+   "prompts": [
+    "2D hand-drawn anime style animation, horror, slow. The tiled station wall slides past as the train moves; the faces pressed into the tiles slowly open their eyes. Camera moves sideways along the wall.",
+    "2D hand-drawn anime style animation, horror, slow. The faces in the tiles turn their eyes to follow the camera, some mouths open wider. Camera keeps moving sideways along the wall."
+   ]
+  },
+  {
+   "name": "sam",
+   "image": "scripts/comic/ep235/sam.jpg",
+   "frames": 121,
+   "prompts": [
+    "2D hand-drawn anime style animation, slow. Through the subway window, the boy in the blue hoodie on the foggy platform holds the cardboard up higher and shakes it urgently, mouthing words, the lamp flickers. The cardboard stays blank. Camera still.",
+    "2D hand-drawn anime style animation, slow. The boy on the platform keeps holding up the blank cardboard, terrified, fog drifts, the lamp flickers. Camera slowly pushes in."
+   ]
+  },
+  {
+   "name": "seat",
+   "image": "scripts/comic/ep236/seat.jpg",
+   "frames": 121,
+   "prompts": [
+    "2D hand-drawn anime style animation, slow and eerie. The empty subway seat with the grey scarf and the small ticket; the scarf slowly slides off the seat by itself, the light flickers. Camera slowly pushes in.",
+    "2D hand-drawn anime style animation, slow and eerie. The ticket on the empty seat trembles slightly as the train shakes, light flickers. Camera still."
+   ]
+  },
+  {
+   "name": "crowd",
+   "image": "scripts/comic/ep236/crowd.jpg",
+   "frames": 121,
+   "prompts": [
+    "2D hand-drawn anime style animation, horror, slow. The pale passengers in old coats and hats walk slowly down the subway aisle toward the camera with blank eyes, arms hanging, the lights flicker.",
+    "2D hand-drawn anime style animation, horror. The passengers keep walking closer toward the camera, filling the frame, lights flicker."
+   ]
+  },
+  {
+   "name": "run",
+   "image": "scripts/comic/ep236/run.jpg",
+   "frames": 121,
+   "prompts": [
+    "2D hand-drawn anime style animation, fast. The boy with curly hair and the green bomber jacket runs toward the camera through the connecting door between the subway cars, smooth running motion, he stays in frame.",
+    "2D hand-drawn anime style animation, fast. The boy keeps running toward the camera and glances back over his shoulder in panic. Smooth running motion, he stays in frame."
+   ]
+  },
+  {
+   "name": "cabin",
+   "image": "scripts/comic/ep236/cabin.jpg",
+   "frames": 121,
+   "prompts": [
+    "2D hand-drawn anime style animation, eerie. The empty driver cabin of the subway train, the tunnel rushes toward the windshield, the control lever moves by itself, the speedometer needles climb. No people. Camera still.",
+    "2D hand-drawn anime style animation, eerie. The tunnel keeps rushing toward the windshield faster, the dials glow and the needles keep climbing. No people. Camera still."
+   ]
+  }
+ ]
+}

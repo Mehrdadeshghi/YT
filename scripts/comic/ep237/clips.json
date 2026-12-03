@@ -1,0 +1,49 @@
+{
+ "clips": [
+  {
+   "name": "girl",
+   "image": "scripts/comic/ep237/girl.jpg",
+   "frames": 121,
+   "prompts": [
+    "2D hand-drawn anime style animation, slow. The little girl in the red raincoat with the stuffed rabbit steps into the subway car from the foggy platform and looks up at the camera with big worried eyes. She stays in frame, camera still.",
+    "2D hand-drawn anime style animation, slow. The little girl hugs her stuffed rabbit and looks around the subway car nervously. She stays in frame, camera still."
+   ]
+  },
+  {
+   "name": "girlold",
+   "image": "scripts/comic/ep237/girlold.jpg",
+   "frames": 121,
+   "prompts": [
+    "2D hand-drawn anime style animation, horror, slow. Behind the little girl in the red raincoat, the old woman with the grey headscarf slowly leans closer and her thin smile widens, her hand tightens on the girl's shoulder. They stay in frame, camera still.",
+    "2D hand-drawn anime style animation, horror, slow. The old woman keeps smiling at the camera over the girl's shoulder, the girl does not notice. Lights flicker. Camera still."
+   ]
+  },
+  {
+   "name": "tear",
+   "image": "scripts/comic/ep238/tear.jpg",
+   "frames": 121,
+   "prompts": [
+    "2D hand-drawn anime style animation, fast. The boy tears the old paper ticket in half, sparks burst from the tear, the subway lights flicker wildly. He stays in frame.",
+    "2D hand-drawn anime style animation, The two halves of the ticket burn away into sparks in his hands, the light goes dark. He stays in frame, camera still."
+   ]
+  },
+  {
+   "name": "dawn",
+   "image": "scripts/comic/ep238/dawn.jpg",
+   "frames": 121,
+   "prompts": [
+    "2D hand-drawn anime style animation, calm and slow. At sunrise on the station bench, the boy with curly hair breathes out in relief and looks at the sky, the little girl sleeps leaning on his arm, a breeze moves their hair. Camera still.",
+    "2D hand-drawn anime style animation, calm and slow. The sun rises warmer, the boy smiles softly, the little girl sleeps. Camera still."
+   ]
+  },
+  {
+   "name": "pocket",
+   "image": "scripts/comic/ep238/pocket.jpg",
+   "frames": 121,
+   "prompts": [
+    "2D hand-drawn anime style animation, slow and eerie. The boy slowly pulls the old paper ticket out of his jacket pocket, the green glow around its edges pulses, his eyes widen. Camera slowly pushes in.",
+    "2D hand-drawn anime style animation, slow and eerie. The boy stares at the glowing ticket in his hand, the green glow pulses. Camera still."
+   ]
+  }
+ ]
+}
