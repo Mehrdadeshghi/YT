@@ -90,3 +90,7 @@ Check this list before proposing a topic. Add every new episode here in the same
 #232 SENT TOMORROW · Part 4 (the woman is the real Mom; she got a text from Maya: don't trust Maya; both phones: she's already inside; they run; Maya's reflection doesn't run, it smiles)
 #233 SENT TOMORROW · Part 5 finale (reflection cracks the glass; last text: she can only come through glass; Maya smashes the window; at sunrise she sends the first text to herself; Mom's reflection still smiling)
 #234 LAST STOP · Part 1 (new series: Leo wakes on the last train at a station with his name; passengers don't blink; one-way ticket; old woman: whoever gets off becomes the station; doors open: his mom waves on the platform)
+#235 LAST STOP · Part 2 (not his mom: the smile stretches; old woman yanks him back; every tile is a face; next stop Sam Ortiz; Sam's sign: don't trust the old woman)
+#236 LAST STOP · Part 3 (old woman gone, her ticket from 1964; passengers stand up and walk toward him; he runs to the front; nobody is driving)
+#237 LAST STOP · Part 4 (note: give your ticket to someone who gets on; a little girl gets on alone; he holds out his ticket; the old woman stands behind her)
+#238 LAST STOP · Part 5 finale (giving the ticket away = into the walls; he tears his ticket; wakes at sunrise with the girl safe; new ticket: return, tomorrow night)

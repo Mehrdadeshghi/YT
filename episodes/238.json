@@ -1,0 +1,360 @@
+{
+ "ep": 238,
+ "title": "LAST STOP · Part 5",
+ "format": "mini-series",
+ "series": "LAST STOP",
+ "engine": "hyperframes",
+ "oneAsk": true,
+ "voice": "gemini",
+ "gemini_voice": "Fenrir",
+ "gemini_wpm": 100,
+ "speed": 1.0,
+ "mood": "calm",
+ "prog": 0,
+ "langs": [
+  "en",
+  "de",
+  "es",
+  "fr"
+ ],
+ "gemini_style": "scared teenage boy telling it fast, close to the mic, tense and real",
+ "hook": [],
+ "cta": {
+  "q": "Season 2?"
+ },
+ "vo_open": [
+  {
+   "at": 0.15,
+   "text": "It was the old woman. Go on, she whispered. Give it to her.",
+   "cap": "It was the *old woman.* Go on, she whispered. *Give it to her.*",
+   "de": "Es war die alte Frau. Los, flüsterte sie. Gib es ihr.",
+   "es": "Era la anciana. Vamos, susurró. Dáselo.",
+   "fr": "C’était la vieille dame. Vas-y, a-t-elle chuchoté. Donne-le-lui.",
+   "tts": "It was the old woman. <short pause> Go on, she whispered... give it to her.",
+   "style": "fast, then a raspy sweet whisper"
+  }
+ ],
+ "scenes": [
+  {
+   "dur": 1.0,
+   "beat": "walls",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "Then I got it. Everyone who gave their ticket away got off. Into the walls.",
+     "cap": "Then I got it. Everyone who gave their ticket away got off. *Into the walls.*",
+     "de": "Dann verstand ich es. Jeder, der sein Ticket weggab, stieg aus. In die Wände.",
+     "es": "Entonces lo entendí. Todos los que dieron su billete bajaron. A las paredes.",
+     "fr": "Alors j’ai compris. Tous ceux qui avaient donné leur ticket sont descendus. Dans les murs.",
+     "tts": "Then I got it. Everyone who gave their ticket away got off... <short pause> into the walls.",
+     "style": "realization, horrified"
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "walls"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "tear",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "So I tore my ticket in half. And everything went black.",
+     "cap": "So I *tore* my ticket in half. And everything went *black.*",
+     "de": "Also zerriss ich mein Ticket. Und alles wurde schwarz.",
+     "es": "Así que rompí mi billete. Y todo se volvió negro.",
+     "fr": "Alors j’ai déchiré mon ticket. Et tout est devenu noir.",
+     "tts": "So I TORE my ticket in half. <short pause> And everything went black.",
+     "style": "fierce, then sudden quiet"
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "tear"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "dawn",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "I woke up at sunrise. The girl was safe, holding my hand.",
+     "cap": "I woke up at *sunrise.* The girl was *safe,* holding my hand.",
+     "de": "Ich wachte bei Sonnenaufgang auf. Das Mädchen war in Sicherheit und hielt meine Hand.",
+     "es": "Desperté al amanecer. La niña estaba a salvo, cogida de mi mano.",
+     "fr": "Je me suis réveillé au lever du soleil. La petite était saine et sauve, sa main dans la mienne.",
+     "tts": "<sigh> I woke up at sunrise. The girl was safe... holding my hand.",
+     "style": "calm, exhausted, relieved"
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "dawn"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "pocket",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "Then I found a new ticket in my pocket. Return. Tomorrow night.",
+     "cap": "Then I found a new ticket in my pocket. *Return.* *Tomorrow night.*",
+     "de": "Dann fand ich ein neues Ticket in meiner Tasche. Rückfahrt. Morgen Nacht.",
+     "es": "Entonces encontré un billete nuevo en el bolsillo. Vuelta. Mañana por la noche.",
+     "fr": "Puis j’ai trouvé un nouveau ticket dans ma poche. Retour. Demain soir.",
+     "tts": "Then I found a new ticket in my pocket. <short pause> Return... tomorrow night.",
+     "style": "slow, chilling whisper",
+     "cta": true
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "pocket"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "id": "music",
+   "audio": "File:Rafael Krux - Lights - Creepy Ambient Suspense (cc-by) (filmmusic).mp3",
+   "from": 120,
+   "len": 60,
+   "gain": 0.9
+  }
+ ],
+ "hf": {
+  "style": "doku",
+  "custom": "hf_real"
+ },
+ "hf_open": {
+  "tpl": "plain",
+  "name": "hook"
+ },
+ "comic": {
+  "dir": "scripts/comic/ep238",
+  "tag": "LAST STOP · FINALE",
+  "title_until": "whispered",
+  "look": "raw",
+  "next": "THE END?",
+  "next_at": "night+0.9",
+  "events": {
+   "woman": [
+    0,
+    "woman"
+   ],
+   "whispered": [
+    0,
+    "whispered"
+   ],
+   "give": [
+    0,
+    "give"
+   ],
+   "got": [
+    1,
+    "got"
+   ],
+   "walls": [
+    1,
+    "walls"
+   ],
+   "tore": [
+    2,
+    "tore"
+   ],
+   "black": [
+    2,
+    "black"
+   ],
+   "sunrise": [
+    3,
+    "sunrise"
+   ],
+   "safe": [
+    3,
+    "safe"
+   ],
+   "new": [
+    4,
+    "new"
+   ],
+   "ret": [
+    4,
+    "return"
+   ],
+   "night": [
+    4,
+    "night"
+   ]
+  },
+  "shots": [
+   {
+    "from": 0,
+    "to": "got-0.2",
+    "vid": "clips/girlold.webm",
+    "rate": 0.5,
+    "zoom": [
+     1.1,
+     1.3
+    ],
+    "focus": [
+     [
+      0.62,
+      0.28
+     ],
+     [
+      0.62,
+      0.26
+     ]
+    ],
+    "fx": {
+     "flicker": true
+    }
+   },
+   {
+    "from": "got-0.2",
+    "to": "tore-0.2",
+    "img": "tiles.jpg",
+    "zoom": [
+     1.0,
+     1.25
+    ],
+    "focus": [
+     [
+      0.4,
+      0.4
+     ],
+     [
+      0.45,
+      0.45
+     ]
+    ],
+    "fx": {
+     "sting": "walls"
+    }
+   },
+   {
+    "from": "tore-0.2",
+    "to": "black+0.15",
+    "vid": "clips/tear.webm",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "focus": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.5,
+      0.5
+     ]
+    ],
+    "fx": {
+     "glitch": "tore",
+     "sting": "black"
+    }
+   },
+   {
+    "from": "black+0.15",
+    "to": "new-0.2",
+    "vid": "clips/dawn.webm",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "focus": [
+     [
+      0.45,
+      0.5
+     ],
+     [
+      0.45,
+      0.5
+     ]
+    ],
+    "fx": {}
+   },
+   {
+    "from": "new-0.2",
+    "to": "end",
+    "vid": "clips/pocket.webm",
+    "zoom": [
+     1.0,
+     1.12
+    ],
+    "focus": [
+     [
+      0.4,
+      0.55
+     ],
+     [
+      0.4,
+      0.55
+     ]
+    ],
+    "fx": {
+     "sign": {
+      "at": "ret",
+      "style": "ticket",
+      "txt": "RETURN",
+      "sub": "ADMIT ONE · LEO MARTIN",
+      "foot": "TOMORROW NIGHT",
+      "y": 1250
+     },
+     "sting": "night"
+    }
+   }
+  ],
+  "cues": [
+   [
+    "whispered",
+    0,
+    "riser",
+    0.4
+   ],
+   [
+    "walls",
+    0,
+    "hit",
+    0.8
+   ],
+   [
+    "tore",
+    0,
+    "crack",
+    0.9
+   ],
+   [
+    "black",
+    0,
+    "boom",
+    1.0
+   ],
+   [
+    "sunrise",
+    0,
+    "ding",
+    0.3
+   ],
+   [
+    "ret",
+    0,
+    "stamp",
+    0.7
+   ],
+   [
+    "night",
+    0,
+    "hit",
+    0.9
+   ]
+  ],
+  "next2": ""
+ }
+}

@@ -1,0 +1,300 @@
+{
+ "ep": 237,
+ "title": "LAST STOP · Part 4",
+ "format": "mini-series",
+ "series": "LAST STOP",
+ "engine": "hyperframes",
+ "oneAsk": true,
+ "voice": "gemini",
+ "gemini_voice": "Fenrir",
+ "gemini_wpm": 100,
+ "speed": 1.0,
+ "mood": "calm",
+ "prog": 0,
+ "langs": [
+  "en",
+  "de",
+  "es",
+  "fr"
+ ],
+ "gemini_style": "scared teenage boy telling it fast, close to the mic, tense and real",
+ "hook": [],
+ "cta": {
+  "q": "Would you give her your ticket?"
+ },
+ "vo_open": [
+  {
+   "at": 0.15,
+   "text": "Nobody was driving. Just a note on the dashboard.",
+   "cap": "Nobody was driving. Just a *note* on the dashboard.",
+   "de": "Niemand fuhr. Nur ein Zettel auf dem Armaturenbrett.",
+   "es": "Nadie conducía. Solo una nota en el salpicadero.",
+   "fr": "Personne ne conduisait. Juste un mot sur le tableau de bord.",
+   "style": "tense, quiet, fast"
+  }
+ ],
+ "scenes": [
+  {
+   "dur": 1.0,
+   "beat": "note",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "To get off, give your ticket to someone who gets on.",
+     "cap": "To get off, give your *ticket* to someone who gets *on.*",
+     "de": "Um auszusteigen, gib dein Ticket jemandem, der einsteigt.",
+     "es": "Para bajar, da tu billete a alguien que suba.",
+     "fr": "Pour descendre, donne ton ticket à quelqu’un qui monte.",
+     "style": "reading slowly, low"
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "note"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "girl",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "At the next stop, a little girl got on. Alone.",
+     "cap": "At the next stop, a little *girl* got on. *Alone.*",
+     "de": "An der nächsten Station stieg ein kleines Mädchen ein. Allein.",
+     "es": "En la siguiente parada subió una niña. Sola.",
+     "fr": "Au prochain arrêt, une petite fille est montée. Seule.",
+     "tts": "At the next stop, a little girl got on. <short pause> Alone.",
+     "style": "soft, worried"
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "girl"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "hold",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "I held out my ticket. My hand was shaking.",
+     "cap": "I held out my *ticket.* My hand was *shaking.*",
+     "de": "Ich hielt ihr mein Ticket hin. Meine Hand zitterte.",
+     "es": "Le tendí mi billete. Me temblaba la mano.",
+     "fr": "J’ai tendu mon ticket. Ma main tremblait.",
+     "tts": "I held out my ticket. <breath> My hand was shaking.",
+     "style": "guilty, trembling"
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "hold"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "behind",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "Then I saw who was standing behind her.",
+     "cap": "Then I saw who was standing *behind her.*",
+     "de": "Dann sah ich, wer hinter ihr stand.",
+     "es": "Entonces vi quién estaba detrás de ella.",
+     "fr": "Puis j’ai vu qui se tenait derrière elle.",
+     "tts": "Then I saw who was standing... behind her.",
+     "style": "slow horrified whisper",
+     "cta": true
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "behind"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "id": "music",
+   "audio": "File:Rafael Krux - Lights - Creepy Ambient Suspense (cc-by) (filmmusic).mp3",
+   "from": 100,
+   "len": 60,
+   "gain": 0.9
+  }
+ ],
+ "hf": {
+  "style": "doku",
+  "custom": "hf_real"
+ },
+ "hf_open": {
+  "tpl": "plain",
+  "name": "hook"
+ },
+ "comic": {
+  "dir": "scripts/comic/ep237",
+  "tag": "LAST STOP · PART 4",
+  "title_until": "dashboard",
+  "look": "raw",
+  "next": "PART 5",
+  "next_at": "her2+1.0",
+  "events": {
+   "note": [
+    0,
+    "note"
+   ],
+   "dashboard": [
+    0,
+    "dashboard"
+   ],
+   "off": [
+    1,
+    "off"
+   ],
+   "ticket": [
+    1,
+    "ticket"
+   ],
+   "on": [
+    1,
+    "on"
+   ],
+   "girl": [
+    2,
+    "girl"
+   ],
+   "alone": [
+    2,
+    "alone"
+   ],
+   "held": [
+    3,
+    "held"
+   ],
+   "shaking": [
+    3,
+    "shaking"
+   ],
+   "saw": [
+    4,
+    "saw"
+   ],
+   "her2": [
+    4,
+    "her"
+   ]
+  },
+  "shots": [
+   {
+    "from": 0,
+    "to": "girl-0.2",
+    "vid": "clips/cabin.webm",
+    "zoom": [
+     1.15,
+     1.35
+    ],
+    "focus": [
+     [
+      0.5,
+      0.55
+     ],
+     [
+      0.5,
+      0.58
+     ]
+    ],
+    "fx": {
+     "note": {
+      "at": "note",
+      "lines": [
+       "To get off,",
+       "give your ticket",
+       "to someone",
+       "who gets on."
+      ]
+     }
+    }
+   },
+   {
+    "from": "girl-0.2",
+    "to": "saw-0.2",
+    "vid": "clips/girl.webm",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "focus": [
+     [
+      0.45,
+      0.45
+     ],
+     [
+      0.45,
+      0.42
+     ]
+    ],
+    "fx": {
+     "sign": {
+      "at": "held",
+      "style": "ticket",
+      "txt": "ONE WAY",
+      "sub": "ADMIT ONE · LEO MARTIN",
+      "foot": "TONIGHT · NO RETURN",
+      "y": 1300
+     },
+     "heartbeat": true
+    }
+   },
+   {
+    "from": "saw-0.2",
+    "to": "end",
+    "vid": "clips/girlold.webm",
+    "zoom": [
+     1.0,
+     1.15
+    ],
+    "focus": [
+     [
+      0.6,
+      0.3
+     ],
+     [
+      0.62,
+      0.26
+     ]
+    ],
+    "fx": {
+     "sting": "her2",
+     "flicker": true
+    }
+   }
+  ],
+  "cues": [
+   [
+    "note",
+    0,
+    "paper",
+    0.5
+   ],
+   [
+    "girl",
+    0,
+    "ding",
+    0.4
+   ],
+   [
+    "held",
+    0,
+    "riser",
+    0.4
+   ],
+   [
+    "her2",
+    0,
+    "hit",
+    0.9
+   ]
+  ]
+ }
+}

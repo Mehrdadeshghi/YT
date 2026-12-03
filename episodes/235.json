@@ -1,0 +1,334 @@
+{
+ "ep": 235,
+ "title": "LAST STOP · Part 2",
+ "format": "mini-series",
+ "series": "LAST STOP",
+ "engine": "hyperframes",
+ "oneAsk": true,
+ "voice": "gemini",
+ "gemini_voice": "Fenrir",
+ "gemini_wpm": 100,
+ "speed": 1.0,
+ "mood": "calm",
+ "prog": 0,
+ "langs": [
+  "en",
+  "de",
+  "es",
+  "fr"
+ ],
+ "gemini_style": "scared teenage boy telling it fast, close to the mic, tense and real",
+ "hook": [],
+ "cta": {
+  "q": "Should Leo trust Sam?"
+ },
+ "vo_open": [
+  {
+   "at": 0.15,
+   "text": "It wasn't my mom. Her smile kept stretching.",
+   "cap": "It *wasn't* my mom. Her smile kept *stretching.*",
+   "de": "Das war nicht meine Mutter. Ihr Lächeln wurde immer breiter.",
+   "es": "No era mi madre. Su sonrisa no paraba de estirarse.",
+   "fr": "Ce n’était pas ma mère. Son sourire n’arrêtait pas de s’étirer.",
+   "tts": "It wasn't my mom. <short pause> Her smile kept... stretching.",
+   "style": "horrified, fast, low"
+  }
+ ],
+ "scenes": [
+  {
+   "dur": 1.0,
+   "beat": "grab",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "The old woman yanked me back. The doors slammed shut.",
+     "cap": "The old woman *yanked* me back. The doors *slammed* shut.",
+     "de": "Die alte Frau riss mich zurück. Die Türen knallten zu.",
+     "es": "La anciana tiró de mí. Las puertas se cerraron de golpe.",
+     "fr": "La vieille dame m’a tiré en arrière. Les portes ont claqué.",
+     "style": "fast, breathless"
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "grab"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "tiles",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "As we pulled away, I saw the walls. Every tile was a face.",
+     "cap": "As we pulled away, I saw the walls. Every tile was a *face.*",
+     "de": "Als wir losfuhren, sah ich die Wände. Jede Kachel war ein Gesicht.",
+     "es": "Al arrancar, vi las paredes. Cada azulejo era una cara.",
+     "fr": "Quand on est repartis, j’ai vu les murs. Chaque carreau était un visage.",
+     "tts": "As we pulled away, I saw the walls. <short pause> Every tile... was a face.",
+     "style": "slow, horrified whisper"
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "tiles"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "next",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "Then the speaker crackled. Next stop: Sam Ortiz. My best friend.",
+     "cap": "Then the speaker crackled. Next stop: *Sam Ortiz.* My *best friend.*",
+     "de": "Dann knackte der Lautsprecher. Nächste Station: Sam Ortiz. Mein bester Freund.",
+     "es": "Entonces crujió el altavoz. Próxima parada: Sam Ortiz. Mi mejor amigo.",
+     "fr": "Puis le haut-parleur a grésillé. Prochain arrêt : Sam Ortiz. Mon meilleur ami.",
+     "style": "tense, disbelief"
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "next"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "sign",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "Sam was on the platform, holding a sign. Don't trust the old woman.",
+     "cap": "Sam was on the platform, holding a sign. *Don't trust the old woman.*",
+     "de": "Sam stand auf dem Bahnsteig und hielt ein Schild hoch. Trau der alten Frau nicht.",
+     "es": "Sam estaba en el andén con un cartel. No confíes en la anciana.",
+     "fr": "Sam était sur le quai, avec une pancarte. Ne fais pas confiance à la vieille dame.",
+     "tts": "Sam was on the platform, holding a sign. <short pause> Don't trust the old woman.",
+     "style": "whisper, chilled",
+     "cta": true
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "sign"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "id": "music",
+   "audio": "File:Rafael Krux - Lights - Creepy Ambient Suspense (cc-by) (filmmusic).mp3",
+   "from": 60,
+   "len": 60,
+   "gain": 0.9
+  }
+ ],
+ "hf": {
+  "style": "doku",
+  "custom": "hf_real"
+ },
+ "hf_open": {
+  "tpl": "plain",
+  "name": "hook"
+ },
+ "comic": {
+  "dir": "scripts/comic/ep235",
+  "tag": "LAST STOP · PART 2",
+  "title_until": "stretching",
+  "look": "raw",
+  "next": "PART 3",
+  "next_at": "sign+1.0",
+  "events": {
+   "smile": [
+    0,
+    "smile"
+   ],
+   "stretching": [
+    0,
+    "stretching"
+   ],
+   "yanked": [
+    1,
+    "yanked"
+   ],
+   "slammed": [
+    1,
+    "slammed"
+   ],
+   "walls": [
+    2,
+    "walls"
+   ],
+   "face": [
+    2,
+    "face"
+   ],
+   "speaker": [
+    3,
+    "speaker"
+   ],
+   "sam": [
+    3,
+    "sam"
+   ],
+   "friend": [
+    3,
+    "friend"
+   ],
+   "sign": [
+    4,
+    "sign"
+   ],
+   "trust": [
+    4,
+    "trust"
+   ],
+   "woman": [
+    4,
+    "woman"
+   ]
+  },
+  "shots": [
+   {
+    "from": 0,
+    "to": "yanked-0.2",
+    "img": "smile.jpg",
+    "zoom": [
+     1.0,
+     1.25
+    ],
+    "focus": [
+     [
+      0.45,
+      0.35
+     ],
+     [
+      0.45,
+      0.38
+     ]
+    ],
+    "fx": {
+     "sting": "stretching",
+     "flicker": true
+    }
+   },
+   {
+    "from": "yanked-0.2",
+    "to": "walls-0.3",
+    "vid": "clips/grab.webm",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "focus": [
+     [
+      0.5,
+      0.45
+     ],
+     [
+      0.5,
+      0.45
+     ]
+    ],
+    "fx": {}
+   },
+   {
+    "from": "walls-0.3",
+    "to": "speaker-0.2",
+    "vid": "clips/tiles.webm",
+    "zoom": [
+     1.0,
+     1.12
+    ],
+    "focus": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.5,
+      0.5
+     ]
+    ],
+    "fx": {
+     "sting": "face"
+    }
+   },
+   {
+    "from": "speaker-0.2",
+    "to": "end",
+    "vid": "clips/sam.webm",
+    "zoom": [
+     1.0,
+     1.14
+    ],
+    "focus": [
+     [
+      0.5,
+      0.45
+     ],
+     [
+      0.5,
+      0.42
+     ]
+    ],
+    "fx": {
+     "sign": {
+      "at": "sam",
+      "txt": "SAM ORTIZ",
+      "sub": "NEXT STOP",
+      "y": 330
+     },
+     "note": {
+      "at": "trust",
+      "lines": [
+       "DON’T TRUST",
+       "THE OLD",
+       "WOMAN"
+      ]
+     },
+     "flicker": true
+    }
+   }
+  ],
+  "cues": [
+   [
+    "stretching",
+    0,
+    "hit",
+    0.7
+   ],
+   [
+    "yanked",
+    0,
+    "whoosh",
+    0.6
+   ],
+   [
+    "slammed",
+    0,
+    "thump",
+    0.9
+   ],
+   [
+    "face",
+    0,
+    "hit",
+    0.7
+   ],
+   [
+    "speaker",
+    0,
+    "glitch",
+    0.5
+   ],
+   [
+    "trust",
+    0,
+    "hit",
+    0.9
+   ]
+  ]
+ }
+}

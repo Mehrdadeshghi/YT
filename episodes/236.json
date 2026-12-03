@@ -1,0 +1,320 @@
+{
+ "ep": 236,
+ "title": "LAST STOP · Part 3",
+ "format": "mini-series",
+ "series": "LAST STOP",
+ "engine": "hyperframes",
+ "oneAsk": true,
+ "voice": "gemini",
+ "gemini_voice": "Fenrir",
+ "gemini_wpm": 100,
+ "speed": 1.0,
+ "mood": "calm",
+ "prog": 0,
+ "langs": [
+  "en",
+  "de",
+  "es",
+  "fr"
+ ],
+ "gemini_style": "scared teenage boy telling it fast, close to the mic, tense and real",
+ "hook": [],
+ "cta": {
+  "q": "Who is driving the train?"
+ },
+ "vo_open": [
+  {
+   "at": 0.15,
+   "text": "I turned around. The old woman was gone.",
+   "cap": "I turned around. The old woman was *gone.*",
+   "de": "Ich drehte mich um. Die alte Frau war weg.",
+   "es": "Me di la vuelta. La anciana ya no estaba.",
+   "fr": "Je me suis retourné. La vieille dame avait disparu.",
+   "tts": "I turned around... <short pause> the old woman was gone.",
+   "style": "tense, fast"
+  }
+ ],
+ "scenes": [
+  {
+   "dur": 1.0,
+   "beat": "ticket",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "Only her ticket was left. One way. Nineteen sixty-four.",
+     "cap": "Only her ticket was left. *One way.* *1964.*",
+     "de": "Nur ihr Ticket lag noch da. Nur Hinfahrt. 1964.",
+     "es": "Solo quedaba su billete. Solo ida. 1964.",
+     "fr": "Il ne restait que son ticket. Aller simple. 1964.",
+     "style": "quiet disbelief"
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "ticket"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "crowd",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "Then every passenger stood up. And walked toward me.",
+     "cap": "Then *every* passenger stood up. And walked toward *me.*",
+     "de": "Dann standen alle Fahrgäste auf. Und kamen auf mich zu.",
+     "es": "Entonces todos los pasajeros se levantaron. Y caminaron hacia mí.",
+     "fr": "Puis tous les passagers se sont levés. Et ont marché vers moi.",
+     "tts": "Then every passenger stood up. <breath> And walked toward me.",
+     "style": "rising panic"
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "crowd"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "run",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "I ran to the front of the train.",
+     "cap": "I *ran* to the front of the train.",
+     "de": "Ich rannte nach vorne zum Fahrer.",
+     "es": "Corrí hacia la parte delantera del tren.",
+     "fr": "J’ai couru vers l’avant du train.",
+     "tts": "<heavy breath> I RAN to the front of the train.",
+     "style": "running, out of breath"
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "run"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "cabin",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "But the driver's cabin was empty. Nobody was driving.",
+     "cap": "But the driver's cabin was *empty.* *Nobody* was driving.",
+     "de": "Aber die Fahrerkabine war leer. Niemand fuhr den Zug.",
+     "es": "Pero la cabina del conductor estaba vacía. Nadie conducía.",
+     "fr": "Mais la cabine du conducteur était vide. Personne ne conduisait.",
+     "tts": "But the driver's cabin was empty. <short pause> Nobody... was driving.",
+     "style": "horrified whisper",
+     "cta": true
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "cabin"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "id": "music",
+   "audio": "File:Rafael Krux - Lights - Creepy Ambient Suspense (cc-by) (filmmusic).mp3",
+   "from": 80,
+   "len": 60,
+   "gain": 0.9
+  }
+ ],
+ "hf": {
+  "style": "doku",
+  "custom": "hf_real"
+ },
+ "hf_open": {
+  "tpl": "plain",
+  "name": "hook"
+ },
+ "spell": {
+  "Nineteen sixty-four": "1964"
+ },
+ "comic": {
+  "dir": "scripts/comic/ep236",
+  "tag": "LAST STOP · PART 3",
+  "title_until": "gone",
+  "look": "raw",
+  "next": "PART 4",
+  "next_at": "driving+1.0",
+  "events": {
+   "turned": [
+    0,
+    "turned"
+   ],
+   "gone": [
+    0,
+    "gone"
+   ],
+   "ticket": [
+    1,
+    "ticket"
+   ],
+   "oneway": [
+    1,
+    "one"
+   ],
+   "stood": [
+    2,
+    "stood"
+   ],
+   "walked": [
+    2,
+    "walked"
+   ],
+   "ran": [
+    3,
+    "ran"
+   ],
+   "empty": [
+    4,
+    "empty"
+   ],
+   "nobody": [
+    4,
+    "nobody"
+   ],
+   "driving": [
+    4,
+    "driving"
+   ]
+  },
+  "shots": [
+   {
+    "from": 0,
+    "to": "stood-0.2",
+    "vid": "clips/seat.webm",
+    "zoom": [
+     1.0,
+     1.15
+    ],
+    "focus": [
+     [
+      0.45,
+      0.55
+     ],
+     [
+      0.5,
+      0.62
+     ]
+    ],
+    "fx": {
+     "sign": {
+      "at": "oneway",
+      "style": "ticket",
+      "txt": "ONE WAY",
+      "sub": "ADMIT ONE",
+      "foot": "23 NOV 1964 · NO RETURN",
+      "y": 1050
+     }
+    }
+   },
+   {
+    "from": "stood-0.2",
+    "to": "ran-0.2",
+    "vid": "clips/crowd.webm",
+    "zoom": [
+     1.0,
+     1.12
+    ],
+    "focus": [
+     [
+      0.5,
+      0.45
+     ],
+     [
+      0.5,
+      0.45
+     ]
+    ],
+    "fx": {
+     "flicker": true,
+     "heartbeat": true
+    }
+   },
+   {
+    "from": "ran-0.2",
+    "to": "empty-0.3",
+    "vid": "clips/run.webm",
+    "rate": 0.6,
+    "zoom": [
+     1.0,
+     1.06
+    ],
+    "focus": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.5,
+      0.5
+     ]
+    ],
+    "fx": {
+     "heartbeat": true
+    }
+   },
+   {
+    "from": "empty-0.3",
+    "to": "end",
+    "vid": "clips/cabin.webm",
+    "zoom": [
+     1.0,
+     1.12
+    ],
+    "focus": [
+     [
+      0.5,
+      0.4
+     ],
+     [
+      0.5,
+      0.38
+     ]
+    ],
+    "fx": {
+     "sting": "nobody"
+    }
+   }
+  ],
+  "cues": [
+   [
+    "gone",
+    0,
+    "hit",
+    0.7
+   ],
+   [
+    "ticket",
+    0,
+    "paper",
+    0.5
+   ],
+   [
+    "stood",
+    0,
+    "riser",
+    0.45
+   ],
+   [
+    "ran",
+    0,
+    "whoosh",
+    0.6
+   ],
+   [
+    "nobody",
+    0,
+    "hit",
+    0.9
+   ]
+  ]
+ }
+}
