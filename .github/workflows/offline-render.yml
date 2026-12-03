@@ -87,7 +87,8 @@ jobs:
           source scripts/ci_retry.sh; retry npm install --no-audit --no-fund; google-chrome --version
       - name: Render this job's frames
         run: |
-          mkdir -p shard; PW_CHANNEL=chrome node scripts/${{ inputs.world }}/render.mjs shard 1080 1920 ${{ inputs.samples }} 30 ${{ matrix.shard }} 12 /hf/${{ inputs.episode }}/ev.json
+          SIZE="1080 1920"; [ "${{ inputs.world }}" = explainer ] && SIZE="1920 1080"   # explainer = 16:9 long-form
+          mkdir -p shard; PW_CHANNEL=chrome node scripts/${{ inputs.world }}/render.mjs shard $SIZE ${{ inputs.samples }} 30 ${{ matrix.shard }} 12 /hf/${{ inputs.episode }}/ev.json
           tar cf shard_${{ matrix.shard }}.tar -C shard .
       - uses: actions/upload-artifact@v4
         with: { name: "shard_${{ matrix.shard }}", path: "shard_${{ matrix.shard }}.tar", retention-days: 3, compression-level: 0 }

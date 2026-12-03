@@ -1,0 +1,1672 @@
+{
+ "ep": 239,
+ "title": "How casinos keep you playing",
+ "format": "longform",
+ "wide": true,
+ "engine": "hyperframes",
+ "voice": "gemini",
+ "gemini_voice": "Charon",
+ "gemini_wpm": 100,
+ "speed": 1.0,
+ "gemini_style": "calm, warm documentary narrator, curious and slightly wry, unhurried",
+ "mood": "calm",
+ "prog": 0,
+ "langs": [
+  "en",
+  "de",
+  "es",
+  "fr"
+ ],
+ "hook": [],
+ "cta": {
+  "q": "Have you ever lost track of time in a casino?"
+ },
+ "vo_open": [],
+ "scenes": [
+  {
+   "dur": 1.0,
+   "beat": "hook",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "In twenty twenty-five, Nevada's casinos kept fifteen point eight billion dollars of their guests' money.",
+     "cap": "In twenty twenty-five, Nevada's casinos kept fifteen point eight billion dollars of their guests' money.",
+     "de": "2025 behielten Nevadas Casinos 15,8 Milliarden Dollar vom Geld ihrer Gäste.",
+     "es": "En 2025, los casinos de Nevada se quedaron con 15.800 millones de dólares de sus clientes.",
+     "fr": "En 2025, les casinos du Nevada ont gardé 15,8 milliards de dollars de l'argent de leurs clients."
+    },
+    {
+     "at": 0.15,
+     "text": "About two thirds of it came from one kind of machine.",
+     "cap": "About two thirds of it came from one kind of machine.",
+     "de": "Rund zwei Drittel davon kamen aus einer einzigen Art von Maschine.",
+     "es": "Unas dos terceras partes salieron de un solo tipo de máquina.",
+     "fr": "Environ deux tiers venaient d'un seul type de machine."
+    },
+    {
+     "at": 0.15,
+     "text": "And the man who taught Las Vegas to build around that machine started out as a gambling addict.",
+     "cap": "And the man who taught Las Vegas to build around that machine started out as a gambling addict.",
+     "de": "Und der Mann, der Las Vegas beibrachte, um diese Maschine herum zu bauen, war selbst spielsüchtig.",
+     "es": "Y el hombre que enseñó a Las Vegas a construir alrededor de esa máquina empezó siendo adicto al juego.",
+     "fr": "Et l'homme qui a appris à Las Vegas à construire autour de cette machine était au départ un joueur compulsif."
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "hook"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "intro",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "This is a video about rooms. About ceilings and windows, sounds and smells, and little plastic discs on a table.",
+     "cap": "This is a video about rooms. About ceilings and windows, sounds and smells, and little plastic discs on a table.",
+     "de": "Dies ist ein Video über Räume. Über Decken und Fenster, Klänge und Gerüche und kleine Plastikscheiben auf einem Tisch.",
+     "es": "Este es un vídeo sobre salas. Sobre techos y ventanas, sonidos y olores, y pequeños discos de plástico sobre una mesa.",
+     "fr": "C'est une vidéo sur des salles. Sur des plafonds et des fenêtres, des sons et des odeurs, et de petits disques de plastique sur une table."
+    },
+    {
+     "at": 0.15,
+     "text": "And about one simple idea underneath all of it.",
+     "cap": "And about one simple idea underneath all of it.",
+     "de": "Und über eine einfache Idee, die unter allem liegt.",
+     "es": "Y sobre una idea sencilla que está debajo de todo.",
+     "fr": "Et sur une idée simple qui se cache sous tout cela."
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "intro"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "edge",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "Every game in a casino has a built-in advantage for the house. It's called the house edge.",
+     "cap": "Every game in a casino has a built-in advantage for the house. It's called the house edge.",
+     "de": "Jedes Spiel im Casino hat einen eingebauten Vorteil für das Haus. Man nennt ihn den Hausvorteil.",
+     "es": "Cada juego del casino tiene una ventaja incorporada para la casa. Se llama ventaja de la casa.",
+     "fr": "Chaque jeu de casino a un avantage intégré pour la maison. On l'appelle l'avantage de la maison."
+    },
+    {
+     "at": 0.15,
+     "text": "A European roulette wheel has thirty-seven pockets: one to thirty-six, and a single green zero.",
+     "cap": "A European roulette wheel has thirty-seven pockets: one to thirty-six, and a single green zero.",
+     "de": "Ein europäischer Roulettekessel hat siebenunddreißig Fächer: eins bis sechsunddreißig und eine grüne Null.",
+     "es": "Una ruleta europea tiene treinta y siete casillas: del uno al treinta y seis y un solo cero verde.",
+     "fr": "Une roulette européenne a trente-sept cases : de un à trente-six, et un seul zéro vert."
+    },
+    {
+     "at": 0.15,
+     "text": "Bet on one number and win, and you're paid thirty-five to one. That zero is the gap. It gives the house two point seven percent of every bet, on average.",
+     "cap": "Bet on one number and win, and you're paid thirty-five to one. That zero is the gap. It gives the house two point seven percent of every bet, on average.",
+     "de": "Setzt du auf eine Zahl und gewinnst, bekommst du das Fünfunddreißigfache. Die Null ist die Lücke. Sie bringt dem Haus im Schnitt zwei Komma sieben Prozent jedes Einsatzes.",
+     "es": "Si apuestas a un número y ganas, te pagan treinta y cinco a uno. Ese cero es la diferencia: le da a la casa, de media, un dos coma siete por ciento de cada apuesta.",
+     "fr": "Si tu mises sur un numéro et gagnes, on te paie trente-cinq contre un. Ce zéro, c'est l'écart : il rapporte en moyenne deux virgule sept pour cent de chaque mise à la maison."
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "edge"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "double",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "American wheels add a second zero. Same payout, thirty-eight pockets. The edge jumps to five point two six percent, and that wheel is now used in most casinos, because it has a higher house edge.",
+     "cap": "American wheels add a second zero. Same payout, thirty-eight pockets. The edge jumps to five point two six percent, and that wheel is now used in most casinos, because it has a higher house edge.",
+     "de": "Amerikanische Kessel haben eine zweite Null. Gleiche Auszahlung, achtunddreißig Fächer. Der Vorteil steigt auf fünf Komma zwei sechs Prozent, und genau dieser Kessel steht heute in den meisten Casinos, weil der Hausvorteil höher ist.",
+     "es": "Las ruletas americanas añaden un segundo cero. Mismo pago, treinta y ocho casillas. La ventaja sube al cinco coma veintiséis por ciento, y esa ruleta es hoy la de la mayoría de los casinos, porque la ventaja de la casa es mayor.",
+     "fr": "Les roulettes américaines ajoutent un second zéro. Même gain, trente-huit cases. L'avantage monte à cinq virgule vingt-six pour cent, et c'est cette roulette qu'utilisent aujourd'hui la plupart des casinos, parce que l'avantage de la maison est plus élevé."
+    },
+    {
+     "at": 0.15,
+     "text": "On slot machines, the edge can reach fifteen percent. On keno, up to twenty-five.",
+     "cap": "On slot machines, the edge can reach fifteen percent. On keno, up to twenty-five.",
+     "de": "Bei Spielautomaten kann er fünfzehn Prozent erreichen. Bei Keno bis zu fünfundzwanzig.",
+     "es": "En las tragaperras puede llegar al quince por ciento. En el keno, hasta el veinticinco.",
+     "fr": "Sur les machines à sous, il peut atteindre quinze pour cent. Au keno, jusqu'à vingt-cinq."
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "double"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "time",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "Now here's the key. On a single bet, anything can happen. People win every night.",
+     "cap": "Now here's the key. On a single bet, anything can happen. People win every night.",
+     "de": "Und jetzt das Entscheidende. Bei einem einzelnen Einsatz kann alles passieren. Jede Nacht gewinnt jemand.",
+     "es": "Y ahora lo importante. En una sola apuesta puede pasar cualquier cosa. Cada noche gana alguien.",
+     "fr": "Et voici la clé. Sur une seule mise, tout peut arriver. Chaque nuit, des gens gagnent."
+    },
+    {
+     "at": 0.15,
+     "text": "But the more bets you place, the closer your total gets to that percentage. So a casino doesn't need you to lose big. It needs you to keep playing.",
+     "cap": "But the more bets you place, the closer your total gets to that percentage. So a casino doesn't need you to lose big. It needs you to keep playing.",
+     "de": "Aber je mehr du setzt, desto näher kommt dein Ergebnis an diesen Prozentsatz. Ein Casino braucht also nicht, dass du viel verlierst. Es braucht, dass du weiterspielst.",
+     "es": "Pero cuantas más apuestas haces, más se acerca tu resultado a ese porcentaje. Así que al casino no le hace falta que pierdas mucho. Le hace falta que sigas jugando.",
+     "fr": "Mais plus tu mises, plus ton résultat se rapproche de ce pourcentage. Un casino n'a donc pas besoin que tu perdes beaucoup. Il a besoin que tu continues à jouer."
+    },
+    {
+     "at": 0.15,
+     "text": "Almost every design choice in the building serves that one goal: time.",
+     "cap": "Almost every design choice in the building serves that one goal: time.",
+     "de": "Fast jede Entscheidung im Gebäude dient diesem einen Ziel: Zeit.",
+     "es": "Casi cada decisión de diseño del edificio sirve a ese único objetivo: el tiempo.",
+     "fr": "Presque chaque choix de conception du bâtiment sert ce seul but : le temps."
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "time"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "slots",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "And the machine that turns time into money best is the slot machine. In twenty twenty-five, for every hundred dollars put into Nevada's slot machines, the machines kept seven dollars and thirteen cents.",
+     "cap": "And the machine that turns time into money best is the slot machine. In twenty twenty-five, for every hundred dollars put into Nevada's slot machines, the machines kept seven dollars and thirteen cents.",
+     "de": "Und die Maschine, die Zeit am besten in Geld verwandelt, ist der Spielautomat. 2025 behielten Nevadas Automaten von jeden hundert eingesetzten Dollar sieben Dollar dreizehn.",
+     "es": "Y la máquina que mejor convierte el tiempo en dinero es la tragaperras. En 2025, de cada cien dólares metidos en las tragaperras de Nevada, las máquinas se quedaron siete dólares con trece.",
+     "fr": "Et la machine qui transforme le mieux le temps en argent, c'est la machine à sous. En 2025, sur cent dollars joués dans les machines du Nevada, elles en ont gardé sept dollars treize."
+    },
+    {
+     "at": 0.15,
+     "text": "Seven percent doesn't sound like much. But a slot machine never gets tired. Statewide, slots brought in about two thirds of all gaming money. Even on the Las Vegas Strip, famous for its card tables, slots made more than half.",
+     "cap": "Seven percent doesn't sound like much. But a slot machine never gets tired. Statewide, slots brought in about two thirds of all gaming money. Even on the Las Vegas Strip, famous for its card tables, slots made more than half.",
+     "de": "Sieben Prozent klingen nach wenig. Aber ein Automat wird nie müde. Landesweit brachten Automaten rund zwei Drittel aller Spieleinnahmen. Selbst am Las Vegas Strip, berühmt für seine Kartentische, war es mehr als die Hälfte.",
+     "es": "Un siete por ciento no parece mucho. Pero una tragaperras nunca se cansa. En todo el estado, las tragaperras aportaron unas dos terceras partes de todo el dinero del juego. Incluso en el Strip de Las Vegas, famoso por sus mesas, fueron más de la mitad.",
+     "fr": "Sept pour cent, ça ne semble pas beaucoup. Mais une machine à sous ne se fatigue jamais. Dans tout l'État, elles ont rapporté environ deux tiers des recettes du jeu. Même sur le Strip de Las Vegas, célèbre pour ses tables, plus de la moitié."
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "slots"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "friedman",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "Which brings us back to Bill Friedman. He got into the casino business as a gambling addict, and turned it into a career.",
+     "cap": "Which brings us back to Bill Friedman. He got into the casino business as a gambling addict, and turned it into a career.",
+     "de": "Damit sind wir wieder bei Bill Friedman. Er kam als Spielsüchtiger ins Casino-Geschäft und machte daraus eine Karriere.",
+     "es": "Lo que nos devuelve a Bill Friedman. Entró en el negocio de los casinos como adicto al juego y lo convirtió en una carrera.",
+     "fr": "Ce qui nous ramène à Bill Friedman. Il est entré dans le monde des casinos en joueur compulsif, et en a fait une carrière."
+    },
+    {
+     "at": 0.15,
+     "text": "He managed the Castaways and the Silver Slipper in Las Vegas, and taught the first course in casino management at the University of Nevada, Las Vegas.",
+     "cap": "He managed the Castaways and the Silver Slipper in Las Vegas, and taught the first course in casino management at the University of Nevada, Las Vegas.",
+     "de": "Er leitete das Castaways und das Silver Slipper in Las Vegas und gab den ersten Kurs in Casino-Management an der University of Nevada, Las Vegas.",
+     "es": "Dirigió el Castaways y el Silver Slipper en Las Vegas, y dio el primer curso de gestión de casinos en la Universidad de Nevada, Las Vegas.",
+     "fr": "Il a dirigé le Castaways et le Silver Slipper à Las Vegas, et a donné le premier cours de gestion de casino à l'université du Nevada à Las Vegas."
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "friedman"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "maze",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "His design philosophy became the standard in Nevada: a maze-like floor, low ceilings, no windows, and no clocks.",
+     "cap": "His design philosophy became the standard in Nevada: a maze-like floor, low ceilings, no windows, and no clocks.",
+     "de": "Seine Design-Philosophie wurde in Nevada zum Standard: ein labyrinthartiger Boden, niedrige Decken, keine Fenster und keine Uhren.",
+     "es": "Su filosofía de diseño se convirtió en el estándar en Nevada: una planta en forma de laberinto, techos bajos, sin ventanas y sin relojes.",
+     "fr": "Sa philosophie est devenue la norme au Nevada : un sol en labyrinthe, des plafonds bas, pas de fenêtres et pas d'horloges."
+    },
+    {
+     "at": 0.15,
+     "text": "The idea is simple. A long, straight aisle lets you walk past the machines. A maze makes you walk through them.",
+     "cap": "The idea is simple. A long, straight aisle lets you walk past the machines. A maze makes you walk through them.",
+     "de": "Die Idee ist einfach. Ein langer, gerader Gang lässt dich an den Maschinen vorbeigehen. Ein Labyrinth lässt dich durch sie hindurchgehen.",
+     "es": "La idea es simple. Un pasillo largo y recto te deja pasar de largo. Un laberinto te obliga a pasar entre las máquinas.",
+     "fr": "L'idée est simple. Une longue allée droite te laisse passer devant les machines. Un labyrinthe te fait passer au milieu."
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "maze"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "clock",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "No clocks and no windows, so you lose track of time. That's the famous version.",
+     "cap": "No clocks and no windows, so you lose track of time. That's the famous version.",
+     "de": "Keine Uhren, keine Fenster, damit du die Zeit vergisst. So lautet die berühmte Version.",
+     "es": "Sin relojes ni ventanas, para que pierdas la noción del tiempo. Esa es la versión famosa.",
+     "fr": "Pas d'horloges ni de fenêtres, pour que tu perdes la notion du temps. C'est la version célèbre."
+    },
+    {
+     "at": 0.15,
+     "text": "But Friedman himself has called it a myth that this was done to trick players. He says it was serious gamblers who demanded it, and threatened not to come back.",
+     "cap": "But Friedman himself has called it a myth that this was done to trick players. He says it was serious gamblers who demanded it, and threatened not to come back.",
+     "de": "Aber Friedman selbst nennt es einen Mythos, dass das die Spieler austricksen sollte. Er sagt, es waren ernsthafte Spieler, die es verlangten und drohten, sonst nicht wiederzukommen.",
+     "es": "Pero el propio Friedman ha dicho que es un mito que se hiciera para engañar a los jugadores. Dice que fueron los jugadores serios quienes lo exigieron, amenazando con no volver.",
+     "fr": "Mais Friedman lui-même parle d'un mythe quand on dit que c'était pour piéger les joueurs. Selon lui, ce sont les gros joueurs qui l'ont exigé, en menaçant de ne plus revenir."
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "clock"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "garden",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "Then, in nineteen ninety-eight, the Bellagio opened. Its designer, Roger Thomas, did the opposite: a conservatory and botanical gardens, and a gallery of fine art.",
+     "cap": "Then, in nineteen ninety-eight, the Bellagio opened. Its designer, Roger Thomas, did the opposite: a conservatory and botanical gardens, and a gallery of fine art.",
+     "de": "Dann, 1998, eröffnete das Bellagio. Sein Designer Roger Thomas machte das Gegenteil: ein Wintergarten mit botanischen Gärten und eine Kunstgalerie.",
+     "es": "Luego, en 1998, abrió el Bellagio. Su diseñador, Roger Thomas, hizo lo contrario: un invernadero con jardines botánicos y una galería de bellas artes.",
+     "fr": "Puis, en 1998, le Bellagio a ouvert. Son designer, Roger Thomas, a fait l'inverse : une serre avec des jardins botaniques et une galerie d'art."
+    },
+    {
+     "at": 0.15,
+     "text": "Researchers call it the playground model, as opposed to Friedman's maze.",
+     "cap": "Researchers call it the playground model, as opposed to Friedman's maze.",
+     "de": "Forscher nennen das Spielplatz-Modell, im Gegensatz zu Friedmans Labyrinth.",
+     "es": "Los investigadores lo llaman el modelo parque de juegos, frente al laberinto de Friedman.",
+     "fr": "Les chercheurs appellent cela le modèle terrain de jeu, par opposition au labyrinthe de Friedman."
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "garden"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "study",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "So which one works better? In a study published in twenty ten, four hundred eighty-four gamblers watched simulations of both designs.",
+     "cap": "So which one works better? In a study published in twenty ten, four hundred eighty-four gamblers watched simulations of both designs.",
+     "de": "Was funktioniert besser? In einer Studie, veröffentlicht 2010, sahen 484 Spieler Simulationen beider Designs.",
+     "es": "¿Cuál funciona mejor? En un estudio publicado en 2010, 484 jugadores vieron simulaciones de ambos diseños.",
+     "fr": "Lequel marche le mieux ? Dans une étude publiée en 2010, 484 joueurs ont regardé des simulations des deux modèles."
+    },
+    {
+     "at": 0.15,
+     "text": "The friendly playground felt more pleasant. But it also scored higher on something else: the intention to gamble in risky ways.",
+     "cap": "The friendly playground felt more pleasant. But it also scored higher on something else: the intention to gamble in risky ways.",
+     "de": "Der freundliche Spielplatz fühlte sich angenehmer an. Aber er schnitt auch bei etwas anderem höher ab: der Absicht, riskant zu spielen.",
+     "es": "El parque amable resultó más agradable. Pero también puntuó más alto en otra cosa: la intención de jugar de forma arriesgada.",
+     "fr": "Le terrain de jeu accueillant semblait plus agréable. Mais il obtenait aussi un score plus élevé sur autre chose : l'intention de jouer de façon risquée."
+    },
+    {
+     "at": 0.15,
+     "text": "The maze and the playground want the same thing. One of them just smiles while it does it.",
+     "cap": "The maze and the playground want the same thing. One of them just smiles while it does it.",
+     "de": "Labyrinth und Spielplatz wollen dasselbe. Der eine lächelt nur dabei.",
+     "es": "El laberinto y el parque quieren lo mismo. Uno de ellos solo sonríe mientras lo hace.",
+     "fr": "Le labyrinthe et le terrain de jeu veulent la même chose. L'un des deux sourit simplement en le faisant."
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "study"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "chips",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "Then there's the money itself. At the table, you don't play with dollars. You play with chips.",
+     "cap": "Then there's the money itself. At the table, you don't play with dollars. You play with chips.",
+     "de": "Dann ist da das Geld selbst. Am Tisch spielst du nicht mit Dollars, sondern mit Jetons.",
+     "es": "Luego está el propio dinero. En la mesa no juegas con dólares. Juegas con fichas.",
+     "fr": "Il y a aussi l'argent lui-même. À la table, tu ne joues pas avec des dollars. Tu joues avec des jetons."
+    },
+    {
+     "at": 0.15,
+     "text": "Chips are easier to count and harder to steal. But it has also been observed that people gamble more freely with replacement currencies than with cash.",
+     "cap": "Chips are easier to count and harder to steal. But it has also been observed that people gamble more freely with replacement currencies than with cash.",
+     "de": "Jetons lassen sich leichter zählen und schwerer stehlen. Aber man hat auch beobachtet, dass Menschen mit Ersatzwährung freier spielen als mit Bargeld.",
+     "es": "Las fichas son más fáciles de contar y más difíciles de robar. Pero también se ha observado que la gente apuesta con más soltura con monedas sustitutas que con efectivo.",
+     "fr": "Les jetons sont plus faciles à compter et plus difficiles à voler. Mais on a aussi observé que les gens jouent plus librement avec une monnaie de remplacement qu'avec du liquide."
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "chips"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "rfid",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "At some casinos in Las Vegas, the chips even carry radio tags, which help the casino keep track of them and see how much each gambler bets.",
+     "cap": "At some casinos in Las Vegas, the chips even carry radio tags, which help the casino keep track of them and see how much each gambler bets.",
+     "de": "In manchen Casinos in Las Vegas tragen die Jetons sogar Funk-Chips. Damit behält das Casino sie im Blick und sieht, wie viel jeder Spieler setzt.",
+     "es": "En algunos casinos de Las Vegas, las fichas llevan incluso etiquetas de radio, que ayudan al casino a controlarlas y a ver cuánto apuesta cada jugador.",
+     "fr": "Dans certains casinos de Las Vegas, les jetons contiennent même des puces radio, qui aident le casino à les suivre et à voir combien mise chaque joueur."
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "rfid"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "tito",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "Even the coins are gone. Most slot machines now pay out a paper ticket with a barcode. Because players missed the noise, manufacturers added sounds that reproduce coins falling.",
+     "cap": "Even the coins are gone. Most slot machines now pay out a paper ticket with a barcode. Because players missed the noise, manufacturers added sounds that reproduce coins falling.",
+     "de": "Selbst die Münzen sind weg. Die meisten Automaten zahlen heute einen Papierbeleg mit Strichcode aus. Weil den Spielern das Geräusch fehlte, bauten die Hersteller Klänge ein, die fallende Münzen nachahmen.",
+     "es": "Hasta las monedas han desaparecido. La mayoría de las tragaperras pagan ahora con un ticket de papel con código de barras. Como los jugadores echaban de menos el ruido, los fabricantes añadieron sonidos que imitan monedas cayendo.",
+     "fr": "Même les pièces ont disparu. La plupart des machines paient désormais avec un ticket papier à code-barres. Comme le bruit manquait aux joueurs, les fabricants ont ajouté des sons qui imitent des pièces qui tombent."
+    },
+    {
+     "at": 0.15,
+     "text": "Does paper money make you spend more? The evidence is weak. But in a British survey, two out of three people said paying without cash makes it feel like they are spending less than they really are.",
+     "cap": "Does paper money make you spend more? The evidence is weak. But in a British survey, two out of three people said paying without cash makes it feel like they are spending less than they really are.",
+     "de": "Lässt Papier dich mehr ausgeben? Die Belege dafür sind schwach. Aber in einer britischen Umfrage sagten zwei von drei Befragten, bargeldloses Zahlen fühle sich an, als gäben sie weniger aus, als sie wirklich tun.",
+     "es": "¿El papel te hace gastar más? Las pruebas son débiles. Pero en una encuesta británica, dos de cada tres personas dijeron que pagar sin efectivo les hace sentir que gastan menos de lo que realmente gastan.",
+     "fr": "Le papier fait-il dépenser plus ? Les preuves sont faibles. Mais dans un sondage britannique, deux personnes sur trois disaient que payer sans espèces donne l'impression de dépenser moins qu'en réalité."
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "tito"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "senses",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "Slot machines are built to sound good. One maker, Silicon Gaming, tuned its machines to what it called the universally pleasant tone of C.",
+     "cap": "Slot machines are built to sound good. One maker, Silicon Gaming, tuned its machines to what it called the universally pleasant tone of C.",
+     "de": "Spielautomaten sind darauf gebaut, gut zu klingen. Ein Hersteller, Silicon Gaming, stimmte seine Maschinen auf den, wie er sagte, universell angenehmen Ton C.",
+     "es": "Las tragaperras están hechas para sonar bien. Un fabricante, Silicon Gaming, afinó sus máquinas en lo que llamó el tono universalmente agradable de do.",
+     "fr": "Les machines à sous sont faites pour bien sonner. Un fabricant, Silicon Gaming, a accordé ses machines sur ce qu'il appelait le ton universellement agréable de do."
+    },
+    {
+     "at": 0.15,
+     "text": "And the air: researcher Alan Hirsch released a pleasant, hard-to-name scent near Las Vegas slot machines. Daily revenue there rose by about fifty percent.",
+     "cap": "And the air: researcher Alan Hirsch released a pleasant, hard-to-name scent near Las Vegas slot machines. Daily revenue there rose by about fifty percent.",
+     "de": "Und die Luft: Der Forscher Alan Hirsch verströmte einen angenehmen, schwer benennbaren Duft bei Spielautomaten in Las Vegas. Der Tagesumsatz dort stieg um etwa fünfzig Prozent.",
+     "es": "Y el aire: el investigador Alan Hirsch liberó un olor agradable y difícil de identificar junto a tragaperras de Las Vegas. Los ingresos diarios subieron un cincuenta por ciento aproximadamente.",
+     "fr": "Et l'air : le chercheur Alan Hirsch a diffusé une odeur agréable et difficile à identifier près de machines à sous de Las Vegas. Les recettes quotidiennes ont augmenté d'environ cinquante pour cent."
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "senses"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "ldw",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "Modern machines also celebrate wins that aren't really wins. You bet on many lines, get back less than you put in, and the screen still throws a party.",
+     "cap": "Modern machines also celebrate wins that aren't really wins. You bet on many lines, get back less than you put in, and the screen still throws a party.",
+     "de": "Moderne Automaten feiern auch Gewinne, die keine sind. Du setzt auf viele Linien, bekommst weniger zurück als du eingesetzt hast, und der Bildschirm feiert trotzdem.",
+     "es": "Las máquinas modernas también celebran premios que en realidad no lo son. Apuestas en muchas líneas, recuperas menos de lo que pusiste y la pantalla igualmente hace fiesta.",
+     "fr": "Les machines modernes célèbrent aussi des gains qui n'en sont pas vraiment. Tu mises sur plein de lignes, tu récupères moins que ta mise, et l'écran fait quand même la fête."
+    },
+    {
+     "at": 0.15,
+     "text": "Psychologist Mike Dixon calls them losses disguised as wins, and set out to test whether they excite players like real wins.",
+     "cap": "Psychologist Mike Dixon calls them losses disguised as wins, and set out to test whether they excite players like real wins.",
+     "de": "Der Psychologe Mike Dixon nennt das als Gewinne getarnte Verluste und untersuchte, ob sie Spieler so erregen wie echte Gewinne.",
+     "es": "El psicólogo Mike Dixon las llama pérdidas disfrazadas de ganancias, y quiso comprobar si excitan a los jugadores como los premios reales.",
+     "fr": "Le psychologue Mike Dixon les appelle des pertes déguisées en gains, et a voulu tester si elles excitent les joueurs comme de vrais gains."
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "ldw"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "nearmiss",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "And then there's the near miss. Two jackpot symbols, and the third stops just one place too far.",
+     "cap": "And then there's the near miss. Two jackpot symbols, and the third stops just one place too far.",
+     "de": "Und dann gibt es den Beinahe-Gewinn. Zwei Jackpot-Symbole, und das dritte bleibt genau eine Position zu weit stehen.",
+     "es": "Y luego está el casi premio. Dos símbolos del bote, y el tercero se para justo una posición más allá.",
+     "fr": "Et puis il y a le presque-gain. Deux symboles du jackpot, et le troisième s'arrête juste une case trop loin."
+    },
+    {
+     "at": 0.15,
+     "text": "In nineteen eighty-six, one researcher wrote that slot machines are contrived to ensure a higher frequency of near misses than would be expected by chance alone.",
+     "cap": "In nineteen eighty-six, one researcher wrote that slot machines are contrived to ensure a higher frequency of near misses than would be expected by chance alone.",
+     "de": "1986 schrieb ein Forscher, Spielautomaten seien so gebaut, dass Beinahe-Gewinne häufiger vorkommen, als der Zufall allein erwarten ließe.",
+     "es": "En 1986, un investigador escribió que las tragaperras están ideadas para que los casi premios aparezcan más a menudo de lo que cabría esperar por puro azar.",
+     "fr": "En 1986, un chercheur écrivait que les machines à sous sont conçues pour produire plus de presque-gains que le seul hasard ne le voudrait."
+    },
+    {
+     "at": 0.15,
+     "text": "A brain study in twenty o nine found that near misses felt worse than plain losses, yet increased the desire to play, and activated brain circuits linked to winning.",
+     "cap": "A brain study in twenty o nine found that near misses felt worse than plain losses, yet increased the desire to play, and activated brain circuits linked to winning.",
+     "de": "Eine Hirnstudie von 2009 zeigte: Beinahe-Gewinne fühlten sich schlechter an als normale Verluste, steigerten aber die Lust weiterzuspielen und aktivierten Hirnregionen, die mit Gewinnen verbunden sind.",
+     "es": "Un estudio cerebral de 2009 descubrió que los casi premios se sentían peor que las pérdidas normales, pero aumentaban las ganas de jugar y activaban circuitos cerebrales ligados a ganar.",
+     "fr": "Une étude du cerveau de 2009 a montré que les presque-gains étaient vécus plus mal que de simples pertes, mais augmentaient l'envie de jouer et activaient des circuits cérébraux liés au gain."
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "nearmiss"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "patent",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "How do you make near misses more common? In nineteen eighty-four, the Norwegian mathematician Inge Telnaes patented a slot machine driven by a random number generator.",
+     "cap": "How do you make near misses more common? In nineteen eighty-four, the Norwegian mathematician Inge Telnaes patented a slot machine driven by a random number generator.",
+     "de": "Wie macht man Beinahe-Gewinne häufiger? 1984 ließ der norwegische Mathematiker Inge Telnaes einen Spielautomaten patentieren, der von einem Zufallsgenerator gesteuert wird.",
+     "es": "¿Cómo se hacen más frecuentes los casi premios? En 1984, el matemático noruego Inge Telnaes patentó una tragaperras controlada por un generador de números aleatorios.",
+     "fr": "Comment rendre les presque-gains plus fréquents ? En 1984, le mathématicien norvégien Inge Telnaes a breveté une machine à sous pilotée par un générateur de nombres aléatoires."
+    },
+    {
+     "at": 0.15,
+     "text": "His patent says it is important to make a machine that is perceived to present greater chances of payoff than it actually has.",
+     "cap": "His patent says it is important to make a machine that is perceived to present greater chances of payoff than it actually has.",
+     "de": "In seinem Patent steht, es sei wichtig, eine Maschine zu bauen, die größere Gewinnchancen zu bieten scheint, als sie tatsächlich hat.",
+     "es": "Su patente dice que es importante hacer una máquina que parezca ofrecer más posibilidades de premio de las que realmente tiene.",
+     "fr": "Son brevet dit qu'il est important de faire une machine qui semble offrir plus de chances de gain qu'elle n'en a réellement."
+    },
+    {
+     "at": 0.15,
+     "text": "Nevada banned one kind of near-miss programming in nineteen eighty-nine. Another kind, blank stops placed right next to the jackpot, stayed legal.",
+     "cap": "Nevada banned one kind of near-miss programming in nineteen eighty-nine. Another kind, blank stops placed right next to the jackpot, stayed legal.",
+     "de": "Nevada verbot 1989 eine Art der Beinahe-Gewinn-Programmierung. Eine andere, leere Felder direkt neben dem Jackpot, blieb erlaubt.",
+     "es": "Nevada prohibió en 1989 un tipo de programación de casi premios. Otro tipo, casillas vacías justo al lado del bote, siguió siendo legal.",
+     "fr": "Le Nevada a interdit en 1989 un type de programmation des presque-gains. Un autre, des cases vides placées juste à côté du jackpot, est resté légal."
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "patent"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "zone",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "Anthropologist Natasha Dow Schüll calls the result the machine zone: a state where players lose their sense of time, space, their own body, and the value of money.",
+     "cap": "Anthropologist Natasha Dow Schüll calls the result the machine zone: a state where players lose their sense of time, space, their own body, and the value of money.",
+     "de": "Die Anthropologin Natasha Dow Schüll nennt das Ergebnis die Maschinen-Zone: ein Zustand, in dem Spieler ihr Gefühl für Zeit, Raum, ihren Körper und den Wert des Geldes verlieren.",
+     "es": "La antropóloga Natasha Dow Schüll llama al resultado la zona de la máquina: un estado en el que los jugadores pierden la noción del tiempo, del espacio, de su cuerpo y del valor del dinero.",
+     "fr": "L'anthropologue Natasha Dow Schüll appelle le résultat la zone machine : un état où les joueurs perdent la notion du temps, de l'espace, de leur corps et de la valeur de l'argent."
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "zone"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "comps",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "And when you finally stand up, the casino wants you back. Free drinks, meals and rooms, called comps, are based on your theoretical loss: the house edge times everything you've wagered.",
+     "cap": "And when you finally stand up, the casino wants you back. Free drinks, meals and rooms, called comps, are based on your theoretical loss: the house edge times everything you've wagered.",
+     "de": "Und wenn du endlich aufstehst, will dich das Casino zurück. Gratis-Getränke, Essen und Zimmer, sogenannte Comps, richten sich nach deinem theoretischen Verlust: Hausvorteil mal alles, was du gesetzt hast.",
+     "es": "Y cuando por fin te levantas, el casino te quiere de vuelta. Las bebidas, comidas y habitaciones gratis, los comps, se basan en tu pérdida teórica: la ventaja de la casa por todo lo que has apostado.",
+     "fr": "Et quand tu te lèves enfin, le casino veut te revoir. Boissons, repas et chambres gratuits, les comps, sont calculés sur ta perte théorique : l'avantage de la maison multiplié par tout ce que tu as misé."
+    },
+    {
+     "at": 0.15,
+     "text": "The lowest level is free alcohol. And loyalty cards track your play and send you free slot play to bring you back.",
+     "cap": "The lowest level is free alcohol. And loyalty cards track your play and send you free slot play to bring you back.",
+     "de": "Die unterste Stufe ist kostenloser Alkohol. Und Treuekarten verfolgen dein Spiel und schicken dir Gratis-Spielguthaben, damit du wiederkommst.",
+     "es": "El nivel más bajo es el alcohol gratis. Y las tarjetas de fidelidad registran tu juego y te mandan partidas gratis para que vuelvas.",
+     "fr": "Le niveau le plus bas, c'est l'alcool gratuit. Et les cartes de fidélité suivent ton jeu et t'envoient du jeu gratuit pour te faire revenir."
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "comps"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "end",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "None of this is secret, and most of it is perfectly legal. The house edge is just math. The rest, the maze, the chips, the music, the near misses, gives that math enough time.",
+     "cap": "None of this is secret, and most of it is perfectly legal. The house edge is just math. The rest, the maze, the chips, the music, the near misses, gives that math enough time.",
+     "de": "Nichts davon ist geheim, und das meiste ist völlig legal. Der Hausvorteil ist nur Mathematik. Der Rest, das Labyrinth, die Jetons, die Musik, die Beinahe-Gewinne, gibt dieser Mathematik genug Zeit.",
+     "es": "Nada de esto es secreto, y casi todo es perfectamente legal. La ventaja de la casa es solo matemática. El resto, el laberinto, las fichas, la música, los casi premios, le da a esa matemática tiempo suficiente.",
+     "fr": "Rien de tout cela n'est secret, et presque tout est parfaitement légal. L'avantage de la maison, ce ne sont que des maths. Le reste, le labyrinthe, les jetons, la musique, les presque-gains, donne à ces maths assez de temps."
+    },
+    {
+     "at": 0.15,
+     "text": "So next time you walk into a casino, look for a clock. Then decide for yourself how long you'll stay.",
+     "cap": "So next time you walk into a casino, look for a clock. Then decide for yourself how long you'll stay.",
+     "de": "Wenn du also das nächste Mal ein Casino betrittst, such nach einer Uhr. Und entscheide dann selbst, wie lange du bleibst.",
+     "es": "Así que la próxima vez que entres en un casino, busca un reloj. Y luego decide tú cuánto tiempo te quedas.",
+     "fr": "Alors la prochaine fois que tu entres dans un casino, cherche une horloge. Puis décide toi-même combien de temps tu restes."
+    },
+    {
+     "at": 0.15,
+     "text": "Have you ever lost track of time in a casino? Tell us in the comments.",
+     "cap": "Have you ever lost track of time in a casino? Tell us in the comments.",
+     "de": "Hast du in einem Casino schon mal die Zeit vergessen? Schreib es in die Kommentare.",
+     "es": "¿Alguna vez has perdido la noción del tiempo en un casino? Cuéntanoslo en los comentarios.",
+     "fr": "As-tu déjà perdu la notion du temps dans un casino ? Dis-le-nous en commentaire.",
+     "cta": true
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "end"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "id": "music",
+   "audio": "File:Night on the Docks - Piano (ISRC USUAN1100135).mp3",
+   "from": 0,
+   "len": 180,
+   "gain": 0.45
+  }
+ ],
+ "hf": {
+  "style": "doku",
+  "custom": "hf_real"
+ },
+ "hf_open": {
+  "tpl": "plain",
+  "name": "hook"
+ },
+ "comic": {
+  "dir": "scripts/explainer/ep239",
+  "tag": "",
+  "title_until": "intro",
+  "look": "clean",
+  "events": {
+   "hook": [
+    1,
+    "nevada"
+   ],
+   "billion": [
+    1,
+    "billion"
+   ],
+   "thirds": [
+    1,
+    "thirds"
+   ],
+   "addict": [
+    1,
+    "addict"
+   ],
+   "intro": [
+    2,
+    "this"
+   ],
+   "edge": [
+    3,
+    "every"
+   ],
+   "housedge": [
+    3,
+    "edge"
+   ],
+   "pockets": [
+    3,
+    "pockets"
+   ],
+   "gap": [
+    3,
+    "gap"
+   ],
+   "percent27": [
+    3,
+    "percent"
+   ],
+   "second": [
+    4,
+    "second"
+   ],
+   "jumps": [
+    4,
+    "jumps"
+   ],
+   "slots": [
+    6,
+    "slot"
+   ],
+   "keno": [
+    4,
+    "keno"
+   ],
+   "key": [
+    5,
+    "key"
+   ],
+   "closer": [
+    5,
+    "closer"
+   ],
+   "goal": [
+    5,
+    "goal"
+   ],
+   "seven": [
+    6,
+    "seven"
+   ],
+   "tired": [
+    6,
+    "tired"
+   ],
+   "strip2": [
+    6,
+    "strip"
+   ],
+   "coins": [
+    14,
+    "coins"
+   ],
+   "ticket": [
+    14,
+    "ticket"
+   ],
+   "noise": [
+    14,
+    "noise"
+   ],
+   "weak": [
+    14,
+    "weak"
+   ],
+   "british": [
+    14,
+    "british"
+   ],
+   "friedman": [
+    7,
+    "friedman"
+   ],
+   "managed": [
+    7,
+    "managed"
+   ],
+   "philosophy": [
+    8,
+    "philosophy"
+   ],
+   "idea": [
+    8,
+    "idea"
+   ],
+   "famous": [
+    9,
+    "famous"
+   ],
+   "myth": [
+    9,
+    "myth"
+   ],
+   "demanded": [
+    9,
+    "demanded"
+   ],
+   "bellagio": [
+    10,
+    "bellagio"
+   ],
+   "playground": [
+    10,
+    "playground"
+   ],
+   "study": [
+    11,
+    "study"
+   ],
+   "four": [
+    11,
+    "four"
+   ],
+   "risky": [
+    11,
+    "risky"
+   ],
+   "smiles": [
+    11,
+    "smiles"
+   ],
+   "money": [
+    12,
+    "money"
+   ],
+   "freely": [
+    12,
+    "freely"
+   ],
+   "radio": [
+    13,
+    "radio"
+   ],
+   "sound": [
+    15,
+    "sound"
+   ],
+   "tone": [
+    15,
+    "tone"
+   ],
+   "air": [
+    15,
+    "air"
+   ],
+   "fifty": [
+    15,
+    "fifty"
+   ],
+   "celebrate": [
+    16,
+    "celebrate"
+   ],
+   "dixon": [
+    16,
+    "dixon"
+   ],
+   "near": [
+    17,
+    "near"
+   ],
+   "eightysix": [
+    17,
+    "contrived"
+   ],
+   "brain": [
+    17,
+    "brain"
+   ],
+   "telnaes": [
+    18,
+    "telnaes"
+   ],
+   "perceived": [
+    18,
+    "perceived"
+   ],
+   "banned": [
+    18,
+    "banned"
+   ],
+   "schull": [
+    19,
+    "zone"
+   ],
+   "comps": [
+    20,
+    "comps"
+   ],
+   "theoretical": [
+    20,
+    "theoretical"
+   ],
+   "loyalty": [
+    20,
+    "loyalty"
+   ],
+   "secret": [
+    21,
+    "secret"
+   ],
+   "clock2": [
+    21,
+    "clock"
+   ],
+   "comments": [
+    21,
+    "comments"
+   ]
+  },
+  "shots": [
+   {
+    "from": 0,
+    "img": "strip.jpg",
+    "zoom": [
+     1.0,
+     1.12
+    ],
+    "focus": [
+     [
+      0.5,
+      0.55
+     ],
+     [
+      0.45,
+      0.6
+     ]
+    ],
+    "fx": [
+     {
+      "type": "big",
+      "at": "billion-0.3",
+      "txt": "$15.8B",
+      "sub": "kept by Nevada's casinos in 2025"
+     },
+     {
+      "type": "src",
+      "at": "billion",
+      "txt": "Nevada Gaming Control Board, Dec 2025 revenue report"
+     }
+    ]
+   },
+   {
+    "from": "thirds-0.6",
+    "img": "floor.jpg",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "focus": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.55,
+      0.5
+     ]
+    ],
+    "fx": [
+     {
+      "type": "donut",
+      "at": "thirds-0.2",
+      "value": 67.8,
+      "txt": "67.8%",
+      "sub": "of it came from slot machines",
+      "side": "right"
+     },
+     {
+      "type": "src",
+      "at": "thirds",
+      "txt": "NGCB 2025 · statewide slot win $10.7B of $15.8B"
+     }
+    ]
+   },
+   {
+    "from": "addict-1.2",
+    "img": "office.jpg",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "focus": [
+     [
+      0.4,
+      0.5
+     ],
+     [
+      0.5,
+      0.45
+     ]
+    ],
+    "fx": []
+   },
+   {
+    "from": "intro",
+    "img": "clock.jpg",
+    "zoom": [
+     1.02,
+     1.12
+    ],
+    "focus": [
+     [
+      0.45,
+      0.4
+     ],
+     [
+      0.45,
+      0.35
+     ]
+    ],
+    "fx": [
+     {
+      "type": "title",
+      "at": "intro+0.2",
+      "until": "intro+3.2",
+      "kicker": "WIKI ROULETTE",
+      "txt": "How casinos keep you playing"
+     }
+    ]
+   },
+   {
+    "from": "edge-0.3",
+    "img": "roulette.jpg",
+    "zoom": [
+     1.0,
+     1.06
+    ],
+    "focus": [
+     [
+      0.6,
+      0.5
+     ],
+     [
+      0.62,
+      0.5
+     ]
+    ],
+    "fx": [
+     {
+      "type": "label",
+      "at": "housedge",
+      "until": "pockets",
+      "txt": "THE HOUSE EDGE",
+      "x": 0.3,
+      "y": 0.42,
+      "color": "#ffc857"
+     },
+     {
+      "type": "big",
+      "at": "gap",
+      "txt": "2.7%",
+      "sub": "European roulette: 1 green zero in 37 pockets"
+     },
+     {
+      "type": "src",
+      "at": "pockets",
+      "txt": "Wikipedia: Roulette"
+     }
+    ]
+   },
+   {
+    "from": "second-0.3",
+    "img": "roulette.jpg",
+    "zoom": [
+     1.06,
+     1.16
+    ],
+    "focus": [
+     [
+      0.62,
+      0.5
+     ],
+     [
+      0.68,
+      0.5
+     ]
+    ],
+    "fx": [
+     {
+      "type": "bars",
+      "at": "jumps-0.3",
+      "title": "HOUSE EDGE",
+      "max": 25,
+      "hi": 1,
+      "items": [
+       [
+        "European roulette",
+        2.7,
+        "2.7%"
+       ],
+       [
+        "American roulette",
+        5.26,
+        "5.26%"
+       ],
+       [
+        "Slot machines (up to)",
+        15,
+        "15%"
+       ],
+       [
+        "Keno (up to)",
+        25,
+        "25%"
+       ]
+      ]
+     },
+     {
+      "type": "src",
+      "at": "jumps",
+      "txt": "Wikipedia: Roulette; Casino game"
+     }
+    ]
+   },
+   {
+    "from": "key-0.3",
+    "img": "lone.jpg",
+    "zoom": [
+     1.0,
+     1.12
+    ],
+    "focus": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.5,
+      0.45
+     ]
+    ],
+    "fx": [
+     {
+      "type": "label",
+      "at": "goal",
+      "txt": "THE GOAL: TIME",
+      "x": 0.5,
+      "y": 0.2,
+      "color": "#ffc857"
+     }
+    ]
+   },
+   {
+    "from": "slots-0.3",
+    "img": "floor.jpg",
+    "zoom": [
+     1.08,
+     1.18
+    ],
+    "focus": [
+     [
+      0.3,
+      0.5
+     ],
+     [
+      0.25,
+      0.55
+     ]
+    ],
+    "fx": [
+     {
+      "type": "big",
+      "at": "seven-0.3",
+      "until": "tired",
+      "txt": "$7.13",
+      "sub": "kept from every $100 played in Nevada slots, 2025"
+     },
+     {
+      "type": "bars",
+      "at": "tired+0.6",
+      "title": "SLOTS SHARE OF GAMING WIN, 2025",
+      "max": 100,
+      "hi": 0,
+      "items": [
+       [
+        "Nevada, statewide",
+        67.8,
+        "67.8%"
+       ],
+       [
+        "Las Vegas Strip",
+        56.2,
+        "56.2%"
+       ]
+      ]
+     },
+     {
+      "type": "src",
+      "at": "seven",
+      "txt": "Nevada Gaming Control Board, Dec 2025 revenue report"
+     }
+    ]
+   },
+   {
+    "from": "friedman-0.3",
+    "img": "office.jpg",
+    "zoom": [
+     1.08,
+     1.2
+    ],
+    "focus": [
+     [
+      0.3,
+      0.4
+     ],
+     [
+      0.25,
+      0.35
+     ]
+    ],
+    "fx": [
+     {
+      "type": "label",
+      "at": "friedman",
+      "txt": "BILL FRIEDMAN",
+      "x": 0.3,
+      "y": 0.2,
+      "color": "#ffc857"
+     },
+     {
+      "type": "src",
+      "at": "friedman",
+      "txt": "Wikipedia: Bill Friedman"
+     }
+    ]
+   },
+   {
+    "from": "philosophy-0.3",
+    "img": "maze.jpg",
+    "zoom": [
+     1.0,
+     1.15
+    ],
+    "focus": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.45,
+      0.5
+     ]
+    ],
+    "fx": [
+     {
+      "type": "label",
+      "at": "philosophy+1.5",
+      "txt": "MAZE · LOW CEILINGS · NO WINDOWS · NO CLOCKS",
+      "x": 0.5,
+      "y": 0.12,
+      "color": "#ffc857"
+     }
+    ]
+   },
+   {
+    "from": "famous-0.3",
+    "img": "clock.jpg",
+    "zoom": [
+     1.04,
+     1.25
+    ],
+    "focus": [
+     [
+      0.48,
+      0.3
+     ],
+     [
+      0.46,
+      0.28
+     ]
+    ],
+    "fx": [
+     {
+      "type": "quote",
+      "at": "demanded-0.5",
+      "txt": "It was the serious players who demanded they remove them.",
+      "who": "Bill Friedman on X (2021)"
+     },
+     {
+      "type": "src",
+      "at": "myth",
+      "txt": "casino.org, quoting Friedman on X (2021)"
+     }
+    ]
+   },
+   {
+    "from": "bellagio-0.3",
+    "img": "garden.jpg",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "focus": [
+     [
+      0.5,
+      0.3
+     ],
+     [
+      0.5,
+      0.45
+     ]
+    ],
+    "fx": [
+     {
+      "type": "label",
+      "at": "playground",
+      "txt": "PLAYGROUND  vs.  MAZE",
+      "x": 0.5,
+      "y": 0.85,
+      "color": "#ffc857"
+     },
+     {
+      "type": "src",
+      "at": "bellagio",
+      "txt": "Wikipedia: Bellagio (resort); Bill Friedman"
+     }
+    ]
+   },
+   {
+    "from": "study-0.3",
+    "img": "lab.jpg",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "focus": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.5,
+      0.45
+     ]
+    ],
+    "fx": [
+     {
+      "type": "big",
+      "at": "four",
+      "until": "risky-0.8",
+      "txt": "484",
+      "sub": "gamblers watched both designs",
+      "side": "right"
+     },
+     {
+      "type": "label",
+      "at": "risky",
+      "txt": "PLAYGROUND: HIGHER RISKY-GAMBLING INTENTION",
+      "x": 0.5,
+      "y": 0.88,
+      "color": "#ffc857"
+     },
+     {
+      "type": "src",
+      "at": "four",
+      "txt": "Finlay et al., Environment and Behavior (2010)"
+     }
+    ]
+   },
+   {
+    "from": "money-0.3",
+    "img": "chips.jpg",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "focus": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.6,
+      0.5
+     ]
+    ],
+    "fx": [
+     {
+      "type": "quote",
+      "at": "freely-0.3",
+      "txt": "Consumers gamble more freely with replacement currencies than with cash.",
+      "who": "Wikipedia: Casino chip"
+     }
+    ]
+   },
+   {
+    "from": "radio-0.3",
+    "img": "rfid.jpg",
+    "zoom": [
+     1.0,
+     1.15
+    ],
+    "focus": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.5,
+      0.5
+     ]
+    ],
+    "fx": [
+     {
+      "type": "label",
+      "at": "radio+0.5",
+      "txt": "RFID TAG",
+      "x": 0.5,
+      "y": 0.16,
+      "color": "#ffc857"
+     },
+     {
+      "type": "src",
+      "at": "radio",
+      "txt": "Wikipedia: Casino chip (Wynn and Encore, Las Vegas)"
+     }
+    ]
+   },
+   {
+    "from": "coins-0.3",
+    "img": "tito.jpg",
+    "zoom": [
+     1.0,
+     1.12
+    ],
+    "focus": [
+     [
+      0.6,
+      0.5
+     ],
+     [
+      0.55,
+      0.55
+     ]
+    ],
+    "fx": [
+     {
+      "type": "big",
+      "at": "british+0.8",
+      "txt": "2 in 3",
+      "sub": "say cashless payment feels like spending less (UK survey)",
+      "side": "left"
+     },
+     {
+      "type": "src",
+      "at": "ticket",
+      "txt": "Wikipedia: Ticket-in, ticket-out; UK Gambling Commission"
+     }
+    ]
+   },
+   {
+    "from": "sound-0.3",
+    "img": "sound.jpg",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "focus": [
+     [
+      0.5,
+      0.6
+     ],
+     [
+      0.5,
+      0.35
+     ]
+    ],
+    "fx": [
+     {
+      "type": "label",
+      "at": "tone",
+      "until": "air-0.3",
+      "txt": "♪  THE TONE OF C",
+      "x": 0.5,
+      "y": 0.16,
+      "color": "#ffc857"
+     },
+     {
+      "type": "big",
+      "at": "fifty-0.4",
+      "txt": "+50%",
+      "sub": "daily slot revenue near a pleasant scent",
+      "side": "right"
+     },
+     {
+      "type": "src",
+      "at": "tone",
+      "txt": "Wikipedia: Slot machine (Schüll; Hirsch)"
+     }
+    ]
+   },
+   {
+    "from": "celebrate-0.3",
+    "img": "ldw.jpg",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "focus": [
+     [
+      0.5,
+      0.45
+     ],
+     [
+      0.5,
+      0.4
+     ]
+    ],
+    "fx": [
+     {
+      "type": "label",
+      "at": "dixon",
+      "txt": "“LOSSES DISGUISED AS WINS”",
+      "x": 0.5,
+      "y": 0.12,
+      "color": "#ffc857"
+     },
+     {
+      "type": "src",
+      "at": "dixon",
+      "txt": "Wikipedia: Slot machine (Mike Dixon, Univ. of Waterloo)"
+     }
+    ]
+   },
+   {
+    "from": "near-0.3",
+    "img": "nearmiss.jpg",
+    "zoom": [
+     1.0,
+     1.2
+    ],
+    "focus": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.75,
+      0.6
+     ]
+    ],
+    "fx": [
+     {
+      "type": "quote",
+      "at": "eightysix-0.5",
+      "until": "brain-0.5",
+      "txt": "contrived to ensure a higher frequency of near misses than would be expected by chance alone",
+      "who": "R. L. Reid, Journal of Gambling Behavior (1986)"
+     },
+     {
+      "type": "src",
+      "at": "brain",
+      "txt": "Clark et al., Neuron (2009)"
+     }
+    ]
+   },
+   {
+    "from": "telnaes-0.3",
+    "img": "patent.jpg",
+    "zoom": [
+     1.0,
+     1.12
+    ],
+    "focus": [
+     [
+      0.4,
+      0.5
+     ],
+     [
+      0.6,
+      0.5
+     ]
+    ],
+    "fx": [
+     {
+      "type": "quote",
+      "at": "perceived-1.5",
+      "until": "banned-0.5",
+      "txt": "It is important to make a machine that is perceived to present greater chances of payoff than it actually has.",
+      "who": "Inge Telnaes, US Patent 4,448,419 (1984)"
+     },
+     {
+      "type": "label",
+      "at": "banned",
+      "txt": "NEVADA, 1989: ONE KIND BANNED",
+      "x": 0.5,
+      "y": 0.12,
+      "color": "#ffc857"
+     },
+     {
+      "type": "src",
+      "at": "banned",
+      "txt": "Harrigan, Int. J. Mental Health & Addiction (2009)"
+     }
+    ]
+   },
+   {
+    "from": "schull-2.5",
+    "img": "zone.jpg",
+    "zoom": [
+     1.0,
+     1.12
+    ],
+    "focus": [
+     [
+      0.6,
+      0.5
+     ],
+     [
+      0.65,
+      0.45
+     ]
+    ],
+    "fx": [
+     {
+      "type": "label",
+      "at": "schull",
+      "txt": "THE MACHINE ZONE",
+      "x": 0.3,
+      "y": 0.16,
+      "color": "#ffc857"
+     },
+     {
+      "type": "src",
+      "at": "schull",
+      "txt": "Wikipedia: Slot machine (Natasha Dow Schüll)"
+     }
+    ]
+   },
+   {
+    "from": "comps-2.0",
+    "img": "comps.jpg",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "focus": [
+     [
+      0.4,
+      0.5
+     ],
+     [
+      0.6,
+      0.5
+     ]
+    ],
+    "fx": [
+     {
+      "type": "label",
+      "at": "theoretical+0.6",
+      "until": "loyalty-0.4",
+      "txt": "COMPS = HOUSE EDGE × TOTAL WAGERED",
+      "x": 0.5,
+      "y": 0.12,
+      "color": "#ffc857"
+     },
+     {
+      "type": "src",
+      "at": "comps",
+      "txt": "Wikipedia: Comp (casino); Casino"
+     }
+    ]
+   },
+   {
+    "from": "secret-0.3",
+    "img": "exit.jpg",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "focus": [
+     [
+      0.6,
+      0.5
+     ],
+     [
+      0.65,
+      0.45
+     ]
+    ],
+    "fx": []
+   }
+  ],
+  "cues": [],
+  "end": [
+   {
+    "type": "label",
+    "at": "comments-0.5",
+    "txt": "Have you ever lost track of time in a casino? 👇",
+    "x": 0.5,
+    "y": 0.14,
+    "color": "#fff"
+   },
+   {
+    "type": "label",
+    "at": "comments+0.5",
+    "txt": "Gambling problem? US: 1-800-GAMBLER",
+    "x": 0.5,
+    "y": 0.88,
+    "color": "#ffc857"
+   }
+  ]
+ }
+}

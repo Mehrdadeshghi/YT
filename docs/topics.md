@@ -94,3 +94,4 @@ Check this list before proposing a topic. Add every new episode here in the same
 #236 LAST STOP · Part 3 (old woman gone, her ticket from 1964; passengers stand up and walk toward him; he runs to the front; nobody is driving)
 #237 LAST STOP · Part 4 (note: give your ticket to someone who gets on; a little girl gets on alone; he holds out his ticket; the old woman stands behind her)
 #238 LAST STOP · Part 5 finale (giving the ticket away = into the walls; he tears his ticket; wakes at sunrise with the girl safe; new ticket: return, tomorrow night)
+#239 How casinos keep you playing (long-form explainer: house edge, Friedman maze vs Bellagio playground, chips, TITO, sound/scent, LDW, near miss, Telnaes patent, machine zone, comps)
