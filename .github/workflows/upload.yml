@@ -52,8 +52,8 @@ jobs:
       - name: Upload
         env:
           GH_TOKEN: ${{ github.token }}
-          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
-          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_CLIENT_ID: ${{ (inputs.channel || vars.YT_CHANNEL) == 'new' && secrets.YT_CLIENT_ID_2 || secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ (inputs.channel || vars.YT_CHANNEL) == 'new' && secrets.YT_CLIENT_SECRET_2 || secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ (inputs.channel || vars.YT_CHANNEL) == 'new' && secrets.YT_REFRESH_TOKEN_2 || secrets.YT_REFRESH_TOKEN }}
           YT_LEDGER: ${{ (inputs.channel || vars.YT_CHANNEL) == 'new' && 'uploads/youtube_ome.json' || 'uploads/youtube.json' }}
         run: |

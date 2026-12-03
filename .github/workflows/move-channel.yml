@@ -1,0 +1,51 @@
+name: Move to One More Episode
+# Owner 03.12.2026: move SENT TOMORROW 1–5 + LAST STOP 1 from Wiki Roulette to the new channel, ONE video every 3 hours (no burst → no spam flag).
+# Each run takes the first episode of uploads/move_queue.txt: upload it PUBLIC on the new channel, check it landed, THEN delete it on the old channel.
+# Owner confirmed the deletion of both stories on the old channel. Empty queue → nothing happens.
+on:
+  schedule: [{ cron: "15 */3 * * *" }]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: youtube-upload
+  cancel-in-progress: false
+jobs:
+  move:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - id: q
+        run: echo "ep=$(grep -m1 -E '^[0-9]{3}$' uploads/move_queue.txt || true)" >> "$GITHUB_OUTPUT"
+      - uses: actions/setup-python@v5
+        if: steps.q.outputs.ep != ''
+        with: { python-version: "3.11" }
+      - name: Upload on the new channel
+        if: steps.q.outputs.ep != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID_2 }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET_2 }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN_2 }}
+          YT_LEDGER: uploads/youtube_ome.json
+        run: |
+          pip install -q google-api-python-client google-auth
+          python3 scripts/yt_upload.py ${{ steps.q.outputs.ep }} --privacy public
+          python3 -c "import json,sys; sys.exit(0 if '${{ steps.q.outputs.ep }}' in json.load(open('uploads/youtube_ome.json')) else 1)"
+      - name: Delete on the old channel
+        id: del
+        if: steps.q.outputs.ep != ''
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          YT_LEDGER: uploads/youtube.json
+        run: python3 scripts/yt_upload.py delete ${{ steps.q.outputs.ep }}
+      - name: Save ledgers, pop the queue
+        if: always() && steps.q.outputs.ep != ''      # always save the new-channel ledger (else the next run would upload a duplicate)
+        run: |
+          if [ "${{ steps.del.outcome }}" = success ]; then sed -i "0,/^${{ steps.q.outputs.ep }}$/{//d}" uploads/move_queue.txt; fi
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add uploads/youtube*.json uploads/move_queue.txt
+          git diff --cached --quiet || { git commit -m "Moved ${{ steps.q.outputs.ep }} to One More Episode (delete: ${{ steps.del.outcome }})" && git pull --rebase -q && git push; }
