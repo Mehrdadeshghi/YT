@@ -38,12 +38,15 @@ jobs:
       - name: Upload (scheduled)
         if: steps.pick.outputs.episode != ''
         env:
+          GH_TOKEN: ${{ github.token }}
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
         run: |
           pip install -q google-api-python-client google-auth
           python3 scripts/yt_upload.py ${{ steps.pick.outputs.episode }} --slots "${{ vars.UPLOAD_SLOTS || '19:30' }}" --privacy scheduled | tee up.log
+          # never close the issue unless the video really landed in the ledger (21.11.2026: missing GH_TOKEN → no upload, issue closed anyway)
+          python3 -c "import json,sys; sys.exit(0 if '${{ steps.pick.outputs.episode }}' in json.load(open('uploads/youtube.json')) else 1)"
       - name: Save ledger, close issue
         if: steps.pick.outputs.episode != ''
         env: { GH_TOKEN: "${{ github.token }}" }
