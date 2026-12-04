@@ -3,16 +3,21 @@ name: Move to One More Episode
 # Each run takes the first episode of uploads/move_queue.txt: upload it PUBLIC on the new channel, check it landed, THEN delete it on the old channel.
 # Owner confirmed the deletion of both stories on the old channel. Empty queue → nothing happens.
 on:
-  schedule: [{ cron: "15 */3 * * *" }]
   workflow_dispatch:
+    inputs:
+      delay: { description: "Minutes to wait before moving the next video", required: false, default: "0" }
 permissions:
   contents: write
   actions: write
-concurrency:
-  group: youtube-upload
-  cancel-in-progress: false
 jobs:
+  wait:                     # waiting happens OUTSIDE the upload lock, so other uploads are not blocked for hours
+    runs-on: ubuntu-24.04
+    timeout-minutes: 300
+    steps:
+      - run: sleep $(( ${{ inputs.delay || 0 }} * 60 ))
   move:
+    needs: wait
+    concurrency: { group: youtube-upload, cancel-in-progress: false }
     runs-on: ubuntu-24.04
     timeout-minutes: 240
     steps:
@@ -50,9 +55,17 @@ jobs:
           git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add uploads/youtube*.json uploads/move_queue.txt
           git diff --cached --quiet || { git commit -m "Moved ${{ steps.q.outputs.ep }} to One More Episode (delete: ${{ steps.del.outcome }})" && git pull --rebase -q && git push; }
-      - name: Next one in 3 hours (GitHub's schedule ran only once a day on 4.12.)
+      - id: left
         if: always() && steps.q.outputs.ep != ''
-        env: { GH_TOKEN: "${{ github.token }}" }
         run: |
           git pull -q --rebase || true
-          if grep -qE '^[0-9]{3}$' uploads/move_queue.txt; then sleep 10800; gh workflow run move-channel.yml --ref main; fi
+          grep -qE '^[0-9]{3}$' uploads/move_queue.txt && echo "more=1" >> "$GITHUB_OUTPUT" || true
+    outputs:
+      more: ${{ steps.left.outputs.more }}
+  next:                     # chain the next run 3 h later (GitHub's own schedule ran only once a day on 4.12.)
+    needs: move
+    if: always() && needs.move.outputs.more == '1'
+    runs-on: ubuntu-24.04
+    steps:
+      - env: { GH_TOKEN: "${{ github.token }}" }
+        run: gh workflow run move-channel.yml -R "$GITHUB_REPOSITORY" --ref main -f delay=180
