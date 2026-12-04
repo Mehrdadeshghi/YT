@@ -21,3 +21,13 @@
 | Comps based on theoretical loss = casino advantage × total wager; lowest level complimentary alcohol; loyalty programs send free slot play | Wikipedia: Comp (casino); Casino |
 
 Not used (myth or unverified): "casinos pump oxygen", carpet-pattern claims, AGS "cashless users spend 30 % more".
+
+## Added for the 8-minute version (04.12.2026)
+| Claim | Source |
+|---|---|
+| Monte Carlo, 18 Aug 1913: black 26 times in a row; probability ≈ 1 in 68.4 million; gamblers lost millions of francs betting against black | Wikipedia: Gambler's fallacy |
+| Charles Fey, San Francisco, designed the Liberty Bell in 1898; three bells paid fifty cents; machines in saloons | Wikipedia: Charles Fey |
+| Edward Thorp, Beat the Dealer (1962), house edge in blackjack can be overcome by card counting; sold over 700,000 copies; casinos now shuffle long before the end of the deck | Wikipedia: Edward O. Thorp |
+| Casinos sometimes ban players wrongly suspected of counting | Wikipedia: Card counting |
+| "Eye in the sky" CCTV; catwalks with one-way glass above the floor | Wikipedia: Casino (security) |
+| DSM-5 lists gambling disorder under substance-related and addictive disorders; reward system, dopamine; Europe 0.5–3 % | Wikipedia: Problem gambling |

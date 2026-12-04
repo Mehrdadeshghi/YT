@@ -145,6 +145,32 @@
   },
   {
    "dur": 1.0,
+   "beat": "fallacy",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "And the wheel has no memory. On August eighteenth, nineteen thirteen, at the casino in Monte Carlo, the ball fell on black twenty-six times in a row.",
+     "cap": "And the wheel has no memory. On August eighteenth, nineteen thirteen, at the casino in Monte Carlo, the ball fell on black twenty-six times in a row.",
+     "de": "Und das Rad hat kein Gedächtnis. Am 18. August 1913 fiel die Kugel im Casino von Monte Carlo sechsundzwanzig Mal hintereinander auf Schwarz.",
+     "es": "Y la ruleta no tiene memoria. El 18 de agosto de 1913, en el casino de Montecarlo, la bola cayó en negro veintiséis veces seguidas.",
+     "fr": "Et la roue n'a pas de mémoire. Le 18 août 1913, au casino de Monte-Carlo, la bille est tombée sur le noir vingt-six fois de suite."
+    },
+    {
+     "at": 0.15,
+     "text": "The odds of a streak like that are about one in sixty-eight million. Gamblers lost millions of francs betting on red, sure that red was now due. It wasn't. Every spin starts from zero.",
+     "cap": "The odds of a streak like that are about one in sixty-eight million. Gamblers lost millions of francs betting on red, sure that red was now due. It wasn't. Every spin starts from zero.",
+     "de": "Die Chance auf so eine Serie liegt bei etwa eins zu achtundsechzig Millionen. Spieler verloren Millionen Francs, weil sie auf Rot setzten, überzeugt, dass Rot jetzt fällig war. War es nicht. Jede Drehung beginnt bei null.",
+     "es": "La probabilidad de una racha así es de una entre unos sesenta y ocho millones. Los jugadores perdieron millones de francos apostando al rojo, convencidos de que ya le tocaba. No era así. Cada tirada empieza de cero.",
+     "fr": "La probabilité d'une telle série est d'environ une sur soixante-huit millions. Des joueurs ont perdu des millions de francs en misant sur le rouge, persuadés que son tour était venu. Il ne l'était pas. Chaque lancer repart de zéro."
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "fallacy"
+   }
+  },
+  {
+   "dur": 1.0,
    "beat": "time",
    "vo": [
     {
@@ -175,6 +201,24 @@
    "hf": {
     "tpl": "plain",
     "name": "time"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "fey",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "The slot machine started much smaller. In eighteen ninety-eight, a mechanic in San Francisco named Charles Fey designed the Liberty Bell. Three bells in a row paid fifty cents. He put his machines in saloons all over the city.",
+     "cap": "The slot machine started much smaller. In eighteen ninety-eight, a mechanic in San Francisco named Charles Fey designed the Liberty Bell. Three bells in a row paid fifty cents. He put his machines in saloons all over the city.",
+     "de": "Der Spielautomat fing viel kleiner an. 1898 entwarf ein Mechaniker in San Francisco namens Charles Fey die Liberty Bell. Drei Glocken in einer Reihe brachten fünfzig Cent. Er stellte seine Maschinen in Saloons in der ganzen Stadt auf.",
+     "es": "La tragaperras empezó mucho más pequeña. En 1898, un mecánico de San Francisco llamado Charles Fey diseñó la Liberty Bell. Tres campanas seguidas pagaban cincuenta centavos. Instaló sus máquinas en salones de toda la ciudad.",
+     "fr": "La machine à sous a commencé bien plus petite. En 1898, un mécanicien de San Francisco, Charles Fey, a conçu la Liberty Bell. Trois cloches alignées rapportaient cinquante cents. Il a installé ses machines dans les saloons de toute la ville."
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "fey"
    }
   },
   {
@@ -387,6 +431,32 @@
   },
   {
    "dur": 1.0,
+   "beat": "eye",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "And while you watch the cards, someone is watching you. Casinos run a closed-circuit television system the industry calls the eye in the sky.",
+     "cap": "And while you watch the cards, someone is watching you. Casinos run a closed-circuit television system the industry calls the eye in the sky.",
+     "de": "Und während du auf die Karten schaust, schaut jemand auf dich. Casinos betreiben ein Videoüberwachungssystem, das die Branche das Auge im Himmel nennt.",
+     "es": "Y mientras tú miras las cartas, alguien te mira a ti. Los casinos tienen un circuito cerrado de televisión que el sector llama el ojo en el cielo.",
+     "fr": "Et pendant que tu regardes les cartes, quelqu'un te regarde. Les casinos ont un système de vidéosurveillance que le métier appelle l'œil dans le ciel."
+    },
+    {
+     "at": 0.15,
+     "text": "Some even have catwalks in the ceiling, so staff can look straight down through one-way glass onto the tables and the slot machines. The house doesn't just keep the edge. It keeps an eye on it.",
+     "cap": "Some even have catwalks in the ceiling, so staff can look straight down through one-way glass onto the tables and the slot machines. The house doesn't just keep the edge. It keeps an eye on it.",
+     "de": "Manche haben sogar Laufstege in der Decke, damit Mitarbeiter durch Spionspiegel direkt auf Tische und Automaten hinunterschauen können. Das Haus behält nicht nur seinen Vorteil. Es behält ihn auch im Auge.",
+     "es": "Algunos tienen incluso pasarelas en el techo, para que el personal mire hacia abajo a través de cristales espía, directamente a las mesas y las tragaperras. La casa no solo guarda su ventaja. También la vigila.",
+     "fr": "Certains ont même des passerelles dans le plafond, pour que le personnel regarde directement les tables et les machines à travers des vitres sans tain. La maison ne garde pas seulement son avantage. Elle le surveille."
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "eye"
+   }
+  },
+  {
+   "dur": 1.0,
    "beat": "tito",
    "vo": [
     {
@@ -577,6 +647,58 @@
   },
   {
    "dur": 1.0,
+   "beat": "thorp",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "Casinos do have one weak spot. In nineteen sixty-two, the mathematician Edward Thorp published Beat the Dealer. It showed that the house edge in blackjack could be overcome by counting cards. The book sold more than seven hundred thousand copies.",
+     "cap": "Casinos do have one weak spot. In nineteen sixty-two, the mathematician Edward Thorp published Beat the Dealer. It showed that the house edge in blackjack could be overcome by counting cards. The book sold more than seven hundred thousand copies.",
+     "de": "Casinos haben einen Schwachpunkt. 1962 veröffentlichte der Mathematiker Edward Thorp das Buch Beat the Dealer. Es zeigte, dass man den Hausvorteil beim Blackjack durch Kartenzählen schlagen kann. Das Buch verkaufte sich über siebenhunderttausend Mal.",
+     "es": "Los casinos tienen un punto débil. En 1962, el matemático Edward Thorp publicó Beat the Dealer. Demostraba que la ventaja de la casa en el blackjack se podía superar contando cartas. El libro vendió más de setecientos mil ejemplares.",
+     "fr": "Les casinos ont un point faible. En 1962, le mathématicien Edward Thorp a publié Beat the Dealer. Il montrait qu'on pouvait battre l'avantage de la maison au blackjack en comptant les cartes. Le livre s'est vendu à plus de sept cent mille exemplaires."
+    },
+    {
+     "at": 0.15,
+     "text": "The casinos' answer: they now shuffle long before the end of the deck. And in the hunt for card counters, casinos sometimes ban players who weren't counting at all.",
+     "cap": "The casinos' answer: they now shuffle long before the end of the deck. And in the hunt for card counters, casinos sometimes ban players who weren't counting at all.",
+     "de": "Die Antwort der Casinos: Sie mischen heute lange vor dem Ende des Stapels. Und auf der Jagd nach Kartenzählern sperren Casinos manchmal Spieler, die gar nicht gezählt haben.",
+     "es": "La respuesta de los casinos: ahora barajan mucho antes del final del mazo. Y en la caza de contadores de cartas, a veces vetan a jugadores que ni siquiera contaban.",
+     "fr": "La réponse des casinos : ils mélangent désormais bien avant la fin du sabot. Et dans leur chasse aux compteurs de cartes, ils bannissent parfois des joueurs qui ne comptaient pas du tout."
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "thorp"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "addiction",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "For most visitors, a casino is a night out. For some, it is not. The standard manual of mental disorders, the DSM-5, now lists gambling disorder among the addictive disorders, next to substance use.",
+     "cap": "For most visitors, a casino is a night out. For some, it is not. The standard manual of mental disorders, the DSM-5, now lists gambling disorder among the addictive disorders, next to substance use.",
+     "de": "Für die meisten Besucher ist ein Casino ein Abend Ausgehen. Für manche nicht. Das Standardhandbuch psychischer Störungen, das DSM-5, führt Glücksspielsucht heute bei den Suchterkrankungen, neben Substanzkonsum.",
+     "es": "Para la mayoría de los visitantes, un casino es una noche de ocio. Para algunos, no. El manual de referencia de los trastornos mentales, el DSM-5, clasifica hoy el trastorno por juego entre los trastornos adictivos, junto al consumo de sustancias.",
+     "fr": "Pour la plupart des visiteurs, un casino, c'est une soirée. Pour certains, non. Le manuel de référence des troubles mentaux, le DSM-5, classe aujourd'hui le trouble du jeu parmi les troubles addictifs, à côté de l'usage de substances."
+    },
+    {
+     "at": 0.15,
+     "text": "Like drugs, gambling activates the brain's reward system and releases dopamine. In Europe, problem gambling typically affects between half a percent and three percent of people.",
+     "cap": "Like drugs, gambling activates the brain's reward system and releases dopamine. In Europe, problem gambling typically affects between half a percent and three percent of people.",
+     "de": "Wie Drogen aktiviert Glücksspiel das Belohnungssystem im Gehirn und setzt Dopamin frei. In Europa sind typischerweise zwischen einem halben und drei Prozent der Menschen von Spielsucht betroffen.",
+     "es": "Como las drogas, el juego activa el sistema de recompensa del cerebro y libera dopamina. En Europa, el juego problemático afecta normalmente a entre el medio y el tres por ciento de la población.",
+     "fr": "Comme les drogues, le jeu active le système de récompense du cerveau et libère de la dopamine. En Europe, le jeu problématique touche en général entre un demi et trois pour cent des gens."
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "addiction"
+   }
+  },
+  {
+   "dur": 1.0,
    "beat": "end",
    "vo": [
     {
@@ -683,7 +805,7 @@
     "jumps"
    ],
    "slots": [
-    6,
+    8,
     "slot"
    ],
    "keno": [
@@ -691,187 +813,295 @@
     "keno"
    ],
    "key": [
-    5,
+    6,
     "key"
    ],
    "closer": [
-    5,
+    6,
     "closer"
    ],
    "goal": [
-    5,
+    6,
     "goal"
    ],
    "seven": [
-    6,
+    8,
     "seven"
    ],
    "tired": [
-    6,
+    8,
     "tired"
    ],
    "strip2": [
-    6,
+    8,
     "strip"
    ],
    "coins": [
-    14,
+    17,
     "coins"
    ],
    "ticket": [
-    14,
+    17,
     "ticket"
    ],
    "noise": [
-    14,
+    17,
     "noise"
    ],
    "weak": [
-    14,
+    17,
     "weak"
    ],
    "british": [
-    14,
+    17,
     "british"
    ],
    "friedman": [
-    7,
+    9,
     "friedman"
    ],
-   "managed": [
+   "watching": [
+    16,
+    "watching"
+   ],
+   "eyesky": [
+    16,
+    "sky"
+   ],
+   "catwalks": [
+    16,
+    "catwalks"
+   ],
+   "memory": [
+    5,
+    "memory"
+   ],
+   "black26": [
+    5,
+    "black"
+   ],
+   "odds": [
+    5,
+    "odds"
+   ],
+   "francs": [
+    5,
+    "francs"
+   ],
+   "zero2": [
+    5,
+    "zero"
+   ],
+   "fey": [
     7,
+    "slot"
+   ],
+   "liberty": [
+    7,
+    "liberty"
+   ],
+   "saloons": [
+    7,
+    "saloons"
+   ],
+   "weakspot": [
+    24,
+    "weak"
+   ],
+   "thorpname": [
+    24,
+    "thorp"
+   ],
+   "copies": [
+    24,
+    "copies"
+   ],
+   "shuffle": [
+    24,
+    "shuffle"
+   ],
+   "ban": [
+    24,
+    "ban"
+   ],
+   "nightout": [
+    25,
+    "most"
+   ],
+   "dsm": [
+    25,
+    "dsm5"
+   ],
+   "reward": [
+    25,
+    "reward"
+   ],
+   "europe": [
+    25,
+    "europe"
+   ],
+   "sounds1": [
+    2,
+    "sounds"
+   ],
+   "gambler": [
+    15,
+    "gambler"
+   ],
+   "bets2": [
+    15,
+    "bets"
+   ],
+   "airr": [
+    18,
+    "air"
+   ],
+   "brainx": [
+    20,
+    "brain"
+   ],
+   "idea2": [
+    10,
+    "idea"
+   ],
+   "managed2": [
+    9,
+    "managed"
+   ],
+   "managed": [
+    9,
     "managed"
    ],
    "philosophy": [
-    8,
+    10,
     "philosophy"
    ],
    "idea": [
-    8,
+    10,
     "idea"
    ],
    "famous": [
-    9,
+    11,
     "famous"
    ],
    "myth": [
-    9,
+    11,
     "myth"
    ],
    "demanded": [
-    9,
+    11,
     "demanded"
    ],
    "bellagio": [
-    10,
+    12,
     "bellagio"
    ],
    "playground": [
-    10,
+    12,
     "playground"
    ],
    "study": [
-    11,
+    13,
     "study"
    ],
    "four": [
-    11,
+    13,
     "four"
    ],
    "risky": [
-    11,
+    13,
     "risky"
    ],
    "smiles": [
-    11,
+    13,
     "smiles"
    ],
    "money": [
-    12,
+    14,
     "money"
    ],
    "freely": [
-    12,
+    14,
     "freely"
    ],
    "radio": [
-    13,
+    15,
     "radio"
    ],
    "sound": [
-    15,
+    18,
     "sound"
    ],
    "tone": [
-    15,
+    18,
     "tone"
    ],
    "air": [
-    15,
+    18,
     "air"
    ],
    "fifty": [
-    15,
+    18,
     "fifty"
    ],
    "celebrate": [
-    16,
+    19,
     "celebrate"
    ],
    "dixon": [
-    16,
+    19,
     "dixon"
    ],
    "near": [
-    17,
+    20,
     "near"
    ],
    "eightysix": [
-    17,
+    20,
     "contrived"
    ],
    "brain": [
-    17,
+    20,
     "brain"
    ],
    "telnaes": [
-    18,
+    21,
     "telnaes"
    ],
    "perceived": [
-    18,
+    21,
     "perceived"
    ],
    "banned": [
-    18,
+    21,
     "banned"
    ],
    "schull": [
-    19,
+    22,
     "zone"
    ],
    "comps": [
-    20,
+    23,
     "comps"
    ],
    "theoretical": [
-    20,
+    23,
     "theoretical"
    ],
    "loyalty": [
-    20,
+    23,
     "loyalty"
    ],
    "secret": [
-    21,
+    26,
     "secret"
    ],
    "clock2": [
-    21,
+    26,
     "clock"
    ],
    "comments": [
-    21,
+    26,
     "comments"
    ]
   },
@@ -987,6 +1217,25 @@
     ]
    },
    {
+    "from": "sounds1-0.3",
+    "img": "ceiling.jpg",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "focus": [
+     [
+      0.5,
+      0.4
+     ],
+     [
+      0.5,
+      0.5
+     ]
+    ],
+    "fx": []
+   },
+   {
     "from": "edge-0.3",
     "img": "roulette.jpg",
     "zoom": [
@@ -1081,6 +1330,104 @@
     ]
    },
    {
+    "from": "memory-0.3",
+    "img": "montecarlo.jpg",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "focus": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.45,
+      0.45
+     ]
+    ],
+    "fx": [
+     {
+      "type": "label",
+      "at": "memory+1.2",
+      "until": "black26-0.5",
+      "txt": "MONTE CARLO · 18 AUGUST 1913",
+      "x": 0.5,
+      "y": 0.12,
+      "color": "#ffc857"
+     }
+    ]
+   },
+   {
+    "from": "black26-0.2",
+    "img": "ball.jpg",
+    "zoom": [
+     1.0,
+     1.15
+    ],
+    "focus": [
+     [
+      0.6,
+      0.5
+     ],
+     [
+      0.62,
+      0.52
+     ]
+    ],
+    "fx": [
+     {
+      "type": "big",
+      "at": "black26+0.6",
+      "txt": "26× BLACK",
+      "sub": "in a row",
+      "size": 120
+     }
+    ]
+   },
+   {
+    "from": "odds-0.3",
+    "img": "montecarlo.jpg",
+    "zoom": [
+     1.12,
+     1.25
+    ],
+    "focus": [
+     [
+      0.55,
+      0.5
+     ],
+     [
+      0.6,
+      0.55
+     ]
+    ],
+    "fx": [
+     {
+      "type": "big",
+      "at": "odds+0.3",
+      "until": "francs+0.6",
+      "txt": "1 in 68.4M",
+      "sub": "chance of 26 in a row of one colour",
+      "size": 110,
+      "side": "right"
+     },
+     {
+      "type": "label",
+      "at": "zero2-1.2",
+      "txt": "EVERY SPIN STARTS FROM ZERO",
+      "x": 0.5,
+      "y": 0.88,
+      "color": "#ffc857"
+     },
+     {
+      "type": "src",
+      "at": "odds",
+      "txt": "Wikipedia: Gambler's fallacy"
+     }
+    ]
+   },
+   {
     "from": "key-0.3",
     "img": "lone.jpg",
     "zoom": [
@@ -1105,6 +1452,58 @@
       "x": 0.5,
       "y": 0.2,
       "color": "#ffc857"
+     }
+    ]
+   },
+   {
+    "from": "closer-0.3",
+    "img": "floor.jpg",
+    "zoom": [
+     1.15,
+     1.3
+    ],
+    "focus": [
+     [
+      0.6,
+      0.5
+     ],
+     [
+      0.65,
+      0.45
+     ]
+    ],
+    "fx": []
+   },
+   {
+    "from": "fey-0.3",
+    "img": "fey.jpg",
+    "zoom": [
+     1.0,
+     1.12
+    ],
+    "focus": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.55,
+      0.45
+     ]
+    ],
+    "fx": [
+     {
+      "type": "label",
+      "at": "liberty+0.4",
+      "txt": "LIBERTY BELL · 1898 · 3 BELLS = 50¢",
+      "x": 0.5,
+      "y": 0.12,
+      "color": "#ffc857"
+     },
+     {
+      "type": "src",
+      "at": "liberty",
+      "txt": "Wikipedia: Charles Fey"
      }
     ]
    },
@@ -1134,6 +1533,31 @@
       "sub": "kept from every $100 played in Nevada slots, 2025"
      },
      {
+      "type": "src",
+      "at": "seven",
+      "txt": "Nevada Gaming Control Board, Dec 2025 revenue report"
+     }
+    ]
+   },
+   {
+    "from": "tired-0.3",
+    "img": "lone.jpg",
+    "zoom": [
+     1.05,
+     1.15
+    ],
+    "focus": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.5,
+      0.45
+     ]
+    ],
+    "fx": [
+     {
       "type": "bars",
       "at": "tired+0.6",
       "title": "SLOTS SHARE OF GAMING WIN, 2025",
@@ -1154,7 +1578,7 @@
      },
      {
       "type": "src",
-      "at": "seven",
+      "at": "tired+0.6",
       "txt": "Nevada Gaming Control Board, Dec 2025 revenue report"
      }
     ]
@@ -1193,6 +1617,25 @@
     ]
    },
    {
+    "from": "managed2-0.3",
+    "img": "cage.jpg",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "focus": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.5,
+      0.45
+     ]
+    ],
+    "fx": []
+   },
+   {
     "from": "philosophy-0.3",
     "img": "maze.jpg",
     "zoom": [
@@ -1219,6 +1662,25 @@
       "color": "#ffc857"
      }
     ]
+   },
+   {
+    "from": "idea2-0.3",
+    "img": "ceiling.jpg",
+    "zoom": [
+     1.1,
+     1.25
+    ],
+    "focus": [
+     [
+      0.5,
+      0.55
+     ],
+     [
+      0.55,
+      0.6
+     ]
+    ],
+    "fx": []
    },
    {
     "from": "famous-0.3",
@@ -1311,17 +1773,37 @@
       "side": "right"
      },
      {
+      "type": "src",
+      "at": "four",
+      "txt": "Finlay et al., Environment and Behavior (2010)"
+     }
+    ]
+   },
+   {
+    "from": "risky-1.0",
+    "img": "garden.jpg",
+    "zoom": [
+     1.12,
+     1.25
+    ],
+    "focus": [
+     [
+      0.5,
+      0.55
+     ],
+     [
+      0.45,
+      0.6
+     ]
+    ],
+    "fx": [
+     {
       "type": "label",
       "at": "risky",
       "txt": "PLAYGROUND: HIGHER RISKY-GAMBLING INTENTION",
       "x": 0.5,
       "y": 0.88,
       "color": "#ffc857"
-     },
-     {
-      "type": "src",
-      "at": "four",
-      "txt": "Finlay et al., Environment and Behavior (2010)"
      }
     ]
    },
@@ -1339,6 +1821,25 @@
      ],
      [
       0.6,
+      0.5
+     ]
+    ],
+    "fx": []
+   },
+   {
+    "from": "freely-1.5",
+    "img": "cage.jpg",
+    "zoom": [
+     1.08,
+     1.2
+    ],
+    "focus": [
+     [
+      0.5,
+      0.55
+     ],
+     [
+      0.55,
       0.5
      ]
     ],
@@ -1383,6 +1884,59 @@
       "txt": "Wikipedia: Casino chip (Wynn and Encore, Las Vegas)"
      }
     ]
+   },
+   {
+    "from": "watching-0.6",
+    "img": "cameras.jpg",
+    "zoom": [
+     1.0,
+     1.15
+    ],
+    "focus": [
+     [
+      0.5,
+      0.3
+     ],
+     [
+      0.5,
+      0.4
+     ]
+    ],
+    "fx": [
+     {
+      "type": "label",
+      "at": "eyesky",
+      "until": "catwalks",
+      "txt": "“THE EYE IN THE SKY”",
+      "x": 0.5,
+      "y": 0.88,
+      "color": "#ffc857"
+     },
+     {
+      "type": "src",
+      "at": "eyesky",
+      "txt": "Wikipedia: Casino (security)"
+     }
+    ]
+   },
+   {
+    "from": "catwalks-0.3",
+    "img": "ceiling.jpg",
+    "zoom": [
+     1.12,
+     1.3
+    ],
+    "focus": [
+     [
+      0.5,
+      0.2
+     ],
+     [
+      0.5,
+      0.3
+     ]
+    ],
+    "fx": []
    },
    {
     "from": "coins-0.3",
@@ -1514,10 +2068,30 @@
       "until": "brain-0.5",
       "txt": "contrived to ensure a higher frequency of near misses than would be expected by chance alone",
       "who": "R. L. Reid, Journal of Gambling Behavior (1986)"
-     },
+     }
+    ]
+   },
+   {
+    "from": "brainx-0.3",
+    "img": "brain.jpg",
+    "zoom": [
+     1.05,
+     1.18
+    ],
+    "focus": [
+     [
+      0.45,
+      0.4
+     ],
+     [
+      0.5,
+      0.4
+     ]
+    ],
+    "fx": [
      {
       "type": "src",
-      "at": "brain",
+      "at": "brainx",
       "txt": "Clark et al., Neuron (2009)"
      }
     ]
@@ -1546,7 +2120,27 @@
       "until": "banned-0.5",
       "txt": "It is important to make a machine that is perceived to present greater chances of payoff than it actually has.",
       "who": "Inge Telnaes, US Patent 4,448,419 (1984)"
-     },
+     }
+    ]
+   },
+   {
+    "from": "banned-0.3",
+    "img": "nearmiss.jpg",
+    "zoom": [
+     1.15,
+     1.3
+    ],
+    "focus": [
+     [
+      0.8,
+      0.6
+     ],
+     [
+      0.75,
+      0.65
+     ]
+    ],
+    "fx": [
      {
       "type": "label",
       "at": "banned",
@@ -1630,6 +2224,143 @@
     ]
    },
    {
+    "from": "weakspot-0.3",
+    "img": "thorp.jpg",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "focus": [
+     [
+      0.4,
+      0.5
+     ],
+     [
+      0.55,
+      0.5
+     ]
+    ],
+    "fx": [
+     {
+      "type": "label",
+      "at": "thorpname+0.4",
+      "until": "copies-1.0",
+      "txt": "EDWARD THORP · BEAT THE DEALER · 1962",
+      "x": 0.5,
+      "y": 0.12,
+      "color": "#ffc857"
+     },
+     {
+      "type": "big",
+      "at": "copies-0.4",
+      "txt": "700,000+",
+      "sub": "copies sold",
+      "size": 120
+     },
+     {
+      "type": "src",
+      "at": "thorpname",
+      "txt": "Wikipedia: Edward O. Thorp"
+     }
+    ]
+   },
+   {
+    "from": "shuffle-0.6",
+    "img": "shuffle.jpg",
+    "zoom": [
+     1.0,
+     1.12
+    ],
+    "focus": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.5,
+      0.45
+     ]
+    ],
+    "fx": []
+   },
+   {
+    "from": "ban-0.3",
+    "img": "cameras.jpg",
+    "zoom": [
+     1.0,
+     1.15
+    ],
+    "focus": [
+     [
+      0.5,
+      0.3
+     ],
+     [
+      0.5,
+      0.5
+     ]
+    ],
+    "fx": [
+     {
+      "type": "src",
+      "at": "ban",
+      "txt": "Wikipedia: Card counting"
+     }
+    ]
+   },
+   {
+    "from": "nightout-0.3",
+    "img": "support.jpg",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "focus": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.45,
+      0.5
+     ]
+    ],
+    "fx": []
+   },
+   {
+    "from": "reward-0.4",
+    "img": "brain.jpg",
+    "zoom": [
+     1.0,
+     1.12
+    ],
+    "focus": [
+     [
+      0.4,
+      0.45
+     ],
+     [
+      0.38,
+      0.4
+     ]
+    ],
+    "fx": [
+     {
+      "type": "big",
+      "at": "europe-0.2",
+      "txt": "0.5–3%",
+      "sub": "of people in Europe: problem gambling",
+      "side": "right",
+      "size": 120
+     },
+     {
+      "type": "src",
+      "at": "dsm",
+      "txt": "Wikipedia: Problem gambling"
+     }
+    ]
+   },
+   {
     "from": "secret-0.3",
     "img": "exit.jpg",
     "zoom": [
@@ -1644,6 +2375,44 @@
      [
       0.65,
       0.45
+     ]
+    ],
+    "fx": []
+   },
+   {
+    "from": "clock2-0.4",
+    "img": "clock.jpg",
+    "zoom": [
+     1.0,
+     1.3
+    ],
+    "focus": [
+     [
+      0.48,
+      0.35
+     ],
+     [
+      0.47,
+      0.3
+     ]
+    ],
+    "fx": []
+   },
+   {
+    "from": "comments-1.2",
+    "img": "exit.jpg",
+    "zoom": [
+     1.08,
+     1.15
+    ],
+    "focus": [
+     [
+      0.6,
+      0.5
+     ],
+     [
+      0.62,
+      0.48
      ]
     ],
     "fx": []
