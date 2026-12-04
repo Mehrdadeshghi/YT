@@ -11,7 +11,7 @@ P = {}
 P[235] = dict(part=2, q='Should Leo trust Sam?', title='It wasn’t my mom. Her smile kept stretching \U0001f687 (Part 2)', alt='LAST STOP · Part 2: Every tile was a face #shorts',
  de='Das war nicht meine Mutter. Ihr Lächeln wurde immer breiter \U0001f687 (Teil 2)', es='No era mi madre. Su sonrisa no paraba de estirarse \U0001f687 (Parte 2)', fr='Ce n’était pas ma mère. Son sourire n’arrêtait pas de s’étirer \U0001f687 (Partie 2)',
  desc='It wasn’t Leo’s mom. The old woman pulls him back, and as the train leaves he sees the walls: every tile is a face. The next stop has his best friend’s name, and Sam is holding a sign.',
- pin='Would you trust Sam or the old woman? \U0001f440 Part 3 tomorrow.', until='stretching', end='sign+1.0',
+ pin='Would you trust Sam or the old woman? \U0001f440 Part 3 tomorrow.', until='stretching', end='woman+0.8',
  open=seg("It wasn't my mom. Her smile kept stretching.", "It *wasn't* my mom. Her smile kept *stretching.*", 'Das war nicht meine Mutter. Ihr Lächeln wurde immer breiter.', 'No era mi madre. Su sonrisa no paraba de estirarse.', 'Ce n’était pas ma mère. Son sourire n’arrêtait pas de s’étirer.', tts="It wasn't my mom. <short pause> Her smile kept... stretching.", style='horrified, fast, low'),
  scenes=[('grab', seg("The old woman yanked me back. The doors slammed shut.", "The old woman *yanked* me back. The doors *slammed* shut.", 'Die alte Frau riss mich zurück. Die Türen knallten zu.', 'La anciana tiró de mí. Las puertas se cerraron de golpe.', 'La vieille dame m’a tiré en arrière. Les portes ont claqué.', style='fast, breathless')),
    ('tiles', seg("As we pulled away, I saw the walls. Every tile was a face.", "As we pulled away, I saw the walls. Every tile was a *face.*", 'Als wir losfuhren, sah ich die Wände. Jede Kachel war ein Gesicht.', 'Al arrancar, vi las paredes. Cada azulejo era una cara.', 'Quand on est repartis, j’ai vu les murs. Chaque carreau était un visage.', tts="As we pulled away, I saw the walls. <short pause> Every tile... was a face.", style='slow, horrified whisper')),
@@ -21,7 +21,7 @@ P[235] = dict(part=2, q='Should Leo trust Sam?', title='It wasn’t my mom. Her 
  shots=[{'from': 0, 'to': 'yanked-0.2', 'img': 'smile.jpg', 'zoom': [1.0, 1.25], 'focus': [[.45, .35], [.45, .38]], 'fx': {'sting': 'stretching', 'flicker': True}},
    {'from': 'yanked-0.2', 'to': 'walls-0.3', 'img': 'grab.jpg', 'zoom': [1.0, 1.12], 'focus': [[.5, .45], [.5, .45]], 'fx': {}},
    {'from': 'walls-0.3', 'to': 'speaker-0.2', 'img': 'tiles.jpg', 'zoom': [1.0, 1.2], 'focus': [[.5, .5], [.5, .5]], 'fx': {'sting': 'face'}},
-   {'from': 'speaker-0.2', 'to': 'end', 'vid': 'clips/sam.webm', 'rate': .5, 'zoom': [1.0, 1.14], 'focus': [[.5, .45], [.5, .42]], 'fx': {'sign': {'at': 'sam', 'txt': 'SAM ORTIZ', 'sub': 'NEXT STOP', 'y': 330}, 'note': {'at': 'trust', 'lines': ['DON’T TRUST', 'THE OLD', 'WOMAN']}, 'flicker': True}}],
+   {'from': 'speaker-0.2', 'to': 'end', 'vid': 'clips/sam.webm', 'rate': .5, 'zoom': [1.0, 1.14], 'focus': [[.5, .45], [.5, .42]], 'fx': {'sign': {'at': 'sam', 'txt': 'SAM ORTIZ', 'sub': 'NEXT STOP', 'y': 600}, 'note': {'at': 'trust', 'lines': ['DON’T TRUST', 'THE OLD', 'WOMAN']}, 'flicker': True}}],
  cues=[['stretching', 0, 'hit', .7], ['yanked', 0, 'whoosh', .6], ['slammed', 0, 'thump', .9], ['face', 0, 'hit', .7], ['speaker', 0, 'glitch', .5], ['trust', 0, 'hit', .9]])
 
 P[236] = dict(part=3, q='Who is driving the train?', title='I turned around. The old woman was gone \U0001f687 (Part 3)', alt='LAST STOP · Part 3: Nobody is driving #shorts',
