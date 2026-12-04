@@ -50,7 +50,7 @@ jobs:
           git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add uploads/youtube*.json uploads/move_queue.txt
           git diff --cached --quiet || { git commit -m "Moved ${{ steps.q.outputs.ep }} to One More Episode (delete: ${{ steps.del.outcome }})" && git pull --rebase -q && git push; }
-      - name: Next one in 3 hours (GitHub's schedule is too unreliable: one run per day on 4.12.)
+      - name: Next one in 3 hours (GitHub's schedule ran only once a day on 4.12.)
         if: always() && steps.q.outputs.ep != ''
         env: { GH_TOKEN: "${{ github.token }}" }
         run: |
