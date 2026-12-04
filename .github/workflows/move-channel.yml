@@ -7,13 +7,14 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
+  actions: write
 concurrency:
   group: youtube-upload
   cancel-in-progress: false
 jobs:
   move:
     runs-on: ubuntu-24.04
-    timeout-minutes: 60
+    timeout-minutes: 240
     steps:
       - uses: actions/checkout@v4
       - id: q
@@ -49,3 +50,9 @@ jobs:
           git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add uploads/youtube*.json uploads/move_queue.txt
           git diff --cached --quiet || { git commit -m "Moved ${{ steps.q.outputs.ep }} to One More Episode (delete: ${{ steps.del.outcome }})" && git pull --rebase -q && git push; }
+      - name: Next one in 3 hours (GitHub's schedule is too unreliable: one run per day on 4.12.)
+        if: always() && steps.q.outputs.ep != ''
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          git pull -q --rebase || true
+          if grep -qE '^[0-9]{3}$' uploads/move_queue.txt; then sleep 10800; gh workflow run move-channel.yml --ref main; fi

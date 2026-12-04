@@ -18,6 +18,8 @@ jobs:
       - id: pick
         env: { GH_TOKEN: "${{ github.token }}", OWNER: "${{ github.repository_owner }}" }
         run: |
+          git_q=$(gh api "repos/$GITHUB_REPOSITORY/contents/uploads/move_queue.txt" --jq .content | base64 -d | grep -cE '^[0-9]{3}$' || true)
+          if [ "${git_q:-0}" != 0 ]; then echo "channel move still running ($git_q left), no new uploads until it is done"; exit 0; fi
           gh issue list -R "$GITHUB_REPOSITORY" --label review --label auto --state open --json number,title,createdAt,comments > iss.json
           python3 - <<'PY' >> "$GITHUB_OUTPUT"
           import json, os, re, datetime as d
