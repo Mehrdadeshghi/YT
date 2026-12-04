@@ -24,7 +24,7 @@ jobs:
           python3 - <<'PY' >> "$GITHUB_OUTPUT"
           import json, os, re, datetime as d
           now = d.datetime.now(d.timezone.utc)
-          for i in sorted(json.load(open('iss.json')), key=lambda i: i['createdAt']):
+          for i in sorted(json.load(open('iss.json')), key=lambda i: i['title'])   # lowest episode first (a re-render must not overtake earlier parts):
               m = re.match(r'Review #(\d{3})', i['title'])
               if not m: continue
               if now - d.datetime.fromisoformat(i['createdAt'].replace('Z', '+00:00')) < d.timedelta(hours=3): continue
