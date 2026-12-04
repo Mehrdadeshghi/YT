@@ -24,12 +24,12 @@ jobs:
           python3 - <<'PY' >> "$GITHUB_OUTPUT"
           import json, os, re, datetime as d
           now = d.datetime.now(d.timezone.utc)
-          for i in sorted(json.load(open('iss.json')), key=lambda i: i['title'])   # lowest episode first (a re-render must not overtake earlier parts):
+          for i in sorted(json.load(open('iss.json')), key=lambda i: i['title']):   # lowest episode first; a re-render must not be overtaken by later parts
               m = re.match(r'Review #(\d{3})', i['title'])
               if not m: continue
-              if now - d.datetime.fromisoformat(i['createdAt'].replace('Z', '+00:00')) < d.timedelta(hours=3): continue
+              if now - d.datetime.fromisoformat(i['createdAt'].replace('Z', '+00:00')) < d.timedelta(hours=3): break    # too fresh: wait, don't skip ahead
               said = [c['body'].strip().lower().strip(' .!') for c in i['comments'] if c['author']['login'] == os.environ['OWNER']]
-              if any(b not in ('ok', 'ja', 'yes') for b in said): continue   # owner held it
+              if any(b not in ('ok', 'ja', 'yes') for b in said): break   # owner held it: hold the parts after it too
               print(f"episode={m.group(1)}\nissue={i['number']}"); break
           PY
       - uses: actions/checkout@v4
