@@ -241,6 +241,7 @@
     "from": "tore-0.2",
     "to": "black+0.15",
     "vid": "clips/tear.webm",
+    "rate": 0.6,
     "zoom": [
      1.0,
      1.08

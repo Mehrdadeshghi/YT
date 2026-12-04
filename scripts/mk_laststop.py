@@ -19,9 +19,9 @@ P[235] = dict(part=2, q='Should Leo trust Sam?', title='It wasn’t my mom. Her 
    ('sign', seg("Sam was on the platform, holding a sign. Don't trust the old woman.", "Sam was on the platform, holding a sign. *Don't trust the old woman.*", 'Sam stand auf dem Bahnsteig und hielt ein Schild hoch. Trau der alten Frau nicht.', 'Sam estaba en el andén con un cartel. No confíes en la anciana.', 'Sam était sur le quai, avec une pancarte. Ne fais pas confiance à la vieille dame.', tts="Sam was on the platform, holding a sign. <short pause> Don't trust the old woman.", style='whisper, chilled', cta=True))],
  events={'smile': [0, 'smile'], 'stretching': [0, 'stretching'], 'yanked': [1, 'yanked'], 'slammed': [1, 'slammed'], 'walls': [2, 'walls'], 'face': [2, 'face'], 'speaker': [3, 'speaker'], 'sam': [3, 'sam'], 'friend': [3, 'friend'], 'sign': [4, 'sign'], 'trust': [4, 'trust'], 'woman': [4, 'woman']},
  shots=[{'from': 0, 'to': 'yanked-0.2', 'img': 'smile.jpg', 'zoom': [1.0, 1.25], 'focus': [[.45, .35], [.45, .38]], 'fx': {'sting': 'stretching', 'flicker': True}},
-   {'from': 'yanked-0.2', 'to': 'walls-0.3', 'vid': 'clips/grab.webm', 'zoom': [1.0, 1.08], 'focus': [[.5, .45], [.5, .45]], 'fx': {}},
-   {'from': 'walls-0.3', 'to': 'speaker-0.2', 'vid': 'clips/tiles.webm', 'zoom': [1.0, 1.12], 'focus': [[.5, .5], [.5, .5]], 'fx': {'sting': 'face'}},
-   {'from': 'speaker-0.2', 'to': 'end', 'vid': 'clips/sam.webm', 'zoom': [1.0, 1.14], 'focus': [[.5, .45], [.5, .42]], 'fx': {'sign': {'at': 'sam', 'txt': 'SAM ORTIZ', 'sub': 'NEXT STOP', 'y': 330}, 'note': {'at': 'trust', 'lines': ['DON’T TRUST', 'THE OLD', 'WOMAN']}, 'flicker': True}}],
+   {'from': 'yanked-0.2', 'to': 'walls-0.3', 'img': 'grab.jpg', 'zoom': [1.0, 1.12], 'focus': [[.5, .45], [.5, .45]], 'fx': {}},
+   {'from': 'walls-0.3', 'to': 'speaker-0.2', 'img': 'tiles.jpg', 'zoom': [1.0, 1.2], 'focus': [[.5, .5], [.5, .5]], 'fx': {'sting': 'face'}},
+   {'from': 'speaker-0.2', 'to': 'end', 'vid': 'clips/sam.webm', 'rate': .5, 'zoom': [1.0, 1.14], 'focus': [[.5, .45], [.5, .42]], 'fx': {'sign': {'at': 'sam', 'txt': 'SAM ORTIZ', 'sub': 'NEXT STOP', 'y': 330}, 'note': {'at': 'trust', 'lines': ['DON’T TRUST', 'THE OLD', 'WOMAN']}, 'flicker': True}}],
  cues=[['stretching', 0, 'hit', .7], ['yanked', 0, 'whoosh', .6], ['slammed', 0, 'thump', .9], ['face', 0, 'hit', .7], ['speaker', 0, 'glitch', .5], ['trust', 0, 'hit', .9]])
 
 P[236] = dict(part=3, q='Who is driving the train?', title='I turned around. The old woman was gone \U0001f687 (Part 3)', alt='LAST STOP · Part 3: Nobody is driving #shorts',
@@ -36,7 +36,7 @@ P[236] = dict(part=3, q='Who is driving the train?', title='I turned around. The
  events={'turned': [0, 'turned'], 'gone': [0, 'gone'], 'ticket': [1, 'ticket'], 'oneway': [1, 'one'], 'stood': [2, 'stood'], 'walked': [2, 'walked'], 'ran': [3, 'ran'], 'empty': [4, 'empty'], 'nobody': [4, 'nobody'], 'driving': [4, 'driving']},
  shots=[{'from': 0, 'to': 'stood-0.2', 'vid': 'clips/seat.webm', 'zoom': [1.0, 1.15], 'focus': [[.45, .55], [.5, .62]], 'fx': {'sign': {'at': 'oneway', 'style': 'ticket', 'txt': 'ONE WAY', 'sub': 'ADMIT ONE', 'foot': '23 NOV 1964 · NO RETURN', 'y': 1050}}},
    {'from': 'stood-0.2', 'to': 'ran-0.2', 'vid': 'clips/crowd.webm', 'zoom': [1.0, 1.12], 'focus': [[.5, .45], [.5, .45]], 'fx': {'flicker': True, 'heartbeat': True}},
-   {'from': 'ran-0.2', 'to': 'empty-0.3', 'vid': 'clips/run.webm', 'rate': .6, 'zoom': [1.0, 1.06], 'focus': [[.5, .5], [.5, .5]], 'fx': {'heartbeat': True}},
+   {'from': 'ran-0.2', 'to': 'empty-0.3', 'vid': 'clips/run.webm', 'rate': .45, 'zoom': [1.0, 1.06], 'focus': [[.5, .5], [.5, .5]], 'fx': {'heartbeat': True}},
    {'from': 'empty-0.3', 'to': 'end', 'vid': 'clips/cabin.webm', 'zoom': [1.0, 1.12], 'focus': [[.5, .4], [.5, .38]], 'fx': {'sting': 'nobody'}}],
  cues=[['gone', 0, 'hit', .7], ['ticket', 0, 'paper', .5], ['stood', 0, 'riser', .45], ['ran', 0, 'whoosh', .6], ['nobody', 0, 'hit', .9]])
 
@@ -67,7 +67,7 @@ P[238] = dict(part=5, q='Season 2?', title='I tore my ticket in half. Then every
  events={'woman': [0, 'woman'], 'whispered': [0, 'whispered'], 'give': [0, 'give'], 'got': [1, 'got'], 'walls': [1, 'walls'], 'tore': [2, 'tore'], 'black': [2, 'black'], 'sunrise': [3, 'sunrise'], 'safe': [3, 'safe'], 'new': [4, 'new'], 'ret': [4, 'return'], 'night': [4, 'night']},
  shots=[{'from': 0, 'to': 'got-0.2', 'vid': 'clips/girlold.webm', 'rate': .5, 'zoom': [1.1, 1.3], 'focus': [[.62, .28], [.62, .26]], 'fx': {'flicker': True}},
    {'from': 'got-0.2', 'to': 'tore-0.2', 'img': 'tiles.jpg', 'zoom': [1.0, 1.25], 'focus': [[.4, .4], [.45, .45]], 'fx': {'sting': 'walls'}},
-   {'from': 'tore-0.2', 'to': 'black+0.15', 'vid': 'clips/tear.webm', 'zoom': [1.0, 1.08], 'focus': [[.5, .5], [.5, .5]], 'fx': {'glitch': 'tore', 'sting': 'black'}},
+   {'from': 'tore-0.2', 'to': 'black+0.15', 'vid': 'clips/tear.webm', 'rate': .6, 'zoom': [1.0, 1.08], 'focus': [[.5, .5], [.5, .5]], 'fx': {'glitch': 'tore', 'sting': 'black'}},
    {'from': 'black+0.15', 'to': 'new-0.2', 'vid': 'clips/dawn.webm', 'zoom': [1.0, 1.08], 'focus': [[.45, .5], [.45, .5]], 'fx': {}},
    {'from': 'new-0.2', 'to': 'end', 'vid': 'clips/pocket.webm', 'zoom': [1.0, 1.12], 'focus': [[.4, .55], [.4, .55]], 'fx': {'sign': {'at': 'ret', 'style': 'ticket', 'txt': 'RETURN', 'sub': 'ADMIT ONE · LEO MARTIN', 'foot': 'TOMORROW NIGHT', 'y': 1250}, 'sting': 'night'}}],
  cues=[['whispered', 0, 'riser', .4], ['walls', 0, 'hit', .8], ['tore', 0, 'crack', .9], ['black', 0, 'boom', 1.0], ['sunrise', 0, 'ding', .3], ['ret', 0, 'stamp', .7], ['night', 0, 'hit', .9]], next='THE END?', next2='')

@@ -216,10 +216,10 @@
    {
     "from": "yanked-0.2",
     "to": "walls-0.3",
-    "vid": "clips/grab.webm",
+    "img": "grab.jpg",
     "zoom": [
      1.0,
-     1.08
+     1.12
     ],
     "focus": [
      [
@@ -236,10 +236,10 @@
    {
     "from": "walls-0.3",
     "to": "speaker-0.2",
-    "vid": "clips/tiles.webm",
+    "img": "tiles.jpg",
     "zoom": [
      1.0,
-     1.12
+     1.2
     ],
     "focus": [
      [
@@ -259,6 +259,7 @@
     "from": "speaker-0.2",
     "to": "end",
     "vid": "clips/sam.webm",
+    "rate": 0.5,
     "zoom": [
      1.0,
      1.14
