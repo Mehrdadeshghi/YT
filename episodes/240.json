@@ -1,0 +1,2283 @@
+{
+ "ep": 240,
+ "title": "Why Americans tip",
+ "format": "longform",
+ "wide": true,
+ "engine": "hyperframes",
+ "voice": "gemini",
+ "gemini_voice": "Charon",
+ "gemini_wpm": 100,
+ "speed": 1.0,
+ "gemini_style": "calm, warm documentary narrator, curious and slightly wry, unhurried",
+ "mood": "calm",
+ "prog": 0,
+ "langs": [
+  "en",
+  "de",
+  "es",
+  "fr"
+ ],
+ "hook": [],
+ "cta": {
+  "q": "Should America get rid of tipping?"
+ },
+ "vo_open": [],
+ "scenes": [
+  {
+   "dur": 1.0,
+   "beat": "hook",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "Two dollars and thirteen cents an hour. That is the federal minimum wage for a waiter in America, and it hasn't changed since nineteen ninety-one.",
+     "cap": "Two dollars and thirteen cents an hour. That is the federal minimum wage for a waiter in America, and it hasn't changed since nineteen ninety-one.",
+     "de": "Zwei Dollar dreizehn pro Stunde. So hoch ist in Amerika der bundesweite Mindestlohn für Kellner, und er hat sich seit 1991 nicht verändert.",
+     "es": "Dos dólares con trece la hora. Ese es el salario mínimo federal de un camarero en Estados Unidos, y no ha cambiado desde 1991.",
+     "fr": "Deux dollars treize de l'heure. C'est le salaire minimum fédéral d'un serveur aux États-Unis, et il n'a pas bougé depuis 1991."
+    },
+    {
+     "at": 0.15,
+     "text": "The rest is supposed to come from you. So how did a country that once rejected kings end up running its restaurants on tips?",
+     "cap": "The rest is supposed to come from you. So how did a country that once rejected kings end up running its restaurants on tips?",
+     "de": "Der Rest soll von dir kommen. Wie kam ein Land, das einst Könige ablehnte, dazu, seine Restaurants mit Trinkgeld zu betreiben?",
+     "es": "El resto se supone que lo pones tú. ¿Cómo acabó un país que rechazó a los reyes financiando sus restaurantes con propinas?",
+     "fr": "Le reste, c'est toi qui es censé le payer. Comment un pays qui a rejeté les rois en est-il venu à faire tourner ses restaurants avec des pourboires ?"
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "hook"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "confused",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "Think about how strange that is. In most jobs, your employer pays you. In an American restaurant, part of your pay depends on the mood, the generosity and the math skills of a stranger.",
+     "cap": "Think about how strange that is. In most jobs, your employer pays you. In an American restaurant, part of your pay depends on the mood, the generosity and the math skills of a stranger.",
+     "de": "Überleg mal, wie seltsam das ist. In den meisten Jobs zahlt dich dein Arbeitgeber. In einem amerikanischen Restaurant hängt ein Teil deines Lohns von der Laune, der Großzügigkeit und den Rechenkünsten eines Fremden ab.",
+     "es": "Piensa en lo raro que es. En casi todos los trabajos te paga tu empleador. En un restaurante estadounidense, parte de tu sueldo depende del humor, la generosidad y la habilidad con los números de un desconocido.",
+     "fr": "Pense à quel point c'est étrange. Dans la plupart des métiers, c'est l'employeur qui te paie. Dans un restaurant américain, une partie de ton salaire dépend de l'humeur, de la générosité et du calcul mental d'un inconnu."
+    },
+    {
+     "at": 0.15,
+     "text": "Most Americans feel the system is getting out of hand. In a twenty twenty-three survey, seventy-two percent said tipping is now expected in more places than five years ago.",
+     "cap": "Most Americans feel the system is getting out of hand. In a twenty twenty-three survey, seventy-two percent said tipping is now expected in more places than five years ago.",
+     "de": "Die meisten Amerikaner haben das Gefühl, dass es aus dem Ruder läuft. In einer Umfrage von 2023 sagten zweiundsiebzig Prozent, Trinkgeld werde heute an mehr Orten erwartet als vor fünf Jahren.",
+     "es": "La mayoría de los estadounidenses sienten que el sistema se descontrola. En una encuesta de 2023, el setenta y dos por ciento dijo que hoy se espera propina en más sitios que hace cinco años.",
+     "fr": "La plupart des Américains trouvent que ça dérape. Dans un sondage de 2023, soixante-douze pour cent disaient qu'on attend aujourd'hui un pourboire dans plus d'endroits qu'il y a cinq ans."
+    },
+    {
+     "at": 0.15,
+     "text": "Only about a third said it's easy to know whether to tip at all, and about a third said it's easy to know how much.",
+     "cap": "Only about a third said it's easy to know whether to tip at all, and about a third said it's easy to know how much.",
+     "de": "Nur etwa ein Drittel sagte, es sei leicht zu wissen, ob man überhaupt Trinkgeld geben soll, und etwa ein Drittel, wie viel.",
+     "es": "Solo alrededor de un tercio dijo que es fácil saber si hay que dejar propina, y un tercio, cuánto.",
+     "fr": "Seulement un tiers environ disait qu'il est facile de savoir s'il faut laisser un pourboire, et un tiers, combien."
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "confused"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "origins",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "Tipping didn't start in America. It began in Tudor England, where guests at private homes paid small sums, called vails, to the host's servants.",
+     "cap": "Tipping didn't start in America. It began in Tudor England, where guests at private homes paid small sums, called vails, to the host's servants.",
+     "de": "Trinkgeld begann nicht in Amerika, sondern im England der Tudor-Zeit. Gäste in Privathäusern gaben den Dienern des Gastgebers kleine Summen, sogenannte Vails.",
+     "es": "La propina no nació en Estados Unidos. Empezó en la Inglaterra de los Tudor, donde los invitados daban pequeñas sumas, llamadas vails, a los criados del anfitrión.",
+     "fr": "Le pourboire n'est pas né en Amérique. Il a commencé dans l'Angleterre des Tudor, où les invités donnaient de petites sommes, les vails, aux domestiques de leur hôte."
+    },
+    {
+     "at": 0.15,
+     "text": "It reached the United States in the eighteen fifties and sixties, brought home by wealthy Americans who wanted to seem aristocratic, like the people they had met in Europe.",
+     "cap": "It reached the United States in the eighteen fifties and sixties, brought home by wealthy Americans who wanted to seem aristocratic, like the people they had met in Europe.",
+     "de": "In die USA kam es in den 1850er- und 1860er-Jahren, mitgebracht von reichen Amerikanern, die aristokratisch wirken wollten, wie die Leute, die sie in Europa getroffen hatten.",
+     "es": "Llegó a Estados Unidos en las décadas de 1850 y 1860, traída por estadounidenses ricos que querían parecer aristócratas, como la gente que habían conocido en Europa.",
+     "fr": "Il est arrivé aux États-Unis dans les années 1850 et 1860, rapporté par de riches Américains qui voulaient paraître aristocrates, comme les gens croisés en Europe."
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "origins"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "unamerican",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "At first, many Americans hated it. Tipping was seen as a European habit of masters and servants, something deeply un-American in a country that had just fought a war over freedom.",
+     "cap": "At first, many Americans hated it. Tipping was seen as a European habit of masters and servants, something deeply un-American in a country that had just fought a war over freedom.",
+     "de": "Anfangs hassten viele Amerikaner es. Trinkgeld galt als europäische Gewohnheit von Herren und Dienern, als zutiefst unamerikanisch in einem Land, das gerade einen Krieg um Freiheit geführt hatte.",
+     "es": "Al principio, muchos estadounidenses lo odiaban. La propina se veía como una costumbre europea de amos y criados, algo profundamente antiamericano en un país que acababa de librar una guerra por la libertad.",
+     "fr": "Au début, beaucoup d'Américains détestaient ça. Le pourboire passait pour une habitude européenne de maîtres et de domestiques, quelque chose de profondément anti-américain dans un pays qui venait de faire la guerre pour la liberté."
+    },
+    {
+     "at": 0.15,
+     "text": "And yet, as the historian Kerry Segrave writes, tipping became more firmly rooted in the United States than in any other country. To understand why, you have to look at who was doing the serving.",
+     "cap": "And yet, as the historian Kerry Segrave writes, tipping became more firmly rooted in the United States than in any other country. To understand why, you have to look at who was doing the serving.",
+     "de": "Und doch, schreibt der Historiker Kerry Segrave, hat sich Trinkgeld in den USA fester verankert als in jedem anderen Land. Um zu verstehen warum, muss man schauen, wer damals bediente.",
+     "es": "Y sin embargo, como escribe el historiador Kerry Segrave, la propina arraigó en Estados Unidos más que en ningún otro país. Para entender por qué, hay que mirar quién servía.",
+     "fr": "Et pourtant, écrit l'historien Kerry Segrave, le pourboire s'est enraciné aux États-Unis plus que dans aucun autre pays. Pour comprendre pourquoi, il faut regarder qui faisait le service."
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "unamerican"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "pullman",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "Then came the railroads. Soon after the Civil War, the Pullman Company began hiring formerly enslaved men as porters on its sleeping cars, and by the late eighteen sixties it hired only African American porters.",
+     "cap": "Then came the railroads. Soon after the Civil War, the Pullman Company began hiring formerly enslaved men as porters on its sleeping cars, and by the late eighteen sixties it hired only African American porters.",
+     "de": "Dann kamen die Eisenbahnen. Kurz nach dem Bürgerkrieg stellte die Pullman Company ehemals versklavte Männer als Schaffner in ihren Schlafwagen ein, und Ende der 1860er-Jahre stellte sie nur noch afroamerikanische Porters ein.",
+     "es": "Luego llegaron los ferrocarriles. Poco después de la Guerra Civil, la Pullman Company empezó a contratar a hombres antes esclavizados como mozos en sus coches cama, y a finales de la década de 1860 solo contrataba mozos afroamericanos.",
+     "fr": "Puis vinrent les chemins de fer. Peu après la guerre de Sécession, la Pullman Company a commencé à engager d'anciens esclaves comme porteurs dans ses wagons-lits, et à la fin des années 1860 elle n'engageait plus que des porteurs afro-américains."
+    },
+    {
+     "at": 0.15,
+     "text": "Attitudes were openly racist. In nineteen o two, the journalist John Speed wrote that Black workers take tips, quote, of course, one expects that of them, and called it a token of their inferiority.",
+     "cap": "Attitudes were openly racist. In nineteen o two, the journalist John Speed wrote that Black workers take tips, quote, of course, one expects that of them, and called it a token of their inferiority.",
+     "de": "Die Haltung war offen rassistisch. 1902 schrieb der Journalist John Speed, Schwarze nähmen Trinkgeld, Zitat, natürlich, das erwarte man von ihnen, und nannte es ein Zeichen ihrer Unterlegenheit.",
+     "es": "Las actitudes eran abiertamente racistas. En 1902, el periodista John Speed escribió que los trabajadores negros aceptan propinas, cito, por supuesto, es lo que se espera de ellos, y lo llamó una señal de su inferioridad.",
+     "fr": "Les mentalités étaient ouvertement racistes. En 1902, le journaliste John Speed écrivait que les travailleurs noirs acceptent des pourboires, je cite, bien sûr, on l'attend d'eux, et y voyait une marque de leur infériorité."
+    },
+    {
+     "at": 0.15,
+     "text": "Pullman became the largest single employer of Black workers in America. And its business model was simple: pay the porters little, and let the passengers' tips make up the rest.",
+     "cap": "Pullman became the largest single employer of Black workers in America. And its business model was simple: pay the porters little, and let the passengers' tips make up the rest.",
+     "de": "Pullman wurde der größte einzelne Arbeitgeber schwarzer Arbeiter in Amerika. Und das Geschäftsmodell war einfach: den Porters wenig zahlen und die Trinkgelder der Fahrgäste den Rest machen lassen.",
+     "es": "Pullman se convirtió en el mayor empleador individual de trabajadores negros de Estados Unidos. Y su modelo era simple: pagar poco a los mozos y dejar que las propinas de los pasajeros pusieran el resto.",
+     "fr": "Pullman est devenue le plus grand employeur de travailleurs noirs d'Amérique. Et son modèle était simple : payer peu les porteurs, et laisser les pourboires des passagers faire le reste."
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "pullman"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "porter",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "In nineteen twenty-six, Pullman employed more than ten thousand porters, and about two hundred maids. Minimum pay was seventy-two dollars and fifty cents a month. Tips added fifty-eight dollars and fifteen cents on average.",
+     "cap": "In nineteen twenty-six, Pullman employed more than ten thousand porters, and about two hundred maids. Minimum pay was seventy-two dollars and fifty cents a month. Tips added fifty-eight dollars and fifteen cents on average.",
+     "de": "1926 beschäftigte Pullman über zehntausend Porters und etwa zweihundert Zimmermädchen. Der Mindestlohn lag bei zweiundsiebzig Dollar fünfzig im Monat. Trinkgelder brachten im Schnitt achtundfünfzig Dollar fünfzehn dazu.",
+     "es": "En 1926, Pullman empleaba a más de diez mil mozos y unas doscientas camareras. El sueldo mínimo era de setenta y dos dólares con cincuenta al mes. Las propinas añadían de media cincuenta y ocho dólares con quince.",
+     "fr": "En 1926, Pullman employait plus de dix mille porteurs et environ deux cents femmes de chambre. Le salaire minimum était de soixante-douze dollars cinquante par mois. Les pourboires ajoutaient en moyenne cinquante-huit dollars quinze."
+    },
+    {
+     "at": 0.15,
+     "text": "But the porters had to pay thirty-three dollars and eighty-two cents a month for their own meals, lodging and uniforms, and they worked around four hundred hours a month.",
+     "cap": "But the porters had to pay thirty-three dollars and eighty-two cents a month for their own meals, lodging and uniforms, and they worked around four hundred hours a month.",
+     "de": "Aber die Porters mussten dreiunddreißig Dollar zweiundachtzig im Monat für eigenes Essen, Unterkunft und Uniform zahlen, und sie arbeiteten etwa vierhundert Stunden im Monat.",
+     "es": "Pero los mozos tenían que pagar treinta y tres dólares con ochenta y dos al mes por su comida, alojamiento y uniforme, y trabajaban unas cuatrocientas horas al mes.",
+     "fr": "Mais les porteurs devaient payer trente-trois dollars quatre-vingt-deux par mois pour leurs repas, leur logement et leur uniforme, et ils travaillaient près de quatre cents heures par mois."
+    },
+    {
+     "at": 0.15,
+     "text": "And passengers called every one of them George. Of twelve thousand porters and waiters, only three hundred sixty-two were actually named George.",
+     "cap": "And passengers called every one of them George. Of twelve thousand porters and waiters, only three hundred sixty-two were actually named George.",
+     "de": "Und Fahrgäste nannten jeden von ihnen George. Von zwölftausend Porters und Kellnern hießen nur dreihundertzweiundsechzig wirklich George.",
+     "es": "Y los pasajeros los llamaban a todos George. De doce mil mozos y camareros, solo trescientos sesenta y dos se llamaban de verdad George.",
+     "fr": "Et les passagers les appelaient tous George. Sur douze mille porteurs et serveurs, seuls trois cent soixante-deux s'appelaient vraiment George."
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "porter"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "scott",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "Not everyone liked this new custom. In nineteen sixteen, William R. Scott published a whole book against it, called The Itching Palm.",
+     "cap": "Not everyone liked this new custom. In nineteen sixteen, William R. Scott published a whole book against it, called The Itching Palm.",
+     "de": "Nicht alle mochten diese neue Sitte. 1916 veröffentlichte William R. Scott ein ganzes Buch dagegen: The Itching Palm, die juckende Handfläche.",
+     "es": "No a todos les gustaba esta nueva costumbre. En 1916, William R. Scott publicó un libro entero en su contra, titulado The Itching Palm.",
+     "fr": "Tout le monde n'aimait pas cette nouvelle coutume. En 1916, William R. Scott a publié tout un livre contre elle, intitulé The Itching Palm."
+    },
+    {
+     "at": 0.15,
+     "text": "He called tipping a cancer in the breast of democracy, and wrote that the relation between the man who gives a tip and the man who takes it is as undemocratic as the relation of master and slave.",
+     "cap": "He called tipping a cancer in the breast of democracy, and wrote that the relation between the man who gives a tip and the man who takes it is as undemocratic as the relation of master and slave.",
+     "de": "Er nannte Trinkgeld ein Krebsgeschwür in der Brust der Demokratie und schrieb, das Verhältnis zwischen dem, der Trinkgeld gibt, und dem, der es nimmt, sei so undemokratisch wie das zwischen Herr und Sklave.",
+     "es": "Llamó a la propina un cáncer en el pecho de la democracia, y escribió que la relación entre quien da propina y quien la recibe es tan poco democrática como la de amo y esclavo.",
+     "fr": "Il qualifiait le pourboire de cancer au sein de la démocratie, et écrivait que la relation entre celui qui donne un pourboire et celui qui le reçoit est aussi peu démocratique que celle du maître et de l'esclave."
+    },
+    {
+     "at": 0.15,
+     "text": "He also did the math on Pullman: about six thousand five hundred porters at twenty-seven dollars and fifty cents a month, saving the company about two and a half million dollars a year through the tips.",
+     "cap": "He also did the math on Pullman: about six thousand five hundred porters at twenty-seven dollars and fifty cents a month, saving the company about two and a half million dollars a year through the tips.",
+     "de": "Er rechnete auch Pullman vor: rund sechstausendfünfhundert Porters zu siebenundzwanzig Dollar fünfzig im Monat, und die Firma spare durch die Trinkgelder etwa zweieinhalb Millionen Dollar im Jahr.",
+     "es": "También hizo las cuentas de Pullman: unos seis mil quinientos mozos a veintisiete dólares con cincuenta al mes, y la empresa se ahorraba unos dos millones y medio de dólares al año gracias a las propinas.",
+     "fr": "Il a aussi fait le calcul pour Pullman : environ six mille cinq cents porteurs à vingt-sept dollars cinquante par mois, et l'entreprise économisait environ deux millions et demi de dollars par an grâce aux pourboires."
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "scott"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "scale1916",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "Scott estimated that in the United States alone more than five million people made their living partly from tips, and that Americans paid between two hundred and five hundred million dollars in tips every year. In nineteen sixteen.",
+     "cap": "Scott estimated that in the United States alone more than five million people made their living partly from tips, and that Americans paid between two hundred and five hundred million dollars in tips every year. In nineteen sixteen.",
+     "de": "Scott schätzte, dass allein in den USA über fünf Millionen Menschen teilweise von Trinkgeld lebten und dass Amerikaner jedes Jahr zwischen zweihundert und fünfhundert Millionen Dollar Trinkgeld zahlten. Im Jahr 1916.",
+     "es": "Scott calculó que solo en Estados Unidos más de cinco millones de personas vivían en parte de las propinas, y que los estadounidenses pagaban entre doscientos y quinientos millones de dólares en propinas cada año. En 1916.",
+     "fr": "Scott estimait qu'aux États-Unis seulement, plus de cinq millions de personnes vivaient en partie des pourboires, et que les Américains en versaient entre deux cents et cinq cents millions de dollars par an. En 1916."
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "scale1916"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "bans",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "And some states went further. Six American states passed laws that made tipping illegal. The first was Washington, in nineteen o nine.",
+     "cap": "And some states went further. Six American states passed laws that made tipping illegal. The first was Washington, in nineteen o nine.",
+     "de": "Und manche Bundesstaaten gingen weiter. Sechs US-Bundesstaaten verabschiedeten Gesetze, die Trinkgeld verboten. Der erste war Washington, 1909.",
+     "es": "Y algunos estados fueron más lejos. Seis estados aprobaron leyes que prohibían la propina. El primero fue Washington, en 1909.",
+     "fr": "Et certains États sont allés plus loin. Six États américains ont voté des lois interdisant le pourboire. Le premier fut l'État de Washington, en 1909."
+    },
+    {
+     "at": 0.15,
+     "text": "Iowa, South Carolina and Tennessee followed in nineteen fifteen. Arkansas and Mississippi had bans too, and Georgia soon joined them.",
+     "cap": "Iowa, South Carolina and Tennessee followed in nineteen fifteen. Arkansas and Mississippi had bans too, and Georgia soon joined them.",
+     "de": "Iowa, South Carolina und Tennessee folgten 1915. Auch Arkansas und Mississippi hatten Verbote, und Georgia kam bald dazu.",
+     "es": "Iowa, Carolina del Sur y Tennessee siguieron en 1915. Arkansas y Misisipi también tenían prohibiciones, y Georgia se sumó pronto.",
+     "fr": "L'Iowa, la Caroline du Sud et le Tennessee ont suivi en 1915. L'Arkansas et le Mississippi avaient aussi des interdictions, et la Géorgie s'y est bientôt jointe."
+    },
+    {
+     "at": 0.15,
+     "text": "It didn't work. Washington's ban was so widely ignored that the state repealed it four years later. By nineteen twenty-six, the last of these laws was gone.",
+     "cap": "It didn't work. Washington's ban was so widely ignored that the state repealed it four years later. By nineteen twenty-six, the last of these laws was gone.",
+     "de": "Es funktionierte nicht. Washingtons Verbot wurde so weitgehend ignoriert, dass der Staat es vier Jahre später wieder aufhob. 1926 war das letzte dieser Gesetze verschwunden.",
+     "es": "No funcionó. La prohibición de Washington se ignoró tanto que el estado la derogó cuatro años después. En 1926 ya había desaparecido la última de esas leyes.",
+     "fr": "Ça n'a pas marché. L'interdiction de Washington était si largement ignorée que l'État l'a abrogée quatre ans plus tard. En 1926, la dernière de ces lois avait disparu."
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "bans"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "union",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "The porters fought back in their own way. In nineteen twenty-five they founded the Brotherhood of Sleeping Car Porters, led by A. Philip Randolph. Twelve years later, Pullman finally recognized the union.",
+     "cap": "The porters fought back in their own way. In nineteen twenty-five they founded the Brotherhood of Sleeping Car Porters, led by A. Philip Randolph. Twelve years later, Pullman finally recognized the union.",
+     "de": "Die Porters wehrten sich auf ihre Art. 1925 gründeten sie die Brotherhood of Sleeping Car Porters unter A. Philip Randolph. Zwölf Jahre später erkannte Pullman die Gewerkschaft endlich an.",
+     "es": "Los mozos se defendieron a su manera. En 1925 fundaron la Brotherhood of Sleeping Car Porters, dirigida por A. Philip Randolph. Doce años después, Pullman reconoció por fin al sindicato.",
+     "fr": "Les porteurs ont riposté à leur façon. En 1925, ils ont fondé la Brotherhood of Sleeping Car Porters, menée par A. Philip Randolph. Douze ans plus tard, Pullman a enfin reconnu le syndicat."
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "union"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "law",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "Then the law caught up, in a strange way. In nineteen sixty-six, Congress amended the Fair Labor Standards Act and created the tip credit. Employers could now count tips toward up to half of the minimum wage.",
+     "cap": "Then the law caught up, in a strange way. In nineteen sixty-six, Congress amended the Fair Labor Standards Act and created the tip credit. Employers could now count tips toward up to half of the minimum wage.",
+     "de": "Dann zog das Gesetz nach, auf seltsame Weise. 1966 änderte der Kongress den Fair Labor Standards Act und schuf die sogenannte Tip Credit. Arbeitgeber durften Trinkgelder nun mit bis zur Hälfte des Mindestlohns verrechnen.",
+     "es": "Entonces la ley se puso al día, de una forma extraña. En 1966, el Congreso modificó la Fair Labor Standards Act y creó el tip credit. Los empleadores podían contar las propinas hasta la mitad del salario mínimo.",
+     "fr": "Puis la loi a suivi, d'une drôle de façon. En 1966, le Congrès a modifié le Fair Labor Standards Act et créé le tip credit. Les employeurs pouvaient désormais compter les pourboires jusqu'à la moitié du salaire minimum."
+    },
+    {
+     "at": 0.15,
+     "text": "Back then, a worker counted as tipped if they received more than twenty dollars a month in tips. The share employers could count fell to forty percent by nineteen eighty, and went back up to fifty percent in nineteen ninety-one.",
+     "cap": "Back then, a worker counted as tipped if they received more than twenty dollars a month in tips. The share employers could count fell to forty percent by nineteen eighty, and went back up to fifty percent in nineteen ninety-one.",
+     "de": "Damals galt als Trinkgeldkraft, wer mehr als zwanzig Dollar im Monat an Trinkgeld bekam. Der anrechenbare Anteil sank bis 1980 auf vierzig Prozent und stieg 1991 wieder auf fünfzig Prozent.",
+     "es": "Entonces, un trabajador contaba como empleado con propina si recibía más de veinte dólares al mes en propinas. La parte que podían descontar los empleadores bajó al cuarenta por ciento en 1980 y volvió al cincuenta por ciento en 1991.",
+     "fr": "À l'époque, un salarié comptait comme salarié à pourboires s'il recevait plus de vingt dollars de pourboires par mois. La part déductible est tombée à quarante pour cent en 1980, puis remontée à cinquante pour cent en 1991."
+    },
+    {
+     "at": 0.15,
+     "text": "In nineteen ninety-six, Congress froze the cash wage for tipped workers at two dollars and thirteen cents. The regular federal minimum has been seven dollars and twenty-five cents since twenty o nine. The tips are supposed to cover the gap of five dollars and twelve cents. If they fall short, the employer has to make up the difference.",
+     "cap": "In nineteen ninety-six, Congress froze the cash wage for tipped workers at two dollars and thirteen cents. The regular federal minimum has been seven dollars and twenty-five cents since twenty o nine. The tips are supposed to cover the gap of five dollars and twelve cents. If they fall short, the employer has to make up the difference.",
+     "de": "1996 fror der Kongress den Barlohn für Trinkgeldberufe bei zwei Dollar dreizehn ein. Der normale Mindestlohn liegt seit 2009 bei sieben Dollar fünfundzwanzig. Die Trinkgelder sollen die Lücke von fünf Dollar zwölf füllen. Reichen sie nicht, muss der Arbeitgeber aufstocken.",
+     "es": "En 1996, el Congreso congeló el salario en efectivo de los trabajadores con propina en dos dólares con trece. El mínimo federal normal es de siete dólares con veinticinco desde 2009. Las propinas deben cubrir la diferencia de cinco dólares con doce. Si no llegan, el empleador debe completarla.",
+     "fr": "En 1996, le Congrès a gelé le salaire en espèces des métiers à pourboire à deux dollars treize. Le minimum fédéral normal est de sept dollars vingt-cinq depuis 2009. Les pourboires sont censés combler l'écart de cinq dollars douze. S'ils ne suffisent pas, l'employeur doit compléter."
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "law"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "states",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "Only seven states make employers pay the full minimum wage before tips: Alaska, California, Minnesota, Montana, Nevada, Oregon and Washington. In Montana, the rule only applies to businesses with sales of more than a hundred and ten thousand dollars.",
+     "cap": "Only seven states make employers pay the full minimum wage before tips: Alaska, California, Minnesota, Montana, Nevada, Oregon and Washington. In Montana, the rule only applies to businesses with sales of more than a hundred and ten thousand dollars.",
+     "de": "Nur sieben Bundesstaaten verlangen den vollen Mindestlohn vor Trinkgeld: Alaska, Kalifornien, Minnesota, Montana, Nevada, Oregon und Washington. In Montana gilt das nur für Betriebe mit mehr als hundertzehntausend Dollar Umsatz.",
+     "es": "Solo siete estados obligan a pagar el salario mínimo completo antes de propinas: Alaska, California, Minnesota, Montana, Nevada, Oregón y Washington. En Montana, la regla solo vale para negocios que facturan más de ciento diez mil dólares.",
+     "fr": "Seuls sept États imposent le salaire minimum complet avant pourboires : l'Alaska, la Californie, le Minnesota, le Montana, le Nevada, l'Oregon et Washington. Au Montana, la règle ne vaut que pour les entreprises de plus de cent dix mille dollars de chiffre d'affaires."
+    },
+    {
+     "at": 0.15,
+     "text": "Today there are about two point three million waiters and waitresses in the United States. Their median pay, tips included, was sixteen dollars and ninety-four cents an hour in twenty twenty-five.",
+     "cap": "Today there are about two point three million waiters and waitresses in the United States. Their median pay, tips included, was sixteen dollars and ninety-four cents an hour in twenty twenty-five.",
+     "de": "Heute gibt es in den USA rund zwei Komma drei Millionen Kellnerinnen und Kellner. Ihr mittlerer Lohn, Trinkgeld eingeschlossen, lag 2025 bei sechzehn Dollar vierundneunzig pro Stunde.",
+     "es": "Hoy hay unos dos coma tres millones de camareros y camareras en Estados Unidos. Su salario mediano, propinas incluidas, fue de dieciséis dólares con noventa y cuatro la hora en 2025.",
+     "fr": "Il y a aujourd'hui environ deux virgule trois millions de serveurs et serveuses aux États-Unis. Leur salaire médian, pourboires compris, était de seize dollars quatre-vingt-quatorze de l'heure en 2025."
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "states"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "poverty",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "Does that system work for the workers? A twenty fourteen analysis by the Economic Policy Institute found that twelve point eight percent of tipped workers lived in poverty, compared with six point five percent of other workers.",
+     "cap": "Does that system work for the workers? A twenty fourteen analysis by the Economic Policy Institute found that twelve point eight percent of tipped workers lived in poverty, compared with six point five percent of other workers.",
+     "de": "Funktioniert das System für die Beschäftigten? Eine Analyse des Economic Policy Institute von 2014 ergab: Zwölf Komma acht Prozent der Trinkgeldkräfte lebten in Armut, gegenüber sechs Komma fünf Prozent der anderen Beschäftigten.",
+     "es": "¿Funciona ese sistema para los trabajadores? Un análisis de 2014 del Economic Policy Institute halló que el doce coma ocho por ciento de los trabajadores con propina vivía en la pobreza, frente al seis coma cinco por ciento de los demás.",
+     "fr": "Ce système marche-t-il pour les salariés ? Une analyse de 2014 de l'Economic Policy Institute montrait que douze virgule huit pour cent des salariés à pourboires vivaient dans la pauvreté, contre six virgule cinq pour cent des autres."
+    },
+    {
+     "at": 0.15,
+     "text": "For waiters and bartenders, it was eighteen percent in states that use the two-thirteen wage, and ten point two percent in states that pay the full minimum before tips.",
+     "cap": "For waiters and bartenders, it was eighteen percent in states that use the two-thirteen wage, and ten point two percent in states that pay the full minimum before tips.",
+     "de": "Bei Kellnern und Barkeepern waren es achtzehn Prozent in Staaten mit dem Lohn von zwei Dollar dreizehn und zehn Komma zwei Prozent in Staaten, die den vollen Mindestlohn vor Trinkgeld zahlen.",
+     "es": "Entre camareros y bármanes era el dieciocho por ciento en los estados con el salario de dos dólares con trece, y el diez coma dos por ciento en los que pagan el mínimo completo antes de propinas.",
+     "fr": "Pour les serveurs et barmans, c'était dix-huit pour cent dans les États qui appliquent le salaire de deux dollars treize, et dix virgule deux pour cent dans ceux qui versent le minimum complet avant pourboires."
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "poverty"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "service",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "So do tips at least reward good service? Seventy-seven percent of Americans say service quality is a major factor in how much they tip.",
+     "cap": "So do tips at least reward good service? Seventy-seven percent of Americans say service quality is a major factor in how much they tip.",
+     "de": "Belohnt Trinkgeld wenigstens guten Service? Siebenundsiebzig Prozent der Amerikaner sagen, die Qualität des Service sei ein wichtiger Faktor dafür, wie viel sie geben.",
+     "es": "¿Al menos la propina premia el buen servicio? El setenta y siete por ciento de los estadounidenses dice que la calidad del servicio es un factor importante para decidir cuánto dejan.",
+     "fr": "Le pourboire récompense-t-il au moins le bon service ? Soixante-dix-sept pour cent des Américains disent que la qualité du service compte beaucoup dans ce qu'ils laissent."
+    },
+    {
+     "at": 0.15,
+     "text": "But when Cornell researcher Michael Lynn pooled fourteen studies, he found that tips rise with service quality only weakly. He called the relationship tenuous.",
+     "cap": "But when Cornell researcher Michael Lynn pooled fourteen studies, he found that tips rise with service quality only weakly. He called the relationship tenuous.",
+     "de": "Aber als der Cornell-Forscher Michael Lynn vierzehn Studien zusammenfasste, stellte er fest, dass Trinkgelder mit der Servicequalität nur schwach steigen. Er nannte den Zusammenhang dürftig.",
+     "es": "Pero cuando el investigador de Cornell Michael Lynn reunió catorce estudios, descubrió que las propinas suben con la calidad del servicio solo de forma débil. Calificó la relación de endeble.",
+     "fr": "Mais quand le chercheur de Cornell Michael Lynn a regroupé quatorze études, il a constaté que les pourboires n'augmentent que faiblement avec la qualité du service. Il a qualifié ce lien de ténu."
+    },
+    {
+     "at": 0.15,
+     "text": "Small tricks can matter more. In one study, servers who handed out candy with the bill received bigger tips. In another, a smiley face drawn on the check helped a female server, but not a male one.",
+     "cap": "Small tricks can matter more. In one study, servers who handed out candy with the bill received bigger tips. In another, a smiley face drawn on the check helped a female server, but not a male one.",
+     "de": "Kleine Tricks können mehr bewirken. In einer Studie bekamen Kellner, die Bonbons mit der Rechnung reichten, mehr Trinkgeld. In einer anderen half ein gemalter Smiley auf der Rechnung einer Kellnerin, aber nicht einem Kellner.",
+     "es": "Los pequeños trucos pueden pesar más. En un estudio, los camareros que daban caramelos con la cuenta recibían más propina. En otro, una carita sonriente dibujada en la cuenta ayudaba a una camarera, pero no a un camarero.",
+     "fr": "De petites astuces peuvent compter davantage. Dans une étude, les serveurs qui offraient des bonbons avec l'addition recevaient plus de pourboires. Dans une autre, un smiley dessiné sur l'addition aidait une serveuse, mais pas un serveur."
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "service"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "howmuch",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "So how much do Americans actually leave? For an average sit-down meal, fifty-seven percent say they would tip fifteen percent or less, two percent would leave nothing, and only about a quarter would give twenty percent or more.",
+     "cap": "So how much do Americans actually leave? For an average sit-down meal, fifty-seven percent say they would tip fifteen percent or less, two percent would leave nothing, and only about a quarter would give twenty percent or more.",
+     "de": "Wie viel geben Amerikaner tatsächlich? Bei einem durchschnittlichen Essen mit Bedienung sagen siebenundfünfzig Prozent, sie würden fünfzehn Prozent oder weniger geben, zwei Prozent gar nichts, und nur etwa ein Viertel zwanzig Prozent oder mehr.",
+     "es": "¿Cuánto dejan realmente los estadounidenses? En una comida normal con servicio, el cincuenta y siete por ciento dice que daría un quince por ciento o menos, el dos por ciento nada, y solo una cuarta parte un veinte por ciento o más.",
+     "fr": "Combien les Américains laissent-ils vraiment ? Pour un repas moyen avec service, cinquante-sept pour cent disent qu'ils donneraient quinze pour cent ou moins, deux pour cent rien du tout, et seulement un quart environ vingt pour cent ou plus."
+    },
+    {
+     "at": 0.15,
+     "text": "And opinions are split. Twenty-nine percent call tipping more of an obligation, twenty-one percent more of a choice, and almost half say it depends.",
+     "cap": "And opinions are split. Twenty-nine percent call tipping more of an obligation, twenty-one percent more of a choice, and almost half say it depends.",
+     "de": "Und die Meinungen gehen auseinander. Neunundzwanzig Prozent halten Trinkgeld eher für eine Pflicht, einundzwanzig Prozent eher für eine freie Wahl, und fast die Hälfte sagt: Kommt darauf an.",
+     "es": "Y las opiniones están divididas. El veintinueve por ciento ve la propina más como una obligación, el veintiuno por ciento más como una elección, y casi la mitad dice que depende.",
+     "fr": "Et les avis sont partagés. Vingt-neuf pour cent y voient plutôt une obligation, vingt et un pour cent plutôt un choix, et près de la moitié dit que ça dépend."
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "howmuch"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "creep",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "And now the tip has left the restaurant. Screens at coffee shops and self-checkouts now suggest a tip before you've even received anything.",
+     "cap": "And now the tip has left the restaurant. Screens at coffee shops and self-checkouts now suggest a tip before you've even received anything.",
+     "de": "Und jetzt hat das Trinkgeld das Restaurant verlassen. Bildschirme in Cafés und an Selbstbedienungskassen schlagen Trinkgeld vor, bevor du überhaupt etwas bekommen hast.",
+     "es": "Y ahora la propina ha salido del restaurante. Las pantallas de cafeterías y cajas de autoservicio sugieren propina antes de que hayas recibido nada.",
+     "fr": "Et maintenant, le pourboire a quitté le restaurant. Des écrans dans les cafés et aux caisses automatiques proposent un pourboire avant même que tu aies reçu quoi que ce soit."
+    },
+    {
+     "at": 0.15,
+     "text": "Haircuts: seventy-eight percent always or often tip. Food delivery: seventy-six. A drink at the bar: seventy. A taxi or rideshare: sixty-one. Even at fast casual counters, it's twelve percent.",
+     "cap": "Haircuts: seventy-eight percent always or often tip. Food delivery: seventy-six. A drink at the bar: seventy. A taxi or rideshare: sixty-one. Even at fast casual counters, it's twelve percent.",
+     "de": "Beim Friseur geben achtundsiebzig Prozent immer oder oft Trinkgeld. Bei Essenslieferungen sechsundsiebzig. Für einen Drink an der Bar siebzig. Im Taxi oder Fahrdienst einundsechzig. Selbst an Schnellimbiss-Theken zwölf Prozent.",
+     "es": "En la peluquería, el setenta y ocho por ciento deja propina siempre o a menudo. En la comida a domicilio, el setenta y seis. Por una copa en la barra, el setenta. En un taxi o VTC, el sesenta y uno. Incluso en mostradores de comida rápida, el doce por ciento.",
+     "fr": "Chez le coiffeur, soixante-dix-huit pour cent laissent toujours ou souvent un pourboire. Pour la livraison de repas, soixante-seize. Pour un verre au bar, soixante-dix. En taxi ou VTC, soixante et un. Même au comptoir de restauration rapide, douze pour cent."
+    },
+    {
+     "at": 0.15,
+     "text": "Ninety-two percent of Americans say they always or often tip at a sit-down restaurant. For coffee, it's twenty-five percent. And forty percent say they oppose those suggested-tip screens.",
+     "cap": "Ninety-two percent of Americans say they always or often tip at a sit-down restaurant. For coffee, it's twenty-five percent. And forty percent say they oppose those suggested-tip screens.",
+     "de": "Zweiundneunzig Prozent der Amerikaner geben im Restaurant mit Bedienung immer oder oft Trinkgeld. Beim Kaffee sind es fünfundzwanzig Prozent. Und vierzig Prozent lehnen diese Bildschirme mit Trinkgeld-Vorschlägen ab.",
+     "es": "El noventa y dos por ciento de los estadounidenses siempre o a menudo deja propina en un restaurante con servicio. En el café, el veinticinco por ciento. Y el cuarenta por ciento se opone a esas pantallas con propina sugerida.",
+     "fr": "Quatre-vingt-douze pour cent des Américains laissent toujours ou souvent un pourboire au restaurant avec service. Pour un café, c'est vingt-cinq pour cent. Et quarante pour cent sont contre ces écrans à pourboire suggéré."
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "creep"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "japan",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "Other countries chose a different path. In Japan, tipping is not customary. The national tourism organization tells visitors that a tip may cause confusion, and suggests a simple thank you and a smile instead. The rare exception is a private guide used to foreign visitors, and even then, the money goes discreetly into an envelope.",
+     "cap": "Other countries chose a different path. In Japan, tipping is not customary. The national tourism organization tells visitors that a tip may cause confusion, and suggests a simple thank you and a smile instead. The rare exception is a private guide used to foreign visitors, and even then, the money goes discreetly into an envelope.",
+     "de": "Andere Länder gingen einen anderen Weg. In Japan ist Trinkgeld nicht üblich. Die nationale Tourismusbehörde erklärt Besuchern, ein Trinkgeld könne Verwirrung stiften, und empfiehlt stattdessen ein einfaches Danke und ein Lächeln. Die seltene Ausnahme sind private Reiseführer, die an Ausländer gewöhnt sind, und selbst dann kommt das Geld diskret in einen Umschlag.",
+     "es": "Otros países eligieron otro camino. En Japón, la propina no es costumbre. La oficina nacional de turismo avisa a los visitantes de que puede causar confusión y recomienda en su lugar un simple gracias y una sonrisa. La rara excepción son los guías privados acostumbrados a extranjeros, e incluso entonces el dinero va discretamente en un sobre.",
+     "fr": "D'autres pays ont choisi une autre voie. Au Japon, le pourboire n'est pas d'usage. L'office national du tourisme explique aux visiteurs qu'il peut créer de la confusion, et conseille plutôt un simple merci et un sourire. La rare exception, ce sont les guides privés habitués aux étrangers, et même là, l'argent se glisse discrètement dans une enveloppe."
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "japan"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "end",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "So the American tip isn't really about service. It began as an imported status symbol, became a way to pay workers less, and was written into federal law.",
+     "cap": "So the American tip isn't really about service. It began as an imported status symbol, became a way to pay workers less, and was written into federal law.",
+     "de": "Das amerikanische Trinkgeld hat also nicht wirklich mit Service zu tun. Es begann als importiertes Statussymbol, wurde zu einem Weg, Arbeiter schlechter zu bezahlen, und landete im Bundesgesetz.",
+     "es": "Así que la propina estadounidense no va realmente del servicio. Empezó como un símbolo de estatus importado, se convirtió en una forma de pagar menos a los trabajadores y acabó en la ley federal.",
+     "fr": "Le pourboire américain n'a donc pas vraiment à voir avec le service. Il a commencé comme un symbole de statut importé, est devenu un moyen de moins payer les travailleurs, et a fini inscrit dans la loi fédérale."
+    },
+    {
+     "at": 0.15,
+     "text": "Along the way, it picked up a lot of meaning. A tip can be a thank you, a judgment, a habit, or a quiet obligation. For the person carrying your plate, it is mostly one thing: the rent.",
+     "cap": "Along the way, it picked up a lot of meaning. A tip can be a thank you, a judgment, a habit, or a quiet obligation. For the person carrying your plate, it is mostly one thing: the rent.",
+     "de": "Unterwegs hat es viel Bedeutung angesammelt. Ein Trinkgeld kann ein Dankeschön sein, ein Urteil, eine Gewohnheit oder eine stille Pflicht. Für die Person, die deinen Teller trägt, ist es vor allem eines: die Miete.",
+     "es": "Por el camino, se cargó de significado. Una propina puede ser un gracias, un juicio, un hábito o una obligación silenciosa. Para quien te trae el plato, es sobre todo una cosa: el alquiler.",
+     "fr": "En route, il s'est chargé de sens. Un pourboire peut être un merci, un jugement, une habitude ou une obligation silencieuse. Pour la personne qui porte ton assiette, c'est surtout une chose : le loyer."
+    },
+    {
+     "at": 0.15,
+     "text": "Getting rid of it won't be easy either. Seventy-two percent of Americans say they oppose automatic service charges, the obvious alternative.",
+     "cap": "Getting rid of it won't be easy either. Seventy-two percent of Americans say they oppose automatic service charges, the obvious alternative.",
+     "de": "Es abzuschaffen wird auch nicht leicht. Zweiundsiebzig Prozent der Amerikaner lehnen automatische Servicepauschalen ab, die naheliegende Alternative.",
+     "es": "Eliminarla tampoco será fácil. El setenta y dos por ciento de los estadounidenses se opone a los cargos automáticos por servicio, la alternativa obvia.",
+     "fr": "La supprimer ne sera pas simple non plus. Soixante-douze pour cent des Américains sont contre les frais de service automatiques, l'alternative évidente."
+    },
+    {
+     "at": 0.15,
+     "text": "Next time a screen asks you for a tip, you'll know where that question comes from.",
+     "cap": "Next time a screen asks you for a tip, you'll know where that question comes from.",
+     "de": "Wenn dich das nächste Mal ein Bildschirm nach zwanzig Prozent fragt, weißt du, woher diese Frage kommt.",
+     "es": "La próxima vez que una pantalla te pida un veinte por ciento, sabrás de dónde viene esa pregunta.",
+     "fr": "La prochaine fois qu'un écran te demande vingt pour cent, tu sauras d'où vient cette question."
+    },
+    {
+     "at": 0.15,
+     "text": "Should America get rid of tipping? Yes or no, tell us in the comments.",
+     "cap": "Should America get rid of tipping? Yes or no, tell us in the comments.",
+     "de": "Sollte Amerika das Trinkgeld abschaffen? Ja oder nein, schreib es in die Kommentare.",
+     "es": "¿Debería Estados Unidos acabar con las propinas? Sí o no, cuéntanoslo en los comentarios.",
+     "fr": "L'Amérique devrait-elle supprimer le pourboire ? Oui ou non, dis-le en commentaire.",
+     "cta": true
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "end"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "id": "music",
+   "audio": "File:Night on the Docks - Piano (ISRC USUAN1100135).mp3",
+   "from": 0,
+   "len": 180,
+   "gain": 0.45
+  }
+ ],
+ "hf": {
+  "style": "doku",
+  "custom": "hf_real"
+ },
+ "hf_open": {
+  "tpl": "plain",
+  "name": "hook"
+ },
+ "comic": {
+  "dir": "scripts/explainer/ep240",
+  "tag": "",
+  "title_until": "confused",
+  "look": "clean",
+  "events": {
+   "hook": [
+    1,
+    "two"
+   ],
+   "waiter": [
+    1,
+    "waiter"
+   ],
+   "changed": [
+    1,
+    "changed"
+   ],
+   "rest": [
+    1,
+    "rest"
+   ],
+   "kings": [
+    1,
+    "kings"
+   ],
+   "most": [
+    2,
+    "feel"
+   ],
+   "survey": [
+    2,
+    "survey"
+   ],
+   "third": [
+    2,
+    "third"
+   ],
+   "tudor": [
+    3,
+    "tudor"
+   ],
+   "vails": [
+    3,
+    "vails"
+   ],
+   "reached": [
+    3,
+    "reached"
+   ],
+   "aristocratic": [
+    3,
+    "aristocratic"
+   ],
+   "railroads": [
+    5,
+    "railroads"
+   ],
+   "enslaved": [
+    5,
+    "enslaved"
+   ],
+   "african": [
+    5,
+    "african"
+   ],
+   "largest": [
+    5,
+    "largest"
+   ],
+   "model": [
+    5,
+    "model"
+   ],
+   "employed": [
+    6,
+    "employed"
+   ],
+   "minimum": [
+    6,
+    "minimum"
+   ],
+   "tipsavg": [
+    6,
+    "average"
+   ],
+   "pay34": [
+    6,
+    "pay"
+   ],
+   "hours": [
+    6,
+    "hours"
+   ],
+   "george": [
+    6,
+    "george"
+   ],
+   "actually": [
+    6,
+    "actually"
+   ],
+   "scott": [
+    7,
+    "scott"
+   ],
+   "cancer": [
+    7,
+    "cancer"
+   ],
+   "master": [
+    7,
+    "master"
+   ],
+   "math": [
+    7,
+    "math"
+   ],
+   "saving": [
+    7,
+    "saving"
+   ],
+   "states6": [
+    9,
+    "six"
+   ],
+   "first": [
+    9,
+    "first"
+   ],
+   "didnt": [
+    9,
+    "work"
+   ],
+   "ignored": [
+    9,
+    "ignored"
+   ],
+   "gone": [
+    9,
+    "gone"
+   ],
+   "fought": [
+    10,
+    "fought"
+   ],
+   "brotherhood": [
+    10,
+    "brotherhood"
+   ],
+   "recognized": [
+    10,
+    "recognized"
+   ],
+   "caught": [
+    11,
+    "caught"
+   ],
+   "credit": [
+    11,
+    "credit"
+   ],
+   "half": [
+    11,
+    "half"
+   ],
+   "froze": [
+    11,
+    "froze"
+   ],
+   "regular": [
+    11,
+    "regular"
+   ],
+   "gap": [
+    11,
+    "gap"
+   ],
+   "short": [
+    11,
+    "short"
+   ],
+   "seven": [
+    12,
+    "seven"
+   ],
+   "alaska": [
+    12,
+    "alaska"
+   ],
+   "today": [
+    12,
+    "today"
+   ],
+   "median": [
+    12,
+    "median"
+   ],
+   "reward": [
+    14,
+    "reward"
+   ],
+   "seventyseven": [
+    14,
+    "major"
+   ],
+   "cornell": [
+    14,
+    "cornell"
+   ],
+   "tenuous": [
+    14,
+    "tenuous"
+   ],
+   "tricks": [
+    14,
+    "tricks"
+   ],
+   "candy": [
+    14,
+    "candy"
+   ],
+   "smiley": [
+    14,
+    "smiley"
+   ],
+   "left": [
+    16,
+    "left"
+   ],
+   "screens": [
+    16,
+    "screens"
+   ],
+   "ninetytwo": [
+    16,
+    "sitdown"
+   ],
+   "coffee": [
+    16,
+    "coffee"
+   ],
+   "oppose": [
+    16,
+    "oppose"
+   ],
+   "other": [
+    17,
+    "other"
+   ],
+   "japan": [
+    17,
+    "japan"
+   ],
+   "smile": [
+    17,
+    "smile"
+   ],
+   "really": [
+    18,
+    "really"
+   ],
+   "status": [
+    18,
+    "status"
+   ],
+   "nexttime": [
+    18,
+    "next"
+   ],
+   "comments": [
+    18,
+    "comments"
+   ],
+   "unam": [
+    4,
+    "hated"
+   ],
+   "segrave": [
+    4,
+    "segrave"
+   ],
+   "speed": [
+    5,
+    "speed"
+   ],
+   "fivemillion": [
+    8,
+    "five"
+   ],
+   "iowa": [
+    9,
+    "iowa"
+   ],
+   "twenty20": [
+    11,
+    "twenty"
+   ],
+   "forty": [
+    11,
+    "forty"
+   ],
+   "epi": [
+    13,
+    "economic"
+   ],
+   "eighteen": [
+    13,
+    "eighteen"
+   ],
+   "fiftyseven": [
+    15,
+    "fiftyseven"
+   ],
+   "split": [
+    15,
+    "split"
+   ],
+   "haircuts": [
+    16,
+    "haircuts"
+   ],
+   "guide": [
+    17,
+    "guide"
+   ],
+   "charges": [
+    18,
+    "charges"
+   ],
+   "master2": [
+    7,
+    "master"
+   ],
+   "strange": [
+    2,
+    "strange"
+   ],
+   "meaning": [
+    18,
+    "meaning"
+   ],
+   "employed2": [
+    6,
+    "maids"
+   ]
+  },
+  "shots": [
+   {
+    "from": 0,
+    "img": "diner.jpg",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "focus": [
+     [
+      0.6,
+      0.5
+     ],
+     [
+      0.62,
+      0.5
+     ]
+    ],
+    "fx": [
+     {
+      "type": "big",
+      "at": 0.6,
+      "until": "rest-0.3",
+      "txt": "$2.13",
+      "sub": "per hour: federal minimum cash wage for tipped workers"
+     },
+     {
+      "type": "src",
+      "at": 1.0,
+      "txt": "U.S. Dept. of Labor; Congressional Research Service RL33348"
+     }
+    ]
+   },
+   {
+    "from": "rest-0.3",
+    "img": "check.jpg",
+    "zoom": [
+     1.0,
+     1.15
+    ],
+    "focus": [
+     [
+      0.5,
+      0.55
+     ],
+     [
+      0.6,
+      0.55
+     ]
+    ],
+    "fx": []
+   },
+   {
+    "from": "strange-0.3",
+    "img": "counting.jpg",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "focus": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.45,
+      0.5
+     ]
+    ],
+    "fx": []
+   },
+   {
+    "from": "most-0.3",
+    "img": "coffee.jpg",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "focus": [
+     [
+      0.4,
+      0.5
+     ],
+     [
+      0.45,
+      0.5
+     ]
+    ],
+    "fx": [
+     {
+      "type": "title",
+      "at": "most-0.2",
+      "until": "survey-0.6",
+      "kicker": "WIKI ROULETTE",
+      "txt": "Why Americans tip"
+     },
+     {
+      "type": "big",
+      "at": "survey+1.0",
+      "until": "third-0.6",
+      "txt": "72%",
+      "sub": "say tipping is expected in more places than 5 years ago",
+      "side": "right"
+     },
+     {
+      "type": "big",
+      "at": "third-0.2",
+      "txt": "34%",
+      "sub": "say it's easy to know whether to tip",
+      "side": "right"
+     },
+     {
+      "type": "src",
+      "at": "survey",
+      "txt": "Pew Research Center, Nov 2023 (11,945 US adults)"
+     }
+    ]
+   },
+   {
+    "from": "tudor-0.3",
+    "img": "tudor.jpg",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "focus": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.6,
+      0.5
+     ]
+    ],
+    "fx": [
+     {
+      "type": "label",
+      "at": "vails",
+      "txt": "“VAILS” · TUDOR ENGLAND",
+      "x": 0.5,
+      "y": 0.12,
+      "color": "#ffc857"
+     },
+     {
+      "type": "src",
+      "at": "tudor",
+      "txt": "Wikipedia: Gratuity"
+     }
+    ]
+   },
+   {
+    "from": "reached-0.3",
+    "img": "steamship.jpg",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "focus": [
+     [
+      0.4,
+      0.5
+     ],
+     [
+      0.5,
+      0.45
+     ]
+    ],
+    "fx": [
+     {
+      "type": "label",
+      "at": "reached+0.5",
+      "txt": "USA · 1850s–1860s",
+      "x": 0.5,
+      "y": 0.12,
+      "color": "#ffc857"
+     }
+    ]
+   },
+   {
+    "from": "unam-0.3",
+    "img": "waiter1910.jpg",
+    "zoom": [
+     1.0,
+     1.12
+    ],
+    "focus": [
+     [
+      0.3,
+      0.5
+     ],
+     [
+      0.4,
+      0.5
+     ]
+    ],
+    "fx": []
+   },
+   {
+    "from": "segrave-0.3",
+    "img": "diner.jpg",
+    "zoom": [
+     1.12,
+     1.25
+    ],
+    "focus": [
+     [
+      0.3,
+      0.5
+     ],
+     [
+      0.35,
+      0.5
+     ]
+    ],
+    "fx": [
+     {
+      "type": "src",
+      "at": "segrave",
+      "txt": "Kerry Segrave, Tipping: An American Social History of Gratuities (1998), via NPR"
+     }
+    ]
+   },
+   {
+    "from": "railroads-0.3",
+    "img": "train.jpg",
+    "zoom": [
+     1.0,
+     1.12
+    ],
+    "focus": [
+     [
+      0.4,
+      0.55
+     ],
+     [
+      0.55,
+      0.55
+     ]
+    ],
+    "fx": []
+   },
+   {
+    "from": "african-1.5",
+    "img": "platform.jpg",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "focus": [
+     [
+      0.4,
+      0.5
+     ],
+     [
+      0.5,
+      0.5
+     ]
+    ],
+    "fx": [
+     {
+      "type": "quote",
+      "at": "largest-0.3",
+      "until": "model-0.4",
+      "txt": "the largest single employer of blacks in America",
+      "who": "historian Thomas Fleming, on Pullman"
+     },
+     {
+      "type": "src",
+      "at": "largest",
+      "txt": "Wikipedia: Pullman porter"
+     }
+    ]
+   },
+   {
+    "from": "speed-0.3",
+    "img": "book.jpg",
+    "zoom": [
+     1.12,
+     1.25
+    ],
+    "focus": [
+     [
+      0.55,
+      0.5
+     ],
+     [
+      0.6,
+      0.5
+     ]
+    ],
+    "fx": [
+     {
+      "type": "src",
+      "at": "speed",
+      "txt": "NPR (2015), quoting John Speed (1902)"
+     }
+    ]
+   },
+   {
+    "from": "model-0.3",
+    "img": "porter.jpg",
+    "zoom": [
+     1.0,
+     1.12
+    ],
+    "focus": [
+     [
+      0.4,
+      0.5
+     ],
+     [
+      0.35,
+      0.5
+     ]
+    ],
+    "fx": []
+   },
+   {
+    "from": "employed-0.3",
+    "img": "ledger.jpg",
+    "zoom": [
+     1.0,
+     1.12
+    ],
+    "focus": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.5,
+      0.45
+     ]
+    ],
+    "fx": [
+     {
+      "type": "bars",
+      "at": "minimum-0.3",
+      "title": "A PULLMAN PORTER’S MONTH, 1926",
+      "max": 80,
+      "hi": 1,
+      "items": [
+       [
+        "Minimum wage",
+        72.5,
+        "$72.50"
+       ],
+       [
+        "Tips (average)",
+        58.15,
+        "$58.15"
+       ],
+       [
+        "Paid for meals, lodging, uniform",
+        33.82,
+        "−$33.82"
+       ]
+      ]
+     },
+     {
+      "type": "src",
+      "at": "employed",
+      "txt": "Wikipedia: Pullman porter"
+     }
+    ]
+   },
+   {
+    "from": "hours-0.4",
+    "img": "porter.jpg",
+    "zoom": [
+     1.15,
+     1.3
+    ],
+    "focus": [
+     [
+      0.35,
+      0.45
+     ],
+     [
+      0.3,
+      0.45
+     ]
+    ],
+    "fx": [
+     {
+      "type": "big",
+      "at": "hours-0.2",
+      "until": "george-0.4",
+      "txt": "~400 h",
+      "sub": "of work per month",
+      "side": "right"
+     }
+    ]
+   },
+   {
+    "from": "george-0.3",
+    "img": "platform.jpg",
+    "zoom": [
+     1.12,
+     1.25
+    ],
+    "focus": [
+     [
+      0.3,
+      0.5
+     ],
+     [
+      0.4,
+      0.5
+     ]
+    ],
+    "fx": [
+     {
+      "type": "big",
+      "at": "actually-0.6",
+      "txt": "362",
+      "sub": "of 12,000 porters and waiters were actually named George",
+      "side": "right"
+     }
+    ]
+   },
+   {
+    "from": "scott-0.4",
+    "img": "book.jpg",
+    "zoom": [
+     1.0,
+     1.12
+    ],
+    "focus": [
+     [
+      0.4,
+      0.5
+     ],
+     [
+      0.6,
+      0.5
+     ]
+    ],
+    "fx": [
+     {
+      "type": "label",
+      "at": "scott+0.4",
+      "until": "cancer-0.6",
+      "txt": "THE ITCHING PALM · 1916",
+      "x": 0.5,
+      "y": 0.12,
+      "color": "#ffc857"
+     },
+     {
+      "type": "quote",
+      "at": "cancer-0.4",
+      "until": "master2-0.8",
+      "txt": "It is a cancer in the breast of democracy.",
+      "who": "William R. Scott, The Itching Palm (1916)"
+     },
+     {
+      "type": "src",
+      "at": "scott",
+      "txt": "The Itching Palm, Project Gutenberg"
+     }
+    ]
+   },
+   {
+    "from": "master2-0.4",
+    "img": "union.jpg",
+    "zoom": [
+     1.06,
+     1.18
+    ],
+    "focus": [
+     [
+      0.4,
+      0.5
+     ],
+     [
+      0.5,
+      0.5
+     ]
+    ],
+    "fx": [
+     {
+      "type": "quote",
+      "at": "master2-1.0",
+      "txt": "as undemocratic as the relation of master and slave",
+      "who": "William R. Scott, The Itching Palm (1916)"
+     }
+    ]
+   },
+   {
+    "from": "math-0.3",
+    "img": "ledger.jpg",
+    "zoom": [
+     1.12,
+     1.25
+    ],
+    "focus": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.55,
+      0.5
+     ]
+    ],
+    "fx": [
+     {
+      "type": "big",
+      "at": "saving",
+      "txt": "$2.5M",
+      "sub": "a year Pullman saved through tips (Scott, 1916)"
+     }
+    ]
+   },
+   {
+    "from": "fivemillion-0.3",
+    "img": "waiter1910.jpg",
+    "zoom": [
+     1.1,
+     1.22
+    ],
+    "focus": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.6,
+      0.5
+     ]
+    ],
+    "fx": [
+     {
+      "type": "big",
+      "at": "fivemillion+0.5",
+      "txt": "$200–500M",
+      "sub": "a year in tips, 1916 estimate",
+      "size": 110
+     }
+    ]
+   },
+   {
+    "from": "states6-0.3",
+    "img": "legislature.jpg",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "focus": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.5,
+      0.45
+     ]
+    ],
+    "fx": [
+     {
+      "type": "big",
+      "at": "states6",
+      "until": "didnt-0.4",
+      "txt": "6 states",
+      "sub": "made tipping illegal · first: Washington, 1909",
+      "side": "right",
+      "size": 120
+     },
+     {
+      "type": "src",
+      "at": "states6",
+      "txt": "Wikipedia: Gratuity; W. R. Scott (1916)"
+     }
+    ]
+   },
+   {
+    "from": "iowa-0.3",
+    "img": "legislature.jpg",
+    "zoom": [
+     1.12,
+     1.25
+    ],
+    "focus": [
+     [
+      0.5,
+      0.4
+     ],
+     [
+      0.5,
+      0.5
+     ]
+    ],
+    "fx": [
+     {
+      "type": "label",
+      "at": "iowa+0.3",
+      "txt": "IOWA · SOUTH CAROLINA · TENNESSEE · 1915",
+      "x": 0.5,
+      "y": 0.12,
+      "color": "#ffc857"
+     }
+    ]
+   },
+   {
+    "from": "didnt-0.3",
+    "img": "waiter1910.jpg",
+    "zoom": [
+     1.0,
+     1.12
+    ],
+    "focus": [
+     [
+      0.6,
+      0.5
+     ],
+     [
+      0.7,
+      0.5
+     ]
+    ],
+    "fx": [
+     {
+      "type": "label",
+      "at": "gone-0.4",
+      "txt": "1926: LAST BAN REPEALED",
+      "x": 0.5,
+      "y": 0.12,
+      "color": "#ffc857"
+     }
+    ]
+   },
+   {
+    "from": "fought-0.3",
+    "img": "union.jpg",
+    "zoom": [
+     1.0,
+     1.12
+    ],
+    "focus": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.6,
+      0.45
+     ]
+    ],
+    "fx": [
+     {
+      "type": "label",
+      "at": "brotherhood",
+      "txt": "BROTHERHOOD OF SLEEPING CAR PORTERS · 1925",
+      "x": 0.5,
+      "y": 0.12,
+      "color": "#ffc857"
+     },
+     {
+      "type": "src",
+      "at": "brotherhood",
+      "txt": "Wikipedia: Pullman porter"
+     }
+    ]
+   },
+   {
+    "from": "caught-0.3",
+    "img": "capitol.jpg",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "focus": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.5,
+      0.45
+     ]
+    ],
+    "fx": [
+     {
+      "type": "label",
+      "at": "credit",
+      "until": "froze-0.6",
+      "txt": "1966: THE “TIP CREDIT”",
+      "x": 0.5,
+      "y": 0.12,
+      "color": "#ffc857"
+     },
+     {
+      "type": "src",
+      "at": "credit",
+      "txt": "Congressional Research Service RL33348"
+     }
+    ]
+   },
+   {
+    "from": "twenty20-0.3",
+    "img": "capitol.jpg",
+    "zoom": [
+     1.12,
+     1.25
+    ],
+    "focus": [
+     [
+      0.5,
+      0.45
+     ],
+     [
+      0.5,
+      0.5
+     ]
+    ],
+    "fx": [
+     {
+      "type": "bars",
+      "at": "forty-0.5",
+      "title": "SHARE OF MINIMUM WAGE TIPS MAY COVER",
+      "max": 50,
+      "hi": 2,
+      "items": [
+       [
+        "1966",
+        50,
+        "50%"
+       ],
+       [
+        "1980",
+        40,
+        "40%"
+       ],
+       [
+        "1991",
+        50,
+        "50%"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "from": "froze-0.3",
+    "img": "diner.jpg",
+    "zoom": [
+     1.15,
+     1.28
+    ],
+    "focus": [
+     [
+      0.6,
+      0.5
+     ],
+     [
+      0.65,
+      0.5
+     ]
+    ],
+    "fx": [
+     {
+      "type": "bars",
+      "at": "regular-0.2",
+      "title": "FEDERAL MINIMUM PER HOUR",
+      "max": 7.25,
+      "hi": 1,
+      "items": [
+       [
+        "Regular minimum wage (since 2009)",
+        7.25,
+        "$7.25"
+       ],
+       [
+        "Tipped cash wage (since 1991)",
+        2.13,
+        "$2.13"
+       ],
+       [
+        "Tips must cover",
+        5.12,
+        "$5.12"
+       ]
+      ]
+     },
+     {
+      "type": "src",
+      "at": "regular",
+      "txt": "U.S. Department of Labor"
+     }
+    ]
+   },
+   {
+    "from": "seven-0.3",
+    "img": "legislature.jpg",
+    "zoom": [
+     1.06,
+     1.18
+    ],
+    "focus": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.5,
+      0.45
+     ]
+    ],
+    "fx": [
+     {
+      "type": "label",
+      "at": "seven+0.3",
+      "txt": "7 STATES: FULL MINIMUM WAGE BEFORE TIPS",
+      "x": 0.5,
+      "y": 0.12,
+      "color": "#ffc857"
+     },
+     {
+      "type": "label",
+      "at": "alaska+0.2",
+      "txt": "AK · CA · MN · MT · NV · OR · WA",
+      "x": 0.5,
+      "y": 0.88,
+      "color": "#fff"
+     },
+     {
+      "type": "src",
+      "at": "seven",
+      "txt": "U.S. Dept. of Labor, tipped minimum wage by state (Nov 2026)"
+     }
+    ]
+   },
+   {
+    "from": "today-0.3",
+    "img": "counting.jpg",
+    "zoom": [
+     1.0,
+     1.12
+    ],
+    "focus": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.45,
+      0.5
+     ]
+    ],
+    "fx": [
+     {
+      "type": "big",
+      "at": "median-0.3",
+      "txt": "$16.94",
+      "sub": "median hourly pay of waiters, tips included (2025)",
+      "side": "right"
+     },
+     {
+      "type": "src",
+      "at": "today",
+      "txt": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+     }
+    ]
+   },
+   {
+    "from": "epi-0.3",
+    "img": "counting.jpg",
+    "zoom": [
+     1.12,
+     1.25
+    ],
+    "focus": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.55,
+      0.5
+     ]
+    ],
+    "fx": [
+     {
+      "type": "bars",
+      "at": "epi+0.6",
+      "title": "POVERTY RATE (EPI, 2014)",
+      "max": 20,
+      "hi": 0,
+      "items": [
+       [
+        "Tipped workers",
+        12.8,
+        "12.8%"
+       ],
+       [
+        "Other workers",
+        6.5,
+        "6.5%"
+       ]
+      ]
+     },
+     {
+      "type": "src",
+      "at": "epi",
+      "txt": "Economic Policy Institute (2014)"
+     }
+    ]
+   },
+   {
+    "from": "eighteen-0.4",
+    "img": "diner.jpg",
+    "zoom": [
+     1.12,
+     1.25
+    ],
+    "focus": [
+     [
+      0.65,
+      0.5
+     ],
+     [
+      0.7,
+      0.5
+     ]
+    ],
+    "fx": [
+     {
+      "type": "bars",
+      "at": "eighteen-0.2",
+      "title": "WAITERS & BARTENDERS IN POVERTY",
+      "max": 20,
+      "hi": 0,
+      "items": [
+       [
+        "States with $2.13 wage",
+        18.0,
+        "18.0%"
+       ],
+       [
+        "Full minimum before tips",
+        10.2,
+        "10.2%"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "from": "reward-0.3",
+    "img": "check.jpg",
+    "zoom": [
+     1.1,
+     1.2
+    ],
+    "focus": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.45,
+      0.55
+     ]
+    ],
+    "fx": [
+     {
+      "type": "big",
+      "at": "seventyseven-0.5",
+      "until": "cornell-0.5",
+      "txt": "77%",
+      "sub": "say service quality is a major factor in their tip",
+      "side": "right"
+     }
+    ]
+   },
+   {
+    "from": "cornell-0.3",
+    "img": "research.jpg",
+    "zoom": [
+     1.0,
+     1.12
+    ],
+    "focus": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.5,
+      0.45
+     ]
+    ],
+    "fx": [
+     {
+      "type": "quote",
+      "at": "tenuous-0.8",
+      "txt": "Restaurant Tipping and Service Quality: A Tenuous Relationship",
+      "who": "Michael Lynn, Cornell (2001), 14 studies"
+     }
+    ]
+   },
+   {
+    "from": "tricks-0.3",
+    "img": "mints.jpg",
+    "zoom": [
+     1.0,
+     1.12
+    ],
+    "focus": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.45,
+      0.55
+     ]
+    ],
+    "fx": [
+     {
+      "type": "src",
+      "at": "candy",
+      "txt": "Strohmetz et al. (2002); Rind & Bordia (1996), J. Applied Social Psychology"
+     }
+    ]
+   },
+   {
+    "from": "fiftyseven-0.3",
+    "img": "check.jpg",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "focus": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.55,
+      0.5
+     ]
+    ],
+    "fx": [
+     {
+      "type": "bars",
+      "at": "fiftyseven+0.4",
+      "until": "split-0.6",
+      "title": "TIP FOR AN AVERAGE SIT-DOWN MEAL",
+      "max": 60,
+      "hi": 0,
+      "items": [
+       [
+        "15% or less",
+        57,
+        "57%"
+       ],
+       [
+        "20% or more",
+        25,
+        "~25%"
+       ],
+       [
+        "Nothing",
+        2,
+        "2%"
+       ]
+      ]
+     },
+     {
+      "type": "bars",
+      "at": "split+0.3",
+      "title": "TIPPING IS MORE OF …",
+      "max": 60,
+      "hi": 0,
+      "items": [
+       [
+        "an obligation",
+        29,
+        "29%"
+       ],
+       [
+        "a choice",
+        21,
+        "21%"
+       ],
+       [
+        "it depends",
+        49,
+        "49%"
+       ]
+      ]
+     },
+     {
+      "type": "src",
+      "at": "fiftyseven",
+      "txt": "Pew Research Center, Nov 2023"
+     }
+    ]
+   },
+   {
+    "from": "left-0.3",
+    "img": "kiosk.jpg",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "focus": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.6,
+      0.45
+     ]
+    ],
+    "fx": []
+   },
+   {
+    "from": "haircuts-0.3",
+    "img": "diner.jpg",
+    "zoom": [
+     1.1,
+     1.2
+    ],
+    "focus": [
+     [
+      0.6,
+      0.5
+     ],
+     [
+      0.7,
+      0.45
+     ]
+    ],
+    "fx": []
+   },
+   {
+    "from": "ninetytwo-1.2",
+    "img": "coffee.jpg",
+    "zoom": [
+     1.1,
+     1.22
+    ],
+    "focus": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.55,
+      0.45
+     ]
+    ],
+    "fx": [
+     {
+      "type": "bars",
+      "at": "ninetytwo-0.6",
+      "title": "ALWAYS OR OFTEN TIP (US, 2023)",
+      "max": 100,
+      "hi": 0,
+      "items": [
+       [
+        "Sit-down restaurant",
+        92,
+        "92%"
+       ],
+       [
+        "Coffee",
+        25,
+        "25%"
+       ]
+      ]
+     },
+     {
+      "type": "label",
+      "at": "oppose-0.2",
+      "txt": "40% OPPOSE SUGGESTED-TIP SCREENS",
+      "x": 0.5,
+      "y": 0.9,
+      "color": "#ffc857"
+     },
+     {
+      "type": "src",
+      "at": "ninetytwo",
+      "txt": "Pew Research Center, Nov 2023"
+     }
+    ]
+   },
+   {
+    "from": "other-0.3",
+    "img": "japan.jpg",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "focus": [
+     [
+      0.4,
+      0.5
+     ],
+     [
+      0.5,
+      0.5
+     ]
+    ],
+    "fx": [
+     {
+      "type": "label",
+      "at": "japan+0.5",
+      "txt": "JAPAN: TIPPING IS NOT CUSTOMARY",
+      "x": 0.5,
+      "y": 0.12,
+      "color": "#ffc857"
+     },
+     {
+      "type": "src",
+      "at": "japan",
+      "txt": "Japan National Tourism Organization"
+     }
+    ]
+   },
+   {
+    "from": "guide-0.3",
+    "img": "japan.jpg",
+    "zoom": [
+     1.12,
+     1.25
+    ],
+    "focus": [
+     [
+      0.7,
+      0.5
+     ],
+     [
+      0.75,
+      0.5
+     ]
+    ],
+    "fx": []
+   },
+   {
+    "from": "really-0.3",
+    "img": "counting.jpg",
+    "zoom": [
+     1.12,
+     1.25
+    ],
+    "focus": [
+     [
+      0.45,
+      0.5
+     ],
+     [
+      0.5,
+      0.5
+     ]
+    ],
+    "fx": []
+   },
+   {
+    "from": "meaning-0.3",
+    "img": "porter.jpg",
+    "zoom": [
+     1.1,
+     1.2
+    ],
+    "focus": [
+     [
+      0.4,
+      0.5
+     ],
+     [
+      0.45,
+      0.5
+     ]
+    ],
+    "fx": []
+   },
+   {
+    "from": "charges-0.3",
+    "img": "check.jpg",
+    "zoom": [
+     1.1,
+     1.25
+    ],
+    "focus": [
+     [
+      0.45,
+      0.5
+     ],
+     [
+      0.5,
+      0.45
+     ]
+    ],
+    "fx": [
+     {
+      "type": "big",
+      "at": "charges+0.5",
+      "txt": "72%",
+      "sub": "oppose automatic service charges",
+      "side": "right"
+     }
+    ]
+   },
+   {
+    "from": "nexttime-0.3",
+    "img": "kiosk.jpg",
+    "zoom": [
+     1.12,
+     1.25
+    ],
+    "focus": [
+     [
+      0.6,
+      0.45
+     ],
+     [
+      0.65,
+      0.4
+     ]
+    ],
+    "fx": []
+   },
+   {
+    "from": "comments-1.5",
+    "img": "diner.jpg",
+    "zoom": [
+     1.0,
+     1.06
+    ],
+    "focus": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.5,
+      0.5
+     ]
+    ],
+    "fx": []
+   }
+  ],
+  "cues": [],
+  "end": [
+   {
+    "type": "label",
+    "at": "comments-0.6",
+    "txt": "Should America get rid of tipping? Yes or no 👇",
+    "x": 0.5,
+    "y": 0.14,
+    "color": "#fff"
+   }
+  ]
+ }
+}
