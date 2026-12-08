@@ -111,6 +111,15 @@ def script(ep, lang):
 if __name__ == '__main__':
     if not os.environ.get('GEMINI_API_KEY'): sys.exit('secret GEMINI_API_KEY missing (GitHub → Settings → Secrets → Actions)')
     cmd, args = sys.argv[1], sys.argv[2:]
+    if cmd == 'audition':                                # gemini_tts.py audition <ep> Voice[:style-key] …  → first ~45 s of the episode in each voice
+        ep, picks = args[0], args[1:]
+        E = json.load(open(f'episodes/{ep}.json')); segs = [v for sc in E['scenes'] for v in sc.get('vo', [])][:4]
+        text = ' '.join(v['text'] for v in segs)
+        STY = {'natural': 'A real person telling a friend a gripping true story, recorded close to the mic. Conversational and warm, natural pace changes, small breaths, emphasis on surprising words; never an announcer.',
+               'doc': 'Calm documentary narrator, warm and curious, unhurried.'}
+        for p in picks:
+            v, _, k = p.partition(':'); synth(text, v, f'{OUT}/samples/{ep}_{v}_{k or "natural"}.wav', STY[k or 'natural']); print('audition', v, k or 'natural', flush=True)
+        sys.exit(0)
     if cmd == 'samples':
         en, de = script('186', 'en'), script('186', 'de')
         for v in args or ['Charon', 'Sadaltager', 'Iapetus', 'Algieba', 'Gacrux', 'Puck']:

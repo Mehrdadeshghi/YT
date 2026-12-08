@@ -8,6 +8,10 @@ on:
         description: "Voices (empty = default audition set)"
         required: false
         default: ""
+      episode:
+        description: "Audition on this episode's opening (voices as Voice[:natural|doc])"
+        required: false
+        default: ""
 permissions:
   contents: write
 jobs:
@@ -20,10 +24,11 @@ jobs:
         with: { python-version: "3.11" }
       - name: Synthesize
         env: { GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}" }
-        run: python3 gemini_tts.py samples ${{ inputs.voices }}
+        run: |
+          if [ -n "${{ inputs.episode }}" ]; then python3 gemini_tts.py audition ${{ inputs.episode }} ${{ inputs.voices }}; else python3 gemini_tts.py samples ${{ inputs.voices }}; fi
       - name: Release
         env: { GH_TOKEN: "${{ github.token }}" }
         run: |
           command -v ffmpeg >/dev/null || sudo apt-get install -y -qq ffmpeg
           cd assets/gemini/samples && for f in *.wav; do ffmpeg -v error -i "$f" -b:a 128k "${f%.wav}.mp3"; done
-          gh release create "gemini-${{ github.run_number }}" *.mp3 --title "Gemini voices ${{ github.run_number }}" --notes "Gemini TTS voice samples (script of #186)"
+          gh release create "gemini-${{ github.run_number }}" *.mp3 --title "Gemini voices ${{ github.run_number }}" --notes "Gemini TTS voice samples"
