@@ -61,7 +61,23 @@ def segments(E):
             + [s['text'] for s in E.get('vo_outro', [])])
 
 
+def synth_eleven(text, voice_id, dst, model='eleven_multilingual_v2'):
+    """ElevenLabs TTS (owner's account, 08.12.2026; key only in the GitHub secret ELEVENLABS_API_KEY). One request for the whole script."""
+    import struct
+    key = os.environ.get('ELEVENLABS_API_KEY') or sys.exit('secret ELEVENLABS_API_KEY missing (GitHub → Settings → Secrets → Actions)')
+    body = {'text': text, 'model_id': model, 'voice_settings': {'stability': 0.45, 'similarity_boost': 0.8, 'style': 0.2, 'use_speaker_boost': True}}
+    req = urllib.request.Request(f'https://api.elevenlabs.io/v1/text-to-speech/{voice_id}?output_format=pcm_24000', data=json.dumps(body).encode(),
+                                 headers={'Content-Type': 'application/json', 'xi-api-key': key, 'Accept': 'audio/pcm'})
+    try:
+        with urllib.request.urlopen(req, timeout=600) as r: pcm = r.read()
+    except urllib.error.HTTPError as ex: sys.exit(f'ElevenLabs error {ex.code}: {ex.read().decode(errors="replace")[:300]}')
+    os.makedirs(os.path.dirname(dst), exist_ok=True)
+    with open(dst, 'wb') as f:   # 16-bit mono 24 kHz WAV header + PCM
+        f.write(b'RIFF' + struct.pack('<I', 36 + len(pcm)) + b'WAVEfmt ' + struct.pack('<IHHIIHH', 16, 1, 1, 24000, 48000, 2, 16) + b'data' + struct.pack('<I', len(pcm)) + pcm)
+
+
 def tag(E):
+    if E.get('voice') == 'elevenlabs': return f"eleven|{E.get('eleven_model', 'eleven_multilingual_v2')}|{E.get('eleven_voice')}|{E.get('gemini_wpm', 185)}"
     return f"gemini|{MODEL}|{E.get('gemini_voice', 'Charon')}|{E.get('gemini_style', STYLE)}|{E.get('gemini_wpm', 185)}"
 
 
@@ -76,7 +92,9 @@ class Take:
         spoken = segments_tts(self.E)   # tags are performed, not spoken; alignment below uses the plain lines
         full = f"{self.out}/gemini_{hashlib.md5((tag(self.E) + '|' + chr(10).join(spoken) + '|' + '|'.join(map(str, segments_style(self.E)))).encode()).hexdigest()[:10]}.wav"
         styles = segments_style(self.E)
-        if not os.path.exists(full): synth(list(zip(spoken, styles)) if any(styles) else chr(10).join(spoken), self.E.get('gemini_voice', 'Charon'), full, self.E.get('gemini_style', STYLE))
+        if os.path.exists(full): pass
+        elif self.E.get('voice') == 'elevenlabs': synth_eleven(' '.join(lines), self.E['eleven_voice'], full, self.E.get('eleven_model', 'eleven_multilingual_v2'))   # plain text: no Gemini tags
+        else: synth(list(zip(spoken, styles)) if any(styles) else chr(10).join(spoken), self.E.get('gemini_voice', 'Charon'), full, self.E.get('gemini_style', STYLE))
         s, sr = sf.read(full, dtype='float32'); s = s if s.ndim == 1 else s.mean(1)
         W = align.words(full, ' '.join(lines))                  # same tokenisation as align.words → split by token count
         n = [len([t for t in ln.replace('...', '… ').replace('…', '… ').split() if align.norm(t)]) for ln in lines]
@@ -118,6 +136,8 @@ if __name__ == '__main__':
         STY = {'natural': 'A real person telling a friend a gripping true story, recorded close to the mic. Conversational and warm, natural pace changes, small breaths, emphasis on surprising words; never an announcer.',
                'doc': 'Calm documentary narrator, warm and curious, unhurried.'}
         for p in picks:
+            if p.startswith('eleven:'):          # eleven:<voice_id>:<name>
+                _, vid, nm = p.split(':'); synth_eleven(text, vid, f'{OUT}/samples/{ep}_eleven_{nm}.wav'); print('audition eleven', nm, flush=True); continue
             v, _, k = p.partition(':'); synth(text, v, f'{OUT}/samples/{ep}_{v}_{k or "natural"}.wav', STY[k or 'natural']); print('audition', v, k or 'natural', flush=True)
         sys.exit(0)
     if cmd == 'samples':

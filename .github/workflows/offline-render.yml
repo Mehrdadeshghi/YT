@@ -50,7 +50,7 @@ jobs:
           [ -f models/voices-v1.0.bin ] || curl -sSL --retry 3 --max-time 280 -o models/voices-v1.0.bin https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/voices-v1.0.bin
           [ -f models/whisper/model.bin ] || curl -sSL --retry 3 --max-time 280 https://github.com/${{ github.repository }}/releases/download/model-whisper/whisper-small.en.tgz | tar xz -C models/whisper
       - name: Voice and timings
-        env: { GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}" }
+        env: { GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}", ELEVENLABS_API_KEY: "${{ secrets.ELEVENLABS_API_KEY }}" }
         run: |
           E="${{ inputs.episode }}"; python3 fetch_photos.py "$E" || echo "media fetch had problems"
           if [ -n "${{ inputs.test_voice }}" ]; then python3 voice.py "$E" --voice "${{ inputs.test_voice }}" --speed 1.15; else python3 voice.py "$E"; fi
@@ -120,7 +120,7 @@ jobs:
           [ -f models/de_DE-thorsten-high.onnx ] || curl -sSL --retry 3 --max-time 280 -o models/de_DE-thorsten-high.onnx $HF/de_DE-thorsten-high.onnx
           [ -f models/de_DE-thorsten-high.onnx.json ] || curl -sSL --retry 3 --max-time 280 -o models/de_DE-thorsten-high.onnx.json $HF/de_DE-thorsten-high.onnx.json
       - name: Assemble, score, dubs
-        env: { GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}" }
+        env: { GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}", ELEVENLABS_API_KEY: "${{ secrets.ELEVENLABS_API_KEY }}" }
         run: |
           set -o pipefail
           E="${{ inputs.episode }}"; cp -r dl/voice/. .
