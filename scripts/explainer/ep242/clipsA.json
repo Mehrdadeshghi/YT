@@ -1,0 +1,58 @@
+{
+ "clips": [
+  {
+   "name": "printer",
+   "image": "scripts/explainer/ep242/printer.jpg",
+   "frames": 121,
+   "prompts": [
+    "2D hand-drawn flat illustration animation, cinematic and slow. The red error light on the office printer blinks slowly, city lights flicker through the blinds, nobody in the room. Camera still.",
+    "2D hand-drawn flat illustration animation, cinematic and slow. The printer stays silent with its red light blinking, a slow push-in toward it. Camera still."
+   ]
+  },
+  {
+   "name": "hacker",
+   "image": "scripts/explainer/ep242/hacker.jpg",
+   "frames": 121,
+   "prompts": [
+    "2D hand-drawn flat illustration animation, cinematic and slow. The hooded figure types fast, code scrolls quickly on all three monitors, the network map pulses. Camera still.",
+    "2D hand-drawn flat illustration animation, cinematic and slow. The code keeps scrolling and a window flashes on the middle screen, the figure leans closer. Camera still."
+   ]
+  },
+  {
+   "name": "fedbank",
+   "image": "scripts/explainer/ep242/fedbank.jpg",
+   "frames": 121,
+   "prompts": [
+    "2D hand-drawn flat illustration animation, cinematic and slow. Rain falls on the wet street in front of the columned bank building at night, the taxi drives past, reflections ripple. Camera still.",
+    "2D hand-drawn flat illustration animation, cinematic and slow. Rain keeps falling, the street lights shimmer on the wet asphalt. Camera still."
+   ]
+  },
+  {
+   "name": "map",
+   "image": "scripts/explainer/ep242/map.jpg",
+   "frames": 121,
+   "prompts": [
+    "2D hand-drawn flat illustration animation, cinematic and slow. Glowing streams of gold light flow along the routes across the dark world map, nodes pulse. Camera still.",
+    "2D hand-drawn flat illustration animation, cinematic and slow. The gold streams keep flowing and branch toward the endpoints, nodes pulse brighter. Camera still."
+   ]
+  },
+  {
+   "name": "calendar",
+   "image": "scripts/explainer/ep242/calendar.jpg",
+   "frames": 121,
+   "prompts": [
+    "2D hand-drawn flat illustration animation, cinematic and slow. The red paper lanterns sway gently in the wind outside the window, fireworks burst over the night city. Camera still.",
+    "2D hand-drawn flat illustration animation, cinematic and slow. More fireworks burst in the distance, the lanterns keep swaying. Camera still."
+   ]
+  },
+  {
+   "name": "typo",
+   "image": "scripts/explainer/ep242/typo.jpg",
+   "frames": 121,
+   "prompts": [
+    "2D hand-drawn flat illustration animation, cinematic and slow. The magnifying glass moves slowly over the screen, the red circle stands out, the hand points at it. Camera still.",
+    "2D hand-drawn flat illustration animation, cinematic and slow. The magnifying glass stops over the circled word, the lamp light flickers slightly. Camera still."
+   ]
+  }
+ ]
+}

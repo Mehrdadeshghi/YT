@@ -1,0 +1,49 @@
+{
+ "clips": [
+  {
+   "name": "branch",
+   "image": "scripts/explainer/ep242/branch.jpg",
+   "frames": 121,
+   "prompts": [
+    "2D hand-drawn flat illustration animation, cinematic and slow. Traffic passes on the wet street in front of the small bank branch at night, motorbikes and a jeepney drive by, neon lights shimmer. Camera still.",
+    "2D hand-drawn flat illustration animation, cinematic and slow. More motorbikes pass, the palm leaves move in the warm wind. Camera still."
+   ]
+  },
+  {
+   "name": "casino",
+   "image": "scripts/explainer/ep242/casino.jpg",
+   "frames": 121,
+   "prompts": [
+    "2D hand-drawn flat illustration animation, cinematic and slow. At the baccarat table the dealer flips cards, players push stacks of chips forward, chandeliers sparkle. Camera still.",
+    "2D hand-drawn flat illustration animation, cinematic and slow. The chips are pushed into the middle and the dealer collects them. Camera still."
+   ]
+  },
+  {
+   "name": "morning",
+   "image": "scripts/explainer/ep242/morning.jpg",
+   "frames": 121,
+   "prompts": [
+    "2D hand-drawn flat illustration animation, cinematic and slow. The printer pushes out a long stream of paper onto the floor, the two employees stare at it in shock. Camera still.",
+    "2D hand-drawn flat illustration animation, cinematic and slow. The paper keeps spilling out, one employee picks up the phone. Camera still."
+   ]
+  },
+  {
+   "name": "capital",
+   "image": "scripts/explainer/ep242/capital.jpg",
+   "frames": 121,
+   "prompts": [
+    "2D hand-drawn flat illustration animation, cinematic and slow. Clouds drift slowly over the dark monumental city at night, the red star light glows, a few windows turn on. Camera still.",
+    "2D hand-drawn flat illustration animation, cinematic and slow. Clouds keep drifting, a searchlight sweeps slowly across the sky. Camera still."
+   ]
+  },
+  {
+   "name": "vault",
+   "image": "scripts/explainer/ep242/vault.jpg",
+   "frames": 121,
+   "prompts": [
+    "2D hand-drawn flat illustration animation, cinematic and slow. The heavy vault door swings open slowly, streams of glowing data pour out into the dark corridor. Camera still.",
+    "2D hand-drawn flat illustration animation, cinematic and slow. The data streams keep flowing out of the open vault, light flickers on the walls. Camera still."
+   ]
+  }
+ ]
+}
