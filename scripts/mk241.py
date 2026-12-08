@@ -62,7 +62,7 @@ S.append(('end', [seg("So, who helped the FBI read it? A small country in Europe
 E = {'ep': 241, 'title': "The FBI's secret phone company", 'format': 'longform', 'wide': True, 'engine': 'hyperframes', 'voice': 'gemini', 'gemini_voice': 'Charon', 'gemini_wpm': 100, 'speed': 1.0,
      'gemini_style': 'A real person telling a friend a gripping true story, recorded close to the mic. Conversational and warm, natural pace changes, small breaths, emphasis on surprising words; never an announcer.', 'mood': 'calm', 'prog': 0, 'langs': ['en', 'de', 'es', 'fr'], 'hook': [], 'cta': {'q': 'Brilliant police work or a dangerous shortcut?'},
      'vo_open': [], 'scenes': [{'dur': 1.0, 'beat': b, 'vo': v, 'hf': {'tpl': 'plain', 'name': b}} for b, v in S],
-     'photos': [{'id': 'music', 'audio': 'File:Rafael Krux - Lights - Creepy Ambient Suspense (cc-by) (filmmusic).mp3', 'from': 0, 'len': 180, 'gain': .55}],
+     'photos': [{'id': 'music', 'audio': "File:Ludwig van Beethoven - sonata no. 14 in c sharp minor 'moonlight', op. 27 no. 2 - i. adagio sostenuto.ogg", 'from': 0, 'len': 330, 'gain': 3.5}],   # public domain (Musopen): Krux 'Lights' got a Content ID claim, 08.12.2026
      'hf': {'style': 'doku', 'custom': 'hf_real'}, 'hf_open': {'tpl': 'plain', 'name': 'hook'}}
 spec = importlib.util.spec_from_file_location('shots241', 'scripts/shots241.py'); m = importlib.util.module_from_spec(spec); spec.loader.exec_module(m)
 BEATS = [b for b, _ in S]
