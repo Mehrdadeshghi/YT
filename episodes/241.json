@@ -8,7 +8,7 @@
  "gemini_voice": "Charon",
  "gemini_wpm": 100,
  "speed": 1.0,
- "gemini_style": "calm documentary narrator telling a true crime story, tense but controlled, unhurried",
+ "gemini_style": "A real person telling a friend a gripping true story, recorded close to the mic. Conversational and warm, natural pace changes, small breaths, emphasis on surprising words; never an announcer.",
  "mood": "calm",
  "prog": 0,
  "langs": [
@@ -42,6 +42,14 @@
      "de": "Sie planten damit Drogenlieferungen, Geldtransfers, sogar Morde. Und jede einzelne Nachricht ging direkt an das FBI.",
      "es": "Lo usaban para planear envíos de droga, transferencias de dinero, incluso asesinatos. Y cada mensaje que escribían iba directo al FBI.",
      "fr": "Ils s'en servaient pour organiser des livraisons de drogue, des transferts d'argent, et même des meurtres. Et chaque message partait directement au FBI."
+    },
+    {
+     "at": 0.15,
+     "text": "And the strangest part isn't the phone. It's who secretly helped the FBI read it, and how they got the criminals to sell it for them.",
+     "cap": "And the strangest part isn't the phone. It's who secretly helped the FBI read it, and how they got the criminals to sell it for them.",
+     "de": "Und das Seltsamste ist nicht das Handy. Sondern wer dem FBI heimlich beim Mitlesen half und wie man die Kriminellen dazu brachte, es selbst zu verkaufen.",
+     "es": "Y lo más extraño no es el teléfono. Es quién ayudó en secreto al FBI a leerlo, y cómo consiguieron que los propios criminales lo vendieran.",
+     "fr": "Et le plus étrange, ce n'est pas le téléphone. C'est qui a aidé le FBI à le lire en secret, et comment on a poussé les criminels à le vendre eux-mêmes."
     }
    ],
    "hf": {
@@ -170,6 +178,14 @@
      "de": "Ein Entwickler eines Datenschutz-Betriebssystems nannte den Taschenrechner-Trick später ziemlich amüsantes Sicherheitstheater. Für Kriminelle aber sah es professionell aus.",
      "es": "Un desarrollador de un sistema operativo centrado en la privacidad llamó después al truco de la calculadora un teatro de seguridad bastante divertido. Pero a los criminales les parecía profesional.",
      "fr": "Un développeur d'un système axé sur la vie privée a qualifié plus tard l'astuce de la calculatrice de théâtre sécuritaire assez amusant. Mais pour les criminels, ça avait l'air professionnel."
+    },
+    {
+     "at": 0.15,
+     "text": "Remember that calculator. It fooled thousands of criminals.",
+     "cap": "Remember that calculator. It fooled thousands of criminals.",
+     "de": "Merk dir diesen Taschenrechner. Er hat Tausende Kriminelle getäuscht.",
+     "es": "Recuerda esa calculadora. Engañó a miles de criminales.",
+     "fr": "Retiens cette calculatrice. Elle a dupé des milliers de criminels."
     }
    ],
    "hf": {
@@ -201,6 +217,14 @@
    "vo": [
     {
      "at": 0.15,
+     "text": "There was just one problem: American law.",
+     "cap": "There was just one problem: American law.",
+     "de": "Es gab nur ein Problem: das amerikanische Recht.",
+     "es": "Solo había un problema: la ley estadounidense.",
+     "fr": "Il n'y avait qu'un problème : la loi américaine."
+    },
+    {
+     "at": 0.15,
      "text": "For the rest of the world, the FBI needed a partner. From October twenty nineteen, the copies went to a server in a third country, which passed them on to the FBI every Monday, Wednesday and Friday.",
      "cap": "For the rest of the world, the FBI needed a partner. From October twenty nineteen, the copies went to a server in a third country, which passed them on to the FBI every Monday, Wednesday and Friday.",
      "de": "Für den Rest der Welt brauchte das FBI einen Partner. Ab Oktober 2019 gingen die Kopien an einen Server in einem Drittland, das sie jeden Montag, Mittwoch und Freitag an das FBI weitergab.",
@@ -225,6 +249,14 @@
    "dur": 1.0,
    "beat": "sales",
    "vo": [
+    {
+     "at": 0.15,
+     "text": "Now comes the genius part.",
+     "cap": "Now comes the genius part.",
+     "de": "Jetzt kommt der geniale Teil.",
+     "es": "Ahora viene la parte genial.",
+     "fr": "Et maintenant, la partie géniale."
+    },
     {
      "at": 0.15,
      "text": "Now ANOM had to be sold. Not by the FBI, but by criminals. Distributors marketed it as designed by criminals for criminals. A phone cost one thousand seven hundred dollars, with a six-month subscription, and you could only get one if another criminal vouched for you.",
@@ -295,6 +327,14 @@
    "vo": [
     {
      "at": 0.15,
+     "text": "So how big did it get? Much bigger than anyone expected.",
+     "cap": "So how big did it get? Much bigger than anyone expected.",
+     "de": "Wie groß wurde das Ganze? Viel größer, als irgendwer erwartet hatte.",
+     "es": "¿Hasta dónde llegó? Mucho más lejos de lo que nadie esperaba.",
+     "fr": "Jusqu'où ça est allé ? Bien plus loin que prévu."
+    },
+    {
+     "at": 0.15,
      "text": "In the end, more than twelve thousand ANOM phones were sold, to more than three hundred criminal groups in more than a hundred countries. The most active devices were in Germany, the Netherlands, Spain, Australia and Serbia.",
      "cap": "In the end, more than twelve thousand ANOM phones were sold, to more than three hundred criminal groups in more than a hundred countries. The most active devices were in Germany, the Netherlands, Spain, Australia and Serbia.",
      "de": "Am Ende wurden über zwölftausend ANOM-Handys verkauft, an mehr als dreihundert kriminelle Gruppen in über hundert Ländern. Die meisten aktiven Geräte gab es in Deutschland, den Niederlanden, Spanien, Australien und Serbien.",
@@ -337,6 +377,14 @@
    "vo": [
     {
      "at": 0.15,
+     "text": "Then, in March twenty twenty-one, something almost blew the whole operation.",
+     "cap": "Then, in March twenty twenty-one, something almost blew the whole operation.",
+     "de": "Dann, im März 2021, wäre die ganze Operation fast aufgeflogen.",
+     "es": "Entonces, en marzo de 2021, algo estuvo a punto de destapar toda la operación.",
+     "fr": "Puis, en mars 2021, quelque chose a failli faire tout capoter."
+    },
+    {
+     "at": 0.15,
      "text": "There were warning signs. On March twenty-ninth, twenty twenty-one, an anonymous blog post called ANOM a scam. But most users kept typing.",
      "cap": "There were warning signs. On March twenty-ninth, twenty twenty-one, an anonymous blog post called ANOM a scam. But most users kept typing.",
      "de": "Es gab Warnzeichen. Am 29. März 2021 nannte ein anonymer Blogeintrag ANOM einen Betrug. Aber die meisten Nutzer tippten weiter.",
@@ -369,6 +417,14 @@
    "dur": 1.0,
    "beat": "raids",
    "vo": [
+    {
+     "at": 0.15,
+     "text": "And when it ended, it ended in two days.",
+     "cap": "And when it ended, it ended in two days.",
+     "de": "Und als es endete, endete es in zwei Tagen.",
+     "es": "Y cuando terminó, terminó en dos días.",
+     "fr": "Et quand ça s'est terminé, ça s'est joué en deux jours."
+    },
     {
      "at": 0.15,
      "text": "On June seventh and eighth, police struck around the world. More than nine thousand officers, more than seven hundred searches, and eight hundred arrests.",
@@ -499,6 +555,14 @@
    "vo": [
     {
      "at": 0.15,
+     "text": "But there's a question nobody could avoid.",
+     "cap": "But there's a question nobody could avoid.",
+     "de": "Aber es gibt eine Frage, um die niemand herumkam.",
+     "es": "Pero hay una pregunta que nadie pudo evitar.",
+     "fr": "Mais il y a une question que personne n'a pu éviter."
+    },
+    {
+     "at": 0.15,
      "text": "But not everyone cheered. Defense lawyers argued the evidence should never have been allowed. One said the United States had secretly co-opted a country in Europe in an attempt to circumvent our privacy laws.",
      "cap": "But not everyone cheered. Defense lawyers argued the evidence should never have been allowed. One said the United States had secretly co-opted a country in Europe in an attempt to circumvent our privacy laws.",
      "de": "Aber nicht alle jubelten. Verteidiger argumentierten, die Beweise hätten nie zugelassen werden dürfen. Einer sagte, die USA hätten heimlich ein Land in Europa eingespannt, um die eigenen Datenschutzgesetze zu umgehen.",
@@ -533,11 +597,11 @@
    "vo": [
     {
      "at": 0.15,
-     "text": "The biggest wiretap in history didn't break any encryption. It just built a phone criminals wanted, and let them sell it to each other.",
-     "cap": "The biggest wiretap in history didn't break any encryption. It just built a phone criminals wanted, and let them sell it to each other.",
-     "de": "Die größte Abhöraktion der Geschichte hat keine Verschlüsselung geknackt. Sie hat einfach ein Handy gebaut, das Kriminelle haben wollten, und sie es sich gegenseitig verkaufen lassen.",
-     "es": "La mayor escucha de la historia no rompió ningún cifrado. Simplemente fabricó un teléfono que los criminales querían, y dejó que se lo vendieran entre ellos.",
-     "fr": "La plus grande écoute de l'histoire n'a cassé aucun chiffrement. Elle a juste fabriqué un téléphone que les criminels voulaient, et les a laissés se le vendre entre eux."
+     "text": "So, who helped the FBI read it? A small country in Europe. And who sold it? The criminals themselves. The biggest wiretap in history didn't break any encryption. It just built a phone criminals wanted, and let them sell it to each other.",
+     "cap": "So, who helped the FBI read it? A small country in Europe. And who sold it? The criminals themselves. The biggest wiretap in history didn't break any encryption. It just built a phone criminals wanted, and let them sell it to each other.",
+     "de": "Wer half dem FBI also beim Mitlesen? Ein kleines Land in Europa. Und wer verkaufte das Handy? Die Kriminellen selbst. Die größte Abhöraktion der Geschichte hat keine Verschlüsselung geknackt. Sie hat einfach ein Handy gebaut, das Kriminelle haben wollten, und sie es sich gegenseitig verkaufen lassen.",
+     "es": "¿Quién ayudó al FBI a leerlo? Un pequeño país de Europa. ¿Y quién lo vendió? Los propios criminales. La mayor escucha de la historia no rompió ningún cifrado. Simplemente fabricó un teléfono que los criminales querían, y dejó que se lo vendieran entre ellos.",
+     "fr": "Alors, qui a aidé le FBI ? Un petit pays d'Europe. Et qui a vendu le téléphone ? Les criminels eux-mêmes. La plus grande écoute de l'histoire n'a cassé aucun chiffrement. Elle a juste fabriqué un téléphone que les criminels voulaient, et les a laissés se le vendre entre eux."
     },
     {
      "at": 0.15,
