@@ -7,13 +7,17 @@ const D = await (await fetch(q.get('ev'))).json(), EV = D.ev, END = D.dur, C = D
 const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x)), ss = (a, b, x) => { const u = clamp((x - a) / (b - a)); return u * u * (3 - 2 * u); }, lerp = (a, b, u) => a + (b - a) * u;
 const hash = n => { const x = Math.sin(n * 127.1) * 43758.5453; return x - Math.floor(x); };
 const T = x => { if (typeof x === 'number') return x; if (x === 'end') return END; const m = /^([a-z0-9_]+)([+-][\d.]+)?$/i.exec(x); if (!m || EV[m[1]] === undefined) throw new Error('unknown time ' + x); return EV[m[1]] + (+m[2] || 0); };
-const IMG = {}; await Promise.all([...new Set(C.shots.map(s => s.img))].map(f => new Promise((r, j) => { const im = new Image(); im.onload = () => { IMG[f] = im; r(); }; im.onerror = () => j(new Error('missing ' + f)); im.src = '/' + C.dir + '/' + f; })));
+// "vid": an animated clip (Wan 2.2 on Kaggle, landscape) instead of a still; plays at s.rate from s.vstart and holds its last frame (owner 08.12.2026: more motion)
+const VID = {}; await Promise.all([...new Set(C.shots.filter(s => s.vid).map(s => s.vid))].map(f => new Promise((r, j) => { const v = document.createElement('video'); v.muted = true; v.preload = 'auto'; v.playsInline = true; v.addEventListener('loadeddata', () => { VID[f] = v; r(); }, { once: true }); v.addEventListener('error', () => j(new Error('missing ' + f)), { once: true }); v.src = '/' + C.dir + '/' + f; })));
+async function vidFrame(v, ct) { ct = Math.min(Math.max(0, ct), v.duration - .04); if (Math.abs(v.currentTime - ct) < 1e-4 && v.readyState >= 2) return; await new Promise(r => { v.addEventListener('seeked', r, { once: true }); v.currentTime = ct; }); if (v.requestVideoFrameCallback) await new Promise(r => { let d = false; v.requestVideoFrameCallback(() => { d = true; r(); }); setTimeout(() => { if (!d) r(); }, 150); }); }
+const IMG = {}; await Promise.all([...new Set(C.shots.filter(s => s.img).map(s => s.img))].map(f => new Promise((r, j) => { const im = new Image(); im.onload = () => { IMG[f] = im; r(); }; im.onerror = () => j(new Error('missing ' + f)); im.src = '/' + C.dir + '/' + f; })));
 const SH = C.shots.map(s => ({ ...s, t0: T(s.from) })); for (let i = 0; i < SH.length; i++) SH[i].t1 = i + 1 < SH.length ? SH[i + 1].t0 : END + .5;
 const XF = .7;   // crossfade seconds
-function drawImg(s, t, a) {
-  const im = IMG[s.img], u = ss(s.t0, s.t1 + XF, t), z = lerp(...(s.zoom || [1.02, 1.1]), u), f = s.focus || [[.5, .5], [.5, .5]], fx = lerp(f[0][0], f[1][0], u), fy = lerp(f[0][1], f[1][1], u);
+async function drawImg(s, t, a) {
+  if (s.vid) await vidFrame(VID[s.vid], (t - s.t0) * (s.rate || 1) + (s.vstart || 0));
+  const im = s.vid ? { width: VID[s.vid].videoWidth, height: VID[s.vid].videoHeight, el: VID[s.vid] } : IMG[s.img], u = ss(s.t0, s.t1 + XF, t), z = lerp(...(s.zoom || [1.02, 1.1]), u), f = s.focus || [[.5, .5], [.5, .5]], fx = lerp(f[0][0], f[1][0], u), fy = lerp(f[0][1], f[1][1], u);
   const k = Math.max(X / im.width, Y / im.height) * z, w = im.width * k, h = im.height * k, x = clamp(X / 2 - fx * w, X - w, 0), y = clamp(Y / 2 - fy * h, Y - h, 0);
-  o.globalAlpha = a; o.drawImage(im, x, y, w, h); o.globalAlpha = 1;
+  o.globalAlpha = a; o.drawImage(im.el || im, x, y, w, h); o.globalAlpha = 1;
 }
 const AMBER = '#ffc857', INK = 'rgba(10,14,30,.82)';
 function panel(x, y, w, h, a) { o.globalAlpha = a; o.fillStyle = INK; o.beginPath(); o.roundRect(x, y, w, h, 26); o.fill(); }
@@ -46,7 +50,7 @@ function overlay(g, t) {
 window.seek = async function (t) {
   o.globalAlpha = 1; o.fillStyle = '#000'; o.fillRect(0, 0, X, Y);
   let i = SH.findIndex(s => t >= s.t0 && t < s.t1); if (i < 0) i = SH.length - 1; const s = SH[i], prev = SH[i - 1];
-  if (prev && t < s.t0 + XF) drawImg(prev, t, 1); drawImg(s, t, prev ? ss(s.t0, s.t0 + XF, t) : 1);
+  if (prev && t < s.t0 + XF) await drawImg(prev, t, 1); await drawImg(s, t, prev ? ss(s.t0, s.t0 + XF, t) : 1);
   const v = o.createRadialGradient(X / 2, Y / 2, 520, X / 2, Y / 2, 1150); v.addColorStop(0, 'rgba(0,0,0,0)'); v.addColorStop(1, 'rgba(0,0,0,.45)'); o.fillStyle = v; o.fillRect(0, 0, X, Y);
   const n = Math.floor(t * 12); for (let k = 0; k < 2200; k++) { o.fillStyle = hash(k + n * 3.1) > .5 ? 'rgba(255,255,255,.03)' : 'rgba(0,0,0,.05)'; o.fillRect(hash(k * 1.7 + n) * X, hash(k * 2.3 + n) * Y, 2, 2); }
   for (const sh of SH) if (t >= sh.t0 - 1 && t < sh.t1 + 1) for (const g of sh.fx || []) overlay({ ...g, until: g.until || (g.keep ? undefined : sh.t1 - .45) }, t);
