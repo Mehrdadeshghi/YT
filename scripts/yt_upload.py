@@ -245,6 +245,17 @@ def main():
             k = str(int(e))
             if k in led and hold(yt, led[k]['id']): led[k].pop('publishAt', None); json.dump(led, open(LEDGER, 'w'), indent=1, ensure_ascii=False)
         return
+    if 'topics' in args:                                # yt_upload.py topics: most-viewed recent videos of comparable explainer channels (read-only research)
+        yt = youtube(); since = (datetime.datetime.utcnow() - datetime.timedelta(days=730)).strftime('%Y-%m-%dT00:00:00Z')
+        for h in ['Simplicissimus', 'Wendoverproductions', 'halfasinteresting', 'PolyMatter', 'businesscasual', 'johnnyharris', 'EconomicsExplained', 'TheInfographicsShow']:
+            ch = yt.channels().list(part='id,statistics', forHandle=h).execute().get('items', [])
+            if not ch: print(f'== @{h}: not found'); continue
+            cid = ch[0]['id']; print(f"== @{h} · {int(ch[0]['statistics'].get('subscriberCount', 0)):,} subs")
+            ids = [i['id']['videoId'] for i in yt.search().list(part='id', channelId=cid, order='viewCount', type='video', maxResults=20, publishedAfter=since).execute().get('items', [])]
+            if not ids: continue
+            for v in yt.videos().list(part='snippet,statistics,contentDetails', id=','.join(ids)).execute()['items']:
+                print(f"{int(v['statistics'].get('viewCount', 0)):>11,}  {v['snippet']['publishedAt'][:10]}  {v['contentDetails']['duration']:<10} {v['snippet']['title'][:90]}")
+        return
     if 'delete' in args:                                # yt_upload.py delete 229: removes that episode's video from YouTube for good (owner's request only) and frees the ledger entry
         led = json.load(open(LEDGER)); yt = youtube()
         for e in EPS:
