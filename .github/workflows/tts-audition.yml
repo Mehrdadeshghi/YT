@@ -1,0 +1,51 @@
+name: TTS audition (Kaggle)
+# Free T4 on Kaggle: renders the opening of an episode with open TTS models (Dia, Kyutai) → release tts-N. Owner 08.12.2026: "andere Voice-Akteure".
+on:
+  workflow_dispatch:
+    inputs:
+      episode: { description: "Episode whose opening is read", required: true, default: "241" }
+permissions:
+  contents: write
+concurrency: { group: kaggle-animate, cancel-in-progress: false }
+jobs:
+  tts:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - name: Kaggle CLI
+        env: { KAGGLE_USERNAME: "${{ secrets.KAGGLE_USERNAME }}", KAGGLE_KEY: "${{ secrets.KAGGLE_KEY }}" }
+        run: |
+          pip install -q -U kaggle
+          if [ -n "$KAGGLE_KEY" ]; then mkdir -p ~/.kaggle; printf '{"username":"%s","key":"%s"}' "$KAGGLE_USERNAME" "$KAGGLE_KEY" > ~/.kaggle/kaggle.json; chmod 600 ~/.kaggle/kaggle.json; fi
+      - name: Push kernel
+        env: { KAGGLE_USERNAME: "${{ secrets.KAGGLE_USERNAME }}" }
+        run: |
+          mkdir k; cp scripts/ttsbench/kernel.py k/
+          python3 - <<'P'
+          import json, os
+          E = json.load(open('episodes/${{ inputs.episode }}.json'))
+          segs = [v['text'] for sc in E['scenes'] for v in sc.get('vo', [])][:4]
+          d = {'text': ' '.join(segs), 'dia_sentences': segs[:2]}
+          src = open('k/kernel.py').read().replace("P = None  # PARAMS", "P = " + repr(d) + "  # PARAMS", 1)
+          open('k/kernel.py', 'w').write(src)
+          json.dump({'id': os.environ['KAGGLE_USERNAME'] + '/wr-tts', 'title': 'wr-tts', 'code_file': 'kernel.py', 'language': 'python', 'kernel_type': 'script',
+                     'is_private': True, 'enable_gpu': True, 'enable_internet': True, 'machine_shape': 'NvidiaTeslaT4'}, open('k/kernel-metadata.json', 'w'))
+          P
+          kaggle kernels push -p k
+      - name: Wait for the GPU run
+        env: { KAGGLE_USERNAME: "${{ secrets.KAGGLE_USERNAME }}" }
+        run: |
+          K="$KAGGLE_USERNAME/wr-tts"
+          for i in $(seq 1 110); do s=$(kaggle kernels status "$K" 2>&1 | tail -1); echo "$(date +%H:%M) $s"; case "$s" in *COMPLETE*|*complete*|*ERROR*|*error*|*CANCEL*) break;; esac; sleep 60; done
+          mkdir -p out; kaggle kernels output "$K" -p out || true; ls -la out
+      - name: Kernel log
+        if: always()
+        run: python3 -c "import json,sys;d=json.load(open(sys.argv[1]));print(''.join(x.get('data','') for x in d)[-8000:])" out/wr-tts.log 2>/dev/null || tail -c 8000 out/*.log 2>/dev/null || true
+      - name: Publish
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          sudo apt-get install -y -qq ffmpeg >/dev/null 2>&1 || true
+          cd out; ls *.wav >/dev/null 2>&1 || { echo "no audio produced"; exit 1; }
+          for f in *.wav; do ffmpeg -v error -i "$f" -b:a 128k "${f%.wav}.mp3"; done
+          gh release create "tts-${{ github.run_number }}" *.mp3 *.log --title "TTS audition ${{ github.run_number }}" --notes "episode ${{ inputs.episode }}" --prerelease
