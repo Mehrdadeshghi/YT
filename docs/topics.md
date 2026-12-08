@@ -96,3 +96,4 @@ Check this list before proposing a topic. Add every new episode here in the same
 #238 LAST STOP · Part 5 finale (giving the ticket away = into the walls; he tears his ticket; wakes at sunrise with the girl safe; new ticket: return, tomorrow night)
 #239 How casinos keep you playing (long-form explainer: house edge, Friedman maze vs Bellagio playground, chips, TITO, sound/scent, LDW, near miss, Telnaes patent, machine zone, comps)
 #240 Why Americans tip (long-form explainer: $2.13 tipped wage, Tudor vails, Pullman porters, The Itching Palm 1916, state bans 1909–1926, 1966 tip credit, Pew 2023, Lynn 2001, Japan)
+#241 The FBI's secret phone company (Operation Trojan Shield / ANOM: Phantom Secure, informant, calculator app, Lithuania, 12,000 phones, 27M messages, 8 June 2021 raids, Ironside, court fights)

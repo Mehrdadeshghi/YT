@@ -1,0 +1,2289 @@
+{
+ "ep": 241,
+ "title": "The FBI's secret phone company",
+ "format": "longform",
+ "wide": true,
+ "engine": "hyperframes",
+ "voice": "gemini",
+ "gemini_voice": "Charon",
+ "gemini_wpm": 100,
+ "speed": 1.0,
+ "gemini_style": "calm documentary narrator telling a true crime story, tense but controlled, unhurried",
+ "mood": "calm",
+ "prog": 0,
+ "langs": [
+  "en",
+  "de",
+  "es",
+  "fr"
+ ],
+ "hook": [],
+ "cta": {
+  "q": "Brilliant police work or a dangerous shortcut?"
+ },
+ "vo_open": [],
+ "scenes": [
+  {
+   "dur": 1.0,
+   "beat": "hook",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "For almost three years, criminals around the world carried a phone they believed was the safest on earth.",
+     "cap": "For almost three years, criminals around the world carried a phone they believed was the safest on earth.",
+     "de": "Fast drei Jahre lang trugen Kriminelle auf der ganzen Welt ein Handy bei sich, das sie für das sicherste der Welt hielten.",
+     "es": "Durante casi tres años, criminales de todo el mundo llevaron un teléfono que creían el más seguro del planeta.",
+     "fr": "Pendant près de trois ans, des criminels du monde entier ont utilisé un téléphone qu'ils croyaient le plus sûr de la planète."
+    },
+    {
+     "at": 0.15,
+     "text": "They used it to plan drug shipments, money transfers, even murders. And every single message they wrote went straight to the FBI.",
+     "cap": "They used it to plan drug shipments, money transfers, even murders. And every single message they wrote went straight to the FBI.",
+     "de": "Sie planten damit Drogenlieferungen, Geldtransfers, sogar Morde. Und jede einzelne Nachricht ging direkt an das FBI.",
+     "es": "Lo usaban para planear envíos de droga, transferencias de dinero, incluso asesinatos. Y cada mensaje que escribían iba directo al FBI.",
+     "fr": "Ils s'en servaient pour organiser des livraisons de drogue, des transferts d'argent, et même des meurtres. Et chaque message partait directement au FBI."
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "hook"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "problem",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "To understand how, we have to start with a problem. Criminal gangs had moved to encrypted phones, and the police couldn't read them.",
+     "cap": "To understand how, we have to start with a problem. Criminal gangs had moved to encrypted phones, and the police couldn't read them.",
+     "de": "Um das zu verstehen, beginnen wir mit einem Problem. Kriminelle Banden waren auf verschlüsselte Handys umgestiegen, und die Polizei konnte nicht mitlesen.",
+     "es": "Para entenderlo, hay que empezar por un problema. Las bandas criminales se habían pasado a teléfonos cifrados, y la policía no podía leerlos.",
+     "fr": "Pour comprendre, il faut partir d'un problème. Les gangs étaient passés aux téléphones chiffrés, et la police ne pouvait pas les lire."
+    },
+    {
+     "at": 0.15,
+     "text": "One of the biggest providers was a Canadian company called Phantom Secure. On March seventh, twenty eighteen, its CEO, Vincent Ramos, was arrested in Bellingham, Washington. He pleaded guilty, got nine years in prison, and was ordered to forfeit eighty million dollars.",
+     "cap": "One of the biggest providers was a Canadian company called Phantom Secure. On March seventh, twenty eighteen, its CEO, Vincent Ramos, was arrested in Bellingham, Washington. He pleaded guilty, got nine years in prison, and was ordered to forfeit eighty million dollars.",
+     "de": "Einer der größten Anbieter war eine kanadische Firma namens Phantom Secure. Am 7. März 2018 wurde ihr Chef Vincent Ramos in Bellingham im Bundesstaat Washington verhaftet. Er bekannte sich schuldig, bekam neun Jahre Haft und musste achtzig Millionen Dollar abgeben.",
+     "es": "Uno de los mayores proveedores era una empresa canadiense llamada Phantom Secure. El 7 de marzo de 2018, su director, Vincent Ramos, fue detenido en Bellingham, Washington. Se declaró culpable, recibió nueve años de cárcel y tuvo que entregar ochenta millones de dólares.",
+     "fr": "L'un des plus gros fournisseurs était une société canadienne, Phantom Secure. Le 7 mars 2018, son patron, Vincent Ramos, a été arrêté à Bellingham, dans l'État de Washington. Il a plaidé coupable, a écopé de neuf ans de prison et a dû céder quatre-vingts millions de dollars."
+    },
+    {
+     "at": 0.15,
+     "text": "Thousands of criminals suddenly needed a new secure phone. And someone was already building one.",
+     "cap": "Thousands of criminals suddenly needed a new secure phone. And someone was already building one.",
+     "de": "Tausende Kriminelle brauchten plötzlich ein neues sicheres Handy. Und jemand baute bereits eins.",
+     "es": "De repente, miles de criminales necesitaban un nuevo teléfono seguro. Y alguien ya estaba fabricando uno.",
+     "fr": "Des milliers de criminels avaient soudain besoin d'un nouveau téléphone sûr. Et quelqu'un en construisait déjà un."
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "problem"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "e2e",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "Why does that matter? With end-to-end encryption, a message is locked on the sender's phone and only unlocked on the receiver's. Even if police intercept it on the way, all they see is noise.",
+     "cap": "Why does that matter? With end-to-end encryption, a message is locked on the sender's phone and only unlocked on the receiver's. Even if police intercept it on the way, all they see is noise.",
+     "de": "Warum ist das wichtig? Bei Ende-zu-Ende-Verschlüsselung wird eine Nachricht auf dem Handy des Absenders verschlossen und erst beim Empfänger wieder geöffnet. Selbst wenn die Polizei sie unterwegs abfängt, sieht sie nur Rauschen.",
+     "es": "¿Por qué importa? Con el cifrado de extremo a extremo, un mensaje se cierra en el teléfono de quien lo envía y solo se abre en el de quien lo recibe. Aunque la policía lo intercepte por el camino, solo ve ruido.",
+     "fr": "Pourquoi est-ce important ? Avec le chiffrement de bout en bout, un message est verrouillé sur le téléphone de l'expéditeur et déverrouillé seulement chez le destinataire. Même si la police l'intercepte en route, elle ne voit que du bruit."
+    },
+    {
+     "at": 0.15,
+     "text": "So instead of trying to break the lock, the investigators asked a different question: what if we made the lock ourselves?",
+     "cap": "So instead of trying to break the lock, the investigators asked a different question: what if we made the lock ourselves?",
+     "de": "Statt das Schloss zu knacken, stellten die Ermittler eine andere Frage: Was, wenn wir das Schloss selbst bauen?",
+     "es": "Así que, en lugar de intentar romper el candado, los investigadores se hicieron otra pregunta: ¿y si fabricamos nosotros el candado?",
+     "fr": "Alors, au lieu d'essayer de casser le cadenas, les enquêteurs se sont posé une autre question : et si nous fabriquions nous-mêmes le cadenas ?"
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "e2e"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "informant",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "One man had invested, in the words of an FBI affidavit, a substantial amount of money into the development of a new hardened encrypted device. Its name was ANOM.",
+     "cap": "One man had invested, in the words of an FBI affidavit, a substantial amount of money into the development of a new hardened encrypted device. Its name was ANOM.",
+     "de": "Ein Mann hatte, so steht es in einer eidesstattlichen Erklärung des FBI, viel Geld in die Entwicklung eines neuen, abgesicherten Verschlüsselungsgeräts gesteckt. Sein Name: ANOM.",
+     "es": "Un hombre había invertido, según una declaración jurada del FBI, una cantidad sustancial de dinero en el desarrollo de un nuevo dispositivo cifrado. Se llamaba ANOM.",
+     "fr": "Un homme avait investi, selon une déclaration sous serment du FBI, une somme importante dans la mise au point d'un nouvel appareil chiffré. Son nom : ANOM."
+    },
+    {
+     "at": 0.15,
+     "text": "Then he made a deal. He handed ANOM to the FBI as a confidential source, for one hundred twenty thousand dollars, fifty-nine thousand in expenses, and the chance of a lighter sentence.",
+     "cap": "Then he made a deal. He handed ANOM to the FBI as a confidential source, for one hundred twenty thousand dollars, fifty-nine thousand in expenses, and the chance of a lighter sentence.",
+     "de": "Dann machte er einen Deal. Er übergab ANOM als vertrauliche Quelle an das FBI, für hundertzwanzigtausend Dollar, neunundfünfzigtausend Dollar Spesen und die Aussicht auf eine mildere Strafe.",
+     "es": "Entonces hizo un trato. Entregó ANOM al FBI como fuente confidencial, a cambio de ciento veinte mil dólares, cincuenta y nueve mil en gastos y la posibilidad de una condena menor.",
+     "fr": "Puis il a passé un marché. Il a remis ANOM au FBI comme source confidentielle, contre cent vingt mille dollars, cinquante-neuf mille de frais et la perspective d'une peine allégée."
+    },
+    {
+     "at": 0.15,
+     "text": "The idea came out of talks between the FBI and the Australian Federal Police in twenty eighteen. As Australia's police chief Reece Kershaw later put it: some of the best ideas come over a couple of beers.",
+     "cap": "The idea came out of talks between the FBI and the Australian Federal Police in twenty eighteen. As Australia's police chief Reece Kershaw later put it: some of the best ideas come over a couple of beers.",
+     "de": "Die Idee entstand 2018 in Gesprächen zwischen dem FBI und der australischen Bundespolizei. Australiens Polizeichef Reece Kershaw sagte später: Manche der besten Ideen kommen bei ein paar Bier.",
+     "es": "La idea surgió en 2018 en conversaciones entre el FBI y la Policía Federal Australiana. Como dijo después el jefe de la policía australiana, Reece Kershaw: algunas de las mejores ideas salen tomando un par de cervezas.",
+     "fr": "L'idée est née en 2018 de discussions entre le FBI et la police fédérale australienne. Comme l'a dit ensuite le chef de la police australienne, Reece Kershaw : certaines des meilleures idées viennent autour de quelques bières."
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "informant"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "tech",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "On the outside, an ANOM phone looked boring. Calls and email were removed. On the home screen there was just a calculator. Only a specific calculation opened the hidden messaging app, which could only talk to other ANOM phones.",
+     "cap": "On the outside, an ANOM phone looked boring. Calls and email were removed. On the home screen there was just a calculator. Only a specific calculation opened the hidden messaging app, which could only talk to other ANOM phones.",
+     "de": "Von außen sah ein ANOM-Handy langweilig aus. Telefonie und E-Mail waren entfernt. Auf dem Startbildschirm war nur ein Taschenrechner. Erst eine bestimmte Rechnung öffnete die versteckte Chat-App, die nur mit anderen ANOM-Handys sprechen konnte.",
+     "es": "Por fuera, un teléfono ANOM parecía aburrido. Sin llamadas ni correo. En la pantalla de inicio solo había una calculadora. Solo un cálculo concreto abría la aplicación de mensajes oculta, que solo hablaba con otros teléfonos ANOM.",
+     "fr": "De l'extérieur, un téléphone ANOM semblait banal. Pas d'appels, pas d'e-mails. Sur l'écran d'accueil, juste une calculatrice. Seul un calcul précis ouvrait la messagerie cachée, qui ne parlait qu'à d'autres téléphones ANOM."
+    },
+    {
+     "at": 0.15,
+     "text": "But inside the app was a hidden master key. The Justice Department compared it to a blind carbon copy in an email: every message was secretly copied and sent to a server the investigators could read.",
+     "cap": "But inside the app was a hidden master key. The Justice Department compared it to a blind carbon copy in an email: every message was secretly copied and sent to a server the investigators could read.",
+     "de": "Aber in der App steckte ein versteckter Generalschlüssel. Das US-Justizministerium verglich es mit einer Blindkopie bei einer E-Mail: Jede Nachricht wurde heimlich kopiert und an einen Server geschickt, den die Ermittler lesen konnten.",
+     "es": "Pero dentro de la aplicación había una llave maestra oculta. El Departamento de Justicia lo comparó con una copia oculta en un correo: cada mensaje se copiaba en secreto y se enviaba a un servidor que los investigadores podían leer.",
+     "fr": "Mais l'application cachait une clé maîtresse. Le ministère de la Justice l'a comparée à une copie cachée dans un e-mail : chaque message était copié en secret et envoyé vers un serveur lisible par les enquêteurs."
+    },
+    {
+     "at": 0.15,
+     "text": "A developer of a privacy-focused phone system later called the calculator trick quite amusing security theater. But to criminals, it looked professional.",
+     "cap": "A developer of a privacy-focused phone system later called the calculator trick quite amusing security theater. But to criminals, it looked professional.",
+     "de": "Ein Entwickler eines Datenschutz-Betriebssystems nannte den Taschenrechner-Trick später ziemlich amüsantes Sicherheitstheater. Für Kriminelle aber sah es professionell aus.",
+     "es": "Un desarrollador de un sistema operativo centrado en la privacidad llamó después al truco de la calculadora un teatro de seguridad bastante divertido. Pero a los criminales les parecía profesional.",
+     "fr": "Un développeur d'un système axé sur la vie privée a qualifié plus tard l'astuce de la calculatrice de théâtre sécuritaire assez amusant. Mais pour les criminels, ça avait l'air professionnel."
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "tech"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "beta",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "The test run started in October twenty eighteen with just fifty phones in Australia. The Australian Federal Police had built the tools to decrypt and read the messages in real time.",
+     "cap": "The test run started in October twenty eighteen with just fifty phones in Australia. The Australian Federal Police had built the tools to decrypt and read the messages in real time.",
+     "de": "Der Testlauf begann im Oktober 2018 mit nur fünfzig Handys in Australien. Die australische Bundespolizei hatte die Werkzeuge gebaut, um die Nachrichten in Echtzeit zu entschlüsseln und zu lesen.",
+     "es": "La prueba empezó en octubre de 2018 con solo cincuenta teléfonos en Australia. La Policía Federal Australiana había creado las herramientas para descifrar y leer los mensajes en tiempo real.",
+     "fr": "Le test a commencé en octobre 2018 avec seulement cinquante téléphones en Australie. La police fédérale australienne avait conçu les outils pour déchiffrer et lire les messages en temps réel."
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "beta"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "lithuania",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "For the rest of the world, the FBI needed a partner. From October twenty nineteen, the copies went to a server in a third country, which passed them on to the FBI every Monday, Wednesday and Friday.",
+     "cap": "For the rest of the world, the FBI needed a partner. From October twenty nineteen, the copies went to a server in a third country, which passed them on to the FBI every Monday, Wednesday and Friday.",
+     "de": "Für den Rest der Welt brauchte das FBI einen Partner. Ab Oktober 2019 gingen die Kopien an einen Server in einem Drittland, das sie jeden Montag, Mittwoch und Freitag an das FBI weitergab.",
+     "es": "Para el resto del mundo, el FBI necesitaba un socio. Desde octubre de 2019, las copias iban a un servidor en un tercer país, que se las pasaba al FBI cada lunes, miércoles y viernes.",
+     "fr": "Pour le reste du monde, le FBI avait besoin d'un partenaire. À partir d'octobre 2019, les copies partaient vers un serveur dans un pays tiers, qui les transmettait au FBI chaque lundi, mercredi et vendredi."
+    },
+    {
+     "at": 0.15,
+     "text": "For years, that country was secret. In twenty twenty-three, the reporter Joseph Cox revealed it: Lithuania. The likely reason: under American law, the FBI might have needed a separate court order for every single user.",
+     "cap": "For years, that country was secret. In twenty twenty-three, the reporter Joseph Cox revealed it: Lithuania. The likely reason: under American law, the FBI might have needed a separate court order for every single user.",
+     "de": "Jahrelang blieb dieses Land geheim. 2023 enthüllte der Journalist Joseph Cox: Litauen. Der wahrscheinliche Grund: Nach US-Recht hätte das FBI womöglich für jeden einzelnen Nutzer einen eigenen Gerichtsbeschluss gebraucht.",
+     "es": "Durante años, ese país fue secreto. En 2023, el periodista Joseph Cox lo reveló: Lituania. El motivo probable: según la ley estadounidense, el FBI quizá habría necesitado una orden judicial distinta para cada usuario.",
+     "fr": "Pendant des années, ce pays est resté secret. En 2023, le journaliste Joseph Cox l'a révélé : la Lituanie. La raison probable : selon la loi américaine, le FBI aurait peut-être dû obtenir une ordonnance pour chaque utilisateur."
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "lithuania"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "sales",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "Now ANOM had to be sold. Not by the FBI, but by criminals. Distributors marketed it as designed by criminals for criminals. A phone cost one thousand seven hundred dollars, with a six-month subscription, and you could only get one if another criminal vouched for you.",
+     "cap": "Now ANOM had to be sold. Not by the FBI, but by criminals. Distributors marketed it as designed by criminals for criminals. A phone cost one thousand seven hundred dollars, with a six-month subscription, and you could only get one if another criminal vouched for you.",
+     "de": "Jetzt musste ANOM verkauft werden. Nicht vom FBI, sondern von Kriminellen. Händler bewarben es als: von Kriminellen für Kriminelle entworfen. Ein Handy kostete tausendsiebenhundert Dollar mit sechs Monaten Abo, und man bekam es nur, wenn ein anderer Krimineller für einen bürgte.",
+     "es": "Ahora había que vender ANOM. No el FBI, sino los propios criminales. Los distribuidores lo anunciaban como diseñado por criminales para criminales. Un teléfono costaba mil setecientos dólares con seis meses de suscripción, y solo lo conseguías si otro criminal respondía por ti.",
+     "fr": "Il fallait maintenant vendre ANOM. Pas le FBI, mais des criminels. Les revendeurs le présentaient comme conçu par des criminels pour des criminels. Un téléphone coûtait mille sept cents dollars avec six mois d'abonnement, et il fallait qu'un autre criminel se porte garant."
+    },
+    {
+     "at": 0.15,
+     "text": "Then the police helped ANOM's sales without meaning to. When Europe took down the rival networks EncroChat in twenty twenty and Sky ECC in twenty twenty-one, criminals went looking for a new phone, and many of them found ANOM.",
+     "cap": "Then the police helped ANOM's sales without meaning to. When Europe took down the rival networks EncroChat in twenty twenty and Sky ECC in twenty twenty-one, criminals went looking for a new phone, and many of them found ANOM.",
+     "de": "Dann half die Polizei ANOM ungewollt beim Verkauf. Als Europa die Konkurrenznetze EncroChat 2020 und Sky ECC 2021 zerschlug, suchten Kriminelle ein neues Handy, und viele fanden ANOM.",
+     "es": "Luego la policía ayudó sin querer a las ventas de ANOM. Cuando Europa desmanteló las redes rivales EncroChat en 2020 y Sky ECC en 2021, los criminales buscaron un teléfono nuevo, y muchos encontraron ANOM.",
+     "fr": "Puis la police a involontairement dopé les ventes d'ANOM. Quand l'Europe a démantelé les réseaux rivaux EncroChat en 2020 et Sky ECC en 2021, les criminels ont cherché un nouveau téléphone, et beaucoup ont trouvé ANOM."
+    },
+    {
+     "at": 0.15,
+     "text": "After Sky ECC went down, ANOM's sales tripled. The distributors even handled wipe requests themselves, erasing phones remotely when one was seized by the police.",
+     "cap": "After Sky ECC went down, ANOM's sales tripled. The distributors even handled wipe requests themselves, erasing phones remotely when one was seized by the police.",
+     "de": "Nach dem Ende von Sky ECC verdreifachten sich die Verkäufe von ANOM. Die Händler kümmerten sich sogar selbst um Löschanfragen und löschten Handys aus der Ferne, wenn die Polizei eines beschlagnahmte.",
+     "es": "Tras la caída de Sky ECC, las ventas de ANOM se triplicaron. Los distribuidores incluso gestionaban las peticiones de borrado y limpiaban a distancia los teléfonos que la policía incautaba.",
+     "fr": "Après la chute de Sky ECC, les ventes d'ANOM ont triplé. Les revendeurs géraient même les demandes d'effacement, en vidant à distance les téléphones saisis par la police."
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "sales"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "ayik",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "One of the people who unknowingly spread it was Hakan Ayik, an Australian drug trafficker who had fled abroad. An undercover agent gave him a phone, and he recommended it to his network.",
+     "cap": "One of the people who unknowingly spread it was Hakan Ayik, an Australian drug trafficker who had fled abroad. An undercover agent gave him a phone, and he recommended it to his network.",
+     "de": "Einer, der es unwissentlich verbreitete, war Hakan Ayik, ein ins Ausland geflohener australischer Drogenhändler. Ein verdeckter Ermittler gab ihm ein Handy, und er empfahl es seinem Netzwerk.",
+     "es": "Uno de los que lo difundió sin saberlo fue Hakan Ayik, un narcotraficante australiano huido al extranjero. Un agente encubierto le dio un teléfono, y él lo recomendó a su red.",
+     "fr": "L'un de ceux qui l'ont diffusé sans le savoir était Hakan Ayik, un trafiquant australien en fuite à l'étranger. Un agent infiltré lui a donné un téléphone, et il l'a recommandé à son réseau."
+    },
+    {
+     "at": 0.15,
+     "text": "When the operation became public, Kershaw told him he was best off handing himself in as soon as he could. Ayik was arrested in Istanbul in November twenty twenty-three.",
+     "cap": "When the operation became public, Kershaw told him he was best off handing himself in as soon as he could. Ayik was arrested in Istanbul in November twenty twenty-three.",
+     "de": "Als die Operation öffentlich wurde, sagte Kershaw, Ayik solle sich am besten so schnell wie möglich stellen. Ayik wurde im November 2023 in Istanbul festgenommen.",
+     "es": "Cuando la operación se hizo pública, Kershaw le dijo que lo mejor era entregarse cuanto antes. Ayik fue detenido en Estambul en noviembre de 2023.",
+     "fr": "Quand l'opération est devenue publique, Kershaw lui a conseillé de se rendre au plus vite. Ayik a été arrêté à Istanbul en novembre 2023."
+    },
+    {
+     "at": 0.15,
+     "text": "Australian media had called him the Facebook gangster, because he showed off his life online. Now he was promoting a police phone, without knowing it.",
+     "cap": "Australian media had called him the Facebook gangster, because he showed off his life online. Now he was promoting a police phone, without knowing it.",
+     "de": "Australische Medien nannten ihn den Facebook-Gangster, weil er sein Leben online zur Schau stellte. Jetzt warb er für ein Polizeihandy, ohne es zu wissen.",
+     "es": "Los medios australianos lo llamaban el gánster de Facebook, porque presumía de su vida en internet. Ahora promocionaba un teléfono de la policía sin saberlo.",
+     "fr": "Les médias australiens l'appelaient le gangster de Facebook, parce qu'il exhibait sa vie en ligne. Désormais, il faisait la promotion d'un téléphone de la police, sans le savoir."
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "ayik"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "scale",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "In the end, more than twelve thousand ANOM phones were sold, to more than three hundred criminal groups in more than a hundred countries. The most active devices were in Germany, the Netherlands, Spain, Australia and Serbia.",
+     "cap": "In the end, more than twelve thousand ANOM phones were sold, to more than three hundred criminal groups in more than a hundred countries. The most active devices were in Germany, the Netherlands, Spain, Australia and Serbia.",
+     "de": "Am Ende wurden über zwölftausend ANOM-Handys verkauft, an mehr als dreihundert kriminelle Gruppen in über hundert Ländern. Die meisten aktiven Geräte gab es in Deutschland, den Niederlanden, Spanien, Australien und Serbien.",
+     "es": "Al final se vendieron más de doce mil teléfonos ANOM, a más de trescientos grupos criminales en más de cien países. Los más activos estaban en Alemania, Países Bajos, España, Australia y Serbia.",
+     "fr": "Au total, plus de douze mille téléphones ANOM ont été vendus, à plus de trois cents groupes criminels dans plus de cent pays. Les appareils les plus actifs étaient en Allemagne, aux Pays-Bas, en Espagne, en Australie et en Serbie."
+    },
+    {
+     "at": 0.15,
+     "text": "The FBI collected more than twenty-seven million messages and more than four hundred thousand photos. Users sent pictures of cocaine hidden in pineapples, bananas and cans of tuna. And investigators say more than a hundred fifty threats to human life were stopped.",
+     "cap": "The FBI collected more than twenty-seven million messages and more than four hundred thousand photos. Users sent pictures of cocaine hidden in pineapples, bananas and cans of tuna. And investigators say more than a hundred fifty threats to human life were stopped.",
+     "de": "Das FBI sammelte über siebenundzwanzig Millionen Nachrichten und mehr als vierhunderttausend Fotos. Nutzer schickten Bilder von Kokain, versteckt in Ananas, Bananen und Thunfischdosen. Und laut den Ermittlern wurden über hundertfünfzig Bedrohungen von Menschenleben verhindert.",
+     "es": "El FBI reunió más de veintisiete millones de mensajes y más de cuatrocientas mil fotos. Los usuarios enviaban imágenes de cocaína escondida en piñas, plátanos y latas de atún. Y según los investigadores, se frustraron más de ciento cincuenta amenazas contra vidas humanas.",
+     "fr": "Le FBI a collecté plus de vingt-sept millions de messages et plus de quatre cent mille photos. Les utilisateurs envoyaient des images de cocaïne cachée dans des ananas, des bananes et des boîtes de thon. Et selon les enquêteurs, plus de cent cinquante menaces contre des vies ont été déjouées."
+    },
+    {
+     "at": 0.15,
+     "text": "One of those photos led to a seizure in Spain on May twelfth, twenty twenty-one: one thousand five hundred ninety-five kilograms of cocaine, hidden in a shipment of pineapples.",
+     "cap": "One of those photos led to a seizure in Spain on May twelfth, twenty twenty-one: one thousand five hundred ninety-five kilograms of cocaine, hidden in a shipment of pineapples.",
+     "de": "Eines dieser Fotos führte am 12. Mai 2021 zu einem Fund in Spanien: tausendfünfhundertfünfundneunzig Kilogramm Kokain, versteckt in einer Ananaslieferung.",
+     "es": "Una de esas fotos llevó a una incautación en España el 12 de mayo de 2021: mil quinientos noventa y cinco kilos de cocaína escondidos en un cargamento de piñas.",
+     "fr": "L'une de ces photos a mené à une saisie en Espagne le 12 mai 2021 : mille cinq cent quatre-vingt-quinze kilos de cocaïne cachés dans une cargaison d'ananas."
+    },
+    {
+     "at": 0.15,
+     "text": "Why did they trust it so much? Because the trust came from each other. Nobody could buy an ANOM phone from a shop. It came from a dealer, a friend, a partner. Every recommendation made the trap stronger.",
+     "cap": "Why did they trust it so much? Because the trust came from each other. Nobody could buy an ANOM phone from a shop. It came from a dealer, a friend, a partner. Every recommendation made the trap stronger.",
+     "de": "Warum vertrauten sie ihm so sehr? Weil das Vertrauen voneinander kam. Niemand konnte ein ANOM-Handy im Laden kaufen. Es kam von einem Händler, einem Freund, einem Partner. Jede Empfehlung machte die Falle stärker.",
+     "es": "¿Por qué confiaban tanto? Porque la confianza venía de ellos mismos. Nadie podía comprar un ANOM en una tienda. Llegaba de un distribuidor, un amigo, un socio. Cada recomendación hacía la trampa más fuerte.",
+     "fr": "Pourquoi lui faisaient-ils autant confiance ? Parce que la confiance venait d'eux-mêmes. Personne ne pouvait acheter un ANOM en magasin. Il venait d'un revendeur, d'un ami, d'un associé. Chaque recommandation renforçait le piège."
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "scale"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "leak",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "There were warning signs. On March twenty-ninth, twenty twenty-one, an anonymous blog post called ANOM a scam. But most users kept typing.",
+     "cap": "There were warning signs. On March twenty-ninth, twenty twenty-one, an anonymous blog post called ANOM a scam. But most users kept typing.",
+     "de": "Es gab Warnzeichen. Am 29. März 2021 nannte ein anonymer Blogeintrag ANOM einen Betrug. Aber die meisten Nutzer tippten weiter.",
+     "es": "Hubo señales de alarma. El 29 de marzo de 2021, un blog anónimo llamó estafa a ANOM. Pero la mayoría siguió escribiendo.",
+     "fr": "Il y avait des signaux d'alerte. Le 29 mars 2021, un billet de blog anonyme a qualifié ANOM d'arnaque. Mais la plupart des utilisateurs ont continué à écrire."
+    },
+    {
+     "at": 0.15,
+     "text": "And the Lithuanian court order allowed the data to flow only until June seventh, twenty twenty-one. So that became the deadline.",
+     "cap": "And the Lithuanian court order allowed the data to flow only until June seventh, twenty twenty-one. So that became the deadline.",
+     "de": "Und der litauische Gerichtsbeschluss erlaubte den Datenfluss nur bis zum 7. Juni 2021. Das wurde zur Deadline.",
+     "es": "Y la orden judicial lituana solo permitía recibir datos hasta el 7 de junio de 2021. Esa fue la fecha límite.",
+     "fr": "Et l'ordonnance lituanienne ne permettait de recevoir les données que jusqu'au 7 juin 2021. Ce fut l'échéance."
+    },
+    {
+     "at": 0.15,
+     "text": "According to the FBI affidavit, by May twenty twenty-one there were about eleven thousand eight hundred ANOM devices, and around nine thousand of them were active.",
+     "cap": "According to the FBI affidavit, by May twenty twenty-one there were about eleven thousand eight hundred ANOM devices, and around nine thousand of them were active.",
+     "de": "Laut der eidesstattlichen Erklärung des FBI gab es im Mai 2021 etwa elftausendachthundert ANOM-Geräte, und rund neuntausend davon waren aktiv.",
+     "es": "Según la declaración jurada del FBI, en mayo de 2021 había unos once mil ochocientos dispositivos ANOM, y unos nueve mil estaban activos.",
+     "fr": "Selon la déclaration du FBI, en mai 2021 il existait environ onze mille huit cents appareils ANOM, dont quelque neuf mille actifs."
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "leak"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "raids",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "On June seventh and eighth, police struck around the world. More than nine thousand officers, more than seven hundred searches, and eight hundred arrests.",
+     "cap": "On June seventh and eighth, police struck around the world. More than nine thousand officers, more than seven hundred searches, and eight hundred arrests.",
+     "de": "Am 7. und 8. Juni schlug die Polizei weltweit zu. Über neuntausend Beamte, mehr als siebenhundert Durchsuchungen und achthundert Festnahmen.",
+     "es": "El 7 y 8 de junio, la policía actuó en todo el mundo. Más de nueve mil agentes, más de setecientos registros y ochocientas detenciones.",
+     "fr": "Les 7 et 8 juin, la police a frappé dans le monde entier. Plus de neuf mille agents, plus de sept cents perquisitions et huit cents arrestations."
+    },
+    {
+     "at": 0.15,
+     "text": "They seized more than eight tons of cocaine, twenty-two tons of cannabis, two hundred fifty firearms, fifty-five luxury cars, and more than forty-eight million dollars in cash and cryptocurrency. Europol called it the biggest ever law enforcement operation against encrypted communication.",
+     "cap": "They seized more than eight tons of cocaine, twenty-two tons of cannabis, two hundred fifty firearms, fifty-five luxury cars, and more than forty-eight million dollars in cash and cryptocurrency. Europol called it the biggest ever law enforcement operation against encrypted communication.",
+     "de": "Sie beschlagnahmten über acht Tonnen Kokain, zweiundzwanzig Tonnen Cannabis, zweihundertfünfzig Schusswaffen, fünfundfünfzig Luxusautos und mehr als achtundvierzig Millionen Dollar in bar und Kryptowährung. Europol nannte es die größte Polizeiaktion aller Zeiten gegen verschlüsselte Kommunikation.",
+     "es": "Incautaron más de ocho toneladas de cocaína, veintidós toneladas de cannabis, doscientas cincuenta armas de fuego, cincuenta y cinco coches de lujo y más de cuarenta y ocho millones de dólares en efectivo y criptomonedas. Europol lo llamó la mayor operación policial de la historia contra las comunicaciones cifradas.",
+     "fr": "Ils ont saisi plus de huit tonnes de cocaïne, vingt-deux tonnes de cannabis, deux cent cinquante armes à feu, cinquante-cinq voitures de luxe et plus de quarante-huit millions de dollars en liquide et en cryptomonnaies. Europol a parlé de la plus grande opération policière jamais menée contre les communications chiffrées."
+    },
+    {
+     "at": 0.15,
+     "text": "Police also took down more than fifty drug labs and seized two tons of methamphetamine and amphetamine.",
+     "cap": "Police also took down more than fifty drug labs and seized two tons of methamphetamine and amphetamine.",
+     "de": "Die Polizei hob außerdem über fünfzig Drogenlabore aus und beschlagnahmte zwei Tonnen Methamphetamin und Amphetamin.",
+     "es": "La policía desmanteló además más de cincuenta laboratorios de droga e incautó dos toneladas de metanfetamina y anfetamina.",
+     "fr": "La police a aussi démantelé plus de cinquante laboratoires et saisi deux tonnes de méthamphétamine et d'amphétamine."
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "raids"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "ironside",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "Australia called its part Operation Ironside. There, one thousand six hundred fifty-nine active phones had sent nineteen point three seven million messages.",
+     "cap": "Australia called its part Operation Ironside. There, one thousand six hundred fifty-nine active phones had sent nineteen point three seven million messages.",
+     "de": "Australien nannte seinen Teil Operation Ironside. Dort hatten eintausendsechshundertneunundfünfzig aktive Handys neunzehn Komma drei sieben Millionen Nachrichten verschickt.",
+     "es": "Australia llamó a su parte Operación Ironside. Allí, mil seiscientos cincuenta y nueve teléfonos activos habían enviado diecinueve coma treinta y siete millones de mensajes.",
+     "fr": "L'Australie a baptisé sa part Opération Ironside. Là-bas, mille six cent cinquante-neuf téléphones actifs avaient envoyé dix-neuf virgule trente-sept millions de messages."
+    },
+    {
+     "at": 0.15,
+     "text": "On raid day, Australian police arrested two hundred twenty-four people on five hundred twenty-six charges, seized one hundred four weapons and almost forty-five million Australian dollars in cash, and acted on twenty threats to kill.",
+     "cap": "On raid day, Australian police arrested two hundred twenty-four people on five hundred twenty-six charges, seized one hundred four weapons and almost forty-five million Australian dollars in cash, and acted on twenty threats to kill.",
+     "de": "Am Tag der Razzien nahm die australische Polizei zweihundertvierundzwanzig Menschen wegen fünfhundertsechsundzwanzig Anklagepunkten fest, stellte hundertvier Waffen und fast fünfundvierzig Millionen australische Dollar in bar sicher und reagierte auf zwanzig Mordpläne.",
+     "es": "El día de las redadas, la policía australiana detuvo a doscientas veinticuatro personas por quinientos veintiséis cargos, incautó ciento cuatro armas y casi cuarenta y cinco millones de dólares australianos en efectivo, y actuó ante veinte amenazas de muerte.",
+     "fr": "Le jour des descentes, la police australienne a arrêté deux cent vingt-quatre personnes pour cinq cent vingt-six chefs d'accusation, saisi cent quatre armes et près de quarante-cinq millions de dollars australiens en liquide, et réagi à vingt menaces de mort."
+    },
+    {
+     "at": 0.15,
+     "text": "In San Diego, seventeen foreign ANOM distributors were charged under racketeering law, and eight of them were taken into custody that night.",
+     "cap": "In San Diego, seventeen foreign ANOM distributors were charged under racketeering law, and eight of them were taken into custody that night.",
+     "de": "In San Diego wurden siebzehn ausländische ANOM-Händler nach dem Gesetz gegen organisierte Kriminalität angeklagt, acht von ihnen wurden noch in derselben Nacht festgenommen.",
+     "es": "En San Diego, diecisiete distribuidores extranjeros de ANOM fueron acusados según la ley contra el crimen organizado, y ocho fueron detenidos esa misma noche.",
+     "fr": "À San Diego, dix-sept revendeurs étrangers d'ANOM ont été inculpés au titre de la loi sur le crime organisé, et huit ont été arrêtés la nuit même."
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "ironside"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "quotes",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "An American prosecutor summed it up: the very devices that these criminals were using to hide from law enforcement were actually beacons for law enforcement.",
+     "cap": "An American prosecutor summed it up: the very devices that these criminals were using to hide from law enforcement were actually beacons for law enforcement.",
+     "de": "Ein US-Staatsanwalt fasste es so zusammen: Genau die Geräte, mit denen sich diese Kriminellen vor der Polizei versteckten, waren in Wahrheit Leuchtfeuer für die Polizei.",
+     "es": "Un fiscal estadounidense lo resumió así: los mismos dispositivos que estos criminales usaban para esconderse de la policía eran en realidad faros para la policía.",
+     "fr": "Un procureur américain l'a résumé ainsi : les appareils mêmes que ces criminels utilisaient pour se cacher de la police étaient en réalité des balises pour la police."
+    },
+    {
+     "at": 0.15,
+     "text": "And Kershaw put it even more simply: they have handcuffed each other by endorsing and trusting ANOM.",
+     "cap": "And Kershaw put it even more simply: they have handcuffed each other by endorsing and trusting ANOM.",
+     "de": "Und Kershaw sagte es noch einfacher: Sie haben sich gegenseitig Handschellen angelegt, indem sie ANOM empfohlen und ihm vertraut haben.",
+     "es": "Y Kershaw lo dijo aún más simple: se han esposado unos a otros al recomendar y confiar en ANOM.",
+     "fr": "Et Kershaw l'a dit plus simplement encore : ils se sont menottés les uns les autres en recommandant ANOM et en lui faisant confiance."
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "quotes"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "after",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "The cases are still running. In Australia alone, by June twenty twenty-four, three hundred ninety-two people had been charged with more than two thousand offences, and sixty-three had been sentenced to a combined three hundred seven years.",
+     "cap": "The cases are still running. In Australia alone, by June twenty twenty-four, three hundred ninety-two people had been charged with more than two thousand offences, and sixty-three had been sentenced to a combined three hundred seven years.",
+     "de": "Die Prozesse laufen noch. Allein in Australien waren bis Juni 2024 dreihundertzweiundneunzig Menschen wegen über zweitausend Straftaten angeklagt, und dreiundsechzig zu insgesamt dreihundertsieben Jahren verurteilt.",
+     "es": "Los juicios siguen. Solo en Australia, hasta junio de 2024, trescientas noventa y dos personas habían sido acusadas de más de dos mil delitos, y sesenta y tres condenadas a un total de trescientos siete años.",
+     "fr": "Les procès continuent. Rien qu'en Australie, en juin 2024, trois cent quatre-vingt-douze personnes avaient été inculpées pour plus de deux mille infractions, et soixante-trois condamnées à trois cent sept ans au total."
+    },
+    {
+     "at": 0.15,
+     "text": "In the United States, all eight distributors who were extradited pleaded guilty. One of them got sixty-three months in prison.",
+     "cap": "In the United States, all eight distributors who were extradited pleaded guilty. One of them got sixty-three months in prison.",
+     "de": "In den USA bekannten sich alle acht ausgelieferten Händler schuldig. Einer von ihnen bekam dreiundsechzig Monate Haft.",
+     "es": "En Estados Unidos, los ocho distribuidores extraditados se declararon culpables. Uno de ellos recibió sesenta y tres meses de prisión.",
+     "fr": "Aux États-Unis, les huit revendeurs extradés ont plaidé coupable. L'un d'eux a été condamné à soixante-trois mois de prison."
+    },
+    {
+     "at": 0.15,
+     "text": "For many of them, the money hurt the most. One offender told the police: I can take going to jail, but don't take my house.",
+     "cap": "For many of them, the money hurt the most. One offender told the police: I can take going to jail, but don't take my house.",
+     "de": "Für viele tat das Geld am meisten weh. Ein Täter sagte der Polizei: Gefängnis halte ich aus, aber nehmt mir nicht mein Haus.",
+     "es": "Para muchos, lo que más dolía era el dinero. Uno de ellos le dijo a la policía: puedo soportar ir a la cárcel, pero no me quitéis mi casa.",
+     "fr": "Pour beaucoup, c'est l'argent qui faisait le plus mal. L'un d'eux a dit à la police : la prison, je peux encaisser, mais ne me prenez pas ma maison."
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "after"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "ethics",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "But not everyone cheered. Defense lawyers argued the evidence should never have been allowed. One said the United States had secretly co-opted a country in Europe in an attempt to circumvent our privacy laws.",
+     "cap": "But not everyone cheered. Defense lawyers argued the evidence should never have been allowed. One said the United States had secretly co-opted a country in Europe in an attempt to circumvent our privacy laws.",
+     "de": "Aber nicht alle jubelten. Verteidiger argumentierten, die Beweise hätten nie zugelassen werden dürfen. Einer sagte, die USA hätten heimlich ein Land in Europa eingespannt, um die eigenen Datenschutzgesetze zu umgehen.",
+     "es": "Pero no todos aplaudieron. Los abogados defensores argumentaron que esas pruebas nunca debieron admitirse. Uno dijo que Estados Unidos había utilizado en secreto a un país europeo para eludir sus propias leyes de privacidad.",
+     "fr": "Mais tout le monde n'a pas applaudi. Des avocats ont soutenu que ces preuves n'auraient jamais dû être admises. L'un a dit que les États-Unis avaient secrètement enrôlé un pays européen pour contourner leurs propres lois sur la vie privée."
+    },
+    {
+     "at": 0.15,
+     "text": "And the FBI never arrested ANOM users inside the United States, where privacy protections are stronger. Australia's highest court, however, upheld the evidence in October twenty twenty-five.",
+     "cap": "And the FBI never arrested ANOM users inside the United States, where privacy protections are stronger. Australia's highest court, however, upheld the evidence in October twenty twenty-five.",
+     "de": "Und das FBI verhaftete keine ANOM-Nutzer in den USA selbst, wo der Datenschutz stärker ist. Australiens höchstes Gericht dagegen bestätigte die Beweise im Oktober 2025.",
+     "es": "Y el FBI nunca detuvo a usuarios de ANOM dentro de Estados Unidos, donde la privacidad está más protegida. En cambio, el tribunal supremo de Australia avaló las pruebas en octubre de 2025.",
+     "fr": "Et le FBI n'a jamais arrêté d'utilisateurs d'ANOM sur le sol américain, où la vie privée est mieux protégée. La plus haute cour australienne a toutefois validé ces preuves en octobre 2025."
+    },
+    {
+     "at": 0.15,
+     "text": "Legal experts have described the FBI's construction as a kind of legal Tetris: each piece placed in a different country, so that together they fit the rules.",
+     "cap": "Legal experts have described the FBI's construction as a kind of legal Tetris: each piece placed in a different country, so that together they fit the rules.",
+     "de": "Rechtsexperten beschrieben die Konstruktion des FBI als eine Art juristisches Tetris: Jedes Teil in einem anderen Land, damit sie zusammen in die Regeln passen.",
+     "es": "Expertos legales describieron la construcción del FBI como una especie de Tetris jurídico: cada pieza en un país distinto, para que juntas encajaran en las normas.",
+     "fr": "Des juristes ont décrit le montage du FBI comme une sorte de Tetris juridique : chaque pièce placée dans un pays différent, pour qu'ensemble elles rentrent dans les règles."
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "ethics"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "end",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "The biggest wiretap in history didn't break any encryption. It just built a phone criminals wanted, and let them sell it to each other.",
+     "cap": "The biggest wiretap in history didn't break any encryption. It just built a phone criminals wanted, and let them sell it to each other.",
+     "de": "Die größte Abhöraktion der Geschichte hat keine Verschlüsselung geknackt. Sie hat einfach ein Handy gebaut, das Kriminelle haben wollten, und sie es sich gegenseitig verkaufen lassen.",
+     "es": "La mayor escucha de la historia no rompió ningún cifrado. Simplemente fabricó un teléfono que los criminales querían, y dejó que se lo vendieran entre ellos.",
+     "fr": "La plus grande écoute de l'histoire n'a cassé aucun chiffrement. Elle a juste fabriqué un téléphone que les criminels voulaient, et les a laissés se le vendre entre eux."
+    },
+    {
+     "at": 0.15,
+     "text": "And it raises a question for all of us. If a phone can be built to watch criminals, the same idea can be used against anyone who trusts the wrong device.",
+     "cap": "And it raises a question for all of us. If a phone can be built to watch criminals, the same idea can be used against anyone who trusts the wrong device.",
+     "de": "Und es wirft eine Frage für uns alle auf. Wenn man ein Handy bauen kann, das Kriminelle überwacht, lässt sich dieselbe Idee gegen jeden einsetzen, der dem falschen Gerät vertraut.",
+     "es": "Y plantea una pregunta para todos. Si se puede fabricar un teléfono para vigilar a criminales, la misma idea puede usarse contra cualquiera que confíe en el dispositivo equivocado.",
+     "fr": "Et cela pose une question à chacun de nous. Si l'on peut fabriquer un téléphone pour surveiller des criminels, la même idée peut servir contre quiconque fait confiance au mauvais appareil."
+    },
+    {
+     "at": 0.15,
+     "text": "Was it brilliant police work, or a dangerous shortcut around privacy? Tell us in the comments.",
+     "cap": "Was it brilliant police work, or a dangerous shortcut around privacy? Tell us in the comments.",
+     "de": "War das geniale Polizeiarbeit oder eine gefährliche Abkürzung am Datenschutz vorbei? Schreib es in die Kommentare.",
+     "es": "¿Fue un trabajo policial brillante o un atajo peligroso para saltarse la privacidad? Cuéntanoslo en los comentarios.",
+     "fr": "Travail policier brillant, ou raccourci dangereux autour de la vie privée ? Dis-le en commentaire.",
+     "cta": true
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "end"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "id": "music",
+   "audio": "File:Rafael Krux - Lights - Creepy Ambient Suspense (cc-by) (filmmusic).mp3",
+   "from": 0,
+   "len": 180,
+   "gain": 0.55
+  }
+ ],
+ "hf": {
+  "style": "doku",
+  "custom": "hf_real"
+ },
+ "hf_open": {
+  "tpl": "plain",
+  "name": "hook"
+ },
+ "comic": {
+  "dir": "scripts/explainer/ep241",
+  "tag": "",
+  "title_until": "problem",
+  "look": "clean",
+  "events": {
+   "hook": [
+    1,
+    "almost"
+   ],
+   "safest": [
+    1,
+    "safest"
+   ],
+   "plan": [
+    1,
+    "plan"
+   ],
+   "fbi0": [
+    1,
+    "fbi"
+   ],
+   "problem": [
+    2,
+    "understand"
+   ],
+   "encrypted": [
+    2,
+    "encrypted"
+   ],
+   "phantom": [
+    2,
+    "phantom"
+   ],
+   "ramos": [
+    2,
+    "ramos"
+   ],
+   "nine": [
+    2,
+    "nine"
+   ],
+   "thousands": [
+    2,
+    "thousands"
+   ],
+   "invested": [
+    4,
+    "invested"
+   ],
+   "anom": [
+    4,
+    "anom"
+   ],
+   "deal": [
+    4,
+    "deal"
+   ],
+   "hundred": [
+    4,
+    "hundred"
+   ],
+   "idea": [
+    4,
+    "idea"
+   ],
+   "beers": [
+    4,
+    "beers"
+   ],
+   "outside": [
+    5,
+    "outside"
+   ],
+   "calculator": [
+    5,
+    "calculator"
+   ],
+   "master": [
+    5,
+    "master"
+   ],
+   "carbon": [
+    5,
+    "carbon"
+   ],
+   "test": [
+    6,
+    "test"
+   ],
+   "fifty": [
+    6,
+    "fifty"
+   ],
+   "realtime": [
+    6,
+    "real"
+   ],
+   "partner": [
+    7,
+    "partner"
+   ],
+   "monday": [
+    7,
+    "monday"
+   ],
+   "secret": [
+    7,
+    "secret"
+   ],
+   "lithuania": [
+    7,
+    "lithuania"
+   ],
+   "order": [
+    7,
+    "order"
+   ],
+   "sold": [
+    8,
+    "sold"
+   ],
+   "designed": [
+    8,
+    "designed"
+   ],
+   "seventeen": [
+    8,
+    "thousand"
+   ],
+   "vouched": [
+    8,
+    "vouched"
+   ],
+   "helped": [
+    8,
+    "helped"
+   ],
+   "encrochat": [
+    8,
+    "encrochat"
+   ],
+   "found": [
+    8,
+    "found"
+   ],
+   "ayik": [
+    9,
+    "ayik"
+   ],
+   "undercover": [
+    9,
+    "undercover"
+   ],
+   "public": [
+    9,
+    "public"
+   ],
+   "istanbul": [
+    9,
+    "istanbul"
+   ],
+   "twelve": [
+    10,
+    "twelve"
+   ],
+   "germany": [
+    10,
+    "germany"
+   ],
+   "million27": [
+    10,
+    "million"
+   ],
+   "pineapples": [
+    10,
+    "pineapples"
+   ],
+   "threats": [
+    10,
+    "threats"
+   ],
+   "warning": [
+    11,
+    "warning"
+   ],
+   "scam": [
+    11,
+    "scam"
+   ],
+   "deadline": [
+    11,
+    "deadline"
+   ],
+   "june": [
+    12,
+    "june"
+   ],
+   "eighthundred": [
+    12,
+    "arrests"
+   ],
+   "cocaine": [
+    12,
+    "cocaine"
+   ],
+   "europol": [
+    12,
+    "europol"
+   ],
+   "prosecutor": [
+    14,
+    "prosecutor"
+   ],
+   "beacons": [
+    14,
+    "beacons"
+   ],
+   "handcuffed": [
+    14,
+    "handcuffed"
+   ],
+   "cases": [
+    15,
+    "cases"
+   ],
+   "combined": [
+    15,
+    "combined"
+   ],
+   "extradited": [
+    15,
+    "extradited"
+   ],
+   "cheered": [
+    16,
+    "cheered"
+   ],
+   "coopted": [
+    16,
+    "coopted"
+   ],
+   "never": [
+    16,
+    "never"
+   ],
+   "highest": [
+    16,
+    "highest"
+   ],
+   "biggest": [
+    17,
+    "biggest"
+   ],
+   "brilliant": [
+    17,
+    "brilliant"
+   ],
+   "comments": [
+    17,
+    "comments"
+   ],
+   "e2e": [
+    3,
+    "matter"
+   ],
+   "noise": [
+    3,
+    "noise"
+   ],
+   "lock": [
+    3,
+    "lock"
+   ],
+   "theater": [
+    5,
+    "theater"
+   ],
+   "tripled": [
+    8,
+    "tripled"
+   ],
+   "wipe": [
+    8,
+    "wipe"
+   ],
+   "spain": [
+    10,
+    "seizure"
+   ],
+   "ironside": [
+    13,
+    "ironside"
+   ],
+   "raidday": [
+    13,
+    "raid"
+   ],
+   "sandiego": [
+    13,
+    "san"
+   ],
+   "labs": [
+    12,
+    "labs"
+   ],
+   "house": [
+    15,
+    "house"
+   ],
+   "facebook": [
+    9,
+    "facebook"
+   ],
+   "trustit": [
+    10,
+    "trust"
+   ],
+   "affidavit2": [
+    11,
+    "affidavit"
+   ],
+   "tetris": [
+    16,
+    "tetris"
+   ],
+   "question": [
+    17,
+    "question"
+   ]
+  },
+  "shots": [
+   {
+    "from": 0,
+    "img": "calc.jpg",
+    "zoom": [
+     1.0,
+     1.15
+    ],
+    "focus": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.5,
+      0.45
+     ]
+    ],
+    "fx": []
+   },
+   {
+    "from": "plan-0.3",
+    "img": "lounge.jpg",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "focus": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.45,
+      0.5
+     ]
+    ],
+    "fx": []
+   },
+   {
+    "from": "fbi0-0.6",
+    "img": "ops.jpg",
+    "zoom": [
+     1.0,
+     1.12
+    ],
+    "focus": [
+     [
+      0.5,
+      0.4
+     ],
+     [
+      0.5,
+      0.45
+     ]
+    ],
+    "fx": []
+   },
+   {
+    "from": "problem-0.3",
+    "img": "stream.jpg",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "focus": [
+     [
+      0.4,
+      0.5
+     ],
+     [
+      0.5,
+      0.5
+     ]
+    ],
+    "fx": [
+     {
+      "type": "title",
+      "at": "problem-0.2",
+      "until": "encrypted-0.3",
+      "kicker": "WIKI ROULETTE",
+      "txt": "The FBI's secret phone company"
+     }
+    ]
+   },
+   {
+    "from": "phantom-0.3",
+    "img": "office.jpg",
+    "zoom": [
+     1.0,
+     1.12
+    ],
+    "focus": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.55,
+      0.55
+     ]
+    ],
+    "fx": [
+     {
+      "type": "label",
+      "at": "phantom+0.4",
+      "txt": "PHANTOM SECURE · CEO ARRESTED 7 MARCH 2018",
+      "x": 0.5,
+      "y": 0.12,
+      "color": "#ffc857",
+      "until": "nine-0.4"
+     },
+     {
+      "type": "big",
+      "at": "nine-0.2",
+      "txt": "9 years",
+      "sub": "in prison and $80 million forfeited",
+      "size": 120
+     },
+     {
+      "type": "src",
+      "at": "ramos",
+      "txt": "U.S. Attorney S.D. California, 8 June 2021"
+     }
+    ]
+   },
+   {
+    "from": "thousands-0.3",
+    "img": "lounge.jpg",
+    "zoom": [
+     1.12,
+     1.25
+    ],
+    "focus": [
+     [
+      0.4,
+      0.5
+     ],
+     [
+      0.45,
+      0.55
+     ]
+    ],
+    "fx": []
+   },
+   {
+    "from": "e2e-0.3",
+    "img": "blueprint.jpg",
+    "zoom": [
+     1.08,
+     1.2
+    ],
+    "focus": [
+     [
+      0.3,
+      0.5
+     ],
+     [
+      0.25,
+      0.5
+     ]
+    ],
+    "fx": [
+     {
+      "type": "label",
+      "at": "noise-0.6",
+      "txt": "END-TO-END ENCRYPTION: POLICE SEE ONLY NOISE",
+      "x": 0.5,
+      "y": 0.12,
+      "color": "#ffc857"
+     }
+    ]
+   },
+   {
+    "from": "lock-1.2",
+    "img": "calc.jpg",
+    "zoom": [
+     1.1,
+     1.25
+    ],
+    "focus": [
+     [
+      0.45,
+      0.5
+     ],
+     [
+      0.5,
+      0.45
+     ]
+    ],
+    "fx": []
+   },
+   {
+    "from": "invested-0.3",
+    "img": "handover.jpg",
+    "zoom": [
+     1.0,
+     1.12
+    ],
+    "focus": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.5,
+      0.45
+     ]
+    ],
+    "fx": [
+     {
+      "type": "quote",
+      "at": "invested",
+      "until": "deal-0.4",
+      "txt": "had invested a substantial amount of money into the development of a new hardened encrypted device",
+      "who": "FBI affidavit (Nicholas Cheviron)"
+     }
+    ]
+   },
+   {
+    "from": "deal-0.3",
+    "img": "handover.jpg",
+    "zoom": [
+     1.15,
+     1.3
+    ],
+    "focus": [
+     [
+      0.45,
+      0.5
+     ],
+     [
+      0.5,
+      0.5
+     ]
+    ],
+    "fx": [
+     {
+      "type": "bars",
+      "at": "hundred-0.4",
+      "title": "WHAT THE INFORMANT GOT",
+      "max": 120000,
+      "hi": 0,
+      "items": [
+       [
+        "Payment",
+        120000,
+        "$120,000"
+       ],
+       [
+        "Expenses",
+        59000,
+        "$59,000"
+       ]
+      ]
+     },
+     {
+      "type": "label",
+      "at": "hundred+2.5",
+      "txt": "+ THE CHANCE OF A LIGHTER SENTENCE",
+      "x": 0.5,
+      "y": 0.88,
+      "color": "#ffc857"
+     },
+     {
+      "type": "src",
+      "at": "hundred",
+      "txt": "FBI affidavit, via The Register and Reuters (June 2021)"
+     }
+    ]
+   },
+   {
+    "from": "idea-0.3",
+    "img": "ops.jpg",
+    "zoom": [
+     1.12,
+     1.25
+    ],
+    "focus": [
+     [
+      0.3,
+      0.5
+     ],
+     [
+      0.35,
+      0.5
+     ]
+    ],
+    "fx": [
+     {
+      "type": "quote",
+      "at": "beers-1.6",
+      "txt": "Some of the best ideas come over a couple of beers.",
+      "who": "Reece Kershaw, Australian Federal Police"
+     }
+    ]
+   },
+   {
+    "from": "outside-0.3",
+    "img": "calc.jpg",
+    "zoom": [
+     1.15,
+     1.35
+    ],
+    "focus": [
+     [
+      0.6,
+      0.5
+     ],
+     [
+      0.62,
+      0.45
+     ]
+    ],
+    "fx": [
+     {
+      "type": "label",
+      "at": "calculator",
+      "txt": "ONLY A CALCULATOR ON THE HOME SCREEN",
+      "x": 0.5,
+      "y": 0.12,
+      "color": "#ffc857",
+      "until": "master-0.4"
+     }
+    ]
+   },
+   {
+    "from": "master-0.3",
+    "img": "blueprint.jpg",
+    "zoom": [
+     1.0,
+     1.12
+    ],
+    "focus": [
+     [
+      0.4,
+      0.5
+     ],
+     [
+      0.55,
+      0.5
+     ]
+    ],
+    "fx": [
+     {
+      "type": "quote",
+      "at": "carbon-0.4",
+      "txt": "like a blind carbon copy function in an email",
+      "who": "U.S. Department of Justice"
+     },
+     {
+      "type": "src",
+      "at": "carbon",
+      "txt": "U.S. Attorney S.D. California, 8 June 2021"
+     }
+    ]
+   },
+   {
+    "from": "theater-1.5",
+    "img": "blueprint.jpg",
+    "zoom": [
+     1.12,
+     1.28
+    ],
+    "focus": [
+     [
+      0.4,
+      0.5
+     ],
+     [
+      0.35,
+      0.5
+     ]
+    ],
+    "fx": [
+     {
+      "type": "quote",
+      "at": "theater-0.6",
+      "txt": "quite amusing security theater",
+      "who": "GrapheneOS developer, on the calculator trick"
+     }
+    ]
+   },
+   {
+    "from": "test-0.3",
+    "img": "yacht.jpg",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "focus": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.55,
+      0.5
+     ]
+    ],
+    "fx": [
+     {
+      "type": "big",
+      "at": "fifty-0.3",
+      "txt": "50 phones",
+      "sub": "test run in Australia, October 2018",
+      "size": 120,
+      "side": "right"
+     },
+     {
+      "type": "src",
+      "at": "fifty",
+      "txt": "The Register; Reuters; Wikipedia"
+     }
+    ]
+   },
+   {
+    "from": "partner-0.3",
+    "img": "server.jpg",
+    "zoom": [
+     1.0,
+     1.12
+    ],
+    "focus": [
+     [
+      0.6,
+      0.5
+     ],
+     [
+      0.7,
+      0.45
+     ]
+    ],
+    "fx": [
+     {
+      "type": "label",
+      "at": "monday",
+      "txt": "COPIES TO THE FBI: MON · WED · FRI",
+      "x": 0.5,
+      "y": 0.12,
+      "color": "#ffc857",
+      "until": "secret-0.4"
+     }
+    ]
+   },
+   {
+    "from": "secret-0.3",
+    "img": "server.jpg",
+    "zoom": [
+     1.15,
+     1.3
+    ],
+    "focus": [
+     [
+      0.7,
+      0.45
+     ],
+     [
+      0.72,
+      0.4
+     ]
+    ],
+    "fx": [
+     {
+      "type": "big",
+      "at": "lithuania-0.2",
+      "txt": "Lithuania",
+      "sub": "the secret third country, revealed in 2023",
+      "size": 120
+     },
+     {
+      "type": "src",
+      "at": "lithuania",
+      "txt": "404 Media (Joseph Cox), 11 Sept 2023"
+     }
+    ]
+   },
+   {
+    "from": "sold-0.3",
+    "img": "lounge.jpg",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "focus": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.55,
+      0.5
+     ]
+    ],
+    "fx": [
+     {
+      "type": "quote",
+      "at": "designed",
+      "until": "seventeen-0.4",
+      "txt": "designed by criminals for criminals",
+      "who": "how distributors marketed ANOM (U.S. DOJ)"
+     },
+     {
+      "type": "big",
+      "at": "seventeen-0.2",
+      "txt": "$1,700",
+      "sub": "per phone, six-month subscription",
+      "side": "right"
+     }
+    ]
+   },
+   {
+    "from": "helped-0.3",
+    "img": "office.jpg",
+    "zoom": [
+     1.12,
+     1.25
+    ],
+    "focus": [
+     [
+      0.4,
+      0.5
+     ],
+     [
+      0.45,
+      0.55
+     ]
+    ],
+    "fx": [
+     {
+      "type": "label",
+      "at": "encrochat",
+      "txt": "ENCROCHAT 2020 · SKY ECC 2021: TAKEN DOWN",
+      "x": 0.5,
+      "y": 0.12,
+      "color": "#ffc857"
+     }
+    ]
+   },
+   {
+    "from": "tripled-0.3",
+    "img": "lounge.jpg",
+    "zoom": [
+     1.12,
+     1.25
+    ],
+    "focus": [
+     [
+      0.55,
+      0.5
+     ],
+     [
+      0.6,
+      0.5
+     ]
+    ],
+    "fx": [
+     {
+      "type": "label",
+      "at": "tripled",
+      "txt": "AFTER SKY ECC FELL: SALES TRIPLED",
+      "x": 0.5,
+      "y": 0.12,
+      "color": "#ffc857",
+      "until": "wipe-0.4"
+     },
+     {
+      "type": "label",
+      "at": "wipe",
+      "txt": "DISTRIBUTORS HANDLED “WIPE REQUESTS”",
+      "x": 0.5,
+      "y": 0.88,
+      "color": "#ffc857"
+     }
+    ]
+   },
+   {
+    "from": "ayik-0.3",
+    "img": "yacht.jpg",
+    "zoom": [
+     1.08,
+     1.2
+    ],
+    "focus": [
+     [
+      0.5,
+      0.45
+     ],
+     [
+      0.45,
+      0.45
+     ]
+    ],
+    "fx": [
+     {
+      "type": "label",
+      "at": "ayik+0.3",
+      "txt": "HAKAN AYIK · UNWITTING PROMOTER",
+      "x": 0.5,
+      "y": 0.12,
+      "color": "#ffc857",
+      "until": "public-0.4"
+     },
+     {
+      "type": "src",
+      "at": "ayik",
+      "txt": "Wikipedia: Hakan Ayik; Australian Federal Police"
+     }
+    ]
+   },
+   {
+    "from": "public-0.3",
+    "img": "press.jpg",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "focus": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.5,
+      0.45
+     ]
+    ],
+    "fx": [
+     {
+      "type": "label",
+      "at": "istanbul",
+      "txt": "ARRESTED IN ISTANBUL · NOVEMBER 2023",
+      "x": 0.5,
+      "y": 0.12,
+      "color": "#ffc857"
+     }
+    ]
+   },
+   {
+    "from": "twelve-0.3",
+    "img": "worldmap.jpg",
+    "zoom": [
+     1.0,
+     1.15
+    ],
+    "focus": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.55,
+      0.4
+     ]
+    ],
+    "fx": [
+     {
+      "type": "big",
+      "at": "twelve+0.2",
+      "until": "germany-0.4",
+      "txt": "12,000+",
+      "sub": "phones · 300+ criminal groups · 100+ countries"
+     },
+     {
+      "type": "label",
+      "at": "germany",
+      "txt": "TOP: GERMANY · NETHERLANDS · SPAIN · AUSTRALIA · SERBIA",
+      "x": 0.5,
+      "y": 0.9,
+      "color": "#ffc857",
+      "until": "million27-0.6"
+     },
+     {
+      "type": "src",
+      "at": "twelve",
+      "txt": "U.S. DOJ, 8 June 2021; affidavit via NPR"
+     }
+    ]
+   },
+   {
+    "from": "million27-0.4",
+    "img": "stream.jpg",
+    "zoom": [
+     1.0,
+     1.12
+    ],
+    "focus": [
+     [
+      0.4,
+      0.5
+     ],
+     [
+      0.6,
+      0.5
+     ]
+    ],
+    "fx": [
+     {
+      "type": "big",
+      "at": "million27-0.2",
+      "until": "pineapples-0.6",
+      "txt": "27M",
+      "sub": "messages · 400,000+ photos"
+     }
+    ]
+   },
+   {
+    "from": "pineapples-0.6",
+    "img": "port.jpg",
+    "zoom": [
+     1.0,
+     1.15
+    ],
+    "focus": [
+     [
+      0.3,
+      0.55
+     ],
+     [
+      0.25,
+      0.6
+     ]
+    ],
+    "fx": [
+     {
+      "type": "label",
+      "at": "threats",
+      "txt": "150+ THREATS TO LIFE STOPPED",
+      "x": 0.5,
+      "y": 0.88,
+      "color": "#ffc857"
+     },
+     {
+      "type": "src",
+      "at": "pineapples",
+      "txt": "U.S. Attorney S.D. California, 8 June 2021"
+     }
+    ]
+   },
+   {
+    "from": "spain-0.3",
+    "img": "port.jpg",
+    "zoom": [
+     1.12,
+     1.3
+    ],
+    "focus": [
+     [
+      0.25,
+      0.6
+     ],
+     [
+      0.2,
+      0.62
+     ]
+    ],
+    "fx": [
+     {
+      "type": "big",
+      "at": "spain+0.6",
+      "txt": "1,595 kg",
+      "sub": "of cocaine in pineapples · Spain, 12 May 2021",
+      "size": 120,
+      "side": "right"
+     }
+    ]
+   },
+   {
+    "from": "trustit-0.6",
+    "img": "handover.jpg",
+    "zoom": [
+     1.1,
+     1.22
+    ],
+    "focus": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.55,
+      0.5
+     ]
+    ],
+    "fx": []
+   },
+   {
+    "from": "warning-0.3",
+    "img": "eye.jpg",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "focus": [
+     [
+      0.5,
+      0.4
+     ],
+     [
+      0.5,
+      0.45
+     ]
+    ],
+    "fx": [
+     {
+      "type": "label",
+      "at": "scam",
+      "txt": "29 MARCH 2021: BLOG CALLS ANOM A SCAM",
+      "x": 0.5,
+      "y": 0.12,
+      "color": "#ffc857",
+      "until": "deadline-1.5"
+     }
+    ]
+   },
+   {
+    "from": "deadline-2.0",
+    "img": "server.jpg",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "focus": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.55,
+      0.5
+     ]
+    ],
+    "fx": [
+     {
+      "type": "big",
+      "at": "deadline-1.5",
+      "txt": "7 June",
+      "sub": "2021: the Lithuanian court order runs out",
+      "size": 120
+     }
+    ]
+   },
+   {
+    "from": "affidavit2-0.3",
+    "img": "worldmap.jpg",
+    "zoom": [
+     1.12,
+     1.25
+    ],
+    "focus": [
+     [
+      0.5,
+      0.45
+     ],
+     [
+      0.45,
+      0.4
+     ]
+    ],
+    "fx": [
+     {
+      "type": "big",
+      "at": "affidavit2+1.5",
+      "txt": "~9,000",
+      "sub": "active ANOM phones, May 2021 (of ~11,800)",
+      "side": "right"
+     }
+    ]
+   },
+   {
+    "from": "june-0.3",
+    "img": "raid.jpg",
+    "zoom": [
+     1.0,
+     1.12
+    ],
+    "focus": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.55,
+      0.45
+     ]
+    ],
+    "fx": [
+     {
+      "type": "big",
+      "at": "eighthundred-0.3",
+      "until": "cocaine-0.4",
+      "txt": "800",
+      "sub": "arrests · 9,000+ officers · 700+ searches",
+      "side": "right"
+     }
+    ]
+   },
+   {
+    "from": "cocaine-0.4",
+    "img": "seized.jpg",
+    "zoom": [
+     1.0,
+     1.12
+    ],
+    "focus": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.5,
+      0.45
+     ]
+    ],
+    "fx": [
+     {
+      "type": "bars",
+      "at": "cocaine-0.2",
+      "until": "europol-0.6",
+      "title": "SEIZED, 7–8 JUNE 2021 (TONS)",
+      "max": 22,
+      "hi": 0,
+      "items": [
+       [
+        "Cocaine",
+        8,
+        "8+"
+       ],
+       [
+        "Cannabis",
+        22,
+        "22"
+       ]
+      ]
+     },
+     {
+      "type": "big",
+      "at": "cocaine+3.0",
+      "until": "europol-0.6",
+      "txt": "$48M+",
+      "sub": "in cash and cryptocurrency",
+      "side": "right"
+     },
+     {
+      "type": "label",
+      "at": "europol",
+      "txt": "“BIGGEST EVER” OPERATION AGAINST ENCRYPTED COMMUNICATION — EUROPOL",
+      "x": 0.5,
+      "y": 0.88,
+      "color": "#ffc857"
+     },
+     {
+      "type": "src",
+      "at": "cocaine",
+      "txt": "U.S. DOJ; Europol (June 2021)"
+     }
+    ]
+   },
+   {
+    "from": "labs-0.3",
+    "img": "seized.jpg",
+    "zoom": [
+     1.12,
+     1.25
+    ],
+    "focus": [
+     [
+      0.4,
+      0.5
+     ],
+     [
+      0.45,
+      0.5
+     ]
+    ],
+    "fx": [
+     {
+      "type": "label",
+      "at": "labs",
+      "txt": "50+ DRUG LABS · 2 TONS OF METH AND AMPHETAMINE",
+      "x": 0.5,
+      "y": 0.12,
+      "color": "#ffc857"
+     }
+    ]
+   },
+   {
+    "from": "ironside-0.3",
+    "img": "raid.jpg",
+    "zoom": [
+     1.12,
+     1.25
+    ],
+    "focus": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.45,
+      0.45
+     ]
+    ],
+    "fx": [
+     {
+      "type": "label",
+      "at": "ironside+0.3",
+      "txt": "AUSTRALIA: OPERATION IRONSIDE",
+      "x": 0.5,
+      "y": 0.12,
+      "color": "#ffc857",
+      "until": "raidday-0.4"
+     },
+     {
+      "type": "bars",
+      "at": "raidday-0.2",
+      "title": "AUSTRALIA, RAID DAY",
+      "max": 526,
+      "hi": 0,
+      "items": [
+       [
+        "Arrested",
+        224,
+        "224"
+       ],
+       [
+        "Charges",
+        526,
+        "526"
+       ],
+       [
+        "Weapons",
+        104,
+        "104"
+       ],
+       [
+        "Threats to kill acted on",
+        20,
+        "20"
+       ]
+      ]
+     },
+     {
+      "type": "src",
+      "at": "ironside",
+      "txt": "Australian Federal Police, 8 June 2021"
+     }
+    ]
+   },
+   {
+    "from": "sandiego-0.3",
+    "img": "court.jpg",
+    "zoom": [
+     1.08,
+     1.2
+    ],
+    "focus": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.55,
+      0.5
+     ]
+    ],
+    "fx": [
+     {
+      "type": "label",
+      "at": "sandiego+0.5",
+      "txt": "17 DISTRIBUTORS CHARGED · 8 DETAINED THAT NIGHT",
+      "x": 0.5,
+      "y": 0.12,
+      "color": "#ffc857"
+     }
+    ]
+   },
+   {
+    "from": "prosecutor-0.3",
+    "img": "calc.jpg",
+    "zoom": [
+     1.05,
+     1.2
+    ],
+    "focus": [
+     [
+      0.55,
+      0.5
+     ],
+     [
+      0.6,
+      0.5
+     ]
+    ],
+    "fx": [
+     {
+      "type": "quote",
+      "at": "beacons-2.5",
+      "until": "handcuffed-1.2",
+      "txt": "the very devices that these criminals were using to hide from law enforcement were actually beacons for law enforcement",
+      "who": "Randy Grossman, U.S. Attorney (acting)"
+     }
+    ]
+   },
+   {
+    "from": "handcuffed-1.0",
+    "img": "press.jpg",
+    "zoom": [
+     1.12,
+     1.25
+    ],
+    "focus": [
+     [
+      0.5,
+      0.45
+     ],
+     [
+      0.5,
+      0.4
+     ]
+    ],
+    "fx": [
+     {
+      "type": "quote",
+      "at": "handcuffed-0.6",
+      "txt": "they have handcuffed each other by endorsing and trusting AN0M",
+      "who": "Reece Kershaw, Australian Federal Police"
+     }
+    ]
+   },
+   {
+    "from": "cases-0.3",
+    "img": "court.jpg",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "focus": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.45,
+      0.5
+     ]
+    ],
+    "fx": [
+     {
+      "type": "big",
+      "at": "combined-0.4",
+      "txt": "307 years",
+      "sub": "combined sentences, 63 people, Australia (June 2024)",
+      "size": 110
+     },
+     {
+      "type": "src",
+      "at": "cases",
+      "txt": "Australian Federal Police, 27 June 2024; U.S. DOJ"
+     }
+    ]
+   },
+   {
+    "from": "extradited-0.6",
+    "img": "press.jpg",
+    "zoom": [
+     1.12,
+     1.25
+    ],
+    "focus": [
+     [
+      0.4,
+      0.5
+     ],
+     [
+      0.45,
+      0.5
+     ]
+    ],
+    "fx": [
+     {
+      "type": "label",
+      "at": "extradited",
+      "txt": "USA: ALL 8 EXTRADITED DISTRIBUTORS PLEADED GUILTY",
+      "x": 0.5,
+      "y": 0.12,
+      "color": "#ffc857"
+     }
+    ]
+   },
+   {
+    "from": "house-2.2",
+    "img": "yacht.jpg",
+    "zoom": [
+     1.15,
+     1.3
+    ],
+    "focus": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.55,
+      0.5
+     ]
+    ],
+    "fx": [
+     {
+      "type": "quote",
+      "at": "house-1.5",
+      "txt": "I can take going to jail, but don't take my house.",
+      "who": "an ANOM offender, quoted by the Australian Federal Police"
+     }
+    ]
+   },
+   {
+    "from": "cheered-0.3",
+    "img": "eye.jpg",
+    "zoom": [
+     1.06,
+     1.18
+    ],
+    "focus": [
+     [
+      0.5,
+      0.45
+     ],
+     [
+      0.5,
+      0.4
+     ]
+    ],
+    "fx": [
+     {
+      "type": "quote",
+      "at": "coopted-0.6",
+      "until": "never-0.5",
+      "txt": "secretly co-opted a country in Europe in an attempt to circumvent our privacy laws",
+      "who": "Patrick Griffin, defense lawyer (404 Media)"
+     }
+    ]
+   },
+   {
+    "from": "never-0.3",
+    "img": "court.jpg",
+    "zoom": [
+     1.12,
+     1.25
+    ],
+    "focus": [
+     [
+      0.6,
+      0.5
+     ],
+     [
+      0.65,
+      0.5
+     ]
+    ],
+    "fx": [
+     {
+      "type": "label",
+      "at": "highest",
+      "txt": "AUSTRALIA'S HIGH COURT UPHELD THE EVIDENCE · OCT 2025",
+      "x": 0.5,
+      "y": 0.12,
+      "color": "#ffc857"
+     }
+    ]
+   },
+   {
+    "from": "tetris-0.4",
+    "img": "blueprint.jpg",
+    "zoom": [
+     1.12,
+     1.25
+    ],
+    "focus": [
+     [
+      0.6,
+      0.5
+     ],
+     [
+      0.65,
+      0.5
+     ]
+    ],
+    "fx": [
+     {
+      "type": "label",
+      "at": "tetris",
+      "txt": "“LEGAL TETRIS”",
+      "x": 0.5,
+      "y": 0.12,
+      "color": "#ffc857",
+      "until": "highest-0.5"
+     },
+     {
+      "type": "src",
+      "at": "tetris",
+      "txt": "Lawfare: Legal Tetris and the FBI's ANOM program"
+     }
+    ]
+   },
+   {
+    "from": "biggest-0.3",
+    "img": "calc.jpg",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "focus": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.5,
+      0.5
+     ]
+    ],
+    "fx": []
+   },
+   {
+    "from": "question-0.3",
+    "img": "eye.jpg",
+    "zoom": [
+     1.08,
+     1.18
+    ],
+    "focus": [
+     [
+      0.5,
+      0.45
+     ],
+     [
+      0.5,
+      0.4
+     ]
+    ],
+    "fx": []
+   },
+   {
+    "from": "brilliant-0.3",
+    "img": "calc.jpg",
+    "zoom": [
+     1.08,
+     1.12
+    ],
+    "focus": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.5,
+      0.5
+     ]
+    ],
+    "fx": []
+   }
+  ],
+  "cues": [],
+  "end": [
+   {
+    "type": "label",
+    "at": "comments-0.6",
+    "txt": "Brilliant police work or a dangerous shortcut? 👇",
+    "x": 0.5,
+    "y": 0.14,
+    "color": "#fff"
+   }
+  ]
+ }
+}
