@@ -246,7 +246,7 @@ def main():
             if k in led and hold(yt, led[k]['id']): led[k].pop('publishAt', None); json.dump(led, open(LEDGER, 'w'), indent=1, ensure_ascii=False)
         return
     if 'topics' in args:                                # yt_upload.py topics: most-viewed recent videos of comparable explainer channels (read-only research)
-        yt = youtube(); since = (datetime.datetime.utcnow() - datetime.timedelta(days=730)).strftime('%Y-%m-%dT00:00:00Z')
+        yt = youtube(); since = (dt.datetime.utcnow() - dt.timedelta(days=730)).strftime('%Y-%m-%dT00:00:00Z')
         for h in ['Simplicissimus', 'Wendoverproductions', 'halfasinteresting', 'PolyMatter', 'businesscasual', 'johnnyharris', 'EconomicsExplained', 'TheInfographicsShow']:
             ch = yt.channels().list(part='id,statistics', forHandle=h).execute().get('items', [])
             if not ch: print(f'== @{h}: not found'); continue
