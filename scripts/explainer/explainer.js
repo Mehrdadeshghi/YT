@@ -11,7 +11,7 @@ const T = x => { if (typeof x === 'number') return x; if (x === 'end') return EN
 const VID = {}; await Promise.all([...new Set(C.shots.filter(s => s.vid).map(s => s.vid))].map(f => new Promise((r, j) => { const v = document.createElement('video'); v.muted = true; v.preload = 'auto'; v.playsInline = true; v.addEventListener('loadeddata', () => { VID[f] = v; r(); }, { once: true }); v.addEventListener('error', () => j(new Error('missing ' + f)), { once: true }); v.src = '/' + C.dir + '/' + f; })));
 async function vidFrame(v, ct) { ct = Math.min(Math.max(0, ct), v.duration - .04); if (Math.abs(v.currentTime - ct) < 1e-4 && v.readyState >= 2) return; await new Promise(r => { v.addEventListener('seeked', r, { once: true }); v.currentTime = ct; }); if (v.requestVideoFrameCallback) await new Promise(r => { let d = false; v.requestVideoFrameCallback(() => { d = true; r(); }); setTimeout(() => { if (!d) r(); }, 150); }); }
 const IMG = {}; await Promise.all([...new Set(C.shots.filter(s => s.img).map(s => s.img))].map(f => new Promise((r, j) => { const im = new Image(); im.onload = () => { IMG[f] = im; r(); }; im.onerror = () => j(new Error('missing ' + f)); im.src = '/' + C.dir + '/' + f; })));
-const SH = C.shots.map(s => ({ ...s, t0: T(s.from) })); for (let i = 0; i < SH.length; i++) SH[i].t1 = i + 1 < SH.length ? SH[i + 1].t0 : END + .5;
+const SH = C.shots.map(s => ({ ...s, t0: T(s.from) })).sort((a, b) => a.t0 - b.t0);   // shots play in time order, whatever order the list has for (let i = 0; i < SH.length; i++) SH[i].t1 = i + 1 < SH.length ? SH[i + 1].t0 : END + .5;
 const XF = .7;   // crossfade seconds
 async function drawImg(s, t, a) {
   if (s.vid) await vidFrame(VID[s.vid], (t - s.t0) * (s.rate || 1) + (s.vstart || 0));

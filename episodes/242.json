@@ -1,0 +1,2164 @@
+{
+ "ep": 242,
+ "title": "The Bangladesh Bank heist",
+ "format": "longform",
+ "wide": true,
+ "engine": "hyperframes",
+ "voice": "gemini",
+ "gemini_voice": "Charon",
+ "gemini_wpm": 100,
+ "speed": 1.0,
+ "gemini_style": "A real person telling a friend a gripping true story, recorded close to the mic. Conversational and warm, natural pace changes, small breaths, emphasis on surprising words; never an announcer.",
+ "mood": "calm",
+ "prog": 0,
+ "langs": [
+  "en",
+  "de",
+  "es",
+  "fr"
+ ],
+ "hook": [],
+ "cta": {
+  "q": "Could this still happen today?"
+ },
+ "vo_open": [],
+ "scenes": [
+  {
+   "dur": 1.0,
+   "beat": "hook",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "In February twenty sixteen, hackers sent thirty-five orders to move nine hundred fifty-one million dollars out of Bangladesh's central bank.",
+     "cap": "In February twenty sixteen, hackers sent thirty-five orders to move nine hundred fifty-one million dollars out of Bangladesh's central bank.",
+     "de": "Im Februar 2016 schickten Hacker fünfunddreißig Aufträge, um neunhunderteinundfünfzig Millionen Dollar aus der Zentralbank von Bangladesch zu holen.",
+     "es": "En febrero de 2016, unos hackers enviaron treinta y cinco órdenes para sacar novecientos cincuenta y un millones de dólares del banco central de Bangladés.",
+     "fr": "En février 2016, des pirates ont envoyé trente-cinq ordres pour sortir neuf cent cinquante et un millions de dollars de la banque centrale du Bangladesh."
+    },
+    {
+     "at": 0.15,
+     "text": "Most of it never left. Not because of a firewall. Because of a street name, and a spelling mistake.",
+     "cap": "Most of it never left. Not because of a firewall. Because of a street name, and a spelling mistake.",
+     "de": "Das meiste kam nie an. Nicht wegen einer Firewall. Wegen eines Straßennamens und eines Rechtschreibfehlers.",
+     "es": "La mayor parte nunca salió. No por un cortafuegos. Por el nombre de una calle y una falta de ortografía.",
+     "fr": "La plupart n'est jamais partie. Pas à cause d'un pare-feu. À cause d'un nom de rue, et d'une faute d'orthographe."
+    },
+    {
+     "at": 0.15,
+     "text": "And the strangest part? The bank only noticed because its printer stopped working.",
+     "cap": "And the strangest part? The bank only noticed because its printer stopped working.",
+     "de": "Und das Seltsamste? Die Bank merkte es nur, weil ihr Drucker nicht mehr funktionierte.",
+     "es": "¿Y lo más extraño? El banco solo se dio cuenta porque su impresora dejó de funcionar.",
+     "fr": "Et le plus étrange ? La banque ne l'a remarqué que parce que son imprimante est tombée en panne."
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "hook"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "email",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "It started a year earlier, with a job application. On January twenty-ninth, twenty fifteen, a man calling himself Rasel Ahlam emailed sixteen employees of the bank, asking about a job, with a link to his CV.",
+     "cap": "It started a year earlier, with a job application. On January twenty-ninth, twenty fifteen, a man calling himself Rasel Ahlam emailed sixteen employees of the bank, asking about a job, with a link to his CV.",
+     "de": "Es begann ein Jahr früher, mit einer Bewerbung. Am 29. Januar 2015 schrieb ein Mann namens Rasel Ahlam sechzehn Angestellten der Bank, fragte nach einem Job und schickte einen Link zu seinem Lebenslauf.",
+     "es": "Empezó un año antes, con una solicitud de empleo. El 29 de enero de 2015, un hombre que se hacía llamar Rasel Ahlam escribió a dieciséis empleados del banco preguntando por un trabajo, con un enlace a su currículum.",
+     "fr": "Tout a commencé un an plus tôt, avec une candidature. Le 29 janvier 2015, un homme se présentant comme Rasel Ahlam a écrit à seize employés de la banque pour un emploi, avec un lien vers son CV."
+    },
+    {
+     "at": 0.15,
+     "text": "Rasel Ahlam did not exist. And at least one employee clicked.",
+     "cap": "Rasel Ahlam did not exist. And at least one employee clicked.",
+     "de": "Rasel Ahlam existierte nicht. Und mindestens ein Angestellter klickte.",
+     "es": "Rasel Ahlam no existía. Y al menos un empleado hizo clic.",
+     "fr": "Rasel Ahlam n'existait pas. Et au moins un employé a cliqué."
+    },
+    {
+     "at": 0.15,
+     "text": "The emails came from an ordinary Gmail address. Years later, the FBI would trace it.",
+     "cap": "The emails came from an ordinary Gmail address. Years later, the FBI would trace it.",
+     "de": "Die Mails kamen von einer gewöhnlichen Gmail-Adresse. Jahre später sollte das FBI sie zurückverfolgen.",
+     "es": "Los correos venían de una dirección de Gmail normal. Años después, el FBI la rastrearía.",
+     "fr": "Les e-mails venaient d'une banale adresse Gmail. Des années plus tard, le FBI allait la remonter."
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "email"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "inside",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "Once inside, the hackers took their time. They learned how the bank sent money through SWIFT, the global system banks use to talk to each other.",
+     "cap": "Once inside, the hackers took their time. They learned how the bank sent money through SWIFT, the global system banks use to talk to each other.",
+     "de": "Einmal drin, ließen sich die Hacker Zeit. Sie lernten, wie die Bank Geld über SWIFT verschickte, das weltweite System, über das Banken miteinander kommunizieren.",
+     "es": "Una vez dentro, los hackers se tomaron su tiempo. Aprendieron cómo el banco enviaba dinero por SWIFT, el sistema mundial con el que los bancos se comunican.",
+     "fr": "Une fois à l'intérieur, les pirates ont pris leur temps. Ils ont appris comment la banque envoyait de l'argent via SWIFT, le système mondial par lequel les banques communiquent."
+    },
+    {
+     "at": 0.15,
+     "text": "And they changed one small thing. Every SWIFT message the bank sent was printed out on a printer in a secure room. The hackers' software made sure that printer would stay silent.",
+     "cap": "And they changed one small thing. Every SWIFT message the bank sent was printed out on a printer in a secure room. The hackers' software made sure that printer would stay silent.",
+     "de": "Und sie änderten eine Kleinigkeit. Jede SWIFT-Nachricht der Bank wurde in einem gesicherten Raum ausgedruckt. Die Software der Hacker sorgte dafür, dass dieser Drucker still blieb.",
+     "es": "Y cambiaron una pequeña cosa. Cada mensaje SWIFT que enviaba el banco se imprimía en una sala segura. El programa de los hackers hizo que esa impresora se quedara en silencio.",
+     "fr": "Et ils ont changé un petit détail. Chaque message SWIFT de la banque était imprimé dans une salle sécurisée. Le logiciel des pirates a fait en sorte que cette imprimante reste muette."
+    },
+    {
+     "at": 0.15,
+     "text": "To understand why that matters: SWIFT doesn't move money itself. It sends messages, and banks trust those messages. If a message from Bangladesh's central bank says pay this account, the bank on the other end pays.",
+     "cap": "To understand why that matters: SWIFT doesn't move money itself. It sends messages, and banks trust those messages. If a message from Bangladesh's central bank says pay this account, the bank on the other end pays.",
+     "de": "Warum das wichtig ist: SWIFT bewegt selbst kein Geld. Es verschickt Nachrichten, und Banken vertrauen diesen Nachrichten. Wenn eine Nachricht der Zentralbank von Bangladesch sagt: Zahle an dieses Konto, dann zahlt die Bank am anderen Ende.",
+     "es": "Para entender por qué importa: SWIFT no mueve dinero. Envía mensajes, y los bancos confían en esos mensajes. Si un mensaje del banco central de Bangladés dice paga a esta cuenta, el banco del otro lado paga.",
+     "fr": "Pour comprendre pourquoi c'est important : SWIFT ne déplace pas l'argent. Il envoie des messages, et les banques font confiance à ces messages. Si un message de la banque centrale du Bangladesh dit : payez ce compte, la banque à l'autre bout paie."
+    },
+    {
+     "at": 0.15,
+     "text": "The printer was the bank's paper trail, a printed copy of every order. Without it, nobody in Dhaka would see what was being sent in their name.",
+     "cap": "The printer was the bank's paper trail, a printed copy of every order. Without it, nobody in Dhaka would see what was being sent in their name.",
+     "de": "Der Drucker war die Papierspur der Bank, ein Ausdruck jedes Auftrags. Ohne ihn würde in Dhaka niemand sehen, was in ihrem Namen verschickt wurde.",
+     "es": "La impresora era el rastro en papel del banco, una copia impresa de cada orden. Sin ella, nadie en Daca vería lo que se enviaba en su nombre.",
+     "fr": "L'imprimante, c'était la trace papier de la banque, une copie imprimée de chaque ordre. Sans elle, personne à Dacca ne verrait ce qui était envoyé en son nom."
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "inside"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "timing",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "Then they waited for the perfect moment.",
+     "cap": "Then they waited for the perfect moment.",
+     "de": "Dann warteten sie auf den perfekten Moment.",
+     "es": "Luego esperaron el momento perfecto.",
+     "fr": "Puis ils ont attendu le moment parfait."
+    },
+    {
+     "at": 0.15,
+     "text": "They struck on Thursday, February fourth, twenty sixteen, at eight thirty-six in the evening, Dhaka time. In Bangladesh, the weekend is Friday and Saturday, so the bank was about to close. But in New York, at the Federal Reserve, it was a normal Thursday morning.",
+     "cap": "They struck on Thursday, February fourth, twenty sixteen, at eight thirty-six in the evening, Dhaka time. In Bangladesh, the weekend is Friday and Saturday, so the bank was about to close. But in New York, at the Federal Reserve, it was a normal Thursday morning.",
+     "de": "Sie schlugen am Donnerstag, dem 4. Februar 2016, um 20:36 Uhr Ortszeit Dhaka zu. In Bangladesch ist Freitag und Samstag Wochenende, die Bank machte also gerade zu. Aber in New York, bei der Federal Reserve, war ein ganz normaler Donnerstagmorgen.",
+     "es": "Atacaron el jueves 4 de febrero de 2016, a las ocho y treinta y seis de la tarde, hora de Daca. En Bangladés el fin de semana es viernes y sábado, así que el banco estaba a punto de cerrar. Pero en Nueva York, en la Reserva Federal, era un jueves por la mañana normal.",
+     "fr": "Ils ont frappé le jeudi 4 février 2016 à vingt heures trente-six, heure de Dacca. Au Bangladesh, le week-end tombe le vendredi et le samedi : la banque allait fermer. Mais à New York, à la Réserve fédérale, c'était un jeudi matin ordinaire."
+    },
+    {
+     "at": 0.15,
+     "text": "By the time Bangladesh came back, New York would be on its weekend. And Monday was Lunar New Year, a holiday in the Philippines, where the money was headed. Days without anyone answering the phone.",
+     "cap": "By the time Bangladesh came back, New York would be on its weekend. And Monday was Lunar New Year, a holiday in the Philippines, where the money was headed. Days without anyone answering the phone.",
+     "de": "Wenn Bangladesch zurückkam, hätte New York Wochenende. Und Montag war Mondneujahr, ein Feiertag auf den Philippinen, wo das Geld hin sollte. Tage, an denen niemand ans Telefon ging.",
+     "es": "Cuando Bangladés volviera, Nueva York estaría de fin de semana. Y el lunes era Año Nuevo Lunar, festivo en Filipinas, adonde iba el dinero. Días sin que nadie contestara al teléfono.",
+     "fr": "Quand le Bangladesh reprendrait, New York serait en week-end. Et le lundi était le Nouvel An lunaire, férié aux Philippines, où l'argent devait arriver. Des jours sans que personne ne réponde au téléphone."
+    },
+    {
+     "at": 0.15,
+     "text": "A security expert later told the BBC: so you see the elegance of the attack.",
+     "cap": "A security expert later told the BBC: so you see the elegance of the attack.",
+     "de": "Ein Sicherheitsexperte sagte später der BBC: Da sieht man die Eleganz des Angriffs.",
+     "es": "Un experto en seguridad dijo después a la BBC: así ves la elegancia del ataque.",
+     "fr": "Un expert en sécurité a dit plus tard à la BBC : on voit là toute l'élégance de l'attaque."
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "timing"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "orders",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "Like many countries, Bangladesh kept part of its national savings, its foreign reserves, in dollars at the Federal Reserve Bank of New York. That's the money the hackers were after.",
+     "cap": "Like many countries, Bangladesh kept part of its national savings, its foreign reserves, in dollars at the Federal Reserve Bank of New York. That's the money the hackers were after.",
+     "de": "Wie viele Länder hatte Bangladesch einen Teil seiner Ersparnisse, seiner Devisenreserven, in Dollar bei der Federal Reserve Bank of New York liegen. Genau auf dieses Geld hatten es die Hacker abgesehen.",
+     "es": "Como muchos países, Bangladés guardaba parte de sus ahorros nacionales, sus reservas de divisas, en dólares en la Reserva Federal de Nueva York. Ese era el dinero que buscaban los hackers.",
+     "fr": "Comme beaucoup de pays, le Bangladesh gardait une partie de son épargne nationale, ses réserves de change, en dollars à la Réserve fédérale de New York. C'est cet argent que visaient les pirates."
+    },
+    {
+     "at": 0.15,
+     "text": "At first, the Federal Reserve rejected all thirty-five orders, because they were formatted wrong. So the hackers fixed them, and sent them again.",
+     "cap": "At first, the Federal Reserve rejected all thirty-five orders, because they were formatted wrong. So the hackers fixed them, and sent them again.",
+     "de": "Zuerst lehnte die Federal Reserve alle fünfunddreißig Aufträge ab, weil sie falsch formatiert waren. Also korrigierten die Hacker sie und schickten sie erneut.",
+     "es": "Al principio, la Reserva Federal rechazó las treinta y cinco órdenes porque tenían un formato erróneo. Así que los hackers las corrigieron y las volvieron a enviar.",
+     "fr": "D'abord, la Réserve fédérale a rejeté les trente-cinq ordres, mal formatés. Alors les pirates les ont corrigés, et renvoyés."
+    },
+    {
+     "at": 0.15,
+     "text": "Over about four hours, the hackers sent thirty-five payment orders, worth nine hundred fifty-one million dollars, to the Federal Reserve Bank of New York.",
+     "cap": "Over about four hours, the hackers sent thirty-five payment orders, worth nine hundred fifty-one million dollars, to the Federal Reserve Bank of New York.",
+     "de": "In etwa vier Stunden schickten die Hacker fünfunddreißig Zahlungsaufträge über neunhunderteinundfünfzig Millionen Dollar an die Federal Reserve Bank of New York.",
+     "es": "En unas cuatro horas, los hackers enviaron treinta y cinco órdenes de pago por novecientos cincuenta y un millones de dólares a la Reserva Federal de Nueva York.",
+     "fr": "En quatre heures environ, les pirates ont envoyé trente-cinq ordres de paiement, pour neuf cent cinquante et un millions de dollars, à la Réserve fédérale de New York."
+    },
+    {
+     "at": 0.15,
+     "text": "Five of them went through. One hundred one million dollars. Eighty-one million went to four accounts at a bank branch in Manila, on Jupiter Street. The accounts had been opened nine months earlier, and never used. Twenty million went to Sri Lanka.",
+     "cap": "Five of them went through. One hundred one million dollars. Eighty-one million went to four accounts at a bank branch in Manila, on Jupiter Street. The accounts had been opened nine months earlier, and never used. Twenty million went to Sri Lanka.",
+     "de": "Fünf gingen durch. Hunderteine Million Dollar. Einundachtzig Millionen gingen auf vier Konten in einer Bankfiliale in Manila, in der Jupiter Street. Die Konten waren neun Monate vorher eröffnet und nie benutzt worden. Zwanzig Millionen gingen nach Sri Lanka.",
+     "es": "Cinco pasaron. Ciento un millones de dólares. Ochenta y un millones fueron a cuatro cuentas en una sucursal de Manila, en la calle Jupiter. Las cuentas se habían abierto nueve meses antes y nunca se habían usado. Veinte millones fueron a Sri Lanka.",
+     "fr": "Cinq sont passés. Cent un millions de dollars. Quatre-vingt-un millions sont allés sur quatre comptes d'une agence de Manille, rue Jupiter. Les comptes avaient été ouverts neuf mois plus tôt, jamais utilisés. Vingt millions sont partis au Sri Lanka."
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "orders"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "printer",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "And the bank? It had no idea.",
+     "cap": "And the bank? It had no idea.",
+     "de": "Und die Bank? Ahnte nichts.",
+     "es": "¿Y el banco? No tenía ni idea.",
+     "fr": "Et la banque ? Elle n'en savait rien."
+    },
+    {
+     "at": 0.15,
+     "text": "At eight forty-five on Friday morning, staff found the SWIFT printer wasn't working. The duty manager later told police: we assumed it was a common problem, just like any other day.",
+     "cap": "At eight forty-five on Friday morning, staff found the SWIFT printer wasn't working. The duty manager later told police: we assumed it was a common problem, just like any other day.",
+     "de": "Am Freitag um 8:45 Uhr merkten Mitarbeiter, dass der SWIFT-Drucker nicht funktionierte. Der diensthabende Leiter sagte später der Polizei: Wir hielten es für ein gewöhnliches Problem, wie an jedem anderen Tag.",
+     "es": "El viernes a las ocho y cuarenta y cinco de la mañana, el personal vio que la impresora SWIFT no funcionaba. El responsable de turno dijo luego a la policía: pensamos que era un problema común, como cualquier otro día.",
+     "fr": "Vendredi à huit heures quarante-cinq, le personnel a vu que l'imprimante SWIFT ne marchait pas. Le responsable de garde a dit ensuite à la police : nous avons cru à un problème banal, comme tous les jours."
+    },
+    {
+     "at": 0.15,
+     "text": "On Saturday, the SWIFT software wouldn't even start. It said a file is missing or changed. When they finally printed the messages, around half past twelve, they saw what had happened. They emailed, called and faxed the Federal Reserve. But it was the weekend in New York. Nobody answered.",
+     "cap": "On Saturday, the SWIFT software wouldn't even start. It said a file is missing or changed. When they finally printed the messages, around half past twelve, they saw what had happened. They emailed, called and faxed the Federal Reserve. But it was the weekend in New York. Nobody answered.",
+     "de": "Am Samstag startete die SWIFT-Software gar nicht mehr. Sie meldete: Eine Datei fehlt oder wurde verändert. Als sie die Nachrichten gegen halb eins endlich druckten, sahen sie, was passiert war. Sie mailten, riefen an und faxten an die Federal Reserve. Aber in New York war Wochenende. Niemand antwortete.",
+     "es": "El sábado, el programa SWIFT ni siquiera arrancaba. Decía: falta un archivo o ha sido modificado. Cuando por fin imprimieron los mensajes, hacia las doce y media, vieron lo que había pasado. Enviaron correos, llamaron y mandaron faxes a la Reserva Federal. Pero en Nueva York era fin de semana. Nadie respondió.",
+     "fr": "Le samedi, le logiciel SWIFT ne démarrait même plus. Il affichait : un fichier manque ou a été modifié. Quand ils ont enfin imprimé les messages, vers midi et demi, ils ont vu ce qui s'était passé. Ils ont envoyé des e-mails, appelé et faxé la Réserve fédérale. Mais à New York, c'était le week-end. Personne n'a répondu."
+    },
+    {
+     "at": 0.15,
+     "text": "Bangladesh's urgent message finally reached the Federal Reserve on Monday, around one in the morning, New York time. And in Manila, Monday was a holiday.",
+     "cap": "Bangladesh's urgent message finally reached the Federal Reserve on Monday, around one in the morning, New York time. And in Manila, Monday was a holiday.",
+     "de": "Die dringende Nachricht aus Bangladesch erreichte die Federal Reserve schließlich am Montag gegen ein Uhr nachts New Yorker Zeit. Und in Manila war Montag Feiertag.",
+     "es": "El mensaje urgente de Bangladés llegó por fin a la Reserva Federal el lunes, hacia la una de la madrugada, hora de Nueva York. Y en Manila, el lunes era festivo.",
+     "fr": "Le message urgent du Bangladesh est enfin arrivé à la Réserve fédérale le lundi vers une heure du matin, heure de New York. Et à Manille, le lundi était férié."
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "printer"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "jupiter",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "So why didn't the hackers get the other eight hundred fifty million? Remember that bank branch on Jupiter Street?",
+     "cap": "So why didn't the hackers get the other eight hundred fifty million? Remember that bank branch on Jupiter Street?",
+     "de": "Warum bekamen die Hacker die anderen achthundertfünfzig Millionen nicht? Erinnerst du dich an die Filiale in der Jupiter Street?",
+     "es": "Entonces, ¿por qué no se llevaron los otros ochocientos cincuenta millones? ¿Recuerdas la sucursal de la calle Jupiter?",
+     "fr": "Alors pourquoi les pirates n'ont-ils pas eu les huit cent cinquante millions restants ? Tu te souviens de l'agence de la rue Jupiter ?"
+    },
+    {
+     "at": 0.15,
+     "text": "As Reuters reported, by chance, Jupiter was also the name of an oil tanker and a shipping company under United States sanctions against Iran. The word triggered a sanctions check at the Federal Reserve, and the remaining payments were held.",
+     "cap": "As Reuters reported, by chance, Jupiter was also the name of an oil tanker and a shipping company under United States sanctions against Iran. The word triggered a sanctions check at the Federal Reserve, and the remaining payments were held.",
+     "de": "Wie Reuters berichtete, war Jupiter zufällig auch der Name eines Öltankers und einer Reederei, gegen die US-Sanktionen wegen Iran liefen. Das Wort löste bei der Federal Reserve eine Sanktionsprüfung aus, und die restlichen Zahlungen wurden angehalten.",
+     "es": "Según informó Reuters, por casualidad Jupiter era también el nombre de un petrolero y de una naviera sancionados por Estados Unidos por sus vínculos con Irán. La palabra activó una revisión de sanciones en la Reserva Federal, y los demás pagos quedaron retenidos.",
+     "fr": "Comme l'a rapporté Reuters, Jupiter était par hasard aussi le nom d'un pétrolier et d'une compagnie maritime visés par des sanctions américaines contre l'Iran. Le mot a déclenché un contrôle de sanctions à la Réserve fédérale, et les autres paiements ont été bloqués."
+    },
+    {
+     "at": 0.15,
+     "text": "One source called it a total fluke.",
+     "cap": "One source called it a total fluke.",
+     "de": "Eine Quelle nannte es reinen Zufall.",
+     "es": "Una fuente lo calificó de pura chiripa.",
+     "fr": "Une source a parlé d'un pur coup de chance."
+    },
+    {
+     "at": 0.15,
+     "text": "Without that coincidence, almost a billion dollars could have been gone.",
+     "cap": "Without that coincidence, almost a billion dollars could have been gone.",
+     "de": "Ohne diesen Zufall wäre fast eine Milliarde Dollar weg gewesen.",
+     "es": "Sin esa coincidencia, casi mil millones de dólares podrían haber desaparecido.",
+     "fr": "Sans cette coïncidence, près d'un milliard de dollars aurait pu disparaître."
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "jupiter"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "typo",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "And the twenty million to Sri Lanka? That was the spelling mistake.",
+     "cap": "And the twenty million to Sri Lanka? That was the spelling mistake.",
+     "de": "Und die zwanzig Millionen nach Sri Lanka? Das war der Rechtschreibfehler.",
+     "es": "¿Y los veinte millones a Sri Lanka? Eso fue la falta de ortografía.",
+     "fr": "Et les vingt millions pour le Sri Lanka ? Ça, c'était la faute d'orthographe."
+    },
+    {
+     "at": 0.15,
+     "text": "The money was meant for the Shalika Foundation. But the hackers wrote Fandation. A bank in Sri Lanka found the transfer suspiciously large and asked Deutsche Bank, which was routing the payment. Deutsche Bank stopped it. All twenty million came back.",
+     "cap": "The money was meant for the Shalika Foundation. But the hackers wrote Fandation. A bank in Sri Lanka found the transfer suspiciously large and asked Deutsche Bank, which was routing the payment. Deutsche Bank stopped it. All twenty million came back.",
+     "de": "Das Geld war für die Shalika Foundation gedacht. Aber die Hacker schrieben Fandation. Eine Bank in Sri Lanka fand die Überweisung verdächtig groß und fragte bei der Deutschen Bank nach, die die Zahlung weiterleitete. Die Deutsche Bank stoppte sie. Alle zwanzig Millionen kamen zurück.",
+     "es": "El dinero iba para la Shalika Foundation. Pero los hackers escribieron Fandation. Un banco de Sri Lanka vio la transferencia sospechosamente grande y consultó al Deutsche Bank, que gestionaba el pago. El Deutsche Bank la detuvo. Los veinte millones volvieron.",
+     "fr": "L'argent était destiné à la Shalika Foundation. Mais les pirates ont écrit Fandation. Une banque sri-lankaise a trouvé le virement étrangement gros et a interrogé la Deutsche Bank, qui acheminait le paiement. La Deutsche Bank l'a stoppé. Les vingt millions sont revenus."
+    },
+    {
+     "at": 0.15,
+     "text": "It wasn't a firewall that saved the money. It was a clerk who thought: that's a lot of money for this kind of transfer.",
+     "cap": "It wasn't a firewall that saved the money. It was a clerk who thought: that's a lot of money for this kind of transfer.",
+     "de": "Es war keine Firewall, die das Geld rettete. Es war ein Angestellter, der dachte: Das ist ziemlich viel Geld für so eine Überweisung.",
+     "es": "No fue un cortafuegos lo que salvó el dinero. Fue un empleado que pensó: es mucho dinero para este tipo de transferencia.",
+     "fr": "Ce n'est pas un pare-feu qui a sauvé l'argent. C'est un employé qui s'est dit : c'est beaucoup d'argent pour ce genre de virement."
+    },
+    {
+     "at": 0.15,
+     "text": "One wrong letter. Twenty million dollars saved.",
+     "cap": "One wrong letter. Twenty million dollars saved.",
+     "de": "Ein falscher Buchstabe. Zwanzig Millionen Dollar gerettet.",
+     "es": "Una letra equivocada. Veinte millones de dólares salvados.",
+     "fr": "Une seule lettre de travers. Vingt millions de dollars sauvés."
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "typo"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "casinos",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "Then the money vanished, into the one place where nobody asks questions.",
+     "cap": "Then the money vanished, into the one place where nobody asks questions.",
+     "de": "Dann verschwand das Geld, an den einen Ort, wo niemand Fragen stellt.",
+     "es": "Luego el dinero desapareció, en el único lugar donde nadie hace preguntas.",
+     "fr": "Puis l'argent a disparu, dans le seul endroit où personne ne pose de questions."
+    },
+    {
+     "at": 0.15,
+     "text": "But the eighty-one million in Manila was gone. It moved through a money remitter, was changed into pesos, and then flowed into casinos.",
+     "cap": "But the eighty-one million in Manila was gone. It moved through a money remitter, was changed into pesos, and then flowed into casinos.",
+     "de": "Aber die einundachtzig Millionen in Manila waren weg. Sie liefen über einen Geldtransferdienst, wurden in Pesos getauscht und flossen dann in Casinos.",
+     "es": "Pero los ochenta y un millones de Manila habían desaparecido. Pasaron por una empresa de envíos, se cambiaron a pesos y acabaron en casinos.",
+     "fr": "Mais les quatre-vingt-un millions de Manille avaient disparu. Ils sont passés par une société de transfert, ont été changés en pesos, puis ont fini dans des casinos."
+    },
+    {
+     "at": 0.15,
+     "text": "At the time, Philippine casinos were exempt from the country's anti-money-laundering reporting rules. Once the money hit the gaming tables, it became almost impossible to trace.",
+     "cap": "At the time, Philippine casinos were exempt from the country's anti-money-laundering reporting rules. Once the money hit the gaming tables, it became almost impossible to trace.",
+     "de": "Damals waren philippinische Casinos von den Meldepflichten des Geldwäschegesetzes ausgenommen. Sobald das Geld an den Spieltischen war, ließ es sich kaum noch verfolgen.",
+     "es": "En aquella época, los casinos filipinos estaban exentos de las normas de declaración contra el blanqueo de dinero. Una vez en las mesas de juego, el dinero era casi imposible de rastrear.",
+     "fr": "À l'époque, les casinos philippins étaient exemptés des obligations de déclaration contre le blanchiment. Une fois sur les tables de jeu, l'argent devenait presque impossible à suivre."
+    },
+    {
+     "at": 0.15,
+     "text": "A casino junket operator, Kim Wong, told the Philippine Senate he had received almost thirty-five million dollars. About fifteen million was recovered. Around sixty-six million is still missing.",
+     "cap": "A casino junket operator, Kim Wong, told the Philippine Senate he had received almost thirty-five million dollars. About fifteen million was recovered. Around sixty-six million is still missing.",
+     "de": "Ein Casino-Reiseveranstalter, Kim Wong, sagte vor dem philippinischen Senat, er habe fast fünfunddreißig Millionen Dollar erhalten. Rund fünfzehn Millionen wurden zurückgeholt. Etwa sechsundsechzig Millionen fehlen bis heute.",
+     "es": "Un organizador de viajes de casino, Kim Wong, dijo ante el Senado filipino que había recibido casi treinta y cinco millones de dólares. Se recuperaron unos quince millones. Unos sesenta y seis millones siguen desaparecidos.",
+     "fr": "Un organisateur de séjours de casino, Kim Wong, a déclaré au Sénat philippin avoir reçu près de trente-cinq millions de dollars. Environ quinze millions ont été récupérés. Quelque soixante-six millions manquent toujours."
+    },
+    {
+     "at": 0.15,
+     "text": "The Manila bank itself sent back just sixty-eight thousand dollars at first. Philippine lawmakers had excluded casinos from the money-laundering law back in twenty twelve.",
+     "cap": "The Manila bank itself sent back just sixty-eight thousand dollars at first. Philippine lawmakers had excluded casinos from the money-laundering law back in twenty twelve.",
+     "de": "Die Bank in Manila selbst schickte zunächst gerade einmal achtundsechzigtausend Dollar zurück. Philippinische Abgeordnete hatten Casinos schon 2012 aus dem Geldwäschegesetz ausgenommen.",
+     "es": "El propio banco de Manila devolvió al principio solo sesenta y ocho mil dólares. Los legisladores filipinos habían excluido a los casinos de la ley contra el blanqueo en 2012.",
+     "fr": "La banque de Manille elle-même n'a d'abord rendu que soixante-huit mille dollars. Les législateurs philippins avaient exclu les casinos de la loi contre le blanchiment dès 2012."
+    },
+    {
+     "at": 0.15,
+     "text": "Kim Wong named two Chinese junket agents who, he said, had brought the money in. Another man, who received around thirty-one million, had already left the country.",
+     "cap": "Kim Wong named two Chinese junket agents who, he said, had brought the money in. Another man, who received around thirty-one million, had already left the country.",
+     "de": "Kim Wong nannte zwei chinesische Casino-Vermittler, die das Geld seiner Aussage nach gebracht hatten. Ein anderer Mann, der rund einunddreißig Millionen bekommen hatte, hatte das Land bereits verlassen.",
+     "es": "Kim Wong nombró a dos intermediarios chinos que, según dijo, habían traído el dinero. Otro hombre, que recibió unos treinta y un millones, ya había salido del país.",
+     "fr": "Kim Wong a nommé deux intermédiaires chinois qui, selon lui, avaient apporté l'argent. Un autre homme, qui avait reçu environ trente et un millions, avait déjà quitté le pays."
+    },
+    {
+     "at": 0.15,
+     "text": "According to the Senate inquiry, twenty-nine million dollars went through one casino resort alone.",
+     "cap": "According to the Senate inquiry, twenty-nine million dollars went through one casino resort alone.",
+     "de": "Laut der Untersuchung des Senats liefen allein durch ein Casino-Resort neunundzwanzig Millionen Dollar.",
+     "es": "Según la investigación del Senado, veintinueve millones de dólares pasaron por un solo casino.",
+     "fr": "Selon l'enquête du Sénat, vingt-neuf millions de dollars sont passés par un seul casino."
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "casinos"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "who",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "So who did it?",
+     "cap": "So who did it?",
+     "de": "Wer war es also?",
+     "es": "Entonces, ¿quién fue?",
+     "fr": "Alors, qui a fait le coup ?"
+    },
+    {
+     "at": 0.15,
+     "text": "Security researchers found the code matched the hackers behind the attack on Sony Pictures in twenty fourteen: a group called Lazarus, linked to North Korea. In September twenty eighteen, the U.S. Justice Department charged a North Korean programmer, Park Jin Hyok, with conspiracy to commit computer fraud and wire fraud.",
+     "cap": "Security researchers found the code matched the hackers behind the attack on Sony Pictures in twenty fourteen: a group called Lazarus, linked to North Korea. In September twenty eighteen, the U.S. Justice Department charged a North Korean programmer, Park Jin Hyok, with conspiracy to commit computer fraud and wire fraud.",
+     "de": "Sicherheitsforscher fanden, dass der Code zu den Hackern hinter dem Angriff auf Sony Pictures 2014 passte: einer Gruppe namens Lazarus, die mit Nordkorea in Verbindung gebracht wird. Im September 2018 klagte das US-Justizministerium einen nordkoreanischen Programmierer an, Park Jin Hyok, wegen Verschwörung zu Computer- und Überweisungsbetrug.",
+     "es": "Investigadores de seguridad vieron que el código coincidía con los hackers del ataque a Sony Pictures en 2014: un grupo llamado Lazarus, vinculado a Corea del Norte. En septiembre de 2018, el Departamento de Justicia de EE. UU. acusó a un programador norcoreano, Park Jin Hyok, de conspiración para cometer fraude informático y fraude electrónico.",
+     "fr": "Des chercheurs en sécurité ont vu que le code correspondait aux pirates de l'attaque contre Sony Pictures en 2014 : un groupe appelé Lazarus, lié à la Corée du Nord. En septembre 2018, le ministère américain de la Justice a inculpé un programmeur nord-coréen, Park Jin Hyok, pour complot en vue de fraude informatique et de fraude électronique."
+    },
+    {
+     "at": 0.15,
+     "text": "A top U.S. intelligence official put it bluntly: that means that a nation state is robbing banks.",
+     "cap": "A top U.S. intelligence official put it bluntly: that means that a nation state is robbing banks.",
+     "de": "Ein hoher US-Geheimdienstvertreter sagte es unverblümt: Das heißt, ein Staat raubt Banken aus.",
+     "es": "Un alto cargo de la inteligencia estadounidense lo dijo sin rodeos: eso significa que un Estado está robando bancos.",
+     "fr": "Un haut responsable du renseignement américain l'a dit sans détour : cela signifie qu'un État dévalise des banques."
+    },
+    {
+     "at": 0.15,
+     "text": "The same group was later blamed for WannaCry, the ransomware that hit computers around the world in May twenty seventeen. The Justice Department called it one of the most complex and longest cyber investigations it had ever taken on.",
+     "cap": "The same group was later blamed for WannaCry, the ransomware that hit computers around the world in May twenty seventeen. The Justice Department called it one of the most complex and longest cyber investigations it had ever taken on.",
+     "de": "Dieselbe Gruppe wurde später auch für WannaCry verantwortlich gemacht, die Erpressersoftware, die im Mai 2017 Computer auf der ganzen Welt traf. Das Justizministerium nannte es eine der komplexesten und längsten Cyber-Ermittlungen, die es je geführt hatte.",
+     "es": "Al mismo grupo se le atribuyó después WannaCry, el ransomware que golpeó ordenadores de todo el mundo en mayo de 2017. El Departamento de Justicia lo calificó como una de las investigaciones cibernéticas más complejas y largas de su historia.",
+     "fr": "Le même groupe a ensuite été accusé de WannaCry, le rançongiciel qui a frappé des ordinateurs du monde entier en mai 2017. Le ministère de la Justice a parlé de l'une des cyberenquêtes les plus complexes et les plus longues qu'il ait jamais menées."
+    },
+    {
+     "at": 0.15,
+     "text": "The criminal complaint against him ran to one hundred seventy-nine pages.",
+     "cap": "The criminal complaint against him ran to one hundred seventy-nine pages.",
+     "de": "Die Anklageschrift gegen ihn umfasste hundertneunundsiebzig Seiten.",
+     "es": "La denuncia penal contra él tenía ciento setenta y nueve páginas.",
+     "fr": "La plainte pénale contre lui faisait cent soixante-dix-neuf pages."
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "who"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "fallout",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "The fallout reached the top. Bangladesh's central bank governor, Atiur Rahman, resigned on March fifteenth, twenty sixteen.",
+     "cap": "The fallout reached the top. Bangladesh's central bank governor, Atiur Rahman, resigned on March fifteenth, twenty sixteen.",
+     "de": "Die Folgen reichten bis ganz oben. Bangladeschs Zentralbankchef Atiur Rahman trat am 15. März 2016 zurück.",
+     "es": "Las consecuencias llegaron hasta arriba. El gobernador del banco central de Bangladés, Atiur Rahman, dimitió el 15 de marzo de 2016.",
+     "fr": "Les retombées sont montées tout en haut. Le gouverneur de la banque centrale du Bangladesh, Atiur Rahman, a démissionné le 15 mars 2016."
+    },
+    {
+     "at": 0.15,
+     "text": "The Philippine central bank fined the Manila bank one billion pesos, its biggest fine ever. The branch manager on Jupiter Street was convicted of money laundering on eight counts, with four to seven years in prison for each.",
+     "cap": "The Philippine central bank fined the Manila bank one billion pesos, its biggest fine ever. The branch manager on Jupiter Street was convicted of money laundering on eight counts, with four to seven years in prison for each.",
+     "de": "Die philippinische Zentralbank verhängte gegen die Bank in Manila eine Strafe von einer Milliarde Pesos, ihre höchste überhaupt. Die Filialleiterin in der Jupiter Street wurde in acht Fällen wegen Geldwäsche verurteilt, mit vier bis sieben Jahren Haft für jeden Fall.",
+     "es": "El banco central filipino multó al banco de Manila con mil millones de pesos, su mayor multa de la historia. La directora de la sucursal de la calle Jupiter fue condenada por blanqueo en ocho cargos, con cuatro a siete años de prisión por cada uno.",
+     "fr": "La banque centrale des Philippines a infligé à la banque de Manille une amende d'un milliard de pesos, sa plus lourde jamais prononcée. La directrice de l'agence de la rue Jupiter a été condamnée pour blanchiment sur huit chefs, à quatre à sept ans de prison pour chacun."
+    },
+    {
+     "at": 0.15,
+     "text": "SWIFT said its own network was never breached; the weak point was a bank's computers. In May twenty sixteen it launched a new security program for its member banks. Years later, the court cases between the banks are still not over.",
+     "cap": "SWIFT said its own network was never breached; the weak point was a bank's computers. In May twenty sixteen it launched a new security program for its member banks. Years later, the court cases between the banks are still not over.",
+     "de": "SWIFT erklärte, sein eigenes Netz sei nie geknackt worden; die Schwachstelle waren die Computer einer Bank. Im Mai 2016 startete SWIFT ein neues Sicherheitsprogramm für seine Mitgliedsbanken. Jahre später sind die Prozesse zwischen den Banken noch immer nicht vorbei.",
+     "es": "SWIFT dijo que su propia red nunca fue vulnerada; el punto débil fueron los ordenadores de un banco. En mayo de 2016 lanzó un nuevo programa de seguridad para sus bancos miembros. Años después, los pleitos entre los bancos todavía no han terminado.",
+     "fr": "SWIFT a assuré que son propre réseau n'avait jamais été piraté ; le point faible, c'étaient les ordinateurs d'une banque. En mai 2016, il a lancé un nouveau programme de sécurité pour ses banques membres. Des années plus tard, les procès entre les banques ne sont toujours pas terminés."
+    },
+    {
+     "at": 0.15,
+     "text": "In September twenty twenty-five, a court in Dhaka ordered the Manila bank to hand over the full eighty-one million. So far, that money has not come back.",
+     "cap": "In September twenty twenty-five, a court in Dhaka ordered the Manila bank to hand over the full eighty-one million. So far, that money has not come back.",
+     "de": "Im September 2025 ordnete ein Gericht in Dhaka an, dass die Bank in Manila die vollen einundachtzig Millionen herausgeben muss. Bisher ist das Geld nicht zurückgekommen.",
+     "es": "En septiembre de 2025, un tribunal de Daca ordenó al banco de Manila entregar los ochenta y un millones completos. Hasta ahora, ese dinero no ha vuelto.",
+     "fr": "En septembre 2025, un tribunal de Dacca a ordonné à la banque de Manille de rendre les quatre-vingt-un millions. Jusqu'ici, l'argent n'est pas revenu."
+    },
+    {
+     "at": 0.15,
+     "text": "An American congresswoman called it one of the most terrifying attacks she had ever seen for financial markets.",
+     "cap": "An American congresswoman called it one of the most terrifying attacks she had ever seen for financial markets.",
+     "de": "Eine US-Kongressabgeordnete nannte es einen der erschreckendsten Angriffe auf die Finanzmärkte, die sie je gesehen habe.",
+     "es": "Una congresista estadounidense lo calificó como uno de los ataques más aterradores que había visto para los mercados financieros.",
+     "fr": "Une élue du Congrès américain l'a qualifié de l'une des attaques les plus terrifiantes qu'elle ait vues pour les marchés financiers."
+    },
+    {
+     "at": 0.15,
+     "text": "The branch manager was also fined one hundred nine million dollars, and her appeal was dismissed in twenty twenty-three. The Manila bank's president resigned. Bangladesh Bank sued the Manila bank in New York in twenty nineteen, and parts of that case are still running.",
+     "cap": "The branch manager was also fined one hundred nine million dollars, and her appeal was dismissed in twenty twenty-three. The Manila bank's president resigned. Bangladesh Bank sued the Manila bank in New York in twenty nineteen, and parts of that case are still running.",
+     "de": "Die Filialleiterin bekam außerdem eine Geldstrafe von hundertneun Millionen Dollar, ihre Berufung wurde 2023 abgewiesen. Der Präsident der Bank in Manila trat zurück. Die Zentralbank von Bangladesch verklagte die Bank in Manila 2019 in New York, und Teile dieses Verfahrens laufen bis heute.",
+     "es": "La directora de la sucursal recibió además una multa de ciento nueve millones de dólares, y su apelación fue rechazada en 2023. El presidente del banco de Manila dimitió. El banco central de Bangladés demandó al banco de Manila en Nueva York en 2019, y parte de ese caso sigue abierto.",
+     "fr": "La directrice d'agence a aussi écopé d'une amende de cent neuf millions de dollars, et son appel a été rejeté en 2023. Le président de la banque de Manille a démissionné. La banque centrale du Bangladesh a poursuivi la banque de Manille à New York en 2019, et une partie de l'affaire est toujours en cours."
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "fallout"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "end",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "Think about what that means. The attackers did almost everything right. They got in with a fake job application, waited a year, picked the perfect weekend and silenced the printer.",
+     "cap": "Think about what that means. The attackers did almost everything right. They got in with a fake job application, waited a year, picked the perfect weekend and silenced the printer.",
+     "de": "Überleg, was das bedeutet. Die Angreifer haben fast alles richtig gemacht. Sie kamen mit einer gefälschten Bewerbung rein, warteten ein Jahr, wählten das perfekte Wochenende und brachten den Drucker zum Schweigen.",
+     "es": "Piensa en lo que significa. Los atacantes lo hicieron casi todo bien. Entraron con una solicitud de empleo falsa, esperaron un año, eligieron el fin de semana perfecto y silenciaron la impresora.",
+     "fr": "Pense à ce que ça veut dire. Les attaquants ont presque tout bien fait. Ils sont entrés avec une fausse candidature, ont attendu un an, choisi le week-end parfait et fait taire l'imprimante."
+    },
+    {
+     "at": 0.15,
+     "text": "So the biggest attempted bank robbery of its kind was stopped by a street name that sounded like a sanctioned ship, and a spelling mistake. The security systems failed. Luck didn't.",
+     "cap": "So the biggest attempted bank robbery of its kind was stopped by a street name that sounded like a sanctioned ship, and a spelling mistake. The security systems failed. Luck didn't.",
+     "de": "Der größte Bankraub-Versuch seiner Art wurde also von einem Straßennamen gestoppt, der wie ein sanktioniertes Schiff klang, und von einem Rechtschreibfehler. Die Sicherheitssysteme versagten. Das Glück nicht.",
+     "es": "Así que el mayor intento de robo bancario de su tipo lo detuvieron el nombre de una calle que sonaba a barco sancionado y una falta de ortografía. Los sistemas de seguridad fallaron. La suerte, no.",
+     "fr": "La plus grande tentative de braquage bancaire de ce genre a donc été stoppée par un nom de rue qui ressemblait à un navire sanctionné, et par une faute d'orthographe. Les systèmes de sécurité ont échoué. La chance, non."
+    },
+    {
+     "at": 0.15,
+     "text": "So the next time you get an email with a job application from a stranger, maybe think twice before you click.",
+     "cap": "So the next time you get an email with a job application from a stranger, maybe think twice before you click.",
+     "de": "Wenn du also das nächste Mal eine Bewerbung von einem Fremden per Mail bekommst, überleg vielleicht zweimal, bevor du klickst.",
+     "es": "Así que la próxima vez que recibas una solicitud de empleo de un desconocido, piénsalo dos veces antes de hacer clic.",
+     "fr": "Alors la prochaine fois que tu reçois une candidature d'un inconnu par e-mail, réfléchis à deux fois avant de cliquer."
+    },
+    {
+     "at": 0.15,
+     "text": "Could something like this still happen today? Yes or no, tell us in the comments.",
+     "cap": "Could something like this still happen today? Yes or no, tell us in the comments.",
+     "de": "Könnte so etwas heute noch passieren? Ja oder nein, schreib es in die Kommentare.",
+     "es": "¿Podría pasar algo así hoy? Sí o no, cuéntanoslo en los comentarios.",
+     "fr": "Est-ce que ça pourrait encore arriver aujourd'hui ? Oui ou non, dis-le en commentaire.",
+     "cta": true
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "end"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "id": "music",
+   "audio": "File:Chopin - Nocturne-op-55-no-1.ogg",
+   "from": 0,
+   "len": 300,
+   "gain": 3.5
+  }
+ ],
+ "hf": {
+  "style": "doku",
+  "custom": "hf_real"
+ },
+ "hf_open": {
+  "tpl": "plain",
+  "name": "hook"
+ },
+ "comic": {
+  "dir": "scripts/explainer/ep242",
+  "tag": "",
+  "title_until": "email",
+  "look": "clean",
+  "events": {
+   "feb": [
+    1,
+    "february"
+   ],
+   "orders35": [
+    1,
+    "thirtyfive"
+   ],
+   "never": [
+    1,
+    "never"
+   ],
+   "street": [
+    1,
+    "street"
+   ],
+   "strangest": [
+    1,
+    "strangest"
+   ],
+   "printer0": [
+    1,
+    "printer"
+   ],
+   "year": [
+    2,
+    "year"
+   ],
+   "rasel": [
+    2,
+    "rasel"
+   ],
+   "exist": [
+    2,
+    "exist"
+   ],
+   "clicked": [
+    2,
+    "clicked"
+   ],
+   "inside": [
+    3,
+    "inside"
+   ],
+   "swift": [
+    3,
+    "swift"
+   ],
+   "small": [
+    3,
+    "small"
+   ],
+   "silent": [
+    3,
+    "silent"
+   ],
+   "waited": [
+    4,
+    "waited"
+   ],
+   "struck": [
+    4,
+    "struck"
+   ],
+   "weekend": [
+    4,
+    "weekend"
+   ],
+   "newyork": [
+    4,
+    "york"
+   ],
+   "lunar": [
+    4,
+    "lunar"
+   ],
+   "phone": [
+    4,
+    "phone"
+   ],
+   "four": [
+    5,
+    "four"
+   ],
+   "five": [
+    5,
+    "five"
+   ],
+   "manila": [
+    5,
+    "manila"
+   ],
+   "jupiter0": [
+    5,
+    "jupiter"
+   ],
+   "srilanka": [
+    5,
+    "lanka"
+   ],
+   "noidea": [
+    6,
+    "idea"
+   ],
+   "friday": [
+    6,
+    "friday"
+   ],
+   "assumed": [
+    6,
+    "assumed"
+   ],
+   "saturday": [
+    6,
+    "saturday"
+   ],
+   "missing": [
+    6,
+    "missing"
+   ],
+   "nobody": [
+    6,
+    "nobody"
+   ],
+   "why": [
+    7,
+    "why"
+   ],
+   "remember": [
+    7,
+    "remember"
+   ],
+   "reuters": [
+    7,
+    "reuters"
+   ],
+   "tanker": [
+    7,
+    "tanker"
+   ],
+   "held": [
+    7,
+    "held"
+   ],
+   "fluke": [
+    7,
+    "fluke"
+   ],
+   "twenty": [
+    8,
+    "twenty"
+   ],
+   "foundation": [
+    8,
+    "foundation"
+   ],
+   "fandation": [
+    8,
+    "fandation"
+   ],
+   "deutsche": [
+    8,
+    "deutsche"
+   ],
+   "back": [
+    8,
+    "back"
+   ],
+   "gone": [
+    9,
+    "gone"
+   ],
+   "pesos": [
+    9,
+    "pesos"
+   ],
+   "exempt": [
+    9,
+    "exempt"
+   ],
+   "kim": [
+    9,
+    "kim"
+   ],
+   "recovered": [
+    9,
+    "recovered"
+   ],
+   "stillmissing": [
+    9,
+    "missing"
+   ],
+   "who": [
+    10,
+    "who"
+   ],
+   "sony": [
+    10,
+    "sony"
+   ],
+   "lazarus": [
+    10,
+    "lazarus"
+   ],
+   "park": [
+    10,
+    "park"
+   ],
+   "bluntly": [
+    10,
+    "bluntly"
+   ],
+   "robbing": [
+    10,
+    "robbing"
+   ],
+   "fallout": [
+    11,
+    "fallout"
+   ],
+   "resigned": [
+    11,
+    "resigned"
+   ],
+   "pesofine": [
+    11,
+    "billion"
+   ],
+   "convicted": [
+    11,
+    "convicted"
+   ],
+   "swiftsec": [
+    11,
+    "swift"
+   ],
+   "biggest": [
+    12,
+    "biggest"
+   ],
+   "luck": [
+    12,
+    "luck"
+   ],
+   "comments": [
+    12,
+    "comments"
+   ],
+   "doesnt": [
+    3,
+    "doesnt"
+   ],
+   "paper": [
+    3,
+    "paper"
+   ],
+   "elegance": [
+    4,
+    "elegance"
+   ],
+   "savings": [
+    5,
+    "savings"
+   ],
+   "rejected": [
+    5,
+    "rejected"
+   ],
+   "clerk": [
+    8,
+    "clerk"
+   ],
+   "letter": [
+    8,
+    "letter"
+   ],
+   "named": [
+    9,
+    "named"
+   ],
+   "sixtyeight": [
+    9,
+    "sixtyeight"
+   ],
+   "resort": [
+    9,
+    "resort"
+   ],
+   "wannacry": [
+    10,
+    "wannacry"
+   ],
+   "pages": [
+    10,
+    "pages"
+   ],
+   "appeal": [
+    11,
+    "appeal"
+   ],
+   "september": [
+    11,
+    "september"
+   ],
+   "congresswoman": [
+    11,
+    "congresswoman"
+   ],
+   "think": [
+    12,
+    "think"
+   ],
+   "stranger": [
+    12,
+    "stranger"
+   ]
+  },
+  "shots": [
+   {
+    "from": 0,
+    "img": "vault.jpg",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "focus": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.5,
+      0.5
+     ]
+    ],
+    "fx": [
+     {
+      "type": "big",
+      "at": "orders35-0.2",
+      "until": "never-0.4",
+      "txt": "$951M",
+      "sub": "35 orders · February 2016",
+      "side": "right"
+     }
+    ]
+   },
+   {
+    "from": "never-0.3",
+    "img": "typo.jpg",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "focus": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.5,
+      0.5
+     ]
+    ],
+    "fx": [
+     {
+      "type": "label",
+      "at": "street",
+      "txt": "A STREET NAME · A SPELLING MISTAKE",
+      "x": 0.5,
+      "y": 0.12,
+      "color": "#ffc857"
+     }
+    ]
+   },
+   {
+    "from": "strangest-0.3",
+    "img": "printer.jpg",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "focus": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.5,
+      0.5
+     ]
+    ],
+    "fx": []
+   },
+   {
+    "from": "year-0.3",
+    "img": "email.jpg",
+    "zoom": [
+     1.0,
+     1.12
+    ],
+    "focus": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.45,
+      0.5
+     ]
+    ],
+    "fx": [
+     {
+      "type": "title",
+      "at": "year-0.2",
+      "until": "rasel-0.5",
+      "kicker": "WIKI ROULETTE",
+      "txt": "The $1 billion bank heist"
+     },
+     {
+      "type": "label",
+      "at": "rasel",
+      "txt": "29 JAN 2015 · “RASEL AHLAM” · 16 EMPLOYEES",
+      "x": 0.5,
+      "y": 0.12,
+      "color": "#ffc857",
+      "until": "exist-0.3"
+     },
+     {
+      "type": "src",
+      "at": "rasel",
+      "txt": "FBI complaint (via Daily Star); BBC"
+     }
+    ]
+   },
+   {
+    "from": "exist-0.3",
+    "img": "hacker.jpg",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "focus": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.5,
+      0.5
+     ]
+    ],
+    "fx": []
+   },
+   {
+    "from": "small-0.3",
+    "img": "printer.jpg",
+    "zoom": [
+     1.12,
+     1.25
+    ],
+    "focus": [
+     [
+      0.65,
+      0.5
+     ],
+     [
+      0.7,
+      0.5
+     ]
+    ],
+    "fx": [
+     {
+      "type": "label",
+      "at": "silent",
+      "txt": "THE PRINTER WOULD STAY SILENT",
+      "x": 0.5,
+      "y": 0.12,
+      "color": "#ffc857"
+     }
+    ]
+   },
+   {
+    "from": "doesnt-0.3",
+    "img": "fedbank.jpg",
+    "zoom": [
+     1.1,
+     1.22
+    ],
+    "focus": [
+     [
+      0.5,
+      0.45
+     ],
+     [
+      0.5,
+      0.5
+     ]
+    ],
+    "fx": [
+     {
+      "type": "label",
+      "at": "doesnt+0.6",
+      "txt": "SWIFT SENDS MESSAGES — BANKS TRUST THEM",
+      "x": 0.5,
+      "y": 0.12,
+      "color": "#ffc857"
+     }
+    ]
+   },
+   {
+    "from": "paper-0.3",
+    "img": "printer.jpg",
+    "zoom": [
+     1.2,
+     1.35
+    ],
+    "focus": [
+     [
+      0.7,
+      0.55
+     ],
+     [
+      0.72,
+      0.5
+     ]
+    ],
+    "fx": []
+   },
+   {
+    "from": "waited-0.3",
+    "img": "calendar.jpg",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "focus": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.5,
+      0.5
+     ]
+    ],
+    "fx": [
+     {
+      "type": "label",
+      "at": "struck+0.5",
+      "txt": "THU 4 FEB 2016 · 20:36 DHAKA",
+      "x": 0.5,
+      "y": 0.12,
+      "color": "#ffc857",
+      "until": "weekend-0.3"
+     }
+    ]
+   },
+   {
+    "from": "newyork-0.6",
+    "img": "fedbank.jpg",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "focus": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.5,
+      0.5
+     ]
+    ],
+    "fx": [
+     {
+      "type": "label",
+      "at": "newyork",
+      "txt": "NEW YORK: A NORMAL THURSDAY MORNING",
+      "x": 0.5,
+      "y": 0.12,
+      "color": "#ffc857"
+     }
+    ]
+   },
+   {
+    "from": "lunar-0.6",
+    "img": "calendar.jpg",
+    "zoom": [
+     1.12,
+     1.25
+    ],
+    "focus": [
+     [
+      0.7,
+      0.4
+     ],
+     [
+      0.75,
+      0.45
+     ]
+    ],
+    "fx": [
+     {
+      "type": "label",
+      "at": "lunar",
+      "txt": "MONDAY: LUNAR NEW YEAR · PHILIPPINES",
+      "x": 0.5,
+      "y": 0.12,
+      "color": "#ffc857"
+     }
+    ]
+   },
+   {
+    "from": "elegance-0.6",
+    "img": "vault.jpg",
+    "zoom": [
+     1.12,
+     1.25
+    ],
+    "focus": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.45,
+      0.5
+     ]
+    ],
+    "fx": [
+     {
+      "type": "quote",
+      "at": "elegance-0.3",
+      "txt": "So you see the elegance of the attack.",
+      "who": "Rakesh Asthana, security expert (BBC)"
+     }
+    ]
+   },
+   {
+    "from": "savings-0.3",
+    "img": "fedbank.jpg",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "focus": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.55,
+      0.5
+     ]
+    ],
+    "fx": [
+     {
+      "type": "label",
+      "at": "savings+0.3",
+      "txt": "BANGLADESH'S RESERVES AT THE NEW YORK FED",
+      "x": 0.5,
+      "y": 0.12,
+      "color": "#ffc857"
+     }
+    ]
+   },
+   {
+    "from": "rejected-0.3",
+    "img": "map.jpg",
+    "zoom": [
+     1.12,
+     1.25
+    ],
+    "focus": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.55,
+      0.5
+     ]
+    ],
+    "fx": [
+     {
+      "type": "label",
+      "at": "rejected",
+      "txt": "ALL 35 REJECTED — FIXED — SENT AGAIN",
+      "x": 0.5,
+      "y": 0.12,
+      "color": "#ffc857"
+     }
+    ]
+   },
+   {
+    "from": "four-0.3",
+    "img": "map.jpg",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "focus": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.5,
+      0.5
+     ]
+    ],
+    "fx": [
+     {
+      "type": "bars",
+      "at": "five-0.2",
+      "title": "WHAT WENT THROUGH ($ MILLION)",
+      "max": 81,
+      "hi": 0,
+      "items": [
+       [
+        "Manila, Jupiter Street",
+        81,
+        "$81M"
+       ],
+       [
+        "Sri Lanka",
+        20,
+        "$20M"
+       ]
+      ]
+     },
+     {
+      "type": "src",
+      "at": "five",
+      "txt": "Reuters (2016); Wikipedia"
+     }
+    ]
+   },
+   {
+    "from": "manila-0.3",
+    "img": "branch.jpg",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "focus": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.5,
+      0.5
+     ]
+    ],
+    "fx": [
+     {
+      "type": "label",
+      "at": "jupiter0",
+      "txt": "JUPITER STREET · MANILA",
+      "x": 0.5,
+      "y": 0.12,
+      "color": "#ffc857",
+      "until": "srilanka-0.4"
+     }
+    ]
+   },
+   {
+    "from": "noidea-0.3",
+    "img": "printer.jpg",
+    "zoom": [
+     1.1,
+     1.2
+    ],
+    "focus": [
+     [
+      0.6,
+      0.5
+     ],
+     [
+      0.62,
+      0.5
+     ]
+    ],
+    "fx": [
+     {
+      "type": "label",
+      "at": "friday",
+      "txt": "FRI 08:45 · PRINTER NOT WORKING",
+      "x": 0.5,
+      "y": 0.12,
+      "color": "#ffc857"
+     }
+    ]
+   },
+   {
+    "from": "assumed-0.5",
+    "img": "resign.jpg",
+    "zoom": [
+     1.05,
+     1.15
+    ],
+    "focus": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.5,
+      0.5
+     ]
+    ],
+    "fx": [
+     {
+      "type": "quote",
+      "at": "assumed-0.3",
+      "txt": "we assumed it was a common problem just like any other day",
+      "who": "duty manager, Bangladesh Bank (Reuters)"
+     }
+    ]
+   },
+   {
+    "from": "saturday-0.3",
+    "img": "morning.jpg",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "focus": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.5,
+      0.5
+     ]
+    ],
+    "fx": [
+     {
+      "type": "label",
+      "at": "missing-0.8",
+      "txt": "“A FILE IS MISSING OR CHANGED”",
+      "x": 0.5,
+      "y": 0.12,
+      "color": "#ffc857",
+      "until": "nobody-1.5"
+     }
+    ]
+   },
+   {
+    "from": "nobody-0.4",
+    "img": "fedbank.jpg",
+    "zoom": [
+     1.15,
+     1.3
+    ],
+    "focus": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.5,
+      0.45
+     ]
+    ],
+    "fx": []
+   },
+   {
+    "from": "why-0.3",
+    "img": "branch.jpg",
+    "zoom": [
+     1.12,
+     1.25
+    ],
+    "focus": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.55,
+      0.5
+     ]
+    ],
+    "fx": [
+     {
+      "type": "label",
+      "at": "remember+0.3",
+      "txt": "REMEMBER JUPITER STREET?",
+      "x": 0.5,
+      "y": 0.12,
+      "color": "#ffc857",
+      "until": "reuters-0.3"
+     }
+    ]
+   },
+   {
+    "from": "reuters-0.3",
+    "img": "capital.jpg",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "focus": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.5,
+      0.5
+     ]
+    ],
+    "fx": [
+     {
+      "type": "quote",
+      "at": "tanker-1.0",
+      "until": "held+0.4",
+      "txt": "Jupiter was also the name of an oil tanker and a shipping company under United States’ sanctions against Iran.",
+      "who": "Reuters (2016)"
+     },
+     {
+      "type": "big",
+      "at": "held+0.5",
+      "txt": "~$850M",
+      "sub": "held by the Federal Reserve",
+      "side": "right"
+     }
+    ]
+   },
+   {
+    "from": "twenty-0.3",
+    "img": "typo.jpg",
+    "zoom": [
+     1.15,
+     1.3
+    ],
+    "focus": [
+     [
+      0.4,
+      0.45
+     ],
+     [
+      0.35,
+      0.45
+     ]
+    ],
+    "fx": [
+     {
+      "type": "big",
+      "at": "fandation+0.2",
+      "txt": "FANDATION",
+      "sub": "instead of “Foundation”",
+      "size": 120
+     },
+     {
+      "type": "label",
+      "at": "back",
+      "txt": "$20 MILLION RECOVERED",
+      "x": 0.5,
+      "y": 0.88,
+      "color": "#ffc857"
+     },
+     {
+      "type": "src",
+      "at": "fandation",
+      "txt": "Reuters; Wikipedia"
+     }
+    ]
+   },
+   {
+    "from": "deutsche-0.6",
+    "img": "fedbank.jpg",
+    "zoom": [
+     1.15,
+     1.3
+    ],
+    "focus": [
+     [
+      0.4,
+      0.5
+     ],
+     [
+      0.45,
+      0.5
+     ]
+    ],
+    "fx": []
+   },
+   {
+    "from": "clerk-0.6",
+    "img": "senate.jpg",
+    "zoom": [
+     1.12,
+     1.25
+    ],
+    "focus": [
+     [
+      0.3,
+      0.6
+     ],
+     [
+      0.35,
+      0.6
+     ]
+    ],
+    "fx": []
+   },
+   {
+    "from": "letter-0.3",
+    "img": "typo.jpg",
+    "zoom": [
+     1.25,
+     1.4
+    ],
+    "focus": [
+     [
+      0.3,
+      0.45
+     ],
+     [
+      0.28,
+      0.45
+     ]
+    ],
+    "fx": [
+     {
+      "type": "label",
+      "at": "letter+0.6",
+      "txt": "ONE WRONG LETTER = $20 MILLION SAVED",
+      "x": 0.5,
+      "y": 0.88,
+      "color": "#ffc857"
+     }
+    ]
+   },
+   {
+    "from": "gone-0.3",
+    "img": "casino.jpg",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "focus": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.5,
+      0.5
+     ]
+    ],
+    "fx": [
+     {
+      "type": "label",
+      "at": "exempt+0.6",
+      "txt": "CASINOS: EXEMPT FROM MONEY-LAUNDERING RULES",
+      "x": 0.5,
+      "y": 0.12,
+      "color": "#ffc857",
+      "until": "kim-0.4"
+     }
+    ]
+   },
+   {
+    "from": "kim-0.4",
+    "img": "senate.jpg",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "focus": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.5,
+      0.45
+     ]
+    ],
+    "fx": [
+     {
+      "type": "bars",
+      "at": "recovered-0.4",
+      "title": "THE $81 MILLION IN MANILA",
+      "max": 81,
+      "hi": 1,
+      "items": [
+       [
+        "Recovered (about)",
+        15,
+        "$15M"
+       ],
+       [
+        "Still missing (about)",
+        66,
+        "$66M"
+       ]
+      ]
+     },
+     {
+      "type": "src",
+      "at": "kim",
+      "txt": "Philippine Senate inquiry; Wikipedia"
+     }
+    ]
+   },
+   {
+    "from": "named-0.3",
+    "img": "casino.jpg",
+    "zoom": [
+     1.12,
+     1.25
+    ],
+    "focus": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.55,
+      0.5
+     ]
+    ],
+    "fx": []
+   },
+   {
+    "from": "sixtyeight-0.6",
+    "img": "branch.jpg",
+    "zoom": [
+     1.12,
+     1.25
+    ],
+    "focus": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.45,
+      0.5
+     ]
+    ],
+    "fx": [
+     {
+      "type": "label",
+      "at": "sixtyeight",
+      "txt": "THE MANILA BANK RETURNED $68,000 AT FIRST",
+      "x": 0.5,
+      "y": 0.12,
+      "color": "#ffc857"
+     }
+    ]
+   },
+   {
+    "from": "resort-0.8",
+    "img": "casino.jpg",
+    "zoom": [
+     1.2,
+     1.35
+    ],
+    "focus": [
+     [
+      0.4,
+      0.45
+     ],
+     [
+      0.35,
+      0.5
+     ]
+    ],
+    "fx": [
+     {
+      "type": "label",
+      "at": "resort",
+      "txt": "$29 MILLION THROUGH ONE CASINO RESORT",
+      "x": 0.5,
+      "y": 0.12,
+      "color": "#ffc857"
+     }
+    ]
+   },
+   {
+    "from": "who-0.3",
+    "img": "wanted.jpg",
+    "zoom": [
+     1.0,
+     1.12
+    ],
+    "focus": [
+     [
+      0.5,
+      0.45
+     ],
+     [
+      0.5,
+      0.4
+     ]
+    ],
+    "fx": [
+     {
+      "type": "label",
+      "at": "lazarus",
+      "txt": "LAZARUS GROUP · LINKED TO NORTH KOREA",
+      "x": 0.5,
+      "y": 0.12,
+      "color": "#ffc857",
+      "until": "park-0.4"
+     }
+    ]
+   },
+   {
+    "from": "park-0.4",
+    "img": "hacker.jpg",
+    "zoom": [
+     1.12,
+     1.25
+    ],
+    "focus": [
+     [
+      0.5,
+      0.4
+     ],
+     [
+      0.5,
+      0.45
+     ]
+    ],
+    "fx": [
+     {
+      "type": "label",
+      "at": "park+0.6",
+      "txt": "SEPT 2018: U.S. CHARGES PARK JIN HYOK",
+      "x": 0.5,
+      "y": 0.12,
+      "color": "#ffc857"
+     },
+     {
+      "type": "src",
+      "at": "park",
+      "txt": "U.S. Department of Justice, 6 Sept 2018"
+     }
+    ]
+   },
+   {
+    "from": "wannacry-0.6",
+    "img": "hacker.jpg",
+    "zoom": [
+     1.2,
+     1.35
+    ],
+    "focus": [
+     [
+      0.5,
+      0.35
+     ],
+     [
+      0.5,
+      0.4
+     ]
+    ],
+    "fx": [
+     {
+      "type": "label",
+      "at": "wannacry",
+      "txt": "ALSO BLAMED FOR WANNACRY · MAY 2017",
+      "x": 0.5,
+      "y": 0.12,
+      "color": "#ffc857"
+     }
+    ]
+   },
+   {
+    "from": "pages-0.4",
+    "img": "wanted.jpg",
+    "zoom": [
+     1.12,
+     1.25
+    ],
+    "focus": [
+     [
+      0.45,
+      0.5
+     ],
+     [
+      0.5,
+      0.5
+     ]
+    ],
+    "fx": [
+     {
+      "type": "label",
+      "at": "pages",
+      "txt": "179-PAGE CRIMINAL COMPLAINT",
+      "x": 0.5,
+      "y": 0.12,
+      "color": "#ffc857"
+     }
+    ]
+   },
+   {
+    "from": "bluntly-0.3",
+    "img": "capital.jpg",
+    "zoom": [
+     1.12,
+     1.25
+    ],
+    "focus": [
+     [
+      0.5,
+      0.3
+     ],
+     [
+      0.5,
+      0.35
+     ]
+    ],
+    "fx": [
+     {
+      "type": "quote",
+      "at": "robbing-1.2",
+      "txt": "that means that a nation state is robbing banks",
+      "who": "Richard Ledgett, NSA deputy director"
+     }
+    ]
+   },
+   {
+    "from": "fallout-0.3",
+    "img": "resign.jpg",
+    "zoom": [
+     1.05,
+     1.18
+    ],
+    "focus": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.5,
+      0.45
+     ]
+    ],
+    "fx": [
+     {
+      "type": "label",
+      "at": "resigned",
+      "txt": "GOVERNOR RESIGNED · 15 MARCH 2016",
+      "x": 0.5,
+      "y": 0.12,
+      "color": "#ffc857"
+     }
+    ]
+   },
+   {
+    "from": "pesofine-0.6",
+    "img": "senate.jpg",
+    "zoom": [
+     1.12,
+     1.25
+    ],
+    "focus": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.55,
+      0.5
+     ]
+    ],
+    "fx": [
+     {
+      "type": "big",
+      "at": "pesofine-0.2",
+      "until": "convicted-0.4",
+      "txt": "₱1 billion",
+      "sub": "fine for the Manila bank · the largest ever",
+      "side": "right",
+      "size": 120
+     },
+     {
+      "type": "label",
+      "at": "convicted",
+      "txt": "BRANCH MANAGER CONVICTED · 8 COUNTS",
+      "x": 0.5,
+      "y": 0.88,
+      "color": "#ffc857"
+     }
+    ]
+   },
+   {
+    "from": "swiftsec-0.3",
+    "img": "vault.jpg",
+    "zoom": [
+     1.1,
+     1.2
+    ],
+    "focus": [
+     [
+      0.4,
+      0.5
+     ],
+     [
+      0.45,
+      0.5
+     ]
+    ],
+    "fx": []
+   },
+   {
+    "from": "appeal-1.5",
+    "img": "resign.jpg",
+    "zoom": [
+     1.12,
+     1.25
+    ],
+    "focus": [
+     [
+      0.6,
+      0.5
+     ],
+     [
+      0.65,
+      0.55
+     ]
+    ],
+    "fx": []
+   },
+   {
+    "from": "september-0.3",
+    "img": "senate.jpg",
+    "zoom": [
+     1.12,
+     1.25
+    ],
+    "focus": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.45,
+      0.5
+     ]
+    ],
+    "fx": [
+     {
+      "type": "label",
+      "at": "september+0.5",
+      "txt": "DHAKA COURT, SEPT 2025: RETURN ALL $81M",
+      "x": 0.5,
+      "y": 0.12,
+      "color": "#ffc857"
+     }
+    ]
+   },
+   {
+    "from": "congresswoman-0.3",
+    "img": "fedbank.jpg",
+    "zoom": [
+     1.12,
+     1.25
+    ],
+    "focus": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.55,
+      0.45
+     ]
+    ],
+    "fx": [
+     {
+      "type": "quote",
+      "at": "congresswoman+0.8",
+      "txt": "one of the most terrifying that I’ve ever seen for financial markets",
+      "who": "Rep. Carolyn Maloney"
+     }
+    ]
+   },
+   {
+    "from": "biggest-0.3",
+    "img": "typo.jpg",
+    "zoom": [
+     1.05,
+     1.15
+    ],
+    "focus": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.5,
+      0.5
+     ]
+    ],
+    "fx": []
+   },
+   {
+    "from": "think-0.3",
+    "img": "hacker.jpg",
+    "zoom": [
+     1.05,
+     1.15
+    ],
+    "focus": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.5,
+      0.45
+     ]
+    ],
+    "fx": []
+   },
+   {
+    "from": "stranger-1.5",
+    "img": "email.jpg",
+    "zoom": [
+     1.1,
+     1.25
+    ],
+    "focus": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.5,
+      0.45
+     ]
+    ],
+    "fx": []
+   },
+   {
+    "from": "luck-0.6",
+    "img": "printer.jpg",
+    "zoom": [
+     1.0,
+     1.06
+    ],
+    "focus": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.5,
+      0.5
+     ]
+    ],
+    "fx": []
+   }
+  ],
+  "cues": [],
+  "end": [
+   {
+    "type": "label",
+    "at": "comments-0.6",
+    "txt": "Could this still happen today? Yes or no 👇",
+    "x": 0.5,
+    "y": 0.14,
+    "color": "#fff"
+   }
+  ]
+ }
+}
