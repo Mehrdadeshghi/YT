@@ -168,6 +168,14 @@
      "de": "Ein Sicherheitsexperte sagte später der BBC: Da sieht man die Eleganz des Angriffs.",
      "es": "Un experto en seguridad dijo después a la BBC: así ves la elegancia del ataque.",
      "fr": "Un expert en sécurité a dit plus tard à la BBC : on voit là toute l'élégance de l'attaque."
+    },
+    {
+     "at": 0.15,
+     "text": "From Thursday night to Monday, that's four days in which almost nobody who could stop the payments would be at work.",
+     "cap": "From Thursday night to Monday, that's four days in which almost nobody who could stop the payments would be at work.",
+     "de": "Von Donnerstagnacht bis Montag: vier Tage, in denen fast niemand, der die Zahlungen stoppen konnte, im Büro sein würde.",
+     "es": "Del jueves por la noche al lunes: cuatro días en los que casi nadie capaz de detener los pagos estaría trabajando.",
+     "fr": "Du jeudi soir au lundi : quatre jours pendant lesquels presque personne capable d'arrêter les paiements ne serait au travail."
     }
    ],
    "hf": {
@@ -252,6 +260,14 @@
      "de": "Die dringende Nachricht aus Bangladesch erreichte die Federal Reserve schließlich am Montag gegen ein Uhr nachts New Yorker Zeit. Und in Manila war Montag Feiertag.",
      "es": "El mensaje urgente de Bangladés llegó por fin a la Reserva Federal el lunes, hacia la una de la madrugada, hora de Nueva York. Y en Manila, el lunes era festivo.",
      "fr": "Le message urgent du Bangladesh est enfin arrivé à la Réserve fédérale le lundi vers une heure du matin, heure de New York. Et à Manille, le lundi était férié."
+    },
+    {
+     "at": 0.15,
+     "text": "Imagine being the person who found that printer.",
+     "cap": "Imagine being the person who found that printer.",
+     "de": "Stell dir vor, du wärst die Person, die diesen Drucker gefunden hat.",
+     "es": "Imagina ser la persona que encontró esa impresora.",
+     "fr": "Imagine être la personne qui a trouvé cette imprimante."
     }
    ],
    "hf": {
@@ -263,6 +279,14 @@
    "dur": 1.0,
    "beat": "jupiter",
    "vo": [
+    {
+     "at": 0.15,
+     "text": "Now here's where the hackers' luck ran out.",
+     "cap": "Now here's where the hackers' luck ran out.",
+     "de": "Und hier verließ die Hacker das Glück.",
+     "es": "Y aquí se les acabó la suerte a los hackers.",
+     "fr": "Et c'est là que la chance a tourné pour les pirates."
+    },
     {
      "at": 0.15,
      "text": "So why didn't the hackers get the other eight hundred fifty million? Remember that bank branch on Jupiter Street?",
@@ -570,6 +594,14 @@
      "de": "Der größte Bankraub-Versuch seiner Art wurde also von einem Straßennamen gestoppt, der wie ein sanktioniertes Schiff klang, und von einem Rechtschreibfehler. Die Sicherheitssysteme versagten. Das Glück nicht.",
      "es": "Así que el mayor intento de robo bancario de su tipo lo detuvieron el nombre de una calle que sonaba a barco sancionado y una falta de ortografía. Los sistemas de seguridad fallaron. La suerte, no.",
      "fr": "La plus grande tentative de braquage bancaire de ce genre a donc été stoppée par un nom de rue qui ressemblait à un navire sanctionné, et par une faute d'orthographe. Les systèmes de sécurité ont échoué. La chance, non."
+    },
+    {
+     "at": 0.15,
+     "text": "And Rasel Ahlam, the man from the job application? He never existed. But his email address helped the FBI find the people who did.",
+     "cap": "And Rasel Ahlam, the man from the job application? He never existed. But his email address helped the FBI find the people who did.",
+     "de": "Und Rasel Ahlam, der Mann aus der Bewerbung? Den gab es nie. Aber seine E-Mail-Adresse half dem FBI, die Leute zu finden, die es gab.",
+     "es": "¿Y Rasel Ahlam, el hombre de la solicitud de empleo? Nunca existió. Pero su dirección de correo ayudó al FBI a encontrar a quienes sí existían.",
+     "fr": "Et Rasel Ahlam, l'homme de la candidature ? Il n'a jamais existé. Mais son adresse e-mail a aidé le FBI à trouver ceux qui, eux, existaient."
     },
     {
      "at": 0.15,
