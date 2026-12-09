@@ -928,7 +928,9 @@
       "sub": "35 orders · February 2016",
       "side": "right"
      }
-    ]
+    ],
+    "vid": "clips/vault.webm",
+    "rate": 0.5
    },
    {
     "from": "never-0.3",
@@ -956,7 +958,9 @@
       "y": 0.12,
       "color": "#ffc857"
      }
-    ]
+    ],
+    "vid": "clips/typo.webm",
+    "rate": 0.2
    },
    {
     "from": "strangest-0.3",
@@ -975,7 +979,9 @@
       0.5
      ]
     ],
-    "fx": []
+    "fx": [],
+    "vid": "clips/printer.webm",
+    "rate": 0.35
    },
    {
     "from": "year-0.3",
@@ -1035,7 +1041,9 @@
       0.5
      ]
     ],
-    "fx": []
+    "fx": [],
+    "vid": "clips/hacker.webm",
+    "rate": 0.5
    },
    {
     "from": "small-0.3",
@@ -1139,7 +1147,9 @@
       "color": "#ffc857",
       "until": "weekend-0.3"
      }
-    ]
+    ],
+    "vid": "clips/calendar.webm",
+    "rate": 0.5
    },
    {
     "from": "newyork-0.6",
@@ -1167,7 +1177,9 @@
       "y": 0.12,
       "color": "#ffc857"
      }
-    ]
+    ],
+    "vid": "clips/fedbank.webm",
+    "rate": 0.5
    },
    {
     "from": "lunar-0.6",
@@ -1321,7 +1333,9 @@
       "at": "five",
       "txt": "Reuters (2016); Wikipedia"
      }
-    ]
+    ],
+    "vid": "clips/map.webm",
+    "rate": 0.5
    },
    {
     "from": "manila-0.3",
@@ -1350,7 +1364,9 @@
       "color": "#ffc857",
       "until": "srilanka-0.4"
      }
-    ]
+    ],
+    "vid": "clips/branch.webm",
+    "rate": 0.5
    },
    {
     "from": "noidea-0.3",
@@ -1433,7 +1449,9 @@
       "color": "#ffc857",
       "until": "nobody-1.5"
      }
-    ]
+    ],
+    "vid": "clips/morning.webm",
+    "rate": 0.35
    },
    {
     "from": "nobody-0.4",
@@ -1515,7 +1533,9 @@
       "sub": "held by the Federal Reserve",
       "side": "right"
      }
-    ]
+    ],
+    "vid": "clips/capital.webm",
+    "rate": 0.5
    },
    {
     "from": "twenty-0.3",
@@ -1650,7 +1670,10 @@
       "color": "#ffc857",
       "until": "kim-0.4"
      }
-    ]
+    ],
+    "vid": "clips/casino.webm",
+    "rate": 0.4,
+    "vstart": 2.0
    },
    {
     "from": "kim-0.4",
