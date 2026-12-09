@@ -8,7 +8,7 @@
  "gemini_voice": "Charon",
  "gemini_wpm": 100,
  "speed": 1.0,
- "gemini_style": "A real person telling a friend a gripping true story, recorded close to the mic. Conversational and warm, natural pace changes, small breaths, emphasis on surprising words; never an announcer.",
+ "gemini_style": "A real person telling a friend a gripping true story, recorded close to the mic. Conversational and warm, natural pace changes, small breaths, emphasis on surprising words; unhurried, let key numbers land; never an announcer.",
  "mood": "calm",
  "prog": 0,
  "langs": [
@@ -519,6 +519,40 @@
   },
   {
    "dur": 1.0,
+   "beat": "lessons",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "So what does a heist like this teach us? First: the weakest point wasn't the vault, or the network. It was one person, opening one email.",
+     "cap": "So what does a heist like this teach us? First: the weakest point wasn't the vault, or the network. It was one person, opening one email.",
+     "de": "Was lehrt uns so ein Raub? Erstens: Die schwächste Stelle war nicht der Tresor und nicht das Netzwerk. Es war ein Mensch, der eine E-Mail öffnete.",
+     "es": "¿Qué nos enseña un robo así? Primero: el punto más débil no era la cámara acorazada ni la red. Era una persona abriendo un correo.",
+     "fr": "Que nous apprend un tel braquage ? D'abord : le point faible n'était ni le coffre ni le réseau. C'était une personne qui ouvrait un e-mail."
+    },
+    {
+     "at": 0.15,
+     "text": "Second: timing is a weapon. The hackers didn't need to be faster than the bank. They just needed the bank to be closed.",
+     "cap": "Second: timing is a weapon. The hackers didn't need to be faster than the bank. They just needed the bank to be closed.",
+     "de": "Zweitens: Timing ist eine Waffe. Die Hacker mussten nicht schneller sein als die Bank. Die Bank musste nur geschlossen sein.",
+     "es": "Segundo: el momento es un arma. Los hackers no necesitaban ser más rápidos que el banco. Solo necesitaban que el banco estuviera cerrado.",
+     "fr": "Ensuite : le timing est une arme. Les pirates n'avaient pas besoin d'être plus rapides que la banque. Il fallait juste qu'elle soit fermée."
+    },
+    {
+     "at": 0.15,
+     "text": "And third: sometimes the thing that saves you is not a system at all. It's a coincidence, and one person who looks twice.",
+     "cap": "And third: sometimes the thing that saves you is not a system at all. It's a coincidence, and one person who looks twice.",
+     "de": "Und drittens: Manchmal rettet dich gar kein System. Sondern ein Zufall und ein Mensch, der zweimal hinschaut.",
+     "es": "Y tercero: a veces lo que te salva no es ningún sistema. Es una casualidad, y una persona que mira dos veces.",
+     "fr": "Et enfin : parfois, ce qui te sauve n'est pas un système. C'est une coïncidence, et quelqu'un qui regarde à deux fois."
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "lessons"
+   }
+  },
+  {
+   "dur": 1.0,
    "beat": "end",
    "vo": [
     {
@@ -821,15 +855,15 @@
     "swift"
    ],
    "biggest": [
-    12,
+    13,
     "biggest"
    ],
    "luck": [
-    12,
+    13,
     "luck"
    ],
    "comments": [
-    12,
+    13,
     "comments"
    ],
    "doesnt": [
@@ -893,12 +927,24 @@
     "congresswoman"
    ],
    "think": [
-    12,
+    13,
     "think"
    ],
    "stranger": [
-    12,
+    13,
     "stranger"
+   ],
+   "teach": [
+    12,
+    "teach"
+   ],
+   "timing2": [
+    12,
+    "weapon"
+   ],
+   "third": [
+    12,
+    "third"
    ]
   },
   "shots": [
@@ -2170,6 +2216,90 @@
      ]
     ],
     "fx": []
+   },
+   {
+    "from": "teach-0.3",
+    "img": "email.jpg",
+    "zoom": [
+     1.12,
+     1.25
+    ],
+    "focus": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.45,
+      0.5
+     ]
+    ],
+    "fx": [
+     {
+      "type": "label",
+      "at": "teach+1.0",
+      "txt": "1 · ONE PERSON, ONE EMAIL",
+      "x": 0.5,
+      "y": 0.12,
+      "color": "#ffc857"
+     }
+    ]
+   },
+   {
+    "from": "timing2-0.6",
+    "img": "calendar.jpg",
+    "zoom": [
+     1.15,
+     1.3
+    ],
+    "focus": [
+     [
+      0.3,
+      0.5
+     ],
+     [
+      0.25,
+      0.5
+     ]
+    ],
+    "fx": [
+     {
+      "type": "label",
+      "at": "timing2",
+      "txt": "2 · TIMING IS A WEAPON",
+      "x": 0.5,
+      "y": 0.12,
+      "color": "#ffc857"
+     }
+    ]
+   },
+   {
+    "from": "third-0.3",
+    "img": "typo.jpg",
+    "zoom": [
+     1.2,
+     1.35
+    ],
+    "focus": [
+     [
+      0.35,
+      0.45
+     ],
+     [
+      0.3,
+      0.45
+     ]
+    ],
+    "fx": [
+     {
+      "type": "label",
+      "at": "third",
+      "txt": "3 · SOMEONE WHO LOOKS TWICE",
+      "x": 0.5,
+      "y": 0.12,
+      "color": "#ffc857"
+     }
+    ]
    }
   ],
   "cues": [],
