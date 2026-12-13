@@ -1,0 +1,54 @@
+name: Blender 3D test
+# #243 animation test in Blender/Cycles (owner 13.12.2026: graphics must reach Simplicissimus quality).
+# 20 parallel jobs render scripts/alc3d/blend_alc.py, then overlay.py adds labels/credits and ffmpeg muxes the music. Release blender-N.
+on:
+  workflow_dispatch:
+    inputs:
+      w: { description: "Width", required: false, default: "1920" }
+      h: { description: "Height", required: false, default: "1080" }
+      samples: { description: "Cycles samples per pixel", required: false, default: "48" }
+permissions:
+  contents: write
+env:
+  BLENDER: blender-4.5.3-linux-x64
+jobs:
+  frames:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      matrix: { shard: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19] }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/cache@v4
+        with: { path: "~/blender", key: "${{ env.BLENDER }}" }
+      - name: Tools
+        run: |
+          source scripts/ci_retry.sh
+          [ -x ~/blender/$BLENDER/blender ] || { mkdir -p ~/blender; retry curl -sSfL -o /tmp/b.tar.xz https://download.blender.org/release/Blender4.5/$BLENDER.tar.xz; tar xf /tmp/b.tar.xz -C ~/blender; }
+          retry pip install shapely scipy numpy pillow
+          python3 scripts/alc3d/fetch_assets.py; python3 scripts/alc3d/prep.py
+      - name: Render this job's frames
+        run: ~/blender/$BLENDER/blender -b -P scripts/alc3d/blend_alc.py -- --out shard --w ${{ inputs.w }} --h ${{ inputs.h }} --samples ${{ inputs.samples }} --shard ${{ matrix.shard }} --of 20 2>&1 | grep -vE "^Fra:|Sample [0-9]" | tail -30
+      - run: tar cf shard_${{ matrix.shard }}.tar -C shard .
+      - uses: actions/upload-artifact@v4
+        with: { name: "shard_${{ matrix.shard }}", path: "shard_${{ matrix.shard }}.tar", retention-days: 3, compression-level: 0 }
+  finish:
+    needs: frames
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { path: dl }
+      - name: Overlay and mux
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          source scripts/ci_retry.sh; retry sudo apt-get update; sudo DEBIAN_FRONTEND=noninteractive apt-get install -y ffmpeg; retry pip install numpy pillow
+          mkdir -p raw; for f in dl/*/*.tar; do tar xf $f -C raw; done; ls raw | wc -l
+          python3 scripts/alc3d/overlay.py raw final
+          U=$(curl -sS -A "wr-render/1.0" "https://commons.wikimedia.org/w/api.php?action=query&titles=File:Satie%20-%20Gnossienne%201.ogg&prop=imageinfo&iiprop=url&format=json" | python3 -c "import json,sys;print(list(json.load(sys.stdin)['query']['pages'].values())[0]['imageinfo'][0]['url'])")
+          retry curl -sSfL -A "wr-render/1.0" -o gn.ogg "$U"
+          ffmpeg -loglevel error -y -framerate 30 -i final/f%04d.jpg -t 15 -i gn.ogg -filter_complex "[1:a]volume=1.6,afade=t=in:d=1,afade=t=out:st=13.8:d=1.2[a]" -map 0:v -map "[a]" -c:v libx264 -crf 17 -pix_fmt yuv420p -c:a aac -b:a 192k -shortest alcatraz_blender_test.mp4
+          N=$(gh release list -L 100 | grep -oE "blender-[0-9]+" | sed 's/blender-//' | sort -n | tail -1); N=$(( ${N:-0} + 1 ))
+          gh release create blender-$N alcatraz_blender_test.mp4 --title "Blender 3D test $N" --notes "#243 animation test, Blender/Cycles ${{ inputs.w }}x${{ inputs.h }}, ${{ inputs.samples }} spp"
