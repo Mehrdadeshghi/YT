@@ -28,6 +28,7 @@ jobs:
           [ -x ~/blender/$BLENDER/blender ] || { mkdir -p ~/blender; retry curl -sSfL -o /tmp/b.tar.xz https://download.blender.org/release/Blender4.5/$BLENDER.tar.xz; tar xf /tmp/b.tar.xz -C ~/blender; }
           retry pip install shapely scipy numpy pillow
           python3 scripts/alc3d/fetch_assets.py; python3 scripts/alc3d/prep.py
+          retry curl -sSfL -o out/alc3d_rowers.blend https://github.com/${{ github.repository }}/releases/download/alc3d-assets/alc3d_rowers.blend
       - name: Render this job's frames
         run: ~/blender/$BLENDER/blender -b -P scripts/alc3d/blend_alc.py -- --out shard --w ${{ inputs.w }} --h ${{ inputs.h }} --samples ${{ inputs.samples }} --shard ${{ matrix.shard }} --of 20 2>&1 | grep -vE "^Fra:|Sample [0-9]" | tail -30
       - run: tar cf shard_${{ matrix.shard }}.tar -C shard .

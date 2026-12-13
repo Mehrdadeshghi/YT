@@ -218,26 +218,37 @@ def skin_obj(name, pts, edges, radii, mat, parent):
     for v, r in zip(me.skin_vertices[0].data, radii): v.radius = (r, r * .85)
     me.skin_vertices[0].data[0].use_root = True
     sd = o.modifiers.new('sub', 'SUBSURF'); sd.levels = 1; sd.render_levels = 2; me.materials.append(mat); return o
-PADDLES = []
-for kk, x in enumerate((-1.25, 0, 1.25)):
-    side = 1 if kk % 2 else -1
-    hip = bpy.data.objects.new(f'hip{kk}', None); link(hip); hip.parent = RAFT; hip.location = (x, 0, .22)
-    skin_obj(f'body{kk}', [(0, 0, 0), (.05, 0, .3), (.08, 0, .52), (.1, 0, .6), (.3, -.13, .12), (.52, -.13, -.02), (.3, .13, .12), (.52, .13, -.02)],
-             [(0, 1), (1, 2), (2, 3), (0, 4), (4, 5), (0, 6), (6, 7)], [.16, .17, .15, .06, .075, .06, .075, .06], cloth, hip)
-    bpy.ops.mesh.primitive_uv_sphere_add(radius=.105, segments=32, ring_count=16, location=(.13, 0, .74)); hd = part(bpy.context.active_object, skin, hip); hd.scale = (1, .88, 1.1); bpy.ops.object.shade_smooth()
-    bpy.ops.mesh.primitive_uv_sphere_add(radius=.112, segments=32, ring_count=16, location=(.12, 0, .78)); cp = part(bpy.context.active_object, cap, hip); cp.scale = (1, .92, .8); bpy.ops.object.shade_smooth()
-    sh = bpy.data.objects.new(f'sh{kk}', None); link(sh); sh.parent = hip; sh.location = (.09, 0, .56)
-    hand_a, hand_b = (.42, side * .3, -.12), (.36, side * .34, .12)   # both hands on the paddle shaft
-    for hn, hand in (('a', hand_a), ('b', hand_b)):
-        y0 = side * .17 if hn == 'a' else -side * .17
-        skin_obj(f'arm{kk}{hn}', [(0, y0, 0), (.18, (y0 + hand[1]) / 2, -.16), hand], [(0, 1), (1, 2)], [.055, .045, .04], cloth, sh)
-        bpy.ops.mesh.primitive_uv_sphere_add(radius=.04, location=hand); part(bpy.context.active_object, skin, sh); bpy.ops.object.shade_smooth()
-    pv_ = bpy.data.objects.new(f'pv{kk}', None); link(pv_); pv_.parent = sh; pv_.location = ((hand_a[0] + hand_b[0]) / 2, side * .32, 0)
-    pv_.rotation_euler = (side * .8, -.3, 0)   # shaft leans outboard, blade in the water beside the tube
-    bpy.ops.mesh.primitive_cylinder_add(radius=.018, depth=1.4, location=(0, 0, -.25)); part(bpy.context.active_object, wood, pv_)
-    bpy.ops.mesh.primitive_cube_add(size=1, location=(0, 0, -.98)); bl = part(bpy.context.active_object, wood, pv_); bl.scale = (.012, .13, .26)
-    bpy.ops.object.modifier_add(type='BEVEL'); bl.modifiers[-1].width = .004
-    PADDLES.append((sh, hip, kk))
+PADDLES = []; ROWERS = []
+ROWB = f'{ROOT}/out/alc3d_rowers.blend'   # realistic MakeHuman rowers (scripts/alc3d/make_rowers.py, release alc3d-assets)
+if os.path.exists(ROWB):
+    with bpy.data.libraries.load(ROWB, link=False) as (src, dst): dst.collections = [c for c in src.collections if c.startswith('rower')]
+    for kk, (cl, x) in enumerate(zip(dst.collections, (-1.25, 0, 1.25))):
+        night.collection.children.link(cl); rig = next(o for o in cl.objects if o.type == 'ARMATURE')
+        rig.parent = RAFT; rig.location = (x, 0, .13 + .18 - .956); rig.rotation_euler = (0, 0, math.pi / 2)   # faces raft +x, pelvis 0.18 m above the floor
+        tg = {o.name.split('_', 1)[1]: o for o in cl.objects if o.type == 'EMPTY'}
+        bpy.ops.mesh.primitive_cylinder_add(radius=.018, depth=1.0); shaft = bpy.context.active_object; shaft.data.materials.append(wood)
+        bpy.ops.mesh.primitive_cube_add(size=1); blade = bpy.context.active_object; blade.scale = (.13, .012, .28); blade.data.materials.append(wood)
+        ROWERS.append((rig, tg, shaft, blade, kk))
+else:
+    for kk, x in enumerate((-1.25, 0, 1.25)):
+        side = 1 if kk % 2 else -1
+        hip = bpy.data.objects.new(f'hip{kk}', None); link(hip); hip.parent = RAFT; hip.location = (x, 0, .22)
+        skin_obj(f'body{kk}', [(0, 0, 0), (.05, 0, .3), (.08, 0, .52), (.1, 0, .6), (.3, -.13, .12), (.52, -.13, -.02), (.3, .13, .12), (.52, .13, -.02)],
+                 [(0, 1), (1, 2), (2, 3), (0, 4), (4, 5), (0, 6), (6, 7)], [.16, .17, .15, .06, .075, .06, .075, .06], cloth, hip)
+        bpy.ops.mesh.primitive_uv_sphere_add(radius=.105, segments=32, ring_count=16, location=(.13, 0, .74)); hd = part(bpy.context.active_object, skin, hip); hd.scale = (1, .88, 1.1); bpy.ops.object.shade_smooth()
+        bpy.ops.mesh.primitive_uv_sphere_add(radius=.112, segments=32, ring_count=16, location=(.12, 0, .78)); cp = part(bpy.context.active_object, cap, hip); cp.scale = (1, .92, .8); bpy.ops.object.shade_smooth()
+        sh = bpy.data.objects.new(f'sh{kk}', None); link(sh); sh.parent = hip; sh.location = (.09, 0, .56)
+        hand_a, hand_b = (.42, side * .3, -.12), (.36, side * .34, .12)   # both hands on the paddle shaft
+        for hn, hand in (('a', hand_a), ('b', hand_b)):
+            y0 = side * .17 if hn == 'a' else -side * .17
+            skin_obj(f'arm{kk}{hn}', [(0, y0, 0), (.18, (y0 + hand[1]) / 2, -.16), hand], [(0, 1), (1, 2)], [.055, .045, .04], cloth, sh)
+            bpy.ops.mesh.primitive_uv_sphere_add(radius=.04, location=hand); part(bpy.context.active_object, skin, sh); bpy.ops.object.shade_smooth()
+        pv_ = bpy.data.objects.new(f'pv{kk}', None); link(pv_); pv_.parent = sh; pv_.location = ((hand_a[0] + hand_b[0]) / 2, side * .32, 0)
+        pv_.rotation_euler = (side * .8, -.3, 0)   # shaft leans outboard, blade in the water beside the tube
+        bpy.ops.mesh.primitive_cylinder_add(radius=.018, depth=1.4, location=(0, 0, -.25)); part(bpy.context.active_object, wood, pv_)
+        bpy.ops.mesh.primitive_cube_add(size=1, location=(0, 0, -.98)); bl = part(bpy.context.active_object, wood, pv_); bl.scale = (.012, .13, .26)
+        bpy.ops.object.modifier_add(type='BEVEL'); bl.modifiers[-1].width = .004
+        PADDLES.append((sh, hip, kk))
 FOCUS = bpy.data.objects.new('focus', None); link(FOCUS)
 
 # camera path (same as world.js)
@@ -255,7 +266,24 @@ def set_night(t, f):
         s.rotation_euler = (tgt - s.location).to_track_quat('-Z', 'Y').to_euler(); s.keyframe_insert('rotation_euler', frame=f)
     r = raft_xz(t); RAFT.location = B(r.x, r.y, math.sin(t * 1.7) * .05); RAFT.rotation_euler = (math.sin(t * 1.3) * .03, math.sin(t * 1.1) * .03, math.atan2(-NE.z, NE.x) * -1 + 0)
     RAFT.rotation_euler[2] = math.atan2(-(NE.z), NE.x); RAFT.keyframe_insert('location', frame=f); RAFT.keyframe_insert('rotation_euler', frame=f)
-    for sh, hip, kk in PADDLES:   # stroke: reach forward, pull back; torso leans with it
+    for rig, tg, shaft, blade, kk in ROWERS:   # stroke: hands reach forward, pull back, lift; the paddle runs through both fists
+        ph = t * 2.4 + kk * .9; c, sn = math.cos(ph), math.sin(ph); sd = rig['paddle_side']; D_ = rig['drop']
+        tg['hand_top'].location = (sd * .08, -.42 - .14 * c, .62 + .05 * sn + D_); tg['hand_bot'].location = (sd * .52, -.40 - .24 * c, .30 + .08 * sn + D_)
+        rig.pose.bones['spine_01'].rotation_euler.x = math.radians(18 + 8 * c)
+        for o_ in (tg['hand_top'], tg['hand_bot']): o_.keyframe_insert('location', frame=f)
+        rig.pose.bones['spine_01'].keyframe_insert('rotation_euler', frame=f)
+    if ROWERS:
+        bpy.context.view_layer.update()
+        for rig, tg, shaft, blade, kk in ROWERS:
+            sd = rig['paddle_side']; pb_ = rig.pose.bones; mw = rig.matrix_world
+            ht, hb = ('middle_01_r', 'middle_01_l') if sd > 0 else ('middle_01_l', 'middle_01_r')
+            a_, b_ = mw @ pb_[ht].head, mw @ pb_[hb].head
+            if b_.z > a_.z: a_, b_ = b_, a_   # blade always below the lower hand, in the water
+            d_ = (b_ - a_).normalized(); q = d_.to_track_quat('Z', 'Y')
+            shaft.location = a_ + d_ * .35; shaft.rotation_euler = q.to_euler(); shaft.scale = (1, 1, 1.5)
+            blade.location = a_ + d_ * 1.2; blade.rotation_euler = q.to_euler()
+            for o_ in (shaft, blade): o_.keyframe_insert('location', frame=f); o_.keyframe_insert('rotation_euler', frame=f)
+    for sh, hip, kk in PADDLES:   # fallback mannequins: stroke: reach forward, pull back; torso leans with it
         ph = t * 2.4 + kk * .9; sh.rotation_euler = (0, -.55 * math.cos(ph) + .1, .12 * math.sin(ph)); hip.rotation_euler = (0, .12 * math.cos(ph), 0)
         sh.keyframe_insert('rotation_euler', frame=f); hip.keyframe_insert('rotation_euler', frame=f)
     p, l = cam_night(t); cam.location = B(p.x, p.z, p.y); cam.rotation_euler = (B(l.x, l.z, l.y) - cam.location).to_track_quat('-Z', 'Y').to_euler(); cam.keyframe_insert('location', frame=f); cam.keyframe_insert('rotation_euler', frame=f)
