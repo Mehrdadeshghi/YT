@@ -19,12 +19,13 @@ async function drawImg(s, t, a) {
   const k = Math.max(X / im.width, Y / im.height) * z, w = im.width * k, h = im.height * k, x = clamp(X / 2 - fx * w, X - w, 0), y = clamp(Y / 2 - fy * h, Y - h, 0);
   o.globalAlpha = a; o.drawImage(im.el || im, x, y, w, h); o.globalAlpha = 1;
 }
-const AMBER = '#ffc857', INK = 'rgba(10,14,30,.82)';
+const AMBER = C.accent || '#ffc857', INK = 'rgba(10,14,30,.82)', DOKU = C.look === 'doku';   // doku (#243, docs/style-simplicissimus.md): no boxes, thin caps, one red accent, credit line bottom left
 function panel(x, y, w, h, a) { o.globalAlpha = a; o.fillStyle = INK; o.beginPath(); o.roundRect(x, y, w, h, 26); o.fill(); }
 function wrap(txt, maxW) { const out = []; let line = ''; for (const wd of txt.split(' ')) { if (line && o.measureText(line + ' ' + wd).width > maxW) { out.push(line); line = wd; } else line = line ? line + ' ' + wd : wd; } if (line) out.push(line); return out; }
 function overlay(g, t) {
   const t0 = T(g.at), t1 = g.until !== undefined ? T(g.until) : null, a = ss(t0, t0 + .45, t) * (t1 === null ? 1 : 1 - ss(t1, t1 + .4, t)); if (!(a > 0)) return;   // no 'until' = stays
   const dy = (1 - ss(t0, t0 + .5, t)) * 24; o.save(); o.translate(0, dy); o.textBaseline = 'alphabetic';
+  if (DOKU && ['big', 'title', 'quote', 'label'].includes(g.type)) { doku(g, a, t0, t); o.restore(); return; }
   if (g.type === 'big') {               // big number + one line under it
     const left = g.side !== 'right', x0 = left ? 110 : X - 110 - 720; panel(x0, 300, 720, 330, a); o.globalAlpha = a; o.textAlign = 'left';
     o.font = `${g.size || 150}px AB`; o.fillStyle = AMBER; o.fillText(g.txt, x0 + 56, 470); o.font = '700 40px Inter'; o.fillStyle = '#eef1f7'; wrap(g.sub || '', 610).forEach((l, i) => o.fillText(l, x0 + 58, 545 + i * 50));
@@ -47,6 +48,32 @@ function overlay(g, t) {
   }
   o.restore();
 }
+function doku(g, a, t0, t) {
+  const sh = (b = 14) => { o.shadowColor = 'rgba(0,0,0,.85)'; o.shadowBlur = b; };
+  o.globalAlpha = a; o.textAlign = 'left'; o.letterSpacing = '0px';
+  if (g.type === 'label') {             // thin caps placed in the picture, a short red tick before it
+    o.font = '500 32px Mono'; o.letterSpacing = '4px'; const w = o.measureText(g.txt).width, x = g.x * X - w / 2, y = g.y * Y;
+    o.fillStyle = AMBER; o.fillRect(x - 34, y - 22, 18, 3); sh(); o.fillStyle = g.color && g.color !== '#ffc857' ? g.color : '#f2efe8'; o.fillText(g.txt, x, y - 8);
+  } else if (g.type === 'title') {      // chapter / title card: dark veil, red mono kicker, serif line
+    o.globalAlpha = a * .6; o.fillStyle = '#07080a'; o.fillRect(0, 0, X, Y); o.globalAlpha = a; o.textAlign = 'center';
+    o.font = '500 30px Mono'; o.letterSpacing = '8px'; o.fillStyle = AMBER; o.fillText((g.kicker || '').toUpperCase(), X / 2, 470); o.letterSpacing = '0px';
+    sh(24); o.font = '92px Serif'; o.fillStyle = '#f4f1ea'; o.fillText(g.txt, X / 2, 590);
+  } else if (g.type === 'big') {        // number in serif, red rule, mono caption; no panel
+    const left = g.side !== 'right', x0 = left ? 140 : X - 140 - 760; o.globalAlpha = a * .5;
+    const gr = o.createLinearGradient(left ? 0 : X, 0, left ? 1100 : X - 1100, 0); gr.addColorStop(0, 'rgba(0,0,0,.85)'); gr.addColorStop(1, 'rgba(0,0,0,0)'); o.fillStyle = gr; o.fillRect(0, 0, X, Y);
+    o.globalAlpha = a; sh(20); o.font = `${g.size || 150}px Serif`; o.fillStyle = '#f4f1ea'; o.fillText(g.txt, x0, 500);
+    o.shadowBlur = 0; o.fillStyle = AMBER; o.fillRect(x0 + 4, 535, 120 * ss(t0 + .2, t0 + .9, t), 4);
+    o.font = '500 32px Mono'; o.letterSpacing = '3px'; o.fillStyle = '#d9d5cc'; sh(); wrap((g.sub || '').toUpperCase(), 720).forEach((l, i) => o.fillText(l, x0 + 4, 600 + i * 46));
+  } else if (g.type === 'quote') {      // serif italic over a soft bottom gradient
+    o.globalAlpha = a; const gr = o.createLinearGradient(0, Y, 0, Y - 520); gr.addColorStop(0, 'rgba(0,0,0,.85)'); gr.addColorStop(1, 'rgba(0,0,0,0)'); o.fillStyle = gr; o.fillRect(0, Y - 520, X, 520);
+    o.font = 'italic 50px Serif'; const ls = wrap('“' + g.txt + '”', 1300); sh(); o.fillStyle = '#f4f1ea'; ls.forEach((l, i) => o.fillText(l, 140, Y - 150 - (ls.length - 1 - i) * 64 - 40));
+    o.font = '500 26px Mono'; o.letterSpacing = '3px'; o.fillStyle = AMBER; o.fillText('— ' + (g.who || '').toUpperCase(), 140, Y - 120);
+  }
+}
+function credit(s, a) {                 // honest media label + source, bottom left (REAL PHOTO · FBI, 1962)
+  if (!s.credit || !(a > 0)) return; o.save(); o.globalAlpha = a * .8; o.font = '500 20px Mono'; o.letterSpacing = '2px'; o.textAlign = 'left'; o.fillStyle = '#e8e4da';
+  o.shadowColor = 'rgba(0,0,0,.9)'; o.shadowBlur = 8; o.fillText(s.credit.toUpperCase(), 56, Y - 44); o.restore();
+}
 window.seek = async function (t) {
   o.globalAlpha = 1; o.fillStyle = '#000'; o.fillRect(0, 0, X, Y);
   let i = SH.findIndex(s => t >= s.t0 && t < s.t1); if (i < 0) i = SH.length - 1; const s = SH[i], prev = SH[i - 1];
@@ -55,8 +82,9 @@ window.seek = async function (t) {
   const n = Math.floor(t * 12); for (let k = 0; k < 2200; k++) { o.fillStyle = hash(k + n * 3.1) > .5 ? 'rgba(255,255,255,.03)' : 'rgba(0,0,0,.05)'; o.fillRect(hash(k * 1.7 + n) * X, hash(k * 2.3 + n) * Y, 2, 2); }
   for (const sh of SH) if (t >= sh.t0 - 1 && t < sh.t1 + 1) for (const g of sh.fx || []) overlay({ ...g, until: g.until || (g.keep ? undefined : sh.t1 - .45) }, t);
   if (C.end) for (const g of C.end) overlay(g, t);
+  if (DOKU) { const u = prev ? ss(s.t0, s.t0 + XF, t) : 1; if (prev && u < 1) credit(prev, 1 - u); credit(s, u * ss(s.t0, s.t0 + .6, t) * (1 - ss(s.t1 - .5, s.t1, t))); }
   const fade = ss(0, .4, t) * (1 - ss(END - .8, END, t)); if (fade < 1) { o.fillStyle = `rgba(0,0,0,${1 - fade})`; o.fillRect(0, 0, X, Y); }
 };
 window.END = END;
-await Promise.all(['700 37px Inter', '500 23px Mono', '84px AB', 'italic 46px Serif'].map(f => document.fonts.load(f)));
+await Promise.all(['700 37px Inter', '500 23px Mono', '84px AB', 'italic 46px Serif', '92px Serif'].map(f => document.fonts.load(f)));
 window.ready = true;

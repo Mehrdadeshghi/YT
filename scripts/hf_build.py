@@ -49,6 +49,7 @@ t, starts = 0.12, []
 for i, (s, c) in enumerate(zip(segs, clips)):
     if i:
         t += 0.32 if scene_of[i] != scene_of[i - 1] else (0.45 if s.get('cta') else 0.22)
+        t += s.get('gap', 0)   # optional silence before a segment (long-form title card after the cold open)
     starts.append(round(t, 3)); t += c['dur']
 DUR = round(t + 1.1, 2)
 NSC = 1 + len(E['scenes'])
