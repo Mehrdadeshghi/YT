@@ -210,14 +210,34 @@ def part(o, mat, parent):
 for (l, x, y, rz) in ((3.9, 0, .7, 0), (3.9, 0, -.7, 0), (1.1, 2.0, 0, math.pi / 2), (1.1, -2.0, 0, math.pi / 2)):
     bpy.ops.mesh.primitive_cylinder_add(radius=.21, depth=l, location=(x, y, .2), rotation=(0, math.pi / 2, rz)); o = part(bpy.context.active_object, rub, RAFT); bpy.ops.object.shade_smooth()
 bpy.ops.mesh.primitive_cube_add(size=1, location=(0, 0, .1)); o = part(bpy.context.active_object, rub, RAFT); o.scale = (2, .7, .03)
+# three seated rowers: organic bodies from skin-modifier skeletons (smooth limbs, no blobs); arms + paddle swing on a shoulder pivot
+cap = plain('cap', (.02, .02, .025), .9)
+def skin_obj(name, pts, edges, radii, mat, parent):
+    me = bpy.data.meshes.new(name); me.from_pydata(pts, edges, []); o = bpy.data.objects.new(name, me); link(o); o.parent = parent
+    sk = o.modifiers.new('skin', 'SKIN'); sk.use_smooth_shade = True
+    for v, r in zip(me.skin_vertices[0].data, radii): v.radius = (r, r * .85)
+    me.skin_vertices[0].data[0].use_root = True
+    sd = o.modifiers.new('sub', 'SUBSURF'); sd.levels = 1; sd.render_levels = 2; me.materials.append(mat); return o
 PADDLES = []
-for kk, x in enumerate((-1.2, 0, 1.2)):
-    bpy.ops.mesh.primitive_uv_sphere_add(radius=.22, location=(x, 0, .55)); t_ = part(bpy.context.active_object, cloth, RAFT); t_.scale = (.9, 1, 1.5); bpy.ops.object.shade_smooth()
-    bpy.ops.mesh.primitive_uv_sphere_add(radius=.12, location=(x + .06, 0, 1.0)); part(bpy.context.active_object, skin, RAFT); bpy.ops.object.shade_smooth()
-    pv_ = bpy.data.objects.new(f'pv{kk}', None); link(pv_); pv_.parent = RAFT; pv_.location = (x + .1, .45 if kk % 2 else -.45, .65)
-    bpy.ops.mesh.primitive_cylinder_add(radius=.025, depth=1.5, location=(0, 0, 0)); part(bpy.context.active_object, wood, pv_)
-    bpy.ops.mesh.primitive_cube_add(size=1, location=(0, 0, -.75)); bl = part(bpy.context.active_object, wood, pv_); bl.scale = (.08, .015, .19)
-    PADDLES.append((pv_, kk))
+for kk, x in enumerate((-1.25, 0, 1.25)):
+    side = 1 if kk % 2 else -1
+    hip = bpy.data.objects.new(f'hip{kk}', None); link(hip); hip.parent = RAFT; hip.location = (x, 0, .22)
+    skin_obj(f'body{kk}', [(0, 0, 0), (.05, 0, .3), (.08, 0, .52), (.1, 0, .6), (.3, -.13, .12), (.52, -.13, -.02), (.3, .13, .12), (.52, .13, -.02)],
+             [(0, 1), (1, 2), (2, 3), (0, 4), (4, 5), (0, 6), (6, 7)], [.16, .17, .15, .06, .075, .06, .075, .06], cloth, hip)
+    bpy.ops.mesh.primitive_uv_sphere_add(radius=.105, segments=32, ring_count=16, location=(.13, 0, .74)); hd = part(bpy.context.active_object, skin, hip); hd.scale = (1, .88, 1.1); bpy.ops.object.shade_smooth()
+    bpy.ops.mesh.primitive_uv_sphere_add(radius=.112, segments=32, ring_count=16, location=(.12, 0, .78)); cp = part(bpy.context.active_object, cap, hip); cp.scale = (1, .92, .8); bpy.ops.object.shade_smooth()
+    sh = bpy.data.objects.new(f'sh{kk}', None); link(sh); sh.parent = hip; sh.location = (.09, 0, .56)
+    hand_a, hand_b = (.42, side * .3, -.12), (.36, side * .34, .12)   # both hands on the paddle shaft
+    for hn, hand in (('a', hand_a), ('b', hand_b)):
+        y0 = side * .17 if hn == 'a' else -side * .17
+        skin_obj(f'arm{kk}{hn}', [(0, y0, 0), (.18, (y0 + hand[1]) / 2, -.16), hand], [(0, 1), (1, 2)], [.055, .045, .04], cloth, sh)
+        bpy.ops.mesh.primitive_uv_sphere_add(radius=.04, location=hand); part(bpy.context.active_object, skin, sh); bpy.ops.object.shade_smooth()
+    pv_ = bpy.data.objects.new(f'pv{kk}', None); link(pv_); pv_.parent = sh; pv_.location = ((hand_a[0] + hand_b[0]) / 2, side * .32, 0)
+    pv_.rotation_euler = (side * .8, -.3, 0)   # shaft leans outboard, blade in the water beside the tube
+    bpy.ops.mesh.primitive_cylinder_add(radius=.018, depth=1.4, location=(0, 0, -.25)); part(bpy.context.active_object, wood, pv_)
+    bpy.ops.mesh.primitive_cube_add(size=1, location=(0, 0, -.98)); bl = part(bpy.context.active_object, wood, pv_); bl.scale = (.012, .13, .26)
+    bpy.ops.object.modifier_add(type='BEVEL'); bl.modifiers[-1].width = .004
+    PADDLES.append((sh, hip, kk))
 FOCUS = bpy.data.objects.new('focus', None); link(FOCUS)
 
 # camera path (same as world.js)
@@ -235,11 +255,12 @@ def set_night(t, f):
         s.rotation_euler = (tgt - s.location).to_track_quat('-Z', 'Y').to_euler(); s.keyframe_insert('rotation_euler', frame=f)
     r = raft_xz(t); RAFT.location = B(r.x, r.y, math.sin(t * 1.7) * .05); RAFT.rotation_euler = (math.sin(t * 1.3) * .03, math.sin(t * 1.1) * .03, math.atan2(-NE.z, NE.x) * -1 + 0)
     RAFT.rotation_euler[2] = math.atan2(-(NE.z), NE.x); RAFT.keyframe_insert('location', frame=f); RAFT.keyframe_insert('rotation_euler', frame=f)
-    for pv_, kk in PADDLES:
-        ph = t * 2.6 + kk * 1.3; pv_.rotation_euler = ((1 if kk % 2 else -1) * (.5 + math.sin(ph) * .15), math.cos(ph) * .7, 0); pv_.keyframe_insert('rotation_euler', frame=f)
+    for sh, hip, kk in PADDLES:   # stroke: reach forward, pull back; torso leans with it
+        ph = t * 2.4 + kk * .9; sh.rotation_euler = (0, -.55 * math.cos(ph) + .1, .12 * math.sin(ph)); hip.rotation_euler = (0, .12 * math.cos(ph), 0)
+        sh.keyframe_insert('rotation_euler', frame=f); hip.keyframe_insert('rotation_euler', frame=f)
     p, l = cam_night(t); cam.location = B(p.x, p.z, p.y); cam.rotation_euler = (B(l.x, l.z, l.y) - cam.location).to_track_quat('-Z', 'Y').to_euler(); cam.keyframe_insert('location', frame=f); cam.keyframe_insert('rotation_euler', frame=f)
     FOCUS.location = B(l.x, l.z, l.y); FOCUS.keyframe_insert('location', frame=f)
-    cam_d.dof.aperture_fstop = lerp(2.8, 1.2, ss(0, CUT, t)) * 1.0; cam_d.dof.keyframe_insert('aperture_fstop', frame=f)
+    cam_d.dof.aperture_fstop = lerp(16, 7, ss(0, CUT, t)); cam_d.dof.keyframe_insert('aperture_fstop', frame=f)   # owner 13.12.: objects must be sharp
     WNOISE.inputs['W'].default_value = t * .12; WNOISE.inputs['W'].keyframe_insert('default_value', frame=f)
 
 # ---------------- desk scene ----------------
@@ -269,7 +290,7 @@ for a_, b_ in zip(ROUTE, ROUTE[1:]):
 TOTAL = acc
 bpy.ops.object.light_add(type='AREA', location=(-1.2, -.8, 1.6)); kl = bpy.context.active_object; kl.data.energy = 180; kl.data.size = .6; kl.data.color = (1, .86, .68); kl.rotation_euler = (V3(0, 0, 0) - kl.location).to_track_quat('-Z', 'Y').to_euler()
 bpy.ops.object.light_add(type='AREA', location=(1.5, 1.2, 1.0)); fl = bpy.context.active_object; fl.data.energy = 25; fl.data.size = 2; fl.data.color = (.7, .8, 1); fl.rotation_euler = (V3(0, 0, 0) - fl.location).to_track_quat('-Z', 'Y').to_euler()
-cd2 = bpy.data.cameras.new('cam2'); cd2.lens = 50; cd2.dof.use_dof = True; cd2.dof.aperture_fstop = 2.2; cam2 = link(bpy.data.objects.new('cam2', cd2)); desk.camera = cam2
+cd2 = bpy.data.cameras.new('cam2'); cd2.lens = 50; cd2.dof.use_dof = True; cd2.dof.aperture_fstop = 5.6; cam2 = link(bpy.data.objects.new('cam2', cd2)); desk.camera = cam2
 F2 = bpy.data.objects.new('focus2', None); link(F2); cd2.dof.focus_object = F2
 def set_desk(t, f):
     u = ss(CUT, END, t); a_, b_ = mpos(D['map']['alcatraz']), mpos(D['map']['angel_s']); mid = a_.lerp(b_, ss(.2, .9, u))
@@ -286,7 +307,7 @@ def set_desk(t, f):
 # ---------------- render ----------------
 for sc in (night, desk):
     sc.render.engine = 'CYCLES'; sc.cycles.device = 'CPU'; sc.cycles.samples = SAMPLES; sc.cycles.use_denoising = True; sc.cycles.denoiser = 'OPENIMAGEDENOISE'
-    sc.render.resolution_x, sc.render.resolution_y, sc.render.resolution_percentage = W, H, 100; sc.render.fps = FPS; sc.render.use_motion_blur = True; sc.render.motion_blur_shutter = .4
+    sc.render.resolution_x, sc.render.resolution_y, sc.render.resolution_percentage = W, H, 100; sc.render.fps = FPS; sc.render.use_motion_blur = True; sc.render.motion_blur_shutter = .18; sc.cycles.filter_width = 1.0; sc.cycles.denoising_prefilter = 'ACCURATE'
     sc.view_settings.view_transform = 'AgX'; sc.view_settings.look = 'AgX - Medium High Contrast'; sc.render.image_settings.file_format = 'JPEG'; sc.render.image_settings.quality = 94
     sc.render.use_persistent_data = True; sc.cycles.max_bounces = 4; sc.cycles.light_sampling_threshold = .01
 night.cycles.use_adaptive_sampling = True; night.view_settings.exposure = 1.9
