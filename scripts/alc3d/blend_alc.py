@@ -221,14 +221,15 @@ def skin_obj(name, pts, edges, radii, mat, parent):
 PADDLES = []; ROWERS = []
 ROWB = f'{ROOT}/out/alc3d_rowers.blend'   # realistic MakeHuman rowers (scripts/alc3d/make_rowers.py, release alc3d-assets)
 if os.path.exists(ROWB):
+    sys.path.insert(0, f'{ROOT}/scripts/alc3d'); import rowing as RW
+    PWOOD, PPLY = pbr('shaftwood', 'wood_table_worn', .4, tint=(.75, .62, .48)), pbr('plywood', 'plywood', .5, tint=(.8, .72, .6)); PTAPE = plain('tape', (.025, .025, .025), .55)
     with bpy.data.libraries.load(ROWB, link=False) as (src, dst): dst.collections = [c for c in src.collections if c.startswith('rower')]
     for kk, (cl, x) in enumerate(zip(dst.collections, (-1.25, 0, 1.25))):
         night.collection.children.link(cl); rig = next(o for o in cl.objects if o.type == 'ARMATURE')
-        rig.parent = RAFT; rig.location = (x, 0, .13 + .18 - .956); rig.rotation_euler = (0, 0, math.pi / 2)   # faces raft +x, pelvis 0.18 m above the floor
+        rig.parent = RAFT; rig.location = (x, (.35 if kk % 2 == 0 else -.35), .13 + .18 - .956); rig.rotation_mode = 'XYZ'; rig.rotation_euler = (0, 0, math.pi / 2)   # faces raft +x (travel), sits towards its paddle side, pelvis 0.18 m above the floor; MPFB rigs default to quaternions
         tg = {o.name.split('_', 1)[1]: o for o in cl.objects if o.type == 'EMPTY'}
-        bpy.ops.mesh.primitive_cylinder_add(radius=.018, depth=1.0); shaft = bpy.context.active_object; shaft.data.materials.append(wood)
-        bpy.ops.mesh.primitive_cube_add(size=1); blade = bpy.context.active_object; blade.scale = (.13, .012, .28); blade.data.materials.append(wood)
-        ROWERS.append((rig, tg, shaft, blade, kk))
+        pad = RW.build_paddle(f'paddle{kk}', PWOOD, PPLY, PTAPE, rig)
+        ROWERS.append((rig, tg, pad, kk))
 else:
     for kk, x in enumerate((-1.25, 0, 1.25)):
         side = 1 if kk % 2 else -1
@@ -266,23 +267,14 @@ def set_night(t, f):
         s.rotation_euler = (tgt - s.location).to_track_quat('-Z', 'Y').to_euler(); s.keyframe_insert('rotation_euler', frame=f)
     r = raft_xz(t); RAFT.location = B(r.x, r.y, math.sin(t * 1.7) * .05); RAFT.rotation_euler = (math.sin(t * 1.3) * .03, math.sin(t * 1.1) * .03, math.atan2(-NE.z, NE.x) * -1 + 0)
     RAFT.rotation_euler[2] = math.atan2(-(NE.z), NE.x); RAFT.keyframe_insert('location', frame=f); RAFT.keyframe_insert('rotation_euler', frame=f)
-    for rig, tg, shaft, blade, kk in ROWERS:   # stroke: hands reach forward, pull back, lift; the paddle runs through both fists
-        ph = t * 2.4 + kk * .9; c, sn = math.cos(ph), math.sin(ph); sd = rig['paddle_side']; D_ = rig['drop']
-        tg['hand_top'].location = (sd * .08, -.42 - .14 * c, .62 + .05 * sn + D_); tg['hand_bot'].location = (sd * .52, -.40 - .24 * c, .30 + .08 * sn + D_)
-        rig.pose.bones['spine_01'].rotation_euler.x = math.radians(18 + 8 * c)
-        for o_ in (tg['hand_top'], tg['hand_bot']): o_.keyframe_insert('location', frame=f)
-        rig.pose.bones['spine_01'].keyframe_insert('rotation_euler', frame=f)
-    if ROWERS:
-        bpy.context.view_layer.update()
-        for rig, tg, shaft, blade, kk in ROWERS:
-            sd = rig['paddle_side']; pb_ = rig.pose.bones; mw = rig.matrix_world
-            ht, hb = ('middle_01_r', 'middle_01_l') if sd > 0 else ('middle_01_l', 'middle_01_r')
-            a_, b_ = mw @ pb_[ht].head, mw @ pb_[hb].head
-            if b_.z > a_.z: a_, b_ = b_, a_   # blade always below the lower hand, in the water
-            d_ = (b_ - a_).normalized(); q = d_.to_track_quat('Z', 'Y')
-            shaft.location = a_ + d_ * .35; shaft.rotation_euler = q.to_euler(); shaft.scale = (1, 1, 1.5)
-            blade.location = a_ + d_ * 1.2; blade.rotation_euler = q.to_euler()
-            for o_ in (shaft, blade): o_.keyframe_insert('location', frame=f); o_.keyframe_insert('rotation_euler', frame=f)
+    from mathutils import Matrix
+    for rig, tg, pad, kk in ROWERS:   # the stroke is defined for the paddle; both fists are placed around its shaft (rowing.py)
+        sd = rig['paddle_side']; D_ = rig['drop']; top, sv, w, nrm, lean = RW.stroke(t, kk, sd); top = top + Vector((0, 0, D_))
+        pad.matrix_basis = Matrix.Translation(top) @ RW.frame(w, nrm, sv).to_4x4(); pad.keyframe_insert('location', frame=f); pad.keyframe_insert('rotation_euler', frame=f)
+        rig.pose.bones['spine_01'].rotation_euler.x = lean; rig.pose.bones['spine_01'].keyframe_insert('rotation_euler', frame=f)
+        for key, hs, along, fwd in (('hand_top', 'r' if sd > 0 else 'l', .06, Vector((0, -1, 0))), ('hand_bot', 'l' if sd > 0 else 'r', .47, Vector((-sd, 0, 0)))):
+            R, head = RW.hand_target_matrix(hs, top + sv * along, sv, fwd); tail = head + R @ Vector((0, rig.data.bones[f'hand_{hs}'].length, 0))
+            tg[key].matrix_basis = Matrix.Translation(tail) @ R.to_4x4(); tg[key].keyframe_insert('location', frame=f); tg[key].keyframe_insert('rotation_euler', frame=f)
     for sh, hip, kk in PADDLES:   # fallback mannequins: stroke: reach forward, pull back; torso leans with it
         ph = t * 2.4 + kk * .9; sh.rotation_euler = (0, -.55 * math.cos(ph) + .1, .12 * math.sin(ph)); hip.rotation_euler = (0, .12 * math.cos(ph), 0)
         sh.keyframe_insert('rotation_euler', frame=f); hip.keyframe_insert('rotation_euler', frame=f)

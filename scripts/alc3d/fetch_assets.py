@@ -2,7 +2,7 @@
 """Download the CC0 Poly Haven assets for the Blender scenes (scripts/alc3d/blend_*.py) into out/ph/ (gitignored; CI runs this too).
 Poly Haven assets are CC0 (polyhaven.com/license). Run: python3 scripts/alc3d/fetch_assets.py"""
 import json, os, urllib.request
-TEX = ['cliff_side', 'aerial_grass_rock', 'concrete_wall_008', 'wood_table_worn', 'coast_land_rocks_01']
+TEX = ['cliff_side', 'aerial_grass_rock', 'concrete_wall_008', 'wood_table_worn', 'coast_land_rocks_01', 'plywood']
 HDRI = ['kloppenheim_02_puresky']
 UA = {'User-Agent': 'wr-render/1.0'}
 get = lambda u: urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=120).read()

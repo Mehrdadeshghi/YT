@@ -59,8 +59,10 @@ for k, M in enumerate(MEN):
     # paddle on the man's left (+x) for k even, right for k odd: top hand = the far-side hand
     s = 1 if k % 2 == 0 else -1
     top, bot = emp('hand_top', (s * .08, -.42, .62)), emp('hand_bot', (s * .52, -.40, .30))
-    ik('lowerarm_r' if s > 0 else 'lowerarm_l', top, emp('elbow_top', (-s * .5, .3, .3)), 0 if s > 0 else 180)
-    ik('lowerarm_l' if s > 0 else 'lowerarm_r', bot, emp('elbow_bot', (s * .8, .2, .2)), 0 if s > 0 else 180)
+    def ik_hand(bone, tgt, pole, angle):   # IK on the hand bone (position + orientation): rowing.py puts the shaft through the fist
+        c = pb[bone].constraints.new('IK'); c.target = tgt; c.pole_target = pole; c.pole_angle = math.radians(angle); c.chain_count = 3; c.use_tail = True; c.use_rotation = True
+    ik_hand('hand_r' if s > 0 else 'hand_l', top, emp('elbow_top', (-s * .5, .3, .3)), 0 if s > 0 else 180)
+    ik_hand('hand_l' if s > 0 else 'hand_r', bot, emp('elbow_bot', (s * .8, .2, .2)), 0 if s > 0 else 180)
     rig['paddle_side'] = s; rig['drop'] = DROP
 
 bpy.ops.file.pack_all()
