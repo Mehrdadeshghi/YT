@@ -1,6 +1,6 @@
 """#243 animation test in Blender/Cycles (owner 13.12.2026: graphics must reach Simplicissimus quality). Builds two scenes from data:
  night: Alcatraz at night (OSM island + buildings, scripts/alc3d/alc.json + out/alc3d_terrain.npy), CC0 Poly Haven materials (out/ph, see
-        fetch_assets.py), volumetric haze with sweeping searchlights, glossy bay, San Francisco lights, the raft with three men paddling away.
+        fetch_assets.py), depth haze, sweeping searchlight beams, glossy bay, San Francisco lights, the raft with three men paddling away.
  desk:  the paper map (scripts/explainer/ep243/bay.jpg) on a wooden desk; pins drop, the planned route grows.
 Same timeline as scripts/alc3d/world.js (30 fps, cut at 7.4 s, 15 s). Also writes the 2D screen anchors for the label overlay.
 Run: blender -b -P scripts/alc3d/blend_alc.py -- --out DIR [--frames 1-450 | 10,80,200] [--w 1920 --h 1080 --samples 48] [--shard k --of n]"""
@@ -137,17 +137,18 @@ if wt:
 wd = bpy.data.worlds.new('w'); night.world = wd; wd.use_nodes = True; N, L = wd.node_tree.nodes, wd.node_tree.links
 envt = N.new('ShaderNodeTexEnvironment'); envt.image = img(f'{PH}/kloppenheim_02_puresky.hdr'); N['Background'].inputs['Strength'].default_value = .3; L.new(envt.outputs['Color'], N['Background'].inputs['Color'])
 mapw = N.new('ShaderNodeMapping'); tcw = N.new('ShaderNodeTexCoord'); L.new(tcw.outputs['Generated'], mapw.inputs['Vector']); L.new(mapw.outputs['Vector'], envt.inputs['Vector']); mapw.inputs['Rotation'].default_value[2] = 2.2
-bpy.ops.mesh.primitive_cube_add(size=1, location=(0, 0, 300)); haze = bpy.context.active_object; haze.scale = (14000, 14000, 600)   # bigger than every camera view: no visible box edges
-hm = bpy.data.materials.new('haze'); hm.use_nodes = True; hN = hm.node_tree.nodes; hN.remove(hN['Principled BSDF']); pv = hN.new('ShaderNodeVolumePrincipled'); pv.inputs['Density'].default_value = .00007; pv.inputs['Anisotropy'].default_value = .55; pv.inputs['Color'].default_value = (.75, .8, .95, 1)
-hm.node_tree.links.new(pv.outputs[0], hN['Material Output'].inputs['Volume']); haze.data.materials.append(hm)
+# depth haze as a compositor mist pass (a volume box showed its edges in the water reflection as a dark 'mountain')
+night.view_layers[0].use_pass_mist = True; wd.mist_settings.start = 350; wd.mist_settings.depth = 6000; wd.mist_settings.falloff = 'QUADRATIC'
+night.use_nodes = True; ct = night.node_tree; ct.nodes.clear(); rl = ct.nodes.new('CompositorNodeRLayers'); co = ct.nodes.new('CompositorNodeComposite')
+mx_ = ct.nodes.new('CompositorNodeMixRGB'); mx_.inputs[2].default_value = (.035, .045, .07, 1); mf = ct.nodes.new('CompositorNodeMath'); mf.operation = 'MULTIPLY'; mf.inputs[1].default_value = .75
+ct.links.new(rl.outputs['Mist'], mf.inputs[0]); ct.links.new(mf.outputs[0], mx_.inputs[0]); ct.links.new(rl.outputs['Image'], mx_.inputs[1]); ct.links.new(mx_.outputs[0], co.inputs['Image'])
 
 # moon
 bpy.ops.object.light_add(type='SUN'); moon = bpy.context.active_object; moon.data.energy = .6; moon.data.color = (.62, .72, 1.); moon.data.angle = math.radians(.6)
-moon.visible_volume_scatter = False; wd.cycles_visibility.scatter = False
 moon.rotation_euler = Euler((math.radians(68), 0, math.radians(-150)))   # low, from the north-west
 
 # water: dark glossy with moving ripples (4D noise bump)
-bpy.ops.mesh.primitive_plane_add(size=12000, location=(0, 0, 0)); water = bpy.context.active_object
+bpy.ops.mesh.primitive_plane_add(size=400000, location=(0, 0, 0)); water = bpy.context.active_object
 wm_ = bpy.data.materials.new('water'); wm_.use_nodes = True; wN, wL = wm_.node_tree.nodes, wm_.node_tree.links; wb = wN['Principled BSDF']
 wb.inputs['Base Color'].default_value = (.004, .012, .022, 1); wb.inputs['Roughness'].default_value = .035; wb.inputs['IOR'].default_value = 1.33; wb.inputs['Specular IOR Level'].default_value = .6
 wtc = wN.new('ShaderNodeTexCoord'); wno = wN.new('ShaderNodeTexNoise'); wno.noise_dimensions = '4D'; wno.inputs['Scale'].default_value = .35; wno.inputs['Detail'].default_value = 6; wno.inputs['Roughness'].default_value = .6
@@ -220,7 +221,7 @@ for kk, x in enumerate((-1.2, 0, 1.2)):
 FOCUS = bpy.data.objects.new('focus', None); link(FOCUS)
 
 # camera path (same as world.js)
-cam_d = bpy.data.cameras.new('cam'); cam_d.lens = 50; cam_d.dof.use_dof = True; cam_d.dof.focus_object = FOCUS; cam_d.clip_end = 20000
+cam_d = bpy.data.cameras.new('cam'); cam_d.lens = 50; cam_d.dof.use_dof = True; cam_d.dof.focus_object = FOCUS; cam_d.clip_end = 400000
 cam = link(bpy.data.objects.new('cam', cam_d)); night.camera = cam
 def V3(x, y, z): return Vector((x, y, z))
 def cam_night(t):
@@ -287,7 +288,7 @@ for sc in (night, desk):
     sc.render.engine = 'CYCLES'; sc.cycles.device = 'CPU'; sc.cycles.samples = SAMPLES; sc.cycles.use_denoising = True; sc.cycles.denoiser = 'OPENIMAGEDENOISE'
     sc.render.resolution_x, sc.render.resolution_y, sc.render.resolution_percentage = W, H, 100; sc.render.fps = FPS; sc.render.use_motion_blur = True; sc.render.motion_blur_shutter = .4
     sc.view_settings.view_transform = 'AgX'; sc.view_settings.look = 'AgX - Medium High Contrast'; sc.render.image_settings.file_format = 'JPEG'; sc.render.image_settings.quality = 94
-    sc.render.use_persistent_data = True; sc.cycles.max_bounces = 4; sc.cycles.volume_bounces = 1; sc.cycles.volume_step_rate = 4.; sc.cycles.light_sampling_threshold = .01
+    sc.render.use_persistent_data = True; sc.cycles.max_bounces = 4; sc.cycles.light_sampling_threshold = .01
 night.cycles.use_adaptive_sampling = True; night.view_settings.exposure = 1.9
 desk.view_settings.view_transform = 'Standard'; desk.view_settings.look = 'None'; desk.view_settings.exposure = -.35
 os.makedirs(OUT, exist_ok=True); anchors = {}
