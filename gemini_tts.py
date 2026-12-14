@@ -88,10 +88,13 @@ class Take:
 
     def _make(self):
         import align, numpy as np, soundfile as sf
-        lines = segments(self.E)
-        spoken = segments_tts(self.E)   # tags are performed, not spoken; alignment below uses the plain lines
-        full = f"{self.out}/gemini_{hashlib.md5((tag(self.E) + '|' + chr(10).join(spoken) + '|' + '|'.join(map(str, segments_style(self.E)))).encode()).hexdigest()[:10]}.wav"
-        styles = segments_style(self.E)
+        segs = list(self.E.get('vo_open', [])) + [v for sc in self.E['scenes'] for v in sc.get('vo', [])] + list(self.E.get('vo_outro', []))
+        own = [s for s in segs if s.get('voice')]   # character lines: one extra request each, in their own voice (#244)
+        keep = [not s.get('voice') for s in segs]
+        lines = [l for l, k in zip(segments(self.E), keep) if k]
+        spoken = [l for l, k in zip(segments_tts(self.E), keep) if k]   # tags are performed, not spoken; alignment below uses the plain lines
+        styles = [l for l, k in zip(segments_style(self.E), keep) if k]
+        full = f"{self.out}/gemini_{hashlib.md5((tag(self.E) + '|' + chr(10).join(spoken) + '|' + '|'.join(map(str, styles))).encode()).hexdigest()[:10]}.wav"
         if os.path.exists(full): pass
         elif self.E.get('voice') == 'elevenlabs': synth_eleven(' '.join(lines), self.E['eleven_voice'], full, self.E.get('eleven_model', 'eleven_multilingual_v2'))   # plain text: no Gemini tags
         else: synth(list(zip(spoken, styles)) if any(styles) else chr(10).join(spoken), self.E.get('gemini_voice', 'Charon'), full, self.E.get('gemini_style', STYLE))
@@ -113,6 +116,12 @@ class Take:
                                       '-f', 'f32le', '-'], input=clip.astype(np.float32).tobytes(), capture_output=True, check=True).stdout
                 clip = np.frombuffer(pcm, np.float32)
             self.clips[ln] = (clip, sr)
+        for c in own:
+            dst = f"{self.out}/gemini_{hashlib.md5((MODEL + c['voice'] + c.get('tts', c['text']) + str(c.get('style'))).encode()).hexdigest()[:10]}.wav"
+            if not os.path.exists(dst): synth(c.get('tts', c['text']), c['voice'], dst, c.get('style') or STYLE)
+            v, vsr = sf.read(dst, dtype='float32'); v = v if v.ndim == 1 else v.mean(1)
+            nz = np.flatnonzero(np.abs(v) > 0.01); v = v[max(0, nz[0] - vsr // 20): nz[-1] + vsr // 5] if len(nz) else v
+            self.clips[c['text']] = (v, vsr)
 
     def create(self, text, **kw):
         if self.clips is None: self._make()
