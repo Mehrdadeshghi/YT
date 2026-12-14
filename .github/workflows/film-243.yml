@@ -56,7 +56,7 @@ jobs:
           source scripts/ci_retry.sh; retry sudo apt-get update; sudo DEBIAN_FRONTEND=noninteractive apt-get install -y ffmpeg; retry pip install numpy pillow
           mkdir -p raw; for f in dlprev/*/*.tar dl/*/*.tar; do [ -f $f ] || continue; tar xf $f -C raw; done; ls raw | wc -l
           gh release download hf-off-48 -D orig
-          python3 scripts/alc3d/film_compose.py orig/wiki_roulette_243.mp4 raw wiki_roulette_243.mp4 2> missing.txt; wc -l missing.txt
+          python3 scripts/alc3d/film_compose.py orig/wiki_roulette_243.mp4 raw wiki_roulette_243.mp4 2> missing.txt; wc -l missing.txt; [ -s missing.txt ] || echo "none missing" > missing.txt
           for l in de es fr; do cp orig/wiki_roulette_243_$l.m4a .; done; cp orig/wiki_roulette_243.md .
           N=$(gh release list -L 100 | grep -oE "film243-[0-9]+" | sed 's/film243-//' | sort -n | tail -1); N=$(( ${N:-0} + 1 ))
           gh release create film243-$N wiki_roulette_243.mp4 wiki_roulette_243_de.m4a wiki_roulette_243_es.m4a wiki_roulette_243_fr.m4a wiki_roulette_243.md missing.txt --title "Film 243 (Blender) $N" --notes "#243 full film with Blender 3D shots, ${{ inputs.w }}x${{ inputs.h }}, ${{ inputs.samples }} spp"
