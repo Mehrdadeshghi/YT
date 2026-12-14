@@ -2,7 +2,9 @@
 """Download the CC0 Poly Haven assets for the Blender scenes (scripts/alc3d/blend_*.py) into out/ph/ (gitignored; CI runs this too).
 Poly Haven assets are CC0 (polyhaven.com/license). Run: python3 scripts/alc3d/fetch_assets.py"""
 import json, os, urllib.request
-TEX = ['cliff_side', 'aerial_grass_rock', 'concrete_wall_008', 'wood_table_worn', 'coast_land_rocks_01', 'plywood']
+TEX = ['cliff_side', 'aerial_grass_rock', 'concrete_wall_008', 'wood_table_worn', 'coast_land_rocks_01', 'plywood',
+       'painted_concrete_02', 'concrete_floor_worn_001', 'rusty_metal_02', 'poly_wool_herringbone', 'painted_metal_shutter']
+MODELS = ['vintage_flashlight', 'rusted_hacksaw', 'modular_chainlink_fence', 'modular_industrial_pipes_01', 'metal_toolbox', 'vintage_hand_drill']
 HDRI = ['kloppenheim_02_puresky']
 UA = {'User-Agent': 'wr-render/1.0'}
 get = lambda u: urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=120).read()
@@ -18,3 +20,11 @@ for a in TEX:
 for a in HDRI:
     dst = f'out/ph/{a}.hdr'
     if not os.path.exists(dst): open(dst, 'wb').write(get(json.loads(get(f'https://api.polyhaven.com/files/{a}'))['hdri']['2k']['hdr']['url'])); print('got', dst)
+for a in MODELS:   # glTF 1k with its texture files, imported by the set builders
+    d = f'out/ph/models/{a}'
+    if os.path.exists(f'{d}/{a}.gltf'): continue
+    g = json.loads(get(f'https://api.polyhaven.com/files/{a}'))['gltf']['1k']['gltf']; os.makedirs(d, exist_ok=True)
+    open(f'{d}/{a}.gltf', 'wb').write(get(g['url']))
+    for rel, inc in g.get('include', {}).items():
+        os.makedirs(os.path.dirname(f'{d}/{rel}') or d, exist_ok=True); open(f'{d}/{rel}', 'wb').write(get(inc['url']))
+    print('got model', a)

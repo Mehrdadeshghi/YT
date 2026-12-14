@@ -65,6 +65,36 @@ for k, M in enumerate(MEN):
     ik_hand('hand_l' if s > 0 else 'hand_r', bot, emp('elbow_bot', (s * .8, .2, .2)), 0 if s > 0 else 180)
     rig['paddle_side'] = s; rig['drop'] = DROP
 
+# dummy heads (soap, toothpaste, concrete dust, toilet paper, real hair from the barbershop floor): a MakeHuman head cut at the neck,
+# hair and brows baked in, matte painted-plaster skin. Separate static objects 'dummy{k}' (origin at the neck base) so a shot can roll one off the bed.
+import bmesh
+def plaster(m_name, base):
+    m = bpy.data.materials.new(m_name); m.use_nodes = True; N, L = m.node_tree.nodes, m.node_tree.links; b = N['Principled BSDF']
+    b.inputs['Base Color'].default_value = (*base, 1); b.inputs['Roughness'].default_value = .78
+    nz = N.new('ShaderNodeTexNoise'); nz.inputs['Scale'].default_value = 140; bm_ = N.new('ShaderNodeBump'); bm_.inputs['Strength'].default_value = .18
+    L.new(nz.outputs['Fac'], bm_.inputs['Height']); L.new(bm_.outputs['Normal'], b.inputs['Normal'])
+    mx = N.new('ShaderNodeMixRGB'); mx.blend_type = 'MULTIPLY'; mx.inputs['Fac'].default_value = .35; mx.inputs['Color1'].default_value = (*base, 1)
+    n2 = N.new('ShaderNodeTexNoise'); n2.inputs['Scale'].default_value = 9; L.new(n2.outputs['Color'], mx.inputs['Color2']); L.new(mx.outputs['Color'], b.inputs['Base Color'])
+    return m
+dcol = bpy.data.collections.new('dummies'); bpy.context.scene.collection.children.link(dcol)
+for k, M in enumerate(MEN):
+    rig = bpy.data.objects[f'r{k}_rig']; body = bpy.data.objects[f'r{k}_body']
+    cut = (rig.matrix_world @ rig.pose.bones['head'].head).z - .07
+    dg = bpy.context.evaluated_depsgraph_get(); parts = []
+    for o in [body] + [c for c in rig.children if c is not body and any(t in c.name for t in ('eyebrow', 'eyelash', 'high-poly', M['hair']))]:   # MPFB parents proxies to the rig
+        me = bpy.data.meshes.new_from_object(o.evaluated_get(dg)); me.transform(o.matrix_world)
+        bm = bmesh.new(); bm.from_mesh(me); bmesh.ops.delete(bm, geom=[v for v in bm.verts if v.co.z < cut], context='VERTS')
+        if o is body: bmesh.ops.holes_fill(bm, edges=[e for e in bm.edges if e.is_boundary], sides=0)
+        bm.to_mesh(me); bm.free(); ob = bpy.data.objects.new(f'dpart{k}', me); dcol.objects.link(ob); parts.append(ob)
+    skin_mat = plaster(f'plaster{k}', (.62, .46, .38))
+    parts[0].data.materials.clear(); parts[0].data.materials.append(skin_mat)
+    bpy.ops.object.select_all(action='DESELECT')
+    for ob in parts: ob.select_set(True)
+    bpy.context.view_layer.objects.active = parts[0]; bpy.ops.object.join(); d = bpy.context.active_object; d.name = f'dummy{k}'
+    cx = sum((d.matrix_world @ v.co).x for v in d.data.vertices) / len(d.data.vertices); cy = sum((d.matrix_world @ v.co).y for v in d.data.vertices) / len(d.data.vertices)
+    off = Vector((cx, cy, cut)); d.data.transform(__import__('mathutils').Matrix.Translation(-off)); d.location = (k * .4, 0, 0)
+    for pl in d.data.polygons: pl.use_smooth = True
+
 bpy.ops.file.pack_all()
 os.makedirs('out', exist_ok=True)
 bpy.ops.wm.save_as_mainfile(filepath=os.path.abspath('out/alc3d_rowers.blend'), compress=True)

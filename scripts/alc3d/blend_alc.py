@@ -13,6 +13,7 @@ A = sys.argv[sys.argv.index('--') + 1:] if '--' in sys.argv else []
 opt = lambda k, d: A[A.index(k) + 1] if k in A else d
 OUT, W, H, SAMPLES = opt('--out', 'out/alc3d_frames'), int(opt('--w', 960)), int(opt('--h', 540)), int(opt('--samples', 32))
 FPS, CUT, END = 30, 7.4, 15.0
+FILM = '--film' in A   # scripts/alc3d/film.py builds on these scenes and renders its own shot list
 NF = int(END * FPS)
 fr = opt('--frames', f'1-{NF}')
 FRAMES = list(range(int(fr.split('-')[0]), int(fr.split('-')[1]) + 1)) if '-' in fr else [int(x) for x in fr.split(',')]
@@ -29,34 +30,7 @@ def hgt(x, z):
 bpy.ops.wm.read_factory_settings(use_empty=True)
 
 # ---------------- materials ----------------
-def img(path, non_color=False):
-    im = bpy.data.images.load(path, check_existing=True)
-    if non_color: im.colorspace_settings.name = 'Non-Color'
-    return im
-def pbr_nodes(N, L, tex, scale, tint=None, rough_mul=1., sat=1.):
-    """box-projected PBR nodes from a Poly Haven set (object coordinates in metres / scale) in tree N/L; returns its BSDF"""
-    bsdf = N.new('ShaderNodeBsdfPrincipled')
-    tc = N.new('ShaderNodeTexCoord'); mp = N.new('ShaderNodeMapping'); mp.inputs['Scale'].default_value = (1 / scale,) * 3; L.new(tc.outputs['Object'], mp.inputs['Vector'])
-    def t(kind, nc):
-        x = N.new('ShaderNodeTexImage'); x.image = img(f'{PH}/{tex}_{kind}.jpg', nc); x.projection = 'BOX'; x.projection_blend = .3; L.new(mp.outputs['Vector'], x.inputs['Vector']); return x
-    col = t('diff', False).outputs['Color']
-    hs = N.new('ShaderNodeHueSaturation'); hs.inputs['Saturation'].default_value = sat; L.new(col, hs.inputs['Color']); col = hs.outputs['Color']
-    if tint: mx = N.new('ShaderNodeMixRGB'); mx.blend_type = 'MULTIPLY'; mx.inputs['Fac'].default_value = 1; L.new(col, mx.inputs['Color1']); mx.inputs['Color2'].default_value = (*tint, 1); col = mx.outputs['Color']
-    L.new(col, bsdf.inputs['Base Color'])
-    rm = N.new('ShaderNodeMath'); rm.operation = 'MULTIPLY'; rm.inputs[1].default_value = rough_mul; L.new(t('rough', True).outputs['Color'], rm.inputs[0]); L.new(rm.outputs[0], bsdf.inputs['Roughness'])
-    nm = N.new('ShaderNodeNormalMap'); L.new(t('nor', True).outputs['Color'], nm.inputs['Color']); L.new(nm.outputs['Normal'], bsdf.inputs['Normal'])
-    return bsdf, col
-def pbr(name, tex, scale, extra=None, tint=None, rough_mul=1.):
-    m = bpy.data.materials.new(name); m.use_nodes = True; N, L = m.node_tree.nodes, m.node_tree.links; N.remove(N['Principled BSDF'])
-    bsdf, col = pbr_nodes(N, L, tex, scale, tint, rough_mul); L.new(bsdf.outputs[0], N['Material Output'].inputs['Surface'])
-    if extra: extra(m, N, L, bsdf, col)
-    return m
-def emit(name, color, strength):
-    m = bpy.data.materials.new(name); m.use_nodes = True; N = m.node_tree.nodes; N.remove(N['Principled BSDF']); e = N.new('ShaderNodeEmission'); e.inputs['Color'].default_value = (*color, 1); e.inputs['Strength'].default_value = strength
-    m.node_tree.links.new(e.outputs[0], N['Material Output'].inputs['Surface']); return m
-def plain(name, color, rough=.6, metal=0.):
-    m = bpy.data.materials.new(name); m.use_nodes = True; b = m.node_tree.nodes['Principled BSDF']; b.inputs['Base Color'].default_value = (*color, 1); b.inputs['Roughness'].default_value = rough; b.inputs['Metallic'].default_value = metal; return m
-
+sys.path.insert(0, f'{ROOT}/scripts/alc3d'); import bl; bl.PH = PH; from bl import img, pbr_nodes, pbr, emit, plain, link, mesh_obj
 def terrain_mat():
     """grass/rock on the plateau, cliff rock on steep faces (by the geometry normal)"""
     m = bpy.data.materials.new('terrain'); m.use_nodes = True; nt = m.node_tree; N, L = nt.nodes, nt.links; out = N['Material Output']; N.remove(N['Principled BSDF'])
@@ -86,11 +60,6 @@ def building_mat(lit):
 
 # ---------------- night scene ----------------
 night = bpy.data.scenes.new('night'); bpy.context.window.scene = night
-def link(o, sc=None): (sc or bpy.context.scene).collection.objects.link(o); return o
-def mesh_obj(name, verts, faces, mat=None, sc=None):
-    me = bpy.data.meshes.new(name); me.from_pydata([tuple(v) for v in verts], [], faces); me.update(); o = bpy.data.objects.new(name, me)
-    if mat: me.materials.append(mat)
-    return link(o, sc)
 
 # terrain
 nz, nx, st = TJ['nz'], TJ['nx'], TJ['step']
@@ -261,11 +230,12 @@ def cam_night(t):
     p0, l0 = V3(420, 230, -520), V3(0, 12, 0); p1 = V3(r.x + NE.x * 26 - NE.z * 15, 7, r.y + NE.z * 26 + NE.x * 15)
     p = p0.lerp(p1, u); p.y += math.sin(u * math.pi) * 40; l = l0.lerp(r3, ss(.25, 1, u)); return p, l
 
-def set_night(t, f):
+def set_night(t, f, cam_fn=None, tr=None):
+    tr = t if tr is None else tr   # raft time (film shots move the raft on their own clock)
     for s, ph, sp in SEARCH:
         a = ph + t * sp; d = Vector((math.cos(a), -.2, math.sin(a))).normalized(); tgt = Vector((s.location.x + d.x * 210, s.location.y - d.z * 210, 0))
         s.rotation_euler = (tgt - s.location).to_track_quat('-Z', 'Y').to_euler(); s.keyframe_insert('rotation_euler', frame=f)
-    r = raft_xz(t); RAFT.location = B(r.x, r.y, math.sin(t * 1.7) * .05); RAFT.rotation_euler = (math.sin(t * 1.3) * .03, math.sin(t * 1.1) * .03, math.atan2(-NE.z, NE.x) * -1 + 0)
+    r = raft_xz(tr); RAFT.location = B(r.x, r.y, math.sin(t * 1.7) * .05); RAFT.rotation_euler = (math.sin(t * 1.3) * .03, math.sin(t * 1.1) * .03, math.atan2(-NE.z, NE.x) * -1 + 0)
     RAFT.rotation_euler[2] = math.atan2(-(NE.z), NE.x); RAFT.keyframe_insert('location', frame=f); RAFT.keyframe_insert('rotation_euler', frame=f)
     from mathutils import Matrix
     for rig, tg, pad, kk in ROWERS:   # the stroke is defined for the paddle; both fists are placed around its shaft (rowing.py)
@@ -278,7 +248,7 @@ def set_night(t, f):
     for sh, hip, kk in PADDLES:   # fallback mannequins: stroke: reach forward, pull back; torso leans with it
         ph = t * 2.4 + kk * .9; sh.rotation_euler = (0, -.55 * math.cos(ph) + .1, .12 * math.sin(ph)); hip.rotation_euler = (0, .12 * math.cos(ph), 0)
         sh.keyframe_insert('rotation_euler', frame=f); hip.keyframe_insert('rotation_euler', frame=f)
-    p, l = cam_night(t); cam.location = B(p.x, p.z, p.y); cam.rotation_euler = (B(l.x, l.z, l.y) - cam.location).to_track_quat('-Z', 'Y').to_euler(); cam.keyframe_insert('location', frame=f); cam.keyframe_insert('rotation_euler', frame=f)
+    p, l = (cam_fn or cam_night)(t); cam.location = B(p.x, p.z, p.y); cam.rotation_euler = (B(l.x, l.z, l.y) - cam.location).to_track_quat('-Z', 'Y').to_euler(); cam.keyframe_insert('location', frame=f); cam.keyframe_insert('rotation_euler', frame=f)
     FOCUS.location = B(l.x, l.z, l.y); FOCUS.keyframe_insert('location', frame=f)
     cam_d.dof.aperture_fstop = lerp(16, 7, ss(0, CUT, t)); cam_d.dof.keyframe_insert('aperture_fstop', frame=f)   # owner 13.12.: objects must be sharp
     WNOISE.inputs['W'].default_value = t * .12; WNOISE.inputs['W'].keyframe_insert('default_value', frame=f)
@@ -333,7 +303,7 @@ for sc in (night, desk):
 night.cycles.use_adaptive_sampling = True; night.view_settings.exposure = 1.9
 desk.view_settings.view_transform = 'Standard'; desk.view_settings.look = 'None'; desk.view_settings.exposure = -.35
 os.makedirs(OUT, exist_ok=True); anchors = {}
-for f in FRAMES:
+for f in ([] if FILM else FRAMES):
     t = (f - 1) / FPS
     if t < CUT:
         bpy.context.window.scene = night; night.frame_set(f); set_night(t, f); night.frame_set(f)
@@ -343,5 +313,5 @@ for f in FRAMES:
         bpy.context.window.scene = desk; desk.frame_set(f); set_desk(t, f); desk.frame_set(f)
         p = world_to_camera_view(desk, cam2, PINS[1][1] + Vector((0, 0, .06))); anchors[f] = {'pin2': [p.x, 1 - p.y, p.z]}
         desk.render.filepath = f'{OUT}/f{f - 1:04d}.jpg'; bpy.ops.render.render(write_still=True, scene='desk')
-json.dump(anchors, open(f'{OUT}/anchors_{k}.json', 'w'))
+if not FILM: json.dump(anchors, open(f'{OUT}/anchors_{k}.json', 'w'))
 print('rendered', len(FRAMES))

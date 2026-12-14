@@ -1,0 +1,16 @@
+{"_doc": "#243 full film: 3D shots (Blender, scripts/alc3d/film.py) cut into the finished explainer video wr_deliver/243/wiki_roulette_243.mp4 (release hf-off-48) on its own audio, so voice, music and the DE/ES/FR tracks stay valid. Times = seconds of that audio (Whisper word timestamps). kick = on-screen kicker (facts from the script).",
+ "fps": 30,
+ "shots": [
+  {"id": "A", "t0": 0.0,    "t1": 10.34,  "set": "night", "kick": "ALCATRAZ · SAN FRANCISCO BAY · JUNE 11, 1962"},
+  {"id": "B", "t0": 10.34,  "t1": 17.54,  "set": "cell",  "kick": "CELL BLOCK B · LIGHTS OUT 9:30 PM"},
+  {"id": "B2","t0": 17.54,  "t1": 25.92,  "set": "cell",  "kick": "SOAP · TOOTHPASTE · CONCRETE DUST · TOILET PAPER"},
+  {"id": "D", "t0": 99.42,  "t1": 111.44, "set": "cell",  "kick": "SIX MONTHS · SAW BLADES · SPOONS · A VACUUM-MOTOR DRILL"},
+  {"id": "E", "t0": 142.66, "t1": 146.54, "set": "cell",  "kick": "JUNE 11, 1962 · THE HEADS GO INTO THE BEDS"},
+  {"id": "E2","t0": 146.54, "t1": 156.66, "set": "cell",  "kick": "ALLEN WEST · THE GRILLE WON'T MOVE"},
+  {"id": "F", "t0": 156.66, "t1": 168.84, "set": "night", "kick": "ROOF · 50-FT VENT PIPE · TWO 12-FT FENCES"},
+  {"id": "F2","t0": 168.84, "t1": 173.22, "set": "night", "kick": "NORTHEAST SHORE · BLIND SPOT OF THE SEARCHLIGHTS"},
+  {"id": "F3","t0": 173.22, "t1": 176.30, "set": "night", "kick": "AROUND 10 PM · THREE MEN PADDLE INTO THE DARK"},
+  {"id": "F4","t0": 176.30, "t1": 180.20, "set": "night", "kick": ""},
+  {"id": "G", "t0": 180.20, "t1": 185.95, "set": "cell",  "kick": "7 AM · JUNE 12, 1962"},
+  {"id": "I", "t0": 280.00, "t1": 289.16, "set": "desk",  "kick": "SOAP · TOILET PAPER · HAIR FROM THE BARBERSHOP FLOOR"}
+ ]}
