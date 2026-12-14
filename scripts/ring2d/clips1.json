@@ -5,49 +5,97 @@
   {
    "name": "n1_hands",
    "image": "scripts/ring2d/n1_hands.jpg",
-   "frames": 121,
+   "frames": 61,
    "prompts": [
-    "Painterly 2D animation, calm and gentle, cinematic, soft natural motion, consistent faces and hands. Close-up: the wet hands slowly twist and braid the three green reed stalks tighter into a small ring, fingers moving carefully, water drops fall, the sunset light flickers on the river behind. Camera slowly pushes in."
+    "Painterly 2D animation, calm and gentle, cinematic, soft natural motion, consistent faces and hands. Close-up: the wet hands slowly twist and braid the three green reed stalks tighter into a small ring, fingers moving carefully, water drops fall, the sunset light flickers on the river behind. Camera slowly pushes in. Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; only small, slow, subtle movements (breathing, blinking, slight smile, hands); no head turning, no new faces."
    ]
   },
   {
    "name": "n3_ring",
    "image": "scripts/ring2d/n3_ring.jpg",
-   "frames": 121,
+   "frames": 61,
    "prompts": [
-    "Painterly 2D animation, calm and gentle, cinematic, soft natural motion, consistent faces and hands. The young man slowly slides the green reed ring onto the young woman's fourth finger; she looks down at it and smiles, then lifts her eyes to him; papyrus sways in the breeze, the water shimmers. Camera holds, slight push in."
+    "Painterly 2D animation, calm and gentle, cinematic, soft natural motion, consistent faces and hands. The young man slowly slides the green reed ring onto the young woman's fourth finger; she looks down at it and smiles; papyrus sways in the breeze, the water shimmers. Camera holds, slight push in. Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; only small, slow, subtle movements (breathing, blinking, slight smile, hands); no head turning, no new faces."
    ]
   },
   {
    "name": "n4_silhouette",
    "image": "scripts/ring2d/n4_silhouette.jpg",
-   "frames": 121,
+   "frames": 61,
    "prompts": [
-    "Painterly 2D animation, calm and gentle, cinematic, soft natural motion, consistent faces and hands. The couple sits still on the stone, her head on his shoulder; the sun sinks slowly behind the pyramid, the sky darkens to violet, papyrus heads sway gently, the river reflection ripples, a small boat drifts. Camera slowly pulls back."
+    "Painterly 2D animation, calm and gentle, cinematic, soft natural motion, consistent faces and hands. The couple sits still on the stone, her head on his shoulder; the sun sinks slowly behind the pyramid, the sky darkens to violet, papyrus heads sway gently, the river reflection ripples, a small boat drifts. Camera slowly pulls back. Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; only small, slow, subtle movements (breathing, blinking, slight smile, hands); no head turning, no new faces."
    ]
   },
   {
    "name": "r1_atrium",
    "image": "scripts/ring2d/r1_atrium.jpg",
-   "frames": 121,
+   "frames": 61,
    "prompts": [
-    "Painterly 2D animation, calm and gentle, cinematic, soft natural motion, consistent faces and hands. Bright midday sun; the water in the rain pool ripples and sparkles, thin incense smoke curls up, olive leaves move slightly, the small figures at the far side talk and gesture. Camera slowly glides forward along the pool."
+    "Painterly 2D animation, calm and gentle, cinematic, soft natural motion, consistent faces and hands. Bright midday sun; the water in the rain pool ripples and sparkles, thin incense smoke curls up, olive leaves move slightly, the small figures at the far side talk and gesture. Camera slowly glides forward along the pool. Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; only small, slow, subtle movements (breathing, blinking, slight smile, hands); no head turning, no new faces."
    ]
   },
   {
    "name": "r2_tray",
    "image": "scripts/ring2d/r2_tray.jpg",
-   "frames": 121,
+   "frames": 61,
    "prompts": [
-    "Painterly 2D animation, calm and gentle, cinematic, soft natural motion, consistent faces and hands. The servant's hands hold the bronze tray steady and it moves slowly forward; the gold ring gleams as light shifts, the iron ring stays dark; water sparkles in the background. Camera slowly pushes in toward the two rings."
+    "Painterly 2D animation, calm and gentle, cinematic, soft natural motion, consistent faces and hands. The servant's hands hold the bronze tray steady and it moves slowly forward; the gold ring gleams as light shifts, the iron ring stays dark; water sparkles in the background. Camera slowly pushes in toward the two rings. Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; only small, slow, subtle movements (breathing, blinking, slight smile, hands); no head turning, no new faces."
    ]
   },
   {
    "name": "r3_iron",
    "image": "scripts/ring2d/r3_iron.jpg",
-   "frames": 121,
+   "frames": 61,
    "prompts": [
-    "Painterly 2D animation, calm and gentle, cinematic, soft natural motion, consistent faces and hands. Marcus slowly slides the black iron ring onto Lucia's fourth finger and holds her hand a moment; she looks at him calmly and nods; her father behind them nods approvingly; light ripples from the pool. Camera holds, slight push in."
+    "Painterly 2D animation, calm and gentle, cinematic, soft natural motion, consistent faces and hands. Marcus slowly slides the black iron ring onto Lucia's fourth finger and holds her hand a moment; she looks at him calmly; her father behind them nods approvingly; light ripples from the pool. Camera holds, slight push in. Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; only small, slow, subtle movements (breathing, blinking, slight smile, hands); no head turning, no new faces."
+   ]
+  },
+  {
+   "name": "r4_contract",
+   "image": "scripts/ring2d/r4_contract.jpg",
+   "frames": 61,
+   "prompts": [
+    "Painterly 2D animation, calm and gentle, cinematic, soft natural motion, consistent faces and hands. The two men shake hands firmly over the table and hold it, nodding seriously; the scribe looks at the wax tablet and writes; sunlight shifts slightly. Camera slowly pushes in. Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; only small, slow, subtle movements (breathing, blinking, slight smile, hands); no head turning, no new faces."
+   ]
+  },
+  {
+   "name": "r5_writer",
+   "image": "scripts/ring2d/r5_writer.jpg",
+   "frames": 61,
+   "prompts": [
+    "Painterly 2D animation, calm and gentle, cinematic, soft natural motion, consistent faces and hands. The Roman writer slowly writes on the papyrus scroll with his reed pen, pauses, thinks, writes again; the oil lamp flame flickers; night outside the window. Camera slowly pushes in. Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; only small, slow, subtle movements (breathing, blinking, slight smile, hands); no head turning, no new faces."
+   ]
+  },
+  {
+   "name": "r6_vein",
+   "image": "scripts/ring2d/r6_vein.jpg",
+   "frames": 61,
+   "prompts": [
+    "Painterly 2D animation, calm and gentle, cinematic, soft natural motion, consistent faces and hands. The thin red line on the parchment slowly glows brighter from the ring finger up the arm to the small heart, which pulses softly; the candle flame flickers, warm light moves over the paper. Camera slowly glides along the arm toward the heart. Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; only small, slow, subtle movements (breathing, blinking, slight smile, hands); no head turning, no new faces."
+   ]
+  },
+  {
+   "name": "r7_book",
+   "image": "scripts/ring2d/r7_book.jpg",
+   "frames": 61,
+   "prompts": [
+    "Painterly 2D animation, calm and gentle, cinematic, soft natural motion, consistent faces and hands. The candle flame flickers, dust drifts in the light, a page of the old book slowly turns by itself in a draft and settles, the quill feather moves slightly. Camera slowly pushes in. Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; only small, slow, subtle movements (breathing, blinking, slight smile, hands); no head turning, no new faces."
+   ]
+  },
+  {
+   "name": "g1_goldsmith",
+   "image": "scripts/ring2d/g1_goldsmith.jpg",
+   "frames": 61,
+   "prompts": [
+    "Painterly 2D animation, calm and gentle, cinematic, soft natural motion, consistent faces and hands. The old goldsmith carefully works on the gold ring with fine tweezers, adjusts his spectacles, the blue flame flickers; heavy rain streams down the leaded window, puddles ripple on the street outside. Camera slowly pushes in. Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; only small, slow, subtle movements (breathing, blinking, slight smile, hands); no head turning, no new faces."
+   ]
+  },
+  {
+   "name": "g2_tweezers",
+   "image": "scripts/ring2d/g2_tweezers.jpg",
+   "frames": 61,
+   "prompts": [
+    "Painterly 2D animation, calm and gentle, cinematic, soft natural motion, consistent faces and hands. The tweezers slowly lower a tiny diamond into the gold setting and press it in place; the diamonds sparkle and catch light; the blue flame flickers; rain runs down the window behind. Camera holds, very slight push in. Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; only small, slow, subtle movements (breathing, blinking, slight smile, hands); no head turning, no new faces."
    ]
   }
  ]
