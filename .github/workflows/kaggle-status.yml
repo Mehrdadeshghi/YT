@@ -1,0 +1,17 @@
+name: Kaggle status
+# Read-only look at the running Kaggle animation kernel (status + the last lines of its log so far), without touching the run.
+on: workflow_dispatch
+env:
+  KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
+jobs:
+  status:
+    runs-on: ubuntu-24.04
+    steps:
+      - env: { KAGGLE_USERNAME: "${{ secrets.KAGGLE_USERNAME }}", KAGGLE_KEY: "${{ secrets.KAGGLE_KEY }}" }
+        run: |
+          pip install -q -U kaggle
+          if [ -n "$KAGGLE_KEY" ]; then mkdir -p ~/.kaggle; printf '{"username":"%s","key":"%s"}' "$KAGGLE_USERNAME" "$KAGGLE_KEY" > ~/.kaggle/kaggle.json; chmod 600 ~/.kaggle/kaggle.json; fi
+          K="$KAGGLE_USERNAME/wr-animate"
+          kaggle kernels status "$K" 2>&1 | tail -3
+          mkdir -p o; kaggle kernels output "$K" -p o 2>&1 | tail -3 || true
+          ls -la o; for f in o/*.log; do [ -f "$f" ] && python3 -c "import json,sys;[print(round(e.get('time',0)),e.get('data','').rstrip()[:200]) for e in json.load(open(sys.argv[1]))[-25:]]" "$f"; done || true
