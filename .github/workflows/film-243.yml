@@ -8,6 +8,9 @@ on:
       h: { description: "Height", required: false, default: "1080" }
       samples: { description: "Cycles samples per pixel", required: false, default: "40" }
       only: { description: "Shot ids (comma list, empty = all)", required: false, default: "" }
+      of: { description: "Frames are split k::of", required: false, default: "20" }
+      shards: { description: "JSON list of k to render (re-render: the missing k of a finer split)", required: false, default: "[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19]" }
+      prev_run: { description: "Run id whose frame artifacts are reused (re-render only the missing shards)", required: false, default: "" }
 permissions:
   contents: write
 env:
@@ -18,7 +21,7 @@ jobs:
     timeout-minutes: 350
     strategy:
       fail-fast: false
-      matrix: { shard: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19] }
+      matrix: { shard: "${{ fromJSON(inputs.shards) }}" }
     steps:
       - uses: actions/checkout@v4
       - uses: actions/cache@v4
@@ -31,7 +34,7 @@ jobs:
           python3 scripts/alc3d/fetch_assets.py; python3 scripts/alc3d/prep.py
           retry curl -sSfL -o out/alc3d_rowers.blend https://github.com/${{ github.repository }}/releases/download/alc3d-assets/alc3d_rowers.blend
       - name: Render this job's frames
-        run: ~/blender/$BLENDER/blender -b -P scripts/alc3d/film.py -- --film --out shard --w ${{ inputs.w }} --h ${{ inputs.h }} --samples ${{ inputs.samples }} --shard ${{ matrix.shard }} --of 20 --only "${{ inputs.only }}" 2>&1 | grep -vE "^Fra:|Sample [0-9]" | tail -30
+        run: ~/blender/$BLENDER/blender -b -P scripts/alc3d/film.py -- --film --out shard --w ${{ inputs.w }} --h ${{ inputs.h }} --samples ${{ inputs.samples }} --shard ${{ matrix.shard }} --of ${{ inputs.of }} --only "${{ inputs.only }}" 2>&1 | grep -vE "^Fra:|Sample [0-9]" | tail -30
       - run: tar cf shard_${{ matrix.shard }}.tar -C shard .
       - uses: actions/upload-artifact@v4
         with: { name: "shard_${{ matrix.shard }}", path: "shard_${{ matrix.shard }}.tar", retention-days: 3, compression-level: 0 }
@@ -44,11 +47,14 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/download-artifact@v4
         with: { path: dl }
+      - uses: actions/download-artifact@v4
+        if: inputs.prev_run != ''
+        with: { path: dlprev, run-id: "${{ inputs.prev_run }}", github-token: "${{ github.token }}" }
       - name: Compose
         env: { GH_TOKEN: "${{ github.token }}" }
         run: |
           source scripts/ci_retry.sh; retry sudo apt-get update; sudo DEBIAN_FRONTEND=noninteractive apt-get install -y ffmpeg; retry pip install numpy pillow
-          mkdir -p raw; for f in dl/*/*.tar; do tar xf $f -C raw; done; ls raw | wc -l
+          mkdir -p raw; for f in dlprev/*/*.tar dl/*/*.tar; do [ -f $f ] || continue; tar xf $f -C raw; done; ls raw | wc -l
           gh release download hf-off-48 -D orig
           python3 scripts/alc3d/film_compose.py orig/wiki_roulette_243.mp4 raw wiki_roulette_243.mp4 2> missing.txt; wc -l missing.txt
           for l in de es fr; do cp orig/wiki_roulette_243_$l.m4a .; done; cp orig/wiki_roulette_243.md .
