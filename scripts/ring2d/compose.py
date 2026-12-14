@@ -2,7 +2,7 @@
 """#244 The ring on your finger — assembles the film from painterly key frames (scripts/ring2d/<shot>.jpg, Figma image generation) and their
 Wan 2.2 clips (CLIPS/<shot>.mp4, workflow animate.yml) on the finished audio (hf-render release, black carrier video).
 Shots start on spoken words (scripts/ring2d/words.json = Whisper word times of that audio). A shot without a clip shows its still with a slow
-push-in. Clips shorter than their shot are slowed (≤ 1.6x), longer ones trimmed. 12-frame dissolves, soft vignette + grain, era kicker
+push-in. Clips: first 61-frame part only, motion-interpolated to half speed, slowed ≤ 1.5x more if the shot is longer, longer ones trimmed. 12-frame dissolves, soft vignette + grain, era kicker
 top-left (red dash, mono caps), honest chip bottom-left. Run: python3 scripts/ring2d/compose.py CARRIER.mp4 CLIPS OUT.mp4 [--stills]"""
 import json, math, os, re, subprocess, sys
 import numpy as np
@@ -44,7 +44,9 @@ rng = np.random.default_rng(3)
 def load_clip(n):
     p = f'{CLIPS}/{n}.mp4'
     if STILLS or not os.path.exists(p): return None
-    raw = subprocess.run(['ffmpeg', '-loglevel', 'error', '-i', p, '-vf', f'scale={W}:{H}:flags=lanczos,unsharp=5:5:0.6', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-'], capture_output=True).stdout
+    # only the first 61-frame part (later parts drift), motion-interpolated to twice the frames → played at 24 fps = smooth half speed
+    vf = f'trim=end_frame=61,minterpolate=fps=48:mi_mode=mci:mc_mode=aobmc:vsbmc=1,scale={W}:{H}:flags=lanczos,unsharp=5:5:0.6'
+    raw = subprocess.run(['ffmpeg', '-loglevel', 'error', '-i', p, '-vf', vf, '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-'], capture_output=True).stdout
     return np.frombuffer(raw, np.uint8).reshape(-1, H, W, 3), 24.
 CACHE = {}
 def frame_of(s, t):
@@ -57,7 +59,7 @@ def frame_of(s, t):
         z = 1 + .07 * u; iw, ih = c.size; cw, ch = iw / z, ih / z; box = ((iw - cw) / 2, (ih - ch) / 2, (iw + cw) / 2, (ih + ch) / 2)
         return np.asarray(c.resize((W, H), Image.LANCZOS, box=box))
     fr, cfps = c; L = len(fr) / cfps; span = s['t1'] - s['t0'] + FADE / FPS
-    rate = max(1 / 1.6, min(1., L / span))   # slow a short clip, never speed up
+    rate = max(1 / 1.5, min(1., L / span))   # slow a short clip a little more, never speed up; then hold the last frame
     return fr[min(len(fr) - 1, int((t - s['t0']) * rate * cfps))]
 
 def spaced(d, x, y, txt, fill, sp=4, f=None):
