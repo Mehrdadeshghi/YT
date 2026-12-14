@@ -1,0 +1,54 @@
+{
+ "width": 832,
+ "height": 480,
+ "clips": [
+  {
+   "name": "n1_hands",
+   "image": "scripts/ring2d/n1_hands.jpg",
+   "frames": 121,
+   "prompts": [
+    "Painterly 2D animation, calm and gentle, cinematic, soft natural motion, consistent faces and hands. Close-up: the wet hands slowly twist and braid the three green reed stalks tighter into a small ring, fingers moving carefully, water drops fall, the sunset light flickers on the river behind. Camera slowly pushes in."
+   ]
+  },
+  {
+   "name": "n3_ring",
+   "image": "scripts/ring2d/n3_ring.jpg",
+   "frames": 121,
+   "prompts": [
+    "Painterly 2D animation, calm and gentle, cinematic, soft natural motion, consistent faces and hands. The young man slowly slides the green reed ring onto the young woman's fourth finger; she looks down at it and smiles, then lifts her eyes to him; papyrus sways in the breeze, the water shimmers. Camera holds, slight push in."
+   ]
+  },
+  {
+   "name": "n4_silhouette",
+   "image": "scripts/ring2d/n4_silhouette.jpg",
+   "frames": 121,
+   "prompts": [
+    "Painterly 2D animation, calm and gentle, cinematic, soft natural motion, consistent faces and hands. The couple sits still on the stone, her head on his shoulder; the sun sinks slowly behind the pyramid, the sky darkens to violet, papyrus heads sway gently, the river reflection ripples, a small boat drifts. Camera slowly pulls back."
+   ]
+  },
+  {
+   "name": "r1_atrium",
+   "image": "scripts/ring2d/r1_atrium.jpg",
+   "frames": 121,
+   "prompts": [
+    "Painterly 2D animation, calm and gentle, cinematic, soft natural motion, consistent faces and hands. Bright midday sun; the water in the rain pool ripples and sparkles, thin incense smoke curls up, olive leaves move slightly, the small figures at the far side talk and gesture. Camera slowly glides forward along the pool."
+   ]
+  },
+  {
+   "name": "r2_tray",
+   "image": "scripts/ring2d/r2_tray.jpg",
+   "frames": 121,
+   "prompts": [
+    "Painterly 2D animation, calm and gentle, cinematic, soft natural motion, consistent faces and hands. The servant's hands hold the bronze tray steady and it moves slowly forward; the gold ring gleams as light shifts, the iron ring stays dark; water sparkles in the background. Camera slowly pushes in toward the two rings."
+   ]
+  },
+  {
+   "name": "r3_iron",
+   "image": "scripts/ring2d/r3_iron.jpg",
+   "frames": 121,
+   "prompts": [
+    "Painterly 2D animation, calm and gentle, cinematic, soft natural motion, consistent faces and hands. Marcus slowly slides the black iron ring onto Lucia's fourth finger and holds her hand a moment; she looks at him calmly and nods; her father behind them nods approvingly; light ripples from the pool. Camera holds, slight push in."
+   ]
+  }
+ ]
+}

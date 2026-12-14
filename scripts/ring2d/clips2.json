@@ -1,0 +1,54 @@
+{
+ "width": 832,
+ "height": 480,
+ "clips": [
+  {
+   "name": "r4_contract",
+   "image": "scripts/ring2d/r4_contract.jpg",
+   "frames": 121,
+   "prompts": [
+    "Painterly 2D animation, calm and gentle, cinematic, soft natural motion, consistent faces and hands. The two men shake hands firmly over the table and hold it, nodding seriously; the scribe looks at the wax tablet and writes; sunlight shifts slightly. Camera slowly pushes in."
+   ]
+  },
+  {
+   "name": "r5_writer",
+   "image": "scripts/ring2d/r5_writer.jpg",
+   "frames": 121,
+   "prompts": [
+    "Painterly 2D animation, calm and gentle, cinematic, soft natural motion, consistent faces and hands. The Roman writer slowly writes on the papyrus scroll with his reed pen, pauses, thinks, writes again; the oil lamp flame flickers; night outside the window. Camera slowly pushes in."
+   ]
+  },
+  {
+   "name": "r6_vein",
+   "image": "scripts/ring2d/r6_vein.jpg",
+   "frames": 121,
+   "prompts": [
+    "Painterly 2D animation, calm and gentle, cinematic, soft natural motion, consistent faces and hands. The thin red line on the parchment slowly glows brighter from the ring finger up the arm to the small heart, which pulses softly; the candle flame flickers, warm light moves over the paper. Camera slowly glides along the arm toward the heart."
+   ]
+  },
+  {
+   "name": "r7_book",
+   "image": "scripts/ring2d/r7_book.jpg",
+   "frames": 121,
+   "prompts": [
+    "Painterly 2D animation, calm and gentle, cinematic, soft natural motion, consistent faces and hands. The candle flame flickers, dust drifts in the light, a page of the old book slowly turns by itself in a draft and settles, the quill feather moves slightly. Camera slowly pushes in."
+   ]
+  },
+  {
+   "name": "g1_goldsmith",
+   "image": "scripts/ring2d/g1_goldsmith.jpg",
+   "frames": 121,
+   "prompts": [
+    "Painterly 2D animation, calm and gentle, cinematic, soft natural motion, consistent faces and hands. The old goldsmith carefully works on the gold ring with fine tweezers, adjusts his spectacles, the blue flame flickers; heavy rain streams down the leaded window, puddles ripple on the street outside. Camera slowly pushes in."
+   ]
+  },
+  {
+   "name": "g2_tweezers",
+   "image": "scripts/ring2d/g2_tweezers.jpg",
+   "frames": 121,
+   "prompts": [
+    "Painterly 2D animation, calm and gentle, cinematic, soft natural motion, consistent faces and hands. The tweezers slowly lower a tiny diamond into the gold setting and press it in place; the diamonds sparkle and catch light; the blue flame flickers; rain runs down the window behind. Camera holds, very slight push in."
+   ]
+  }
+ ]
+}
