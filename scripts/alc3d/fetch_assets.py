@@ -3,9 +3,10 @@
 Poly Haven assets are CC0 (polyhaven.com/license). Run: python3 scripts/alc3d/fetch_assets.py"""
 import json, os, urllib.request
 TEX = ['cliff_side', 'aerial_grass_rock', 'concrete_wall_008', 'wood_table_worn', 'coast_land_rocks_01', 'plywood',
-       'painted_concrete_02', 'concrete_floor_worn_001', 'rusty_metal_02', 'poly_wool_herringbone', 'painted_metal_shutter']
-MODELS = ['vintage_flashlight', 'rusted_hacksaw', 'modular_chainlink_fence', 'modular_industrial_pipes_01', 'metal_toolbox', 'vintage_hand_drill']
-HDRI = ['kloppenheim_02_puresky']
+       'painted_concrete_02', 'concrete_floor_worn_001', 'rusty_metal_02', 'poly_wool_herringbone', 'painted_metal_shutter',
+       'brown_mud_02', 'rough_linen', 'sandstone_blocks_05', 'clay_plaster', 'mud_cracked_dry_riverbed_002']   # 2nd row: #244 ring3d
+MODELS = ['vintage_flashlight', 'rusted_hacksaw', 'modular_chainlink_fence', 'modular_industrial_pipes_01', 'metal_toolbox', 'vintage_hand_drill', 'namaqualand_boulder_02']
+HDRI = ['kloppenheim_02_puresky', 'belfast_sunset_puresky']
 UA = {'User-Agent': 'wr-render/1.0'}
 get = lambda u: urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=120).read()
 os.makedirs('out/ph', exist_ok=True)
