@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<!-- 10-second mascot test: everything drawn with code (Canvas 2D), no image files.
+     Pure function of time: window.seek(t) draws frame t (0..10 s). Render: node proto/mascot/render.mjs -->
+<html><head><meta charset="utf-8"><style>html,body{margin:0;background:#000}canvas{display:block;width:100vw;height:56.25vw}</style></head>
+<body><canvas id="c" width="1920" height="1080"></canvas><script>
+const W = 1920, H = 1080, g = document.getElementById('c').getContext('2d');
+const cl = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x)), lerp = (a, b, u) => a + (b - a) * u;
+const sm = (a, b, x) => { x = cl((x - a) / (b - a)); return x * x * (3 - 2 * x); };
+const eo = (x) => 1 - Math.pow(1 - cl(x), 3);
+const bump = (t, t0, d) => { const u = (t - t0) / d; return u < 0 || u > 1 ? 0 : Math.sin(Math.PI * u); };
+function rng(seed) { let s = seed >>> 0; return () => ((s = (s * 1664525 + 1013904223) >>> 0) / 4294967296); }
+const INK = '#3a1e14', FUR = '#ef8a3d', FURD = '#c9632a', CREAM = '#fff3e2';
+
+// ---------- static content ----------
+const R = rng(7);
+const CLOUDS = [0.15, 0.3, 0.5].map((p, L) => Array.from({ length: 7 }, () => {
+  const x = R() * 2600 - 300, y = 120 + L * 120 + R() * 140, w = 260 + R() * 340;
+  return { p, x, y, w, parts: Array.from({ length: 9 }, (_, k) => ({ dx: (k / 8 - 0.5) * w, dy: -Math.sin(k / 8 * Math.PI) * w * 0.22 * (0.6 + R() * 0.6), r: w * (0.13 + R() * 0.1) })) };
+}));
+const GRASS = Array.from({ length: 260 }, () => ({ x: R() * 2200 - 140, h: 30 + R() * 60, ph: R() * 6.28, front: R() < 0.18 }));
+const N = 640;
+const PAGES = Array.from({ length: N }, (_, i) => {
+  const a = -Math.PI / 2 + (R() - 0.5) * 2.6;
+  return { a, v: 300 + R() * 700, zs: 0.1 + R() * 0.9, w0: R() * 6.28, wf: 3 + R() * 9, spin: (R() - 0.5) * 8, j: (R() - 0.5) * 34, st: R() };
+});
+const NOISE = (() => { const c = document.createElement('canvas'); c.width = c.height = 256; const x = c.getContext('2d'), d = x.createImageData(256, 256), r = rng(3);
+  for (let i = 0; i < d.data.length; i += 4) { const v = r() * 255; d.data[i] = d.data[i + 1] = d.data[i + 2] = v; d.data[i + 3] = 22; } x.putImageData(d, 0, 0); return c; })();
+const gy = (x) => 872 - 46 * Math.sin((x + 300) / 620) - 18 * Math.sin(x / 210);
+const FOX = { x: 820, s: 1.75 }, BOOK = { x: 1075 }, RING = [1240, 380];
+
+// ---------- camera ----------
+function camera(t) {
+  const a = sm(0, 5.6, t), b = sm(6.1, 8.2, t);
+  const z = lerp(lerp(1.0, 1.2, a), 1.0, b), cx = lerp(lerp(960, 930, a), 1180, b), cy = lerp(lerp(560, 640, a), 560, b);
+  const sh = bump(t, 5.95, 0.6) * 9;
+  return { z, cx: cx + Math.sin(t * 71) * sh, cy: cy + Math.cos(t * 53) * sh };
+}
+function layer(cam, p) { const z = 1 + (cam.z - 1) * p, cx = lerp(960, cam.cx, p), cy = lerp(540, cam.cy, p);
+  g.setTransform(z, 0, 0, z, W / 2 - cx * z, H / 2 - cy * z); }
+function toScreen(cam, x, y) { return [W / 2 + (x - cam.cx) * cam.z, H / 2 + (y - cam.cy) * cam.z]; }
+
+// ---------- world ----------
+const SUN = [1380, 640];
+function sky(t) {
+  g.setTransform(1, 0, 0, 1, 0, 0);
+  const s = g.createLinearGradient(0, 0, 0, H);
+  s.addColorStop(0, '#2a2252'); s.addColorStop(0.32, '#6a4b8c'); s.addColorStop(0.58, '#d9806a'); s.addColorStop(0.72, '#f6b778'); s.addColorStop(1, '#ffe2a8');
+  g.fillStyle = s; g.fillRect(0, 0, W, H);
+  const sg = g.createRadialGradient(...SUN, 10, ...SUN, 900); sg.addColorStop(0, 'rgba(255,240,200,.95)'); sg.addColorStop(0.08, 'rgba(255,214,150,.6)'); sg.addColorStop(0.4, 'rgba(255,170,110,.15)'); sg.addColorStop(1, 'rgba(255,150,100,0)');
+  g.fillStyle = sg; g.fillRect(0, 0, W, H);
+  g.fillStyle = '#fff6dc'; g.beginPath(); g.arc(...SUN, 64, 0, 7); g.fill();
+}
+function rays(t, k = 1) {
+  g.save(); g.setTransform(1, 0, 0, 1, 0, 0); g.globalCompositeOperation = 'lighter';
+  for (let i = 0; i < 11; i++) { const a = -Math.PI * 0.95 + i * 0.17 + Math.sin(t * 0.3 + i) * 0.03, w = 0.035 + (i % 3) * 0.02;
+    const rg = g.createRadialGradient(...SUN, 40, ...SUN, 1500); rg.addColorStop(0, `rgba(255,225,170,${0.16 * k})`); rg.addColorStop(1, 'rgba(255,225,170,0)');
+    g.fillStyle = rg; g.beginPath(); g.moveTo(...SUN); g.arc(...SUN, 1600, a - w, a + w); g.closePath(); g.fill(); }
+  g.restore();
+}
+function clouds(t, cam) {
+  for (const L of CLOUDS) for (const c of L) {
+    layer(cam, c.p);
+    const x = ((c.x - t * 14 * c.p * 3) % 2600 + 2600) % 2600 - 300, y = c.y;
+    const gr = g.createLinearGradient(0, y - c.w * 0.35, 0, y + c.w * 0.12);
+    gr.addColorStop(0, '#ffeccc'); gr.addColorStop(0.45, '#f2a98c'); gr.addColorStop(1, '#b48cb4');
+    g.fillStyle = gr; g.beginPath();
+    for (const q of c.parts) { g.moveTo(x + q.dx + q.r, y + q.dy); g.arc(x + q.dx, y + q.dy, q.r, 0, 7); }
+    g.fill();
+  }
+}
+function hills(cam) {
+  layer(cam, 0.55); g.fillStyle = '#9a6f9e';
+  g.beginPath(); g.moveTo(-400, 760); for (let x = -400; x <= 2400; x += 40) g.lineTo(x, 700 - 60 * Math.sin(x / 300) - 30 * Math.sin(x / 97)); g.lineTo(2400, 1200); g.lineTo(-400, 1200); g.fill();
+  const f = g.createLinearGradient(0, 640, 0, 820); f.addColorStop(0, 'rgba(255,220,190,0)'); f.addColorStop(1, 'rgba(255,214,180,.75)'); g.fillStyle = f; g.fillRect(-400, 640, 2800, 300);
+}
+function ground(t, cam, front) {
+  layer(cam, 1);
+  if (!front) {
+    const gg = g.createLinearGradient(0, 780, 0, 1100); gg.addColorStop(0, '#7f8a4a'); gg.addColorStop(0.25, '#56603a'); gg.addColorStop(1, '#2e3423');
+    g.fillStyle = gg; g.beginPath(); g.moveTo(-300, 1300); for (let x = -300; x <= 2300; x += 20) g.lineTo(x, gy(x)); g.lineTo(2300, 1300); g.fill();
+    g.strokeStyle = 'rgba(255,214,140,.55)'; g.lineWidth = 3; g.beginPath(); for (let x = -300; x <= 2300; x += 20) g.lineTo(x, gy(x)); g.stroke();
+  }
+  g.lineCap = 'round';
+  for (const b of GRASS) { if (b.front !== front) continue; const y = gy(b.x) + (front ? 40 : 6), sw = Math.sin(t * 1.7 + b.ph) * 8;
+    g.strokeStyle = front ? '#3c4527' : '#6f7c42'; g.lineWidth = front ? 6 : 4;
+    g.beginPath(); g.moveTo(b.x, y); g.quadraticCurveTo(b.x + sw * 0.5, y - b.h * 0.6, b.x + sw, y - b.h * (front ? 1.4 : 1)); g.stroke(); }
+}
+function book(t) {
+  const x = BOOK.x, y = gy(x) + 8, glow = sm(5.7, 6.0, t) * (1 - sm(6.4, 8, t) * 0.6);
+  g.save(); g.translate(x, y);
+  if (glow > 0) { const rg = g.createRadialGradient(0, -10, 5, 0, -10, 260); rg.addColorStop(0, `rgba(255,240,190,${glow})`); rg.addColorStop(1, 'rgba(255,220,150,0)');
+    g.globalCompositeOperation = 'lighter'; g.fillStyle = rg; g.fillRect(-300, -300, 600, 500); g.globalCompositeOperation = 'source-over'; }
+  g.lineWidth = 4; g.strokeStyle = INK; g.lineJoin = 'round';
+  g.fillStyle = '#7a2e2a'; g.beginPath(); g.moveTo(-112, 4); g.lineTo(112, 4); g.lineTo(98, -30); g.lineTo(-98, -30); g.closePath(); g.fill(); g.stroke();
+  for (const s of [-1, 1]) { g.fillStyle = CREAM; g.beginPath(); g.moveTo(0, -8); g.quadraticCurveTo(s * 50, -40, s * 104, -26); g.lineTo(s * 92, -4); g.quadraticCurveTo(s * 46, -18, 0, 0); g.closePath(); g.fill(); g.stroke();
+    g.strokeStyle = 'rgba(90,60,40,.35)'; g.lineWidth = 2; for (let k = 1; k < 5; k++) { g.beginPath(); g.moveTo(s * 14, -6 - k * 4); g.quadraticCurveTo(s * 50, -30 - k * 1, s * 88, -20 + k * 3); g.stroke(); }
+    g.strokeStyle = INK; g.lineWidth = 4; }
+  g.restore();
+}
+
+// ---------- fox (built from shapes) ----------
+function shape(path, fill, rim = 0.25) {
+  path(); g.fillStyle = fill; g.fill();
+  if (rim) { g.save(); path(); g.clip(); const r = g.createLinearGradient(140, -200, -40, -40); r.addColorStop(0, `rgba(255,220,150,${rim})`); r.addColorStop(1, 'rgba(255,220,150,0)');
+    g.globalCompositeOperation = 'lighter'; g.fillStyle = r; g.fillRect(-300, -500, 600, 600); g.restore(); }
+  path(); g.stroke();
+}
+function fox(t) {
+  const base = gy(FOX.x) + 26;
+  // acting: look at the book → up at the viewer → reach and touch → back to the viewer, smiling
+  const up = sm(4.0, 4.7, t) * (1 - sm(5.0, 5.4, t)) + sm(6.3, 6.9, t);
+  const turn = lerp(0.55, 0, up), tilt = lerp(0.13, -0.02, up), look = [lerp(8, 0, up), lerp(9, -1, up)];
+  const reach = sm(5.1, 5.85, t) * (1 - sm(6.5, 7.2, t));
+  const breathe = Math.sin(t * 2.3) * 0.018, joy = sm(6.4, 7.0, t);
+  g.save(); g.translate(FOX.x, base); g.scale(FOX.s, FOX.s);
+  g.lineWidth = 3.4; g.strokeStyle = INK; g.lineJoin = 'round'; g.lineCap = 'round';
+  // tail
+  g.save(); g.translate(48, -22); g.rotate(Math.sin(t * 1.6) * 0.13 + joy * Math.sin(t * 9) * 0.08);
+  const tail = () => { g.beginPath(); g.moveTo(0, 0); g.bezierCurveTo(95, 14, 168, -38, 150, -138); g.bezierCurveTo(140, -160, 118, -150, 122, -128); g.bezierCurveTo(118, -70, 70, -34, 0, -34); g.closePath(); };
+  shape(tail, FUR); g.save(); tail(); g.clip(); g.fillStyle = CREAM; g.beginPath(); g.arc(142, -140, 34, 0, 7); g.fill(); g.restore(); tail(); g.stroke();
+  g.restore();
+  // hind legs + body
+  for (const s of [-1, 1]) shape(() => { g.beginPath(); g.ellipse(s * 52, -16, 40, 22, 0, 0, 7); }, FURD, 0.15);
+  g.save(); g.scale(1, 1 + breathe);
+  const body = () => { g.beginPath(); g.moveTo(-60, 0); g.bezierCurveTo(-82, -60, -62, -150, -22, -178); g.lineTo(22, -178); g.bezierCurveTo(62, -150, 82, -60, 60, 0); g.closePath(); };
+  shape(body, FUR); g.save(); body(); g.clip(); g.fillStyle = CREAM; g.beginPath(); g.moveTo(-34, -180); g.quadraticCurveTo(-48, -78, 0, -40); g.quadraticCurveTo(48, -78, 34, -180); g.fill();
+  g.fillStyle = 'rgba(120,50,20,.18)'; g.beginPath(); g.ellipse(-62, -60, 30, 90, 0, 0, 7); g.fill(); g.restore(); body(); g.stroke();
+  g.restore();
+  // front legs (right one reaches for the book)
+  const paw = [lerp(26, (BOOK.x - FOX.x) / FOX.s - 46, eo(reach)), lerp(-6, -24 - 14 * bump(reach, 0.2, 0.8), eo(reach))];
+  for (const [sx, sy, px, py] of [[-24, -78, -28, -6], [24, -78, ...paw]]) {
+    g.strokeStyle = INK; g.lineWidth = 31; g.beginPath(); g.moveTo(sx, sy); g.lineTo(px, py); g.stroke();
+    g.strokeStyle = FUR; g.lineWidth = 24; g.beginPath(); g.moveTo(sx, sy); g.lineTo(px, py); g.stroke();
+    g.lineWidth = 3.4; g.strokeStyle = INK; g.fillStyle = '#4a2b1d'; g.beginPath(); g.ellipse(px, py, 16, 10, 0, 0, 7); g.fill(); g.stroke();
+  }
+  // head
+  g.save(); g.translate(4 * turn, -190 + breathe * 60); g.rotate(tilt);
+  const fx = 20 * turn, twL = Math.sin((t - 2.1) * 40) * 0.22 * Math.exp(-Math.max(0, t - 2.1) * 6) * (t > 2.1), twR = Math.sin((t - 7.6) * 40) * 0.2 * Math.exp(-Math.max(0, t - 7.6) * 6) * (t > 7.6);
+  for (const [s, tw] of [[-1, twL], [1, twR]]) {
+    g.save(); g.translate(s * 40 + fx * 0.3, -44); g.rotate(tw * s);
+    const ear = () => { g.beginPath(); g.moveTo(s * -26, 6); g.quadraticCurveTo(s * 2, -60, s * 22, -88); g.quadraticCurveTo(s * 34, -40, s * 28, 10); g.closePath(); };
+    shape(ear, FUR); g.save(); ear(); g.clip(); g.fillStyle = INK; g.fillRect(-60, -120, 120, 54);
+    g.fillStyle = '#f6c9b0'; g.beginPath(); g.moveTo(s * -12, 4); g.quadraticCurveTo(s * 6, -40, s * 20, -62); g.quadraticCurveTo(s * 24, -30, s * 18, 6); g.fill(); g.restore(); ear(); g.stroke();
+    g.restore();
+  }
+  const head = () => { const o = fx * 0.25; g.beginPath(); g.moveTo(-72 + o, -28); g.quadraticCurveTo(-58 + o, -72, o, -70); g.quadraticCurveTo(58 + o, -72, 72 + o, -28);
+    g.lineTo(96 + o, 20); g.lineTo(70 + o, 22); g.lineTo(84 + o, 42); g.quadraticCurveTo(30 + o, 74, o, 72); g.quadraticCurveTo(-30 + o, 74, -84 + o, 42); g.lineTo(-70 + o, 22); g.lineTo(-96 + o, 20); g.closePath(); };
+  shape(head, FUR, 0.3);
+  g.save(); head(); g.clip(); g.fillStyle = CREAM; g.beginPath(); g.ellipse(fx, 34, 56, 38, 0, 0, 7); g.fill();
+  g.fillStyle = 'rgba(255,140,140,.35)'; for (const s of [-1, 1]) { g.beginPath(); g.ellipse(fx + s * 46, 18, 14, 8, 0, 0, 7); g.fill(); } g.restore(); head(); g.stroke();
+  // eyes: big, shiny, blinking
+  const bl = 1 - Math.max(bump(t, 1.3, 0.18), bump(t, 3.5, 0.18), bump(t, 5.35, 0.16), bump(t, 8.4, 0.18));
+  for (const s of [-1, 1]) { const ex = fx + s * 31 + (s > 0 ? -4 : 4) * turn, ey = -10;
+    g.save(); g.translate(ex, ey);
+    if (bl < 0.25) { g.lineWidth = 4; g.beginPath(); g.moveTo(-15, 0); g.quadraticCurveTo(0, 7, 15, 0); g.stroke(); }
+    else { g.scale(1, bl); g.fillStyle = INK; g.beginPath(); g.ellipse(0, 0, 17, 22, 0, 0, 7); g.fill();
+      const ir = g.createLinearGradient(0, -16, 0, 18); ir.addColorStop(0, '#7a3c12'); ir.addColorStop(1, '#f2b23e');
+      g.fillStyle = ir; g.beginPath(); g.ellipse(look[0] * 0.5, look[1] * 0.5 + 2, 13, 17, 0, 0, 7); g.fill();
+      g.fillStyle = '#1c0d07'; g.beginPath(); g.ellipse(look[0] * 0.7, look[1] * 0.7 + 3, 6.5, 9, 0, 0, 7); g.fill();
+      g.fillStyle = '#fff'; g.beginPath(); g.arc(look[0] * 0.4 - 5, look[1] * 0.4 - 8, 5.5, 0, 7); g.fill(); g.beginPath(); g.arc(look[0] * 0.4 + 5, look[1] * 0.4 + 7, 2.6, 0, 7); g.fill(); }
+    g.restore(); }
+  // nose + mouth
+  g.fillStyle = INK; g.beginPath(); g.ellipse(fx * 1.15, 22, 9, 6.5, 0, 0, 7); g.fill();
+  g.lineWidth = 3; g.beginPath(); g.moveTo(fx * 1.15 - 12, 34); g.quadraticCurveTo(fx * 1.15 - 6, 40 + joy * 5, fx * 1.15, 34); g.quadraticCurveTo(fx * 1.15 + 6, 40 + joy * 5, fx * 1.15 + 12, 34); g.stroke();
+  if (joy > 0.05) { g.fillStyle = '#c4504a'; g.beginPath(); g.moveTo(fx * 1.15 - 8, 37); g.quadraticCurveTo(fx * 1.15, 37 + 14 * joy, fx * 1.15 + 8, 37); g.fill(); g.stroke(); }
+  g.restore(); g.restore();
+}
+
+// ---------- the magic: 640 pages burst, then become a roulette wheel ----------
+function pages(t, cam) {
+  if (t < 5.95) return;
+  const u = t < 7 ? (t - 5.95) * 0.45 : 0.4725 + (t - 7); // ~1 s of slow motion
+  const [ox, oy] = toScreen(cam, BOOK.x, gy(BOOK.x) - 10), C = RING, rot = t * 0.55;
+  g.setTransform(1, 0, 0, 1, 0, 0);
+  const order = PAGES.map((p, i) => i).sort((a, b) => PAGES[a].zs - PAGES[b].zs);
+  for (const i of order) { const p = PAGES[i];
+    const bx = ox + Math.cos(p.a) * p.v * u * 1.6, by = oy + Math.sin(p.a) * p.v * u * 1.6 + 60 * u * u, bs = 1 + p.zs * u * 1.3;
+    const k = eo(sm(7.2 + p.st * 0.7, 8.4 + p.st * 0.7, t)), ang = (i / N) * Math.PI * 2 + rot, rr = 240 + p.j * 0.6;
+    const x = lerp(bx, C[0] + Math.cos(ang) * rr, k), y = lerp(by, C[1] + Math.sin(ang) * rr * 0.98, k), s = lerp(bs, 0.95, k);
+    const flip = lerp(Math.cos(p.w0 + p.wf * u), 1, k), r = lerp(p.w0 + p.spin * u, ang + Math.PI / 2, k);
+    const lit = 0.75 + 0.25 * Math.abs(flip);
+    g.save(); g.translate(x, y); g.rotate(r); g.scale(s * Math.max(0.12, Math.abs(flip)), s);
+    g.fillStyle = `rgb(${255 * lit | 0},${246 * lit | 0},${222 * lit | 0})`; g.fillRect(-8, -11, 16, 22); g.strokeStyle = 'rgba(120,90,60,.5)'; g.lineWidth = 1; g.strokeRect(-8, -11, 16, 22);
+    g.fillStyle = (i % 2) ? 'rgba(196,60,52,.85)' : 'rgba(40,36,48,.75)'; if (k > 0.5) g.fillRect(-8, -11, 16, 6 * (k - 0.5) * 2);
+    g.restore(); }
+}
+function flash(t) { const f = bump(t, 5.92, 0.4) * 0.5; if (!f) return; g.setTransform(1, 0, 0, 1, 0, 0); g.globalCompositeOperation = 'lighter';
+  g.fillStyle = `rgba(255,236,200,${f})`; g.fillRect(0, 0, W, H); g.globalCompositeOperation = 'source-over'; }
+function title(t) {
+  const a = sm(8.1, 8.9, t); if (!a) return;
+  g.setTransform(1, 0, 0, 1, 0, 0); const C = RING;
+  const rg = g.createRadialGradient(...C, 20, ...C, 300); rg.addColorStop(0, `rgba(255,236,190,${0.55 * a})`); rg.addColorStop(1, 'rgba(255,220,170,0)'); g.fillStyle = rg; g.beginPath(); g.arc(...C, 300, 0, 7); g.fill();
+  g.save(); g.beginPath(); g.rect(C[0] - 260, 0, 520 * eo(sm(8.1, 9.0, t)), H); g.clip(); // written left to right
+  g.font = 'bold 60px Georgia, "DejaVu Serif", serif'; g.textAlign = 'center'; g.textBaseline = 'middle';
+  g.lineWidth = 8; g.strokeStyle = 'rgba(58,30,20,.8)'; g.strokeText('WIKI', C[0], C[1] - 36); g.strokeText('ROULETTE', C[0], C[1] + 34);
+  const gold = g.createLinearGradient(0, C[1] - 90, 0, C[1] + 90); gold.addColorStop(0, '#fff3c8'); gold.addColorStop(1, '#e9a84a');
+  g.fillStyle = gold; g.fillText('WIKI', C[0], C[1] - 36); g.fillText('ROULETTE', C[0], C[1] + 34); g.restore();
+  const b = sm(9.0, 9.5, t); g.globalAlpha = b; g.font = 'italic 34px Georgia, "DejaVu Serif", serif'; g.fillStyle = '#fff6e4'; g.textAlign = 'center';
+  g.font = 'italic 26px Georgia, "DejaVu Serif", serif'; g.lineWidth = 5; g.strokeStyle = 'rgba(58,30,20,.7)'; g.strokeText('Spin the wiki. Learn something.', C[0], C[1] + 112); g.fillText('Spin the wiki. Learn something.', C[0], C[1] + 112); g.globalAlpha = 1;
+}
+function post(t) {
+  g.setTransform(1, 0, 0, 1, 0, 0);
+  const v = g.createRadialGradient(W / 2, H / 2, H * 0.45, W / 2, H / 2, H * 1.05); v.addColorStop(0, 'rgba(0,0,0,0)'); v.addColorStop(1, 'rgba(20,8,24,.55)'); g.fillStyle = v; g.fillRect(0, 0, W, H);
+  const f = Math.floor(t * 30), r = rng(f + 1); g.save(); g.translate(-r() * 256, -r() * 256); g.fillStyle = g.createPattern(NOISE, 'repeat'); g.globalCompositeOperation = 'overlay'; g.fillRect(0, 0, W + 256, H + 256); g.restore();
+  const fi = 1 - sm(0, 0.6, t), fo = sm(9.6, 10, t) * 0; if (fi) { g.fillStyle = `rgba(0,0,0,${fi})`; g.fillRect(0, 0, W, H); }
+}
+window.seek = (t) => {
+  const cam = camera(t);
+  sky(t); rays(t); clouds(t, cam); hills(cam);
+  g.setTransform(1, 0, 0, 1, 0, 0); const fog = g.createLinearGradient(0, 600, 0, 860); fog.addColorStop(0, 'rgba(255,225,200,0)'); fog.addColorStop(1, 'rgba(255,225,200,.35)'); g.fillStyle = fog; g.fillRect(0, 600, W, 300);
+  ground(t, cam, false); layer(cam, 1); book(t); fox(t); ground(t, cam, true);
+  rays(t, 0.5); flash(t); pages(t, cam); title(t); post(t);
+};
+window.seek(0);
+</script></body></html>
