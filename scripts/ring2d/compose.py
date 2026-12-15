@@ -45,7 +45,9 @@ def load_clip(n):
     p = f'{CLIPS}/{n}.mp4'
     if STILLS or not os.path.exists(p): return None
     # only the first 61-frame part (later parts drift), motion-interpolated to twice the frames → played at 24 fps = smooth half speed
-    vf = f'trim=end_frame=61,minterpolate=fps=48:mi_mode=mci:mc_mode=aobmc:vsbmc=1,scale={W}:{H}:flags=lanczos,unsharp=5:5:0.6'
+    hd = int(subprocess.run(['ffprobe', '-v', 'error', '-select_streams', 'v', '-show_entries', 'stream=height', '-of', 'csv=p=0', p], capture_output=True, text=True).stdout) >= 1000
+    # HD clips (Veo) are clean over their full length: no trim, no interpolation
+    vf = f'scale={W}:{H}:flags=lanczos' if hd else f'trim=end_frame=61,minterpolate=fps=48:mi_mode=mci:mc_mode=aobmc:vsbmc=1,scale={W}:{H}:flags=lanczos,unsharp=5:5:0.6'
     raw = subprocess.run(['ffmpeg', '-loglevel', 'error', '-i', p, '-vf', vf, '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-'], capture_output=True).stdout
     return np.frombuffer(raw, np.uint8).reshape(-1, H, W, 3), 24.
 CACHE = {}
