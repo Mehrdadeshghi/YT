@@ -1,0 +1,44 @@
+{
+ "clips": [
+  {
+   "name": "print",
+   "image_prompt": "2D hand-drawn anime style illustration, cinematic moody lighting, muted colours, soft film grain, close-up of a 17-year-old girl with a short black bob haircut, round glasses and an oversized mustard-yellow sweater sitting at a desk in a dim attic bedroom at night, holding a small square instant photo in both hands and staring at it in shock, an old boxy instant camera on the desk, warm desk lamp light, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, cinematic moody lighting, muted colours, soft film grain. a 17-year-old girl with a short black bob haircut, round glasses and an oversized mustard-yellow sweater slowly lifts the instant photo closer to her face, her hands tremble, her eyes widen, the desk lamp light flickers, camera slowly pushes in Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  },
+  {
+   "name": "turn",
+   "image_prompt": "2D hand-drawn anime style illustration, cinematic moody lighting, muted colours, soft film grain, a 17-year-old girl with a short black bob haircut, round glasses and an oversized mustard-yellow sweater standing in her small attic bedroom at night, facing the viewer, frightened, rain streaming down the dark window behind her, desk lamp light, empty room, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, cinematic moody lighting, muted colours, soft film grain. a 17-year-old girl with a short black bob haircut, round glasses and an oversized mustard-yellow sweater breathes fast and freezes, rain streams down the window behind her, the lamp flickers, camera still Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  },
+  {
+   "name": "date",
+   "image_prompt": "2D hand-drawn anime style illustration, cinematic moody lighting, muted colours, soft film grain, extreme close-up of an old square instant photo lying on a wooden desk under a warm desk lamp, the blurry photo shows a dark bedroom with a tall shadowy figure, scratches and dust, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, cinematic moody lighting, muted colours, soft film grain. the lamp light flickers over the photo, dust floats in the light, camera slowly pushes in Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  },
+  {
+   "name": "window",
+   "image_prompt": "2D hand-drawn anime style illustration, cinematic moody lighting, muted colours, soft film grain, a 17-year-old girl with a short black bob haircut, round glasses and an oversized mustard-yellow sweater holding an old boxy instant camera up to her face with both hands, pointing it at a rainy bedroom window at night, side view, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, cinematic moody lighting, muted colours, soft film grain. a 17-year-old girl with a short black bob haircut, round glasses and an oversized mustard-yellow sweater presses the shutter, a bright camera flash lights up the room, rain streams down the window Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  },
+  {
+   "name": "door",
+   "image_prompt": "2D hand-drawn anime style illustration, cinematic moody lighting, muted colours, soft film grain, a dark narrow apartment hallway at night seen from inside, the front door at the end stands wide open, rain and cold blue streetlight outside, wet footprints on the wooden floor, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, cinematic moody lighting, muted colours, soft film grain. the open front door slowly swings wider, rain blows in, the hallway light flickers, camera slowly pushes in toward the door Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  }
+ ]
+}

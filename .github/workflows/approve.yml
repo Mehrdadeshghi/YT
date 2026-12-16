@@ -30,14 +30,19 @@ jobs:
       - uses: actions/setup-python@v5
         if: steps.ok.outputs.go == '1'
         with: { python-version: "3.11" }
+      - name: Channel of this episode
+        id: ch
+        if: steps.ok.outputs.go == '1'
+        # "channel": "ome" in the episode JSON (series autopilot) → One More Episode; otherwise the repo variable YT_CHANNEL decides
+        run: python3 -c "import json; e=json.load(open('episodes/${{ steps.ok.outputs.episode }}.json')); print('new=' + ('1' if e.get('channel') == 'ome' or '${{ vars.YT_CHANNEL }}' == 'new' else '0'))" >> "$GITHUB_OUTPUT"
       - name: Upload (scheduled)
         if: steps.ok.outputs.go == '1'
         env:
           GH_TOKEN: ${{ github.token }}
-          YT_CLIENT_ID: ${{ vars.YT_CHANNEL == 'new' && secrets.YT_CLIENT_ID_2 || secrets.YT_CLIENT_ID }}
-          YT_CLIENT_SECRET: ${{ vars.YT_CHANNEL == 'new' && secrets.YT_CLIENT_SECRET_2 || secrets.YT_CLIENT_SECRET }}
-          YT_REFRESH_TOKEN: ${{ vars.YT_CHANNEL == 'new' && secrets.YT_REFRESH_TOKEN_2 || secrets.YT_REFRESH_TOKEN }}
-          YT_LEDGER: ${{ vars.YT_CHANNEL == 'new' && 'uploads/youtube_ome.json' || 'uploads/youtube.json' }}
+          YT_CLIENT_ID: ${{ steps.ch.outputs.new == '1' && secrets.YT_CLIENT_ID_2 || secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ steps.ch.outputs.new == '1' && secrets.YT_CLIENT_SECRET_2 || secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ steps.ch.outputs.new == '1' && secrets.YT_REFRESH_TOKEN_2 || secrets.YT_REFRESH_TOKEN }}
+          YT_LEDGER: ${{ steps.ch.outputs.new == '1' && 'uploads/youtube_ome.json' || 'uploads/youtube.json' }}
         run: |
           pip install -q google-api-python-client google-auth
           python3 scripts/yt_upload.py ${{ steps.ok.outputs.episode }} --slots "${{ vars.UPLOAD_SLOTS || '19:30' }}" --privacy scheduled | tee up.log

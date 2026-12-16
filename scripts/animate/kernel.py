@@ -9,6 +9,26 @@ subprocess.run([sys.executable, '-m', 'pip', 'install', '-q', '-U', 'diffusers>=
 os.environ['HF_HOME'] = '/tmp/hf'
 import gc, torch, numpy as np
 from PIL import Image
+# Clips with "image_prompt" instead of "image_url" (series autopilot): draw the start frame first with SDXL base 1.0 + SDXL-Lightning 8-step UNet
+# (both CreativeML OpenRAIL++-M) and keep it as /kaggle/working/<name>.jpg; "still": true clips get only the picture, no animation.
+if any('image_prompt' in c for c in P['clips']):
+    from diffusers import StableDiffusionXLPipeline, UNet2DConditionModel, EulerDiscreteScheduler, AutoencoderKL
+    from huggingface_hub import hf_hub_download
+    from safetensors.torch import load_file
+    base = 'stabilityai/stable-diffusion-xl-base-1.0'
+    unet = UNet2DConditionModel.from_config(UNet2DConditionModel.load_config(base, subfolder='unet')).to('cuda', torch.float16)
+    unet.load_state_dict(load_file(hf_hub_download('ByteDance/SDXL-Lightning', 'sdxl_lightning_8step_unet.safetensors'), device='cuda'))
+    vae = AutoencoderKL.from_pretrained('madebyollin/sdxl-vae-fp16-fix', torch_dtype=torch.float16)   # the stock VAE gives NaN/black in fp16
+    sd = StableDiffusionXLPipeline.from_pretrained(base, unet=unet, vae=vae, torch_dtype=torch.float16, variant='fp16').to('cuda')
+    sd.scheduler = EulerDiscreteScheduler.from_config(sd.scheduler.config, timestep_spacing='trailing')
+    for ci, c in enumerate(P['clips']):
+        if 'image_prompt' not in c: continue
+        im = sd(prompt=c['image_prompt'], negative_prompt=None, num_inference_steps=8, guidance_scale=0, width=P.get('image_width', 768), height=P.get('image_height', 1344),
+                generator=torch.Generator('cuda').manual_seed(P.get('seed', 7) + ci)).images[0]
+        im.save(f"/kaggle/working/{c['name']}.jpg", quality=92); c['image_url'] = 'file:///kaggle/working/' + c['name'] + '.jpg'
+        print('drew', c['name'], round(time.time() - t0), 's', flush=True)
+    del sd, unet, vae; gc.collect(); torch.cuda.empty_cache()
+    P['clips'] = [c for c in P['clips'] if not c.get('still')]
 from diffusers import AutoencoderKLWan, WanImageToVideoPipeline
 from diffusers.utils import export_to_video
 from transformers import UMT5EncoderModel

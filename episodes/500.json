@@ -1,0 +1,351 @@
+{
+ "ep": 500,
+ "title": "ONE HOUR AHEAD · Part 1",
+ "format": "mini-series",
+ "series": "ONE HOUR AHEAD",
+ "channel": "ome",
+ "engine": "hyperframes",
+ "oneAsk": true,
+ "voice": "gemini",
+ "gemini_voice": "Kore",
+ "gemini_wpm": 110,
+ "speed": 1.0,
+ "mood": "calm",
+ "prog": 0,
+ "langs": [
+  "en",
+  "de",
+  "es",
+  "fr"
+ ],
+ "gemini_style": "scared teenage girl telling it fast and quiet, close to the mic, tense and real",
+ "hook": [],
+ "cta": {
+  "q": "Who is coming in one hour?"
+ },
+ "vo_open": [
+  {
+   "at": 0.15,
+   "text": "Grandma's old camera printed a photo of my room. Someone was standing behind me.",
+   "cap": "Grandma's old camera printed a photo of my room. *Someone* was standing *behind me.*",
+   "de": "Omas alte Kamera druckte ein Foto von meinem Zimmer. Jemand stand hinter mir.",
+   "es": "La vieja cámara de la abuela imprimió una foto de mi cuarto. Alguien estaba detrás de mí.",
+   "fr": "Le vieil appareil de mamie a imprimé une photo de ma chambre. Quelqu’un se tenait derrière moi.",
+   "style": "frightened whisper, fast"
+  }
+ ],
+ "scenes": [
+  {
+   "dur": 1.0,
+   "beat": "turn",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "I spun around. Nobody. Just rain on the window.",
+     "cap": "I *spun* around. *Nobody.* Just rain on the window.",
+     "de": "Ich fuhr herum. Niemand. Nur Regen am Fenster.",
+     "es": "Me di la vuelta. Nadie. Solo lluvia en la ventana.",
+     "fr": "Je me suis retournée. Personne. Juste la pluie sur la vitre."
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "turn"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "date",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "Then I saw the date on the photo. Tonight. Eleven PM. One hour from now.",
+     "cap": "Then I saw the date on the photo. *Tonight.* *11 PM.* One hour from now.",
+     "de": "Dann sah ich das Datum auf dem Foto. Heute Nacht. 23 Uhr. In einer Stunde.",
+     "es": "Entonces vi la fecha en la foto. Esta noche. Las once. Dentro de una hora.",
+     "fr": "Puis j’ai vu la date sur la photo. Ce soir. 23 heures. Dans une heure.",
+     "spell": {
+      "Eleven PM": "11 PM"
+     }
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "date"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "window",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "I took one more photo. Of my window. It came out smashed.",
+     "cap": "I took one more photo. Of my window. It came out *smashed.*",
+     "de": "Ich machte noch ein Foto. Von meinem Fenster. Es kam zerschmettert heraus.",
+     "es": "Hice otra foto. De mi ventana. Salió hecha añicos.",
+     "fr": "J’ai pris une autre photo. De ma fenêtre. Elle est sortie brisée."
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "window"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "door",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "Then the camera clicked by itself. The new photo showed my front door. Wide open.",
+     "cap": "Then the camera clicked *by itself.* The new photo showed my front door. *Wide open.*",
+     "de": "Dann klickte die Kamera von selbst. Das neue Foto zeigte meine Haustür. Weit offen.",
+     "es": "Entonces la cámara disparó sola. La nueva foto mostraba mi puerta. Abierta de par en par.",
+     "fr": "Puis l’appareil s’est déclenché tout seul. La nouvelle photo montrait ma porte d’entrée. Grande ouverte.",
+     "style": "slow, horrified whisper",
+     "cta": true
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "door"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "id": "music",
+   "audio": "File:Satie - Gnossienne 1.ogg",
+   "from": 0,
+   "len": 60,
+   "gain": 4.0
+  }
+ ],
+ "hf": {
+  "style": "doku",
+  "custom": "hf_real"
+ },
+ "hf_open": {
+  "tpl": "plain",
+  "name": "hook"
+ },
+ "spell": {
+  "Eleven PM": "11 PM"
+ },
+ "comic": {
+  "dir": "scripts/comic/ep500",
+  "tag": "ONE HOUR AHEAD · PART 1",
+  "title_until": "behind",
+  "look": "raw",
+  "next": "PART 2",
+  "next_at": "open+0.9",
+  "events": {
+   "photo": [
+    0,
+    "photo"
+   ],
+   "behind": [
+    0,
+    "behind"
+   ],
+   "spun": [
+    1,
+    "spun"
+   ],
+   "nobody": [
+    1,
+    "nobody"
+   ],
+   "date": [
+    2,
+    "date"
+   ],
+   "eleven": [
+    2,
+    "eleven"
+   ],
+   "took": [
+    3,
+    "took"
+   ],
+   "smashed": [
+    3,
+    "smashed"
+   ],
+   "clicked": [
+    4,
+    "clicked"
+   ],
+   "door": [
+    4,
+    "door"
+   ],
+   "open": [
+    4,
+    "open"
+   ]
+  },
+  "shots": [
+   {
+    "from": 0,
+    "to": "spun-0.2",
+    "zoom": [
+     1.0,
+     1.15
+    ],
+    "focus": [
+     [
+      0.5,
+      0.45
+     ],
+     [
+      0.5,
+      0.42
+     ]
+    ],
+    "fx": {
+     "flicker": true
+    },
+    "vid": "clips/print.webm",
+    "rate": 0.5
+   },
+   {
+    "from": "spun-0.2",
+    "to": "date-0.2",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "focus": [
+     [
+      0.5,
+      0.4
+     ],
+     [
+      0.5,
+      0.4
+     ]
+    ],
+    "fx": {
+     "heartbeat": true
+    },
+    "vid": "clips/turn.webm",
+    "rate": 0.5
+   },
+   {
+    "from": "date-0.2",
+    "to": "took-0.2",
+    "zoom": [
+     1.0,
+     1.2
+    ],
+    "focus": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.5,
+      0.5
+     ]
+    ],
+    "fx": {
+     "sign": {
+      "at": "eleven",
+      "txt": "11:00 PM",
+      "sub": "TONIGHT",
+      "y": 600
+     }
+    },
+    "vid": "clips/date.webm",
+    "rate": 0.5
+   },
+   {
+    "from": "took-0.2",
+    "to": "clicked-0.2",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "focus": [
+     [
+      0.5,
+      0.45
+     ],
+     [
+      0.5,
+      0.45
+     ]
+    ],
+    "fx": {
+     "sting": "smashed"
+    },
+    "vid": "clips/window.webm",
+    "rate": 0.5
+   },
+   {
+    "from": "clicked-0.2",
+    "to": "end",
+    "zoom": [
+     1.0,
+     1.15
+    ],
+    "focus": [
+     [
+      0.5,
+      0.45
+     ],
+     [
+      0.5,
+      0.42
+     ]
+    ],
+    "fx": {
+     "flicker": true,
+     "sting": "open"
+    },
+    "vid": "clips/door.webm",
+    "rate": 0.5
+   }
+  ],
+  "cues": [
+   [
+    "behind",
+    0,
+    "hit",
+    0.8
+   ],
+   [
+    "spun",
+    0,
+    "whoosh",
+    0.6
+   ],
+   [
+    "eleven",
+    0,
+    "stamp",
+    0.6
+   ],
+   [
+    "smashed",
+    0,
+    "crack",
+    0.9
+   ],
+   [
+    "clicked",
+    0,
+    "glitch",
+    0.5
+   ],
+   [
+    "open",
+    0,
+    "hit",
+    0.9
+   ]
+  ]
+ }
+}
