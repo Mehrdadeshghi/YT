@@ -33,7 +33,7 @@ jobs:
       - name: Kaggle CLI
         env: { KAGGLE_USERNAME: "${{ secrets.KAGGLE_USERNAME }}", KAGGLE_KEY: "${{ secrets.KAGGLE_KEY }}" }
         run: |
-          pip install -q -U kaggle; sudo apt-get install -y -qq ffmpeg >/dev/null
+          pip install -q -U kaggle; source scripts/ci_retry.sh; retry sudo apt-get update -qq; retry sudo apt-get install -y -qq ffmpeg >/dev/null
           if [ -n "$KAGGLE_KEY" ]; then mkdir -p ~/.kaggle; printf '{"username":"%s","key":"%s"}' "$KAGGLE_USERNAME" "$KAGGLE_KEY" > ~/.kaggle/kaggle.json; chmod 600 ~/.kaggle/kaggle.json; fi
       - name: Push kernel
         env: { KAGGLE_USERNAME: "${{ secrets.KAGGLE_USERNAME }}", E: "${{ steps.p.outputs.episode }}" }
