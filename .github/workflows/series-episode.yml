@@ -1,6 +1,7 @@
 name: Series episode
 # Series autopilot (owner 17.12.2026): the daily cloud routine writes series/<slug>/<ep>.json → scripts/series_ep.py files and pushes
-# requests/series/<ep>.txt. This draws + animates the shots on Kaggle's free T4 (scripts/animate/kernel.py: SDXL-Lightning start frames,
+# requests/series/<ep>.txt (owner 17.12.2026: 3 Shorts a day → one push may add up to 3 request files; all are drawn in ONE Kaggle run,
+# because GitHub keeps only one pending run per concurrency group). This draws + animates the shots on Kaggle's free T4 (scripts/animate/kernel.py: SDXL-Lightning start frames,
 # Wan 2.2 TI2V-5B clips), commits them to scripts/comic/ep<ep>/, then renders with offline-render.yml (world=comic) and opens a
 # "Review #<ep>" issue (label auto) → auto-approve.yml uploads it to the channel in the episode JSON ("channel": "ome" = One More Episode).
 on:
@@ -9,39 +10,44 @@ on:
     paths: ["requests/series/*.txt"]
   workflow_dispatch:
     inputs:
-      episode: { description: "Episode (its scripts/comic/ep<ep>/clips.json must exist)", required: true }
+      episode: { description: "Episode(s), space separated (each needs scripts/comic/ep<ep>/clips.json)", required: true }
 permissions:
   contents: write
   issues: write
 jobs:
   animate:
     runs-on: ubuntu-24.04
-    timeout-minutes: 330
+    timeout-minutes: 360
     concurrency: { group: kaggle-animate, cancel-in-progress: false }
-    outputs: { episode: "${{ steps.p.outputs.episode }}", sha: "${{ steps.c.outputs.sha }}" }
+    outputs: { episodes: "${{ steps.p.outputs.episodes }}", sha: "${{ steps.c.outputs.sha }}" }
     env: { KAGGLE_API_TOKEN: "${{ secrets.KAGGLE_API_TOKEN }}" }
     steps:
       - uses: actions/checkout@v4
         with: { fetch-depth: 2 }
       - id: p
         run: |
-          E="${{ inputs.episode }}"
-          [ -n "$E" ] || E=$(git diff --name-only --diff-filter=A HEAD~1 HEAD -- 'requests/series/*.txt' | head -1 | xargs -r basename | sed 's/\.txt$//')
-          [[ "$E" =~ ^[0-9]{3}$ ]] || { echo "no new request file / bad episode '$E'"; exit 1; }
-          [ -f "scripts/comic/ep$E/clips.json" ] || { echo "scripts/comic/ep$E/clips.json missing"; exit 1; }
-          echo "episode=$E" >> "$GITHUB_OUTPUT"
+          L="${{ inputs.episode }}"
+          [ -n "$L" ] || L=$(git diff --name-only --diff-filter=A HEAD~1 HEAD -- 'requests/series/*.txt' | xargs -r -n1 basename | sed 's/\.txt$//' | tr '\n' ' ')
+          J="["; for E in $L; do
+            [[ "$E" =~ ^[0-9]{3}$ ]] || { echo "bad episode '$E'"; exit 1; }
+            [ -f "scripts/comic/ep$E/clips.json" ] || { echo "scripts/comic/ep$E/clips.json missing"; exit 1; }
+            J="$J\"$E\","; done
+          [ "$J" != "[" ] || { echo "no new request file"; exit 1; }
+          echo "list=$L" >> "$GITHUB_OUTPUT"; echo "episodes=${J%,}]" >> "$GITHUB_OUTPUT"
       - name: Kaggle CLI
         env: { KAGGLE_USERNAME: "${{ secrets.KAGGLE_USERNAME }}", KAGGLE_KEY: "${{ secrets.KAGGLE_KEY }}" }
         run: |
           pip install -q -U kaggle; source scripts/ci_retry.sh; retry sudo apt-get update -qq; retry sudo apt-get install -y -qq ffmpeg >/dev/null
           if [ -n "$KAGGLE_KEY" ]; then mkdir -p ~/.kaggle; printf '{"username":"%s","key":"%s"}' "$KAGGLE_USERNAME" "$KAGGLE_KEY" > ~/.kaggle/kaggle.json; chmod 600 ~/.kaggle/kaggle.json; fi
       - name: Push kernel
-        env: { KAGGLE_USERNAME: "${{ secrets.KAGGLE_USERNAME }}", E: "${{ steps.p.outputs.episode }}" }
+        env: { KAGGLE_USERNAME: "${{ secrets.KAGGLE_USERNAME }}", L: "${{ steps.p.outputs.list }}" }
         run: |
           mkdir k; cp scripts/animate/kernel.py k/
           python3 - <<'P'
           import json, os
-          d = json.load(open(f"scripts/comic/ep{os.environ['E']}/clips.json"))
+          d = {'clips': []}
+          for e in os.environ['L'].split():   # clip names get the episode as prefix: <ep>_<shot>
+              d['clips'] += [dict(c, name=f"{e}_{c['name']}") for c in json.load(open(f"scripts/comic/ep{e}/clips.json"))['clips']]
           d.update(steps=30, width=480, height=832)
           src = open('k/kernel.py').read().replace("P = None  # PARAMS", "P = " + repr(d) + "  # PARAMS", 1)
           open('k/kernel.py', 'w').write(src)
@@ -53,26 +59,33 @@ jobs:
         env: { KAGGLE_USERNAME: "${{ secrets.KAGGLE_USERNAME }}" }
         run: |
           K="$KAGGLE_USERNAME/wr-animate"; sleep 60
-          for i in $(seq 1 290); do s=$(kaggle kernels status "$K" 2>&1 | tail -1); echo "$(date +%H:%M) $s"; case "$s" in *COMPLETE*|*complete*) break;; *ERROR*|*error*|*CANCEL*) break;; esac; sleep 60; done
+          for i in $(seq 1 330); do s=$(kaggle kernels status "$K" 2>&1 | tail -1); echo "$(date +%H:%M) $s"; case "$s" in *COMPLETE*|*complete*) break;; *ERROR*|*error*|*CANCEL*) break;; esac; sleep 60; done
           mkdir -p out; kaggle kernels output "$K" -p out || true; ls -la out
           python3 -c "import json,sys;d=json.load(open(sys.argv[1]));print(''.join(x.get('data','') for x in d)[-4000:])" out/wr-animate.log 2>/dev/null || true
       - name: Clips into the repo
         id: c
-        env: { E: "${{ steps.p.outputs.episode }}" }
+        env: { L: "${{ steps.p.outputs.list }}" }
         run: |
-          D=scripts/comic/ep$E; mkdir -p $D/clips
-          for n in $(python3 -c "import json;print(' '.join(c['name'] for c in json.load(open('$D/clips.json'))['clips']))"); do
-            [ -f out/$n.jpg ] || { echo "missing picture $n"; exit 1; }; cp out/$n.jpg $D/$n.jpg
-            if python3 -c "import json,sys;sys.exit(0 if any(c['name']=='$n' and c.get('still') for c in json.load(open('$D/clips.json'))['clips']) else 1)"; then continue; fi
-            [ -f out/$n.mp4 ] || { echo "missing clip $n"; exit 1; }
-            # 480x832 Wan clip: smooth to 48 fps (played at rate .5 → calm real-time motion), upscale to the 1080x1920 canvas
-            ffmpeg -v error -y -i out/$n.mp4 -vf "minterpolate=fps=48:mi_mode=mci:mc_mode=aobmc:vsbmc=1,scale=1080:1920:flags=lanczos,unsharp=5:5:0.5" -r 24 -c:v libvpx-vp9 -b:v 2M -an $D/clips/$n.webm
-          done
           git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add $D; git commit -qm "Series #$E: drawn and animated shots (Kaggle)"; git pull --rebase -q; git push -q
+          for E in $L; do
+            D=scripts/comic/ep$E; mkdir -p $D/clips
+            for n in $(python3 -c "import json;print(' '.join(c['name'] for c in json.load(open('$D/clips.json'))['clips']))"); do
+              [ -f out/${E}_$n.jpg ] || { echo "missing picture $E $n"; exit 1; }; cp out/${E}_$n.jpg $D/$n.jpg
+              if python3 -c "import json,sys;sys.exit(0 if any(c['name']=='$n' and c.get('still') for c in json.load(open('$D/clips.json'))['clips']) else 1)"; then continue; fi
+              [ -f out/${E}_$n.mp4 ] || { echo "missing clip $E $n"; exit 1; }
+              # 480x832 Wan clip: smooth to 48 fps (played at rate .5 → calm real-time motion), upscale to the 1080x1920 canvas
+              ffmpeg -v error -y -i out/${E}_$n.mp4 -vf "minterpolate=fps=48:mi_mode=mci:mc_mode=aobmc:vsbmc=1,scale=1080:1920:flags=lanczos,unsharp=5:5:0.5" -r 24 -c:v libvpx-vp9 -b:v 2M -an $D/clips/$n.webm
+            done
+            git add $D
+          done
+          git commit -qm "Series $L: drawn and animated shots (Kaggle)"; git pull --rebase -q; git push -q
           echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
   render:
     needs: animate
+    strategy:
+      fail-fast: false
+      max-parallel: 1   # one Gemini voice request at a time (free tier: 3/minute)
+      matrix: { episode: "${{ fromJson(needs.animate.outputs.episodes) }}" }
     uses: ./.github/workflows/offline-render.yml
     secrets: inherit
-    with: { episode: "${{ needs.animate.outputs.episode }}", world: comic, samples: "1", review: "true", ref: "${{ needs.animate.outputs.sha }}" }
+    with: { episode: "${{ matrix.episode }}", world: comic, samples: "1", review: "true", ref: "${{ needs.animate.outputs.sha }}" }

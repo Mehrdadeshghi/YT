@@ -23,6 +23,7 @@ def check(S):
     for s in segs:
         for k in ('text', 'cap') + LANGS: assert s.get(k), f'segment "{s.get("text", "?")[:30]}" misses {k}'
     assert 3 <= len(S['scenes']) <= 5, 'want 3-5 scenes (≈4 beats, ≤ 25 s)'
+    assert 3 <= len(S['shots']) <= 5, 'want 3-4 shots, at most 5 (Kaggle GPU time: 3 episodes a day must fit one run and the free weekly quota)'
     n = sum(len(words(s['text'])) for s in segs)
     assert n <= 75, f'{n} words: too long for ≤ 25 s'
     for name, (i, w) in S['events'].items():

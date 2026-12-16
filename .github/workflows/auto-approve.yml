@@ -1,7 +1,9 @@
 name: Auto-approve upload
 # Owner's rule (19.11.2026): a finished Short goes online by itself unless he says no.
-# Daily at 17:00 UTC: the oldest open "Review #<ep>" issue with labels review+auto, at least 3 h old and without an owner
-# comment other than ok/ja/yes, is scheduled for the next free 19:30 slot (German time), then the issue closes. One per day (1 Short/day).
+# Daily at 17:00 UTC: open "Review #<ep>" issues with labels review+auto, at least 3 h old and without an owner comment other than
+# ok/ja/yes, are scheduled in episode order, then their issues close. Per channel per day: Wiki Roulette 1 (slot UPLOAD_SLOTS, 19:30),
+# One More Episode 3 (owner 17.12.2026: "täglich 3 Shorts"; slots OME_SLOTS, default 17:30,20:30,23:00 German time).
+# The channel comes from the episode JSON ("channel": "ome") or, for the rest, from the repo variable YT_CHANNEL.
 on:
   schedule: [{ cron: "0 17 * * *" }]
   workflow_dispatch:
@@ -15,51 +17,56 @@ jobs:
   auto:
     runs-on: ubuntu-24.04
     steps:
+      - uses: actions/checkout@v4
       - id: pick
-        env: { GH_TOKEN: "${{ github.token }}", OWNER: "${{ github.repository_owner }}" }
+        env: { GH_TOKEN: "${{ github.token }}", OWNER: "${{ github.repository_owner }}", YT_CHANNEL: "${{ vars.YT_CHANNEL }}" }
         run: |
-          git_q=$(gh api "repos/$GITHUB_REPOSITORY/contents/uploads/move_queue.txt" --jq .content | base64 -d | grep -cE '^[0-9]{3}$' || true)
+          git_q=$(grep -cE '^[0-9]{3}$' uploads/move_queue.txt 2>/dev/null || true)
           if [ "${git_q:-0}" != 0 ]; then echo "channel move still running ($git_q left), no new uploads until it is done"; exit 0; fi
           gh issue list -R "$GITHUB_REPOSITORY" --label review --label auto --state open --json number,title,createdAt,comments > iss.json
-          python3 - <<'PY' >> "$GITHUB_OUTPUT"
+          python3 - <<'PY' > picked.txt
           import json, os, re, datetime as d
-          now = d.datetime.now(d.timezone.utc)
+          now = d.datetime.now(d.timezone.utc); cap = {'new': 3, 'old': 1}; held = set()
           for i in sorted(json.load(open('iss.json')), key=lambda i: i['title']):   # lowest episode first; a re-render must not be overtaken by later parts
               m = re.match(r'Review #(\d{3})', i['title'])
               if not m: continue
-              if now - d.datetime.fromisoformat(i['createdAt'].replace('Z', '+00:00')) < d.timedelta(hours=3): break    # too fresh: wait, don't skip ahead
+              try: e = json.load(open(f'episodes/{m.group(1)}.json'))
+              except OSError: continue
+              ch = 'new' if e.get('channel') == 'ome' or os.environ['YT_CHANNEL'] == 'new' else 'old'
+              key = e.get('series') or ch           # a held/fresh part holds the later parts of the same series only
+              if key in held or cap[ch] == 0: continue
               said = [c['body'].strip().lower().strip(' .!') for c in i['comments'] if c['author']['login'] == os.environ['OWNER']]
-              if any(b not in ('ok', 'ja', 'yes') for b in said): break   # owner held it: hold the parts after it too
-              print(f"episode={m.group(1)}\nissue={i['number']}"); break
+              if now - d.datetime.fromisoformat(i['createdAt'].replace('Z', '+00:00')) < d.timedelta(hours=3) or any(b not in ('ok', 'ja', 'yes') for b in said):
+                  held.add(key); continue
+              cap[ch] -= 1; print(m.group(1), i['number'], ch)
           PY
-      - uses: actions/checkout@v4
-        if: steps.pick.outputs.episode != ''
+          cat picked.txt; [ -s picked.txt ] && echo "any=1" >> "$GITHUB_OUTPUT" || true
       - uses: actions/setup-python@v5
-        if: steps.pick.outputs.episode != ''
+        if: steps.pick.outputs.any == '1'
         with: { python-version: "3.11" }
-      - name: Channel of this episode
-        id: ch
-        if: steps.pick.outputs.episode != ''
-        # "channel": "ome" in the episode JSON (series autopilot) → One More Episode; otherwise the repo variable YT_CHANNEL decides
-        run: python3 -c "import json; e=json.load(open('episodes/${{ steps.pick.outputs.episode }}.json')); print('new=' + ('1' if e.get('channel') == 'ome' or '${{ vars.YT_CHANNEL }}' == 'new' else '0'))" >> "$GITHUB_OUTPUT"
-      - name: Upload (scheduled)
-        if: steps.pick.outputs.episode != ''
+      - name: Upload (scheduled), save ledger, close issues
+        if: steps.pick.outputs.any == '1'
         env:
           GH_TOKEN: ${{ github.token }}
-          YT_CLIENT_ID: ${{ steps.ch.outputs.new == '1' && secrets.YT_CLIENT_ID_2 || secrets.YT_CLIENT_ID }}
-          YT_CLIENT_SECRET: ${{ steps.ch.outputs.new == '1' && secrets.YT_CLIENT_SECRET_2 || secrets.YT_CLIENT_SECRET }}
-          YT_REFRESH_TOKEN: ${{ steps.ch.outputs.new == '1' && secrets.YT_REFRESH_TOKEN_2 || secrets.YT_REFRESH_TOKEN }}
-          YT_LEDGER: ${{ steps.ch.outputs.new == '1' && 'uploads/youtube_ome.json' || 'uploads/youtube.json' }}
+          OLD_ID: ${{ secrets.YT_CLIENT_ID }}
+          OLD_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          OLD_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          NEW_ID: ${{ secrets.YT_CLIENT_ID_2 }}
+          NEW_SECRET: ${{ secrets.YT_CLIENT_SECRET_2 }}
+          NEW_TOKEN: ${{ secrets.YT_REFRESH_TOKEN_2 }}
+          OLD_SLOTS: ${{ vars.UPLOAD_SLOTS || '19:30' }}
+          NEW_SLOTS: ${{ vars.OME_SLOTS || '17:30,20:30,23:00' }}
         run: |
           pip install -q google-api-python-client google-auth
-          python3 scripts/yt_upload.py ${{ steps.pick.outputs.episode }} --slots "${{ vars.UPLOAD_SLOTS || '19:30' }}" --privacy scheduled | tee up.log
-          # never close the issue unless the video really landed in the ledger (21.11.2026: missing GH_TOKEN → no upload, issue closed anyway)
-          python3 -c "import json,sys; sys.exit(0 if '${{ steps.pick.outputs.episode }}' in json.load(open('${{ steps.ch.outputs.new == '1' && 'uploads/youtube_ome.json' || 'uploads/youtube.json' }}')) else 1)"
-      - name: Save ledger, close issue
-        if: steps.pick.outputs.episode != ''
-        env: { GH_TOKEN: "${{ github.token }}" }
-        run: |
           git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add uploads/youtube*.json; git diff --cached --quiet || { git commit -m "YouTube uploads: ${{ steps.pick.outputs.episode }} (auto-approved)" && git pull --rebase -q && git push; }
-          gh issue comment ${{ steps.pick.outputs.issue }} --body "Auto-scheduled (no objection): $(grep -m1 '^#' up.log | cut -c1-200)"
-          gh issue close ${{ steps.pick.outputs.issue }}
+          while read -r E N CH; do
+            if [ "$CH" = new ]; then export YT_CLIENT_ID="$NEW_ID" YT_CLIENT_SECRET="$NEW_SECRET" YT_REFRESH_TOKEN="$NEW_TOKEN" YT_LEDGER=uploads/youtube_ome.json; S="$NEW_SLOTS"
+            else export YT_CLIENT_ID="$OLD_ID" YT_CLIENT_SECRET="$OLD_SECRET" YT_REFRESH_TOKEN="$OLD_TOKEN" YT_LEDGER=uploads/youtube.json; S="$OLD_SLOTS"; fi
+            python3 scripts/yt_upload.py "$E" --slots "$S" --privacy scheduled | tee up.log || true
+            # never close the issue unless the video really landed in the ledger (21.11.2026: missing GH_TOKEN → no upload, issue closed anyway)
+            if python3 -c "import json,sys; sys.exit(0 if '$E' in json.load(open('$YT_LEDGER')) else 1)"; then
+              git add uploads/youtube*.json; git commit -qm "YouTube uploads: $E (auto-approved)"
+              gh issue comment "$N" --body "Auto-scheduled (no objection): $(grep -m1 '^#' up.log | cut -c1-200)"; gh issue close "$N"
+            else echo "::warning::#$E did not land in $YT_LEDGER"; fi
+          done < picked.txt
+          git pull --rebase -q && git push -q || true

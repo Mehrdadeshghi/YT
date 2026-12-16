@@ -5,23 +5,29 @@ Free first: pictures and motion come from open models on Kaggle's free GPU (SDXL
 
 You are the routine. Nobody watches you. Work alone until the push, then stop.
 
-## Each run (one episode per day)
-1. `git pull -q origin main`. Read `series/state.json` (current series, next part, next episode number) and the current series'
-   `series/<slug>/bible.md` (premise, characters with fixed looks, the season outline, what each published part revealed).
-2. **Previous part first.** Look at the previous episode `<prev>` (`gh issue list -R Mehrdadeshghi/YT --label review --state all` and
+## Each run: 3 parts a day, one for each of 3 parallel series
+Owner 17.12.2026: "wir brauchen täglich 3 shorts". Three series run side by side (always three different genres), each gets ONE new part a
+day, so every "Part n+1 tomorrow" stays true. `series/state.json` = `{"next_ep": <n>, "genres_done": [...], "slots": [<slot>, <slot>, <slot>]}`,
+slot = `{"current": "<slug>" or null, "series": "<TITLE>", "genre": "...", "part": <last written part>, "last_ep": <ep>}`.
+
+1. `git pull -q origin main`. Read `series/state.json` and, per slot, `series/<slug>/bible.md` (premise, characters with fixed looks,
+   season outline, what each published part revealed).
+2. For each slot, look at its previous episode `<prev>` = `last_ep` (`gh issue list -R Mehrdadeshghi/YT --label review --state all` and
    `uploads/youtube_ome.json` if `gh` works; also `git log -- requests/series/<prev>.txt scripts/comic/ep<prev>`):
-   - it is in `uploads/youtube_ome.json` or has a `Review #<prev>` issue → fine, write the next part;
-   - its request was pushed less than 8 h ago and there is no issue yet → still rendering: stop without a commit;
-   - its request is older than 8 h, no issue, no ledger entry → the render failed: re-trigger it: commit the deletion of `requests/series/<prev>.txt`, then
-     a second commit that adds it again, push both (the workflow only reacts to a file added in the last commit), then stop. If it already failed twice (two re-adds in git log), simplify that part (fewer shots, one `still`)
-     and re-add it; never skip a part, the story must stay in order.
-3. If no series is running or the last one has ended: start a NEW series (see "New series"). Otherwise write the next part.
-4. Write `series/<slug>/<ep>.json` (format below), run `python3 scripts/series_ep.py series/<slug>/<ep>.json` and fix every error it prints.
-5. Update `bible.md` (one line: what this part revealed + its cliffhanger) and `series/state.json` (next part, next ep = ep + 1;
-   after the finale: `"current": null`).
-6. `echo <ep> > requests/series/<ep>.txt`, then ONE commit with everything and `git push`. The push starts workflow
-   `series-episode.yml` (draw + animate on Kaggle, ~1–2 h → render → Review issue → auto-upload at 19:30 German time).
-   Commit message ends with `Co-Authored-By: Claude <noreply@anthropic.com>`.
+   - in `uploads/youtube_ome.json` or has a `Review #<prev>` issue → fine, write this slot's next part;
+   - request pushed less than 10 h ago, no issue yet → still rendering: skip this slot today;
+   - request older than 10 h, no issue, no ledger entry → the render failed: re-add `requests/series/<prev>.txt` (see step 5) instead of a
+     new part. If it already failed twice (two re-adds in git log), simplify that part (3 shots, one `still`) before re-adding; never skip
+     a part, the story must stay in order.
+3. A slot with `current: null` (or whose series just had its finale): start a NEW series there (see "New series"), genre different from
+   the two other running series and from the last ended one.
+4. Per part: write `series/<slug>/<ep>.json` (format below; `ep` = `next_ep`, then `next_ep + 1`), run
+   `python3 scripts/series_ep.py series/<slug>/<ep>.json` and fix every error. Update the bible (one line: reveal + cliffhanger) and the slot.
+5. Commit 1: everything except the request files (plus the deletion of any request file you re-trigger). Commit 2: ALL request files of
+   today together (`echo <ep> > requests/series/<ep>.txt` for each new or re-triggered part). Push both at once: one push = one
+   `series-episode.yml` run that draws + animates all of today's parts on Kaggle in one go (~2–3 h), renders them, opens the Review issues,
+   and `auto-approve.yml` posts them at 17:30 / 20:30 / 23:00 German time. Never push request files in separate pushes (GitHub would drop
+   the middle run). Commit messages end with `Co-Authored-By: Claude <noreply@anthropic.com>`.
 
 Episode numbers for the series autopilot start at **500** (the owner's Wiki Roulette work uses lower numbers) and are always 3 digits.
 
@@ -46,8 +52,7 @@ Episode numbers for the series autopilot start at **500** (the owner's Wiki Roul
 ## New series
 Create `series/<slug>/bible.md`: title (2–3 words, caps like SENT TOMORROW / LAST STOP), genre, premise in 3 sentences, the hero and 1–2 other
 characters with fixed looks, the season rule (the one weird law of this world), and a 5-part outline (each part's reveal + cliffhanger; the finale
-resolves the main question and leaves one small hook). Then write part 1. Set `series/state.json` to
-`{"current": "<slug>", "series": "<TITLE>", "part": 1, "next_ep": <ep>, "genres_done": [...]}`.
+resolves the main question and leaves one small hook). Then write part 1 and fill that slot in `series/state.json`.
 
 ## Spec format `series/<slug>/<ep>.json`
 ```json
@@ -66,12 +71,12 @@ resolves the main question and leaves one small hook). Then write part 1. Set `s
  "cues": [["event", 0, "hit", 0.8]]}
 ```
 - Segment index 0 = `open`, 1.. = scenes. Event words must be spoken words (lowercase) of that segment. Shot times: `0`, `end`, or `event±seconds`.
-- Shots cover the whole video in order (each `to` is the next `from`). 3–5 shots. `fx` options of the comic engine (scripts/comic/series.js):
+- Shots cover the whole video in order (each `to` is the next `from`). 3–4 shots (Kaggle free GPU time is about 30 h a week for all 3 series). `fx` options of the comic engine (scripts/comic/series.js):
   `flicker`, `heartbeat`, `sting` (event), `glitch` (event), `knock` (event or list), `rain` [x0,y0,x1,y1], `glow` [x,y,r,"#hex"],
   `note` {at, lines[]}, `sign` {at, txt, sub, y, style:"ticket", foot}, `msg` {at, txt, from}, `call` {at, name}.
 - Cue sounds: hit, whoosh, thump, glitch, riser, paper, ding, crack, boom, stamp.
 
 ## What is automatic after the push
 `series-episode.yml` → Kaggle (start frames + 2.5 s clips) → commit → `offline-render.yml` (Gemini voice, comic engine, dubs) → issue
-"Review #<ep>" (label auto) → `auto-approve.yml` (17:00 UTC) schedules it for 19:30 German time on One More Episode (`"channel": "ome"`).
+"Review #<ep>" (label auto) → `auto-approve.yml` (17:00 UTC) schedules up to 3 a day for 17:30 / 20:30 / 23:00 German time on One More Episode (`"channel": "ome"`; repo variable OME_SLOTS overrides the times).
 The owner can stop a part by commenting "nein" on its issue.
