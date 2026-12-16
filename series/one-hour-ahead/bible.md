@@ -22,3 +22,4 @@ the future. The first photo shows a hooded stranger in a dark raincoat standing 
    it herself to end the loop. Last shot: a new photo slides out of the broken camera. Small hook.
 
 **Published parts:**
+- #500 Part 1: photo with the stranger behind Mia, dated 11 PM tonight; window photo comes out smashed; camera clicks by itself → front door wide open. ?: Who is coming in one hour?
