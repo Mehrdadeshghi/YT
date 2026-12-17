@@ -27,6 +27,10 @@ def words(f, text):
     toks = text.replace('...', '… ').replace('…', '… ').split()
     toks = [t for t in toks if norm(t) or t == '…']
     toks = [t for t in toks if t != '…']
+    if len(heard) < 0.7 * len(toks):   # #500: with the script as initial_prompt Whisper skipped the first 20 s of a take; without it, all words came back
+        segs, _ = model().transcribe(pcm, word_timestamps=True, language='en', beam_size=5)
+        h2 = [(w.word.strip(), w.start, w.end) for s in segs for w in s.words]
+        if len(h2) > len(heard): heard = h2
     a, b = [norm(t) for t in toks], [norm(h[0]) for h in heard]
     out = [None] * len(toks)
     for blk in difflib.SequenceMatcher(None, a, b, autojunk=False).get_matching_blocks():
