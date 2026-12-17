@@ -70,7 +70,7 @@ resolves the main question and leaves one small hook). Then write part 1 and fil
             "zoom": [1.0, 1.15], "focus": [[0.5, 0.45], [0.5, 0.42]], "fx": {"flicker": true}}],
  "cues": [["event", 0, "hit", 0.8]]}
 ```
-- Segment index 0 = `open`, 1.. = scenes. Event words must be spoken words (lowercase) of that segment. Shot times: `0`, `end`, or `event±seconds`.
+- Segment index 0 = `open`, 1.. = scenes. Event words must be spoken words (lowercase) of that segment, never number words (Whisper writes digits). Shot times: `0`, `end`, or `event±seconds`.
 - Shots cover the whole video in order (each `to` is the next `from`). 3–4 shots (Kaggle free GPU time is about 30 h a week for all 3 series). `fx` options of the comic engine (scripts/comic/series.js):
   `flicker`, `heartbeat`, `sting` (event), `glitch` (event), `knock` (event or list), `rain` [x0,y0,x1,y1], `glow` [x,y,r,"#hex"],
   `note` {at, lines[]}, `sign` {at, txt, sub, y, style:"ticket", foot}, `msg` {at, txt, from}, `call` {at, name}.

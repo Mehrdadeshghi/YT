@@ -25,7 +25,7 @@
   {"beat": "door", "text": "Then the camera clicked by itself. The new photo showed my front door. Wide open.", "cap": "Then the camera clicked *by itself.* The new photo showed my front door. *Wide open.*",
    "de": "Dann klickte die Kamera von selbst. Das neue Foto zeigte meine Haustür. Weit offen.", "es": "Entonces la cámara disparó sola. La nueva foto mostraba mi puerta. Abierta de par en par.",
    "fr": "Puis l’appareil s’est déclenché tout seul. La nouvelle photo montrait ma porte d’entrée. Grande ouverte.", "style": "slow, horrified whisper"}],
- "events": {"photo": [0, "photo"], "behind": [0, "behind"], "spun": [1, "spun"], "nobody": [1, "nobody"], "date": [2, "date"], "eleven": [2, "eleven"],
+ "events": {"photo": [0, "photo"], "behind": [0, "behind"], "spun": [1, "spun"], "nobody": [1, "nobody"], "date": [2, "date"], "tonight": [2, "tonight"],
             "took": [3, "took"], "smashed": [3, "smashed"], "clicked": [4, "clicked"], "door": [4, "door"], "open": [4, "open"]},
  "until": "behind", "end": "open+0.9",
  "shots": [
@@ -35,9 +35,9 @@
    "move": "{mia} breathes fast and freezes, rain streams down the window behind her, the lamp flickers, camera still", "zoom": [1.0, 1.1], "focus": [[0.5, 0.4], [0.5, 0.4]], "fx": {"heartbeat": true}},
   {"name": "date", "from": "date-0.2", "to": "took-0.2", "draw": "extreme close-up of an old square instant photo lying on a wooden desk under a warm desk lamp, the blurry photo shows a dark bedroom with a tall shadowy figure, scratches and dust",
    "move": "the lamp light flickers over the photo, dust floats in the light, camera slowly pushes in", "zoom": [1.0, 1.2], "focus": [[0.5, 0.5], [0.5, 0.5]],
-   "fx": {"sign": {"at": "eleven", "txt": "11:00 PM", "sub": "TONIGHT", "y": 600}}},
+   "fx": {"sign": {"at": "tonight", "txt": "11:00 PM", "sub": "TONIGHT", "y": 600}}},
   {"name": "window", "from": "took-0.2", "to": "clicked-0.2", "draw": "{mia} holding an old boxy instant camera up to her face with both hands, pointing it at a rainy bedroom window at night, side view",
    "move": "{mia} presses the shutter, a bright camera flash lights up the room, rain streams down the window", "zoom": [1.0, 1.1], "focus": [[0.5, 0.45], [0.5, 0.45]], "fx": {"sting": "smashed"}},
   {"name": "door", "from": "clicked-0.2", "to": "end", "draw": "a dark narrow apartment hallway at night seen from inside, the front door at the end stands wide open, rain and cold blue streetlight outside, wet footprints on the wooden floor",
    "move": "the open front door slowly swings wider, rain blows in, the hallway light flickers, camera slowly pushes in toward the door", "zoom": [1.0, 1.15], "focus": [[0.5, 0.45], [0.5, 0.42]], "fx": {"flicker": true, "sting": "open"}}],
- "cues": [["behind", 0, "hit", 0.8], ["spun", 0, "whoosh", 0.6], ["eleven", 0, "stamp", 0.6], ["smashed", 0, "crack", 0.9], ["clicked", 0, "glitch", 0.5], ["open", 0, "hit", 0.9]]}
+ "cues": [["behind", 0, "hit", 0.8], ["spun", 0, "whoosh", 0.6], ["tonight", 0, "stamp", 0.6], ["smashed", 0, "crack", 0.9], ["clicked", 0, "glitch", 0.5], ["open", 0, "hit", 0.9]]}

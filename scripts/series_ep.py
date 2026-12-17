@@ -11,6 +11,7 @@ import json, os, re, sys
 IDENTITY = ('Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; '
             'no head turning away, no new faces, the character stays in frame.')
 LANGS = ('de', 'es', 'fr')
+NUMBER_WORDS = set('zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen twenty thirty forty fifty sixty seventy eighty ninety hundred thousand million first second third'.split())
 
 
 def words(text): return re.findall(r"[a-z0-9']+", text.lower())
@@ -29,6 +30,7 @@ def check(S):
     for name, (i, w) in S['events'].items():
         assert 0 <= i < len(segs), f'event {name}: segment {i} does not exist'
         assert w in words(segs[i]['text']), f'event {name}: "{w}" is not spoken in segment {i}'
+        assert w not in NUMBER_WORDS, f'event {name}: "{w}" is a number word; Whisper writes digits ("11"), pick another word'
     ev = set(S['events'])
     def tref(x):
         if isinstance(x, (int, float)) or x == 'end': return
