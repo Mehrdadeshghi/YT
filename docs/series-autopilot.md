@@ -14,7 +14,8 @@ slot = `{"current": "<slug>" or null, "series": "<TITLE>", "genre": "...", "part
    season outline, what each published part revealed).
 2. For each slot, look at its previous episode `<prev>` = `last_ep` (`gh issue list -R Mehrdadeshghi/YT --label review --state all` and
    `uploads/youtube_ome.json` if `gh` works; also `git log -- requests/series/<prev>.txt scripts/comic/ep<prev>`):
-   - in `uploads/youtube_ome.json` or has a `Review #<prev>` issue → fine, write this slot's next part;
+   - in `uploads/youtube_ome.json` or has a `Review #<prev>` issue → fine, write this slot's next part — UNLESS this series already has
+     2 or more open `Review #…` issues (parts rendered ahead, owner 17.12.: "bis Ende der Woche vorbereiten"): then skip it today;
    - request pushed less than 10 h ago, no issue yet → still rendering: skip this slot today;
    - request older than 10 h, no issue, no ledger entry → the render failed: re-add `requests/series/<prev>.txt` (see step 5) instead of a
      new part. If it already failed twice (two re-adds in git log), simplify that part (3 shots, one `still`) before re-adding; never skip

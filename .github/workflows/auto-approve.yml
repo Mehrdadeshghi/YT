@@ -38,7 +38,7 @@ jobs:
               said = [c['body'].strip().lower().strip(' .!') for c in i['comments'] if c['author']['login'] == os.environ['OWNER']]
               if now - d.datetime.fromisoformat(i['createdAt'].replace('Z', '+00:00')) < d.timedelta(hours=3) or any(b not in ('ok', 'ja', 'yes') for b in said):
                   held.add(key); continue
-              cap[ch] -= 1; print(m.group(1), i['number'], ch)
+              cap[ch] -= 1; held.add(key); print(m.group(1), i['number'], ch)   # one part per series per day: 'Part n+1 tomorrow' stays true
           PY
           cat picked.txt; [ -s picked.txt ] && echo "any=1" >> "$GITHUB_OUTPUT" || true
       - uses: actions/setup-python@v5
