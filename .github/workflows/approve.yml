@@ -45,7 +45,7 @@ jobs:
           YT_LEDGER: ${{ steps.ch.outputs.new == '1' && 'uploads/youtube_ome.json' || 'uploads/youtube.json' }}
         run: |
           pip install -q google-api-python-client google-auth
-          python3 scripts/yt_upload.py ${{ steps.ok.outputs.episode }} --slots "${{ vars.UPLOAD_SLOTS || '19:30' }}" --privacy scheduled | tee up.log
+          python3 scripts/yt_upload.py ${{ steps.ok.outputs.episode }} --slots "${{ steps.ch.outputs.new == '1' && (vars.OME_SLOTS || '17:30,20:30,23:00') || vars.UPLOAD_SLOTS || '19:30' }}" --privacy scheduled | tee up.log
       - name: Save ledger, close issue
         if: steps.ok.outputs.go == '1'
         env: { GH_TOKEN: "${{ github.token }}" }

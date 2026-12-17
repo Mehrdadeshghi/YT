@@ -82,5 +82,5 @@ resolves the main question and leaves one small hook). Then write part 1 and fil
 
 ## What is automatic after the push
 `series-episode.yml` → Kaggle (start frames + 2.5 s clips) → commit → `offline-render.yml` (Gemini voice, comic engine, dubs) → issue
-"Review #<ep>" (label auto) → `auto-approve.yml` (17:00 UTC) schedules up to 3 a day for 17:30 / 20:30 / 23:00 German time on One More Episode (`"channel": "ome"`; repo variable OME_SLOTS overrides the times).
+"Review #<ep>" (label auto) → `auto-approve.yml` (14:00 UTC) schedules up to 3 a day for 17:30 / 20:30 / 23:00 German time on One More Episode (`"channel": "ome"`; repo variable OME_SLOTS overrides the times).
 The owner can stop a part by commenting "nein" on its issue.

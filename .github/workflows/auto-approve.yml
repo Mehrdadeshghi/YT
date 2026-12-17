@@ -1,11 +1,11 @@
 name: Auto-approve upload
 # Owner's rule (19.11.2026): a finished Short goes online by itself unless he says no.
-# Daily at 17:00 UTC: open "Review #<ep>" issues with labels review+auto, at least 3 h old and without an owner comment other than
+# Daily at 14:00 UTC: open "Review #<ep>" issues with labels review+auto, at least 3 h old and without an owner comment other than
 # ok/ja/yes, are scheduled in episode order, then their issues close. Per channel per day: Wiki Roulette 1 (slot UPLOAD_SLOTS, 19:30),
 # One More Episode 3 (owner 17.12.2026: "täglich 3 Shorts"; slots OME_SLOTS, default 17:30,20:30,23:00 German time).
 # The channel comes from the episode JSON ("channel": "ome") or, for the rest, from the repo variable YT_CHANNEL.
 on:
-  schedule: [{ cron: "0 17 * * *" }]
+  schedule: [{ cron: "0 14 * * *" }]   # 15:00 German time, so the 17:30 slot is still free (the daily routine starts 05:00 UTC, renders ~3 h)
   workflow_dispatch:
 permissions:
   contents: write
