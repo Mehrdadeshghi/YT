@@ -137,13 +137,15 @@ jobs:
         env: { GH_TOKEN: "${{ github.token }}" }
         run: |
           E="${{ inputs.episode }}"; TAG="hf-off-${{ github.run_number }}"
+          # series runs render several episodes under one run number
+          gh release view "$TAG" >/dev/null 2>&1 && TAG="$TAG-$E"
           gh release create "$TAG" dist/*.mp4 dist/*.md $(ls dist/*.m4a 2>/dev/null) --title "Offline render $E" --notes-file dist/wiki_roulette_$E.md
           echo "tag=$TAG" >> "$GITHUB_OUTPUT"
       - name: Review issue
         if: inputs.review == 'true'
         env: { GH_TOKEN: "${{ github.token }}" }
         run: |
-          E="${{ inputs.episode }}"; TAG="hf-off-${{ github.run_number }}"; U="https://github.com/${{ github.repository }}/releases/download/$TAG"
+          E="${{ inputs.episode }}"; TAG="${{ steps.rel.outputs.tag }}"; U="https://github.com/${{ github.repository }}/releases/download/$TAG"
           ffmpeg -v error -y -i dist/wiki_roulette_$E.mp4 -vf "fps=0.5,scale=180:-1,tile=9x3" -frames:v 1 sheet_$E.jpg && gh release upload "$TAG" sheet_$E.jpg --clobber
           T=$(grep -m1 '^\*\*Title:\*\*' uploads/$E.md | sed 's/\*\*Title:\*\* *//')
           printf '%s\n' "New Short ready: **#$E $T**" "" "▶️ Video: $U/wiki_roulette_$E.mp4" "" "![contact sheet]($U/sheet_$E.jpg)" "" "Goes online **automatically** at the next free 19:30 slot (German time; auto-approve.yml checks at 17:00 UTC). Reply **nein** / **no** to hold it, **ok** to schedule it right away." > body.md
