@@ -57,7 +57,7 @@ def build(S):
     scenes = [seg(s) for s in S['scenes']]; scenes[-1]['cta'] = True
     fin = S['part'] == S['parts']
     E = {'ep': ep, 'title': f"{S['series']} · Part {S['part']}", 'format': 'mini-series', 'series': S['series'], 'channel': 'ome',
-         'engine': 'hyperframes', 'oneAsk': True, 'voice': 'gemini', 'gemini_voice': S.get('voice', 'Fenrir'), 'gemini_wpm': S.get('wpm', 110),
+         'engine': 'hyperframes', 'oneAsk': True, 'voice': 'gemini', 'gemini_voice': S.get('voice', 'Fenrir'), 'gemini_wpm': S.get('wpm', 150),
          'speed': 1.0, 'mood': 'calm', 'prog': 0, 'langs': ['en', 'de', 'es', 'fr'], 'gemini_style': S.get('voice_style', 'telling a story fast and close to the mic, tense and real'),
          'hook': [], 'cta': {'q': S['q']}, 'vo_open': [seg(S['open'])],
          'scenes': [{'dur': 1.0, 'beat': s.get('beat', f'b{i}'), 'vo': [scenes[i]], 'hf': {'tpl': 'plain', 'name': s.get('beat', f'b{i}')}} for i, s in enumerate(S['scenes'])],

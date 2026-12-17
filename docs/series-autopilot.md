@@ -74,6 +74,10 @@ resolves the main question and leaves one small hook). Then write part 1 and fil
 - Shots cover the whole video in order (each `to` is the next `from`). 3–4 shots (Kaggle free GPU time is about 30 h a week for all 3 series). `fx` options of the comic engine (scripts/comic/series.js):
   `flicker`, `heartbeat`, `sting` (event), `glitch` (event), `knock` (event or list), `rain` [x0,y0,x1,y1], `glow` [x,y,r,"#hex"],
   `note` {at, lines[]}, `sign` {at, txt, sub, y, style:"ticket", foot}, `msg` {at, txt, from}, `call` {at, name}.
+- Pictures (SDXL, 77-token limit): put the story-critical object FIRST and keep `draw` short: "an instant photo held in {mia}'s hands, …",
+  "a front door standing wide open, …". The free model drops details at the end of long prompts (#500: no photo in her hands, the "wide open"
+  door came out closed). One subject, one action per shot.
+- Length: `wpm` defaults to 150 (the take is sped up to it); #500 at 110 ran 30 s. Aim at ≤ 60 words.
 - Cue sounds: hit, whoosh, thump, glitch, riser, paper, ding, crack, boom, stamp.
 
 ## What is automatic after the push
