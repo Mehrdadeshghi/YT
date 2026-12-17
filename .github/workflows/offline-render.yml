@@ -60,7 +60,7 @@ jobs:
           python3 scripts/hf_build.py "$E"
       - uses: actions/upload-artifact@v4
         with:
-          name: voice
+          name: voice-${{ inputs.episode }}   # per episode: series-episode.yml renders several episodes in one run
           retention-days: 7
           path: |
             episodes/${{ inputs.episode }}.voice.json
@@ -83,7 +83,7 @@ jobs:
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
       - uses: actions/download-artifact@v4
-        with: { name: voice, path: . }
+        with: { name: "voice-${{ inputs.episode }}", path: . }
       - name: Tools
         timeout-minutes: 55
         run: |   # no browser download or apt: the runner's own Chrome (the Ubuntu mirror can crawl for hours)
@@ -94,7 +94,7 @@ jobs:
           mkdir -p shard; PW_CHANNEL=chrome node scripts/${{ inputs.world }}/render.mjs shard $SIZE ${{ inputs.samples }} 30 ${{ matrix.shard }} 12 /hf/${{ inputs.episode }}/ev.json
           tar cf shard_${{ matrix.shard }}.tar -C shard .
       - uses: actions/upload-artifact@v4
-        with: { name: "shard_${{ matrix.shard }}", path: "shard_${{ matrix.shard }}.tar", retention-days: 3, compression-level: 0 }
+        with: { name: "shard-${{ inputs.episode }}-${{ matrix.shard }}", path: "shard_${{ matrix.shard }}.tar", retention-days: 3, compression-level: 0 }
   finish:
     needs: frames
     permissions: { contents: write, issues: write }
@@ -110,7 +110,7 @@ jobs:
       - uses: actions/cache@v4
         with: { path: models, key: kokoro-v1.0 }
       - uses: actions/download-artifact@v4
-        with: { path: dl }
+        with: { path: dl, pattern: "*-${{ inputs.episode }}*" }
       - name: Tools
         timeout-minutes: 55
         run: |
@@ -127,8 +127,8 @@ jobs:
         env: { GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}", ELEVENLABS_API_KEY: "${{ secrets.ELEVENLABS_API_KEY }}" }
         run: |
           set -o pipefail
-          E="${{ inputs.episode }}"; cp -r dl/voice/. .
-          mkdir -p fr; for f in dl/shard_*/*.tar; do tar xf "$f" -C fr; done
+          E="${{ inputs.episode }}"; cp -r "dl/voice-$E/." .
+          mkdir -p fr; for f in dl/shard-$E-*/*.tar; do tar xf "$f" -C fr; done
           N=$(ls fr | wc -l); echo "$N frames"
           mkdir -p "out/ep$E"; ffmpeg -y -loglevel error -framerate 30 -i fr/f%04d.jpg -c:v libx264 -crf 15 -preset medium -pix_fmt yuv420p "out/ep$E/silent.mp4"
           python3 scripts/hf_build.py "$E" --finish 2>&1 | tee build.log; ls -la dist
