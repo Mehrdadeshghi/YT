@@ -23,3 +23,4 @@ the future. The first photo shows a hooded stranger in a dark raincoat standing 
 
 **Published parts:**
 - #500 Part 1: photo with the stranger behind Mia, dated 11 PM tonight; window photo comes out smashed; camera clicks by itself → front door wide open. ?: Who is coming in one hour?
+- #501 Part 2: Mia barricades the front door; next photo shows the stranger already inside, climbing the attic ladder — he wants the camera, not her. Scratched under the camera: grandma's name (EVELYN) and "HIDE." ?: Why does he want grandma's camera?

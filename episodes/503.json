@@ -1,0 +1,350 @@
+{
+ "ep": 503,
+ "title": "YELLOW UMBRELLA · Part 1",
+ "format": "mini-series",
+ "series": "YELLOW UMBRELLA",
+ "channel": "ome",
+ "engine": "hyperframes",
+ "oneAsk": true,
+ "voice": "gemini",
+ "gemini_voice": "Aoede",
+ "gemini_wpm": 150,
+ "speed": 1.0,
+ "mood": "calm",
+ "prog": 0,
+ "langs": [
+  "en",
+  "de",
+  "es",
+  "fr"
+ ],
+ "gemini_style": "soft, wondering teenage girl telling it close to the mic, a little breathless, warm and real",
+ "hook": [],
+ "cta": {
+  "q": "Who is the boy in the window?"
+ },
+ "vo_open": [
+  {
+   "at": 0.15,
+   "text": "When it rains, a yellow umbrella waits at my bus stop. With a note.",
+   "cap": "When it rains, a *yellow umbrella* waits at my bus stop. With a *note.*",
+   "de": "Wenn es regnet, wartet ein gelber Schirm an meiner Bushaltestelle. Mit einem Zettel.",
+   "es": "Cuando llueve, un paraguas amarillo me espera en mi parada. Con una nota.",
+   "fr": "Quand il pleut, un parapluie jaune m’attend à mon arrêt de bus. Avec un mot.",
+   "style": "soft, intrigued, fast"
+  }
+ ],
+ "scenes": [
+  {
+   "dur": 1.0,
+   "beat": "diary",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "The notes know things I only wrote in my diary.",
+     "cap": "The notes know things I only wrote in my *diary.*",
+     "de": "Die Zettel wissen Dinge, die ich nur in mein Tagebuch geschrieben habe.",
+     "es": "Las notas saben cosas que solo escribí en mi diario.",
+     "fr": "Les mots savent des choses que je n’ai écrites que dans mon journal."
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "diary"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "note",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "Today the note said: look across the street.",
+     "cap": "Today the note said: *look across the street.*",
+     "de": "Heute stand auf dem Zettel: Schau über die Straße.",
+     "es": "Hoy la nota decía: mira al otro lado de la calle.",
+     "fr": "Aujourd’hui, le mot disait : regarde de l’autre côté de la rue."
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "note"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "boy",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "A boy in a grey scarf stood in the bookshop window. Holding up a drawing of me.",
+     "cap": "A *boy* in a grey scarf stood in the bookshop window. Holding up a *drawing of me.*",
+     "de": "Ein Junge mit grauem Schal stand im Fenster der Buchhandlung. Er hielt eine Zeichnung von mir hoch.",
+     "es": "Un chico con bufanda gris estaba en el escaparate de la librería. Sosteniendo un dibujo mío.",
+     "fr": "Un garçon en écharpe grise se tenait dans la vitrine de la librairie. Il tenait un dessin de moi."
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "boy"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "gone",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "Then a bus passed. He was gone. That shop has been closed for three years.",
+     "cap": "Then a bus passed. He was *gone.* That shop has been *closed* for three years.",
+     "de": "Dann fuhr ein Bus vorbei. Er war weg. Der Laden ist seit drei Jahren geschlossen.",
+     "es": "Entonces pasó un autobús. Ya no estaba. Esa tienda lleva tres años cerrada.",
+     "fr": "Puis un bus est passé. Il avait disparu. Cette boutique est fermée depuis trois ans.",
+     "style": "slow, stunned whisper",
+     "cta": true
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "gone"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "id": "music",
+   "audio": "File:Gymnopedie No. 1..ogg",
+   "from": 0,
+   "len": 60,
+   "gain": 4.0
+  }
+ ],
+ "hf": {
+  "style": "doku",
+  "custom": "hf_real"
+ },
+ "hf_open": {
+  "tpl": "plain",
+  "name": "hook"
+ },
+ "comic": {
+  "dir": "scripts/comic/ep503",
+  "tag": "YELLOW UMBRELLA · PART 1",
+  "title_until": "note",
+  "look": "raw",
+  "next": "PART 2",
+  "next_at": "years+0.9",
+  "events": {
+   "umbrella": [
+    0,
+    "umbrella"
+   ],
+   "note": [
+    0,
+    "note"
+   ],
+   "diary": [
+    1,
+    "diary"
+   ],
+   "today": [
+    2,
+    "today"
+   ],
+   "look": [
+    2,
+    "look"
+   ],
+   "boy": [
+    3,
+    "boy"
+   ],
+   "drawing": [
+    3,
+    "drawing"
+   ],
+   "bus": [
+    4,
+    "bus"
+   ],
+   "gone": [
+    4,
+    "gone"
+   ],
+   "closed": [
+    4,
+    "closed"
+   ],
+   "years": [
+    4,
+    "years"
+   ]
+  },
+  "shots": [
+   {
+    "from": 0,
+    "to": "today-0.2",
+    "zoom": [
+     1.0,
+     1.15
+    ],
+    "focus": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.5,
+      0.48
+     ]
+    ],
+    "fx": {
+     "rain": [
+      0,
+      0,
+      1,
+      1
+     ]
+    },
+    "vid": "clips/umbrella.webm",
+    "rate": 0.5
+   },
+   {
+    "from": "today-0.2",
+    "to": "boy-0.2",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "focus": [
+     [
+      0.5,
+      0.42
+     ],
+     [
+      0.5,
+      0.4
+     ]
+    ],
+    "fx": {
+     "note": {
+      "at": "look",
+      "lines": [
+       "Look across",
+       "the street.",
+       "— T."
+      ]
+     }
+    },
+    "vid": "clips/note.webm",
+    "rate": 0.5
+   },
+   {
+    "from": "boy-0.2",
+    "to": "bus-0.2",
+    "zoom": [
+     1.0,
+     1.12
+    ],
+    "focus": [
+     [
+      0.5,
+      0.42
+     ],
+     [
+      0.5,
+      0.42
+     ]
+    ],
+    "fx": {
+     "rain": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "glow": [
+      0.5,
+      0.36,
+      0.3,
+      "#ffcf7a"
+     ]
+    },
+    "vid": "clips/window.webm",
+    "rate": 0.5
+   },
+   {
+    "from": "bus-0.2",
+    "to": "end",
+    "zoom": [
+     1.0,
+     1.15
+    ],
+    "focus": [
+     [
+      0.5,
+      0.45
+     ],
+     [
+      0.5,
+      0.45
+     ]
+    ],
+    "fx": {
+     "rain": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "sign": {
+      "at": "closed",
+      "txt": "CLOSED",
+      "sub": "FOR THREE YEARS",
+      "y": 520
+     }
+    },
+    "vid": "clips/empty.webm",
+    "rate": 0.5
+   }
+  ],
+  "cues": [
+   [
+    "umbrella",
+    0,
+    "ding",
+    0.5
+   ],
+   [
+    "note",
+    0,
+    "paper",
+    0.6
+   ],
+   [
+    "look",
+    0,
+    "riser",
+    0.6
+   ],
+   [
+    "drawing",
+    0,
+    "hit",
+    0.6
+   ],
+   [
+    "bus",
+    0,
+    "whoosh",
+    0.8
+   ],
+   [
+    "closed",
+    0,
+    "hit",
+    0.9
+   ]
+  ]
+ }
+}

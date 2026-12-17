@@ -1,0 +1,36 @@
+{
+ "clips": [
+  {
+   "name": "stairs",
+   "image_prompt": "2D hand-drawn anime style illustration, cinematic moonlit lighting, deep blue and silver colours, soft film grain, a wide old stone staircase going down into the wet sand of an empty seabed at night, the sea far away on the horizon, full moon, a lighthouse in the distance, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, cinematic moonlit lighting, deep blue and silver colours, soft film grain. moonlight shimmers on the wet sand, puddles ripple, clouds drift past the moon, camera slowly pushes in toward the staircase Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  },
+  {
+   "name": "run",
+   "image_prompt": "2D hand-drawn anime style illustration, cinematic moonlit lighting, deep blue and silver colours, soft film grain, a 15-year-old boy with messy black hair, a yellow rain jacket and a brass compass on a chain around his neck and a 16-year-old girl with long red braids, a thick blue fisherman sweater and a headlamp running toward the camera across wet moonlit sand at night, puddles splashing, excited faces, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, cinematic moonlit lighting, deep blue and silver colours, soft film grain. a 15-year-old boy with messy black hair, a yellow rain jacket and a brass compass on a chain around his neck and a 16-year-old girl with long red braids, a thick blue fisherman sweater and a headlamp run toward the camera, splashing through shallow puddles, wind blows their hair and jacket, camera tracks back Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  },
+  {
+   "name": "door",
+   "image_prompt": "2D hand-drawn anime style illustration, cinematic moonlit lighting, deep blue and silver colours, soft film grain, an old wooden door set into a stone wall at the bottom of wet stone steps, bare footprints in the sand leading to it, seaweed, moonlight, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, cinematic moonlit lighting, deep blue and silver colours, soft film grain. water drips from the stones, the old door creaks slightly open, a faint warm light glows through the gap, camera slowly pushes in Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  },
+  {
+   "name": "compass",
+   "image_prompt": "2D hand-drawn anime style illustration, cinematic moonlit lighting, deep blue and silver colours, soft film grain, a brass compass on a chain held in a 15-year-old boy with messy black hair, a yellow rain jacket and a brass compass on a chain around his neck's open hand, the needle glowing faintly, moonlit wet sand behind, close-up, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, cinematic moonlit lighting, deep blue and silver colours, soft film grain. the compass needle spins wildly and then snaps toward the door, a 15-year-old boy with messy black hair, a yellow rain jacket and a brass compass on a chain around his neck's hand trembles, moonlight glints on the brass Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  }
+ ]
+}

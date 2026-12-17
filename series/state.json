@@ -1,6 +1,6 @@
-{"next_ep": 501,
+{"next_ep": 504,
  "genres_done": ["sci-fi thriller (SENT TOMORROW, #229-#233)", "horror (LAST STOP, #234-#238)"],
  "slots": [
-  {"current": "one-hour-ahead", "series": "ONE HOUR AHEAD", "genre": "mystery", "part": 1, "last_ep": 500},
-  {"current": null},
-  {"current": null}]}
+  {"current": "one-hour-ahead", "series": "ONE HOUR AHEAD", "genre": "mystery", "part": 2, "last_ep": 501},
+  {"current": "low-tide", "series": "LOW TIDE", "genre": "adventure", "part": 1, "last_ep": 502},
+  {"current": "yellow-umbrella", "series": "YELLOW UMBRELLA", "genre": "love story", "part": 1, "last_ep": 503}]}

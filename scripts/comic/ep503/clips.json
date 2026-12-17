@@ -1,0 +1,36 @@
+{
+ "clips": [
+  {
+   "name": "umbrella",
+   "image_prompt": "2D hand-drawn anime style illustration, soft rainy city light, warm and muted colours, soft film grain, a bright yellow umbrella leaning against a bus stop bench in heavy rain, a small folded note tied to its handle, grey city street, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, soft rainy city light, warm and muted colours, soft film grain. rain pours down, raindrops bounce off the yellow umbrella, the little note flutters in the wind, camera slowly pushes in Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  },
+  {
+   "name": "note",
+   "image_prompt": "2D hand-drawn anime style illustration, soft rainy city light, warm and muted colours, soft film grain, a 17-year-old girl with long wavy auburn hair, a cream knitted beanie and a navy duffle coat holding a small handwritten note under a yellow umbrella at a rainy bus stop, medium close-up, soft light, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, soft rainy city light, warm and muted colours, soft film grain. a 17-year-old girl with long wavy auburn hair, a cream knitted beanie and a navy duffle coat unfolds the little note with cold fingers, rain falls around the umbrella, her eyes go wide and she looks up Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  },
+  {
+   "name": "window",
+   "image_prompt": "2D hand-drawn anime style illustration, soft rainy city light, warm and muted colours, soft film grain, a 17-year-old boy with short sandy-blond hair, freckles and a long grey scarf behind a rainy bookshop window holding up a pencil drawing of a girl in a beanie, warm lamp light inside, rain on the glass, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, soft rainy city light, warm and muted colours, soft film grain. a 17-year-old boy with short sandy-blond hair, freckles and a long grey scarf lifts the drawing a little higher and smiles shyly, rain runs down the glass, the warm lamp glows Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  },
+  {
+   "name": "empty",
+   "image_prompt": "2D hand-drawn anime style illustration, soft rainy city light, warm and muted colours, soft film grain, a dark empty dusty bookshop window in the rain, cobwebs, bare shelves, nobody inside, grey street reflection, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, soft rainy city light, warm and muted colours, soft film grain. rain runs down the glass, passing bus headlights sweep across the dark window, dust drifts inside, camera slowly pushes in Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  }
+ ]
+}

@@ -1,0 +1,298 @@
+{
+ "ep": 502,
+ "title": "LOW TIDE · Part 1",
+ "format": "mini-series",
+ "series": "LOW TIDE",
+ "channel": "ome",
+ "engine": "hyperframes",
+ "oneAsk": true,
+ "voice": "gemini",
+ "gemini_voice": "Puck",
+ "gemini_wpm": 150,
+ "speed": 1.0,
+ "mood": "calm",
+ "prog": 0,
+ "langs": [
+  "en",
+  "de",
+  "es",
+  "fr"
+ ],
+ "gemini_style": "excited, breathless teenage boy telling it fast, close to the mic, wonder turning into fear",
+ "hook": [],
+ "cta": {
+  "q": "Through the door, or back to the beach?"
+ },
+ "vo_open": [
+  {
+   "at": 0.15,
+   "text": "Last night the sea went out two miles. And left a staircase going down.",
+   "cap": "Last night the sea went out *two miles.* And left a *staircase* going down.",
+   "de": "Letzte Nacht zog sich das Meer drei Kilometer zurück. Und ließ eine Treppe zurück, die nach unten führte.",
+   "es": "Anoche el mar se retiró tres kilómetros. Y dejó una escalera que bajaba.",
+   "fr": "Hier soir, la mer s’est retirée de trois kilomètres. Et a laissé un escalier qui descendait.",
+   "style": "awed, breathless, fast"
+  }
+ ],
+ "scenes": [
+  {
+   "dur": 1.0,
+   "beat": "run",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "Ada and I ran out over the wet sand. The steps were stone. Old. Leading into the seabed.",
+     "cap": "Ada and I *ran* out over the wet sand. The steps were stone. *Old.* Leading into the *seabed.*",
+     "de": "Ada und ich rannten über den nassen Sand. Die Stufen waren aus Stein. Alt. Sie führten in den Meeresboden.",
+     "es": "Ada y yo corrimos por la arena mojada. Los escalones eran de piedra. Viejos. Bajaban al fondo del mar.",
+     "fr": "Ada et moi avons couru sur le sable mouillé. Les marches étaient en pierre. Anciennes. Elles descendaient dans le fond de la mer."
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "run"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "door",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "At the bottom was a door. Fresh footprints went in. Bare feet.",
+     "cap": "At the bottom was a *door.* Fresh *footprints* went in. Bare feet.",
+     "de": "Unten war eine Tür. Frische Fußspuren führten hinein. Barfuß.",
+     "es": "Abajo había una puerta. Huellas recientes entraban. Pies descalzos.",
+     "fr": "En bas, il y avait une porte. Des traces de pas fraîches entraient. Pieds nus."
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "door"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "compass",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "My compass stopped pointing north. It pointed at the door. Then, behind us, the sea started coming back.",
+     "cap": "My compass stopped pointing north. It pointed at the *door.* Then, behind us, the sea started *coming back.*",
+     "de": "Mein Kompass zeigte nicht mehr nach Norden. Er zeigte auf die Tür. Dann, hinter uns, kam das Meer zurück.",
+     "es": "Mi brújula dejó de apuntar al norte. Apuntaba a la puerta. Entonces, detrás de nosotros, el mar empezó a volver.",
+     "fr": "Ma boussole n’indiquait plus le nord. Elle indiquait la porte. Puis, derrière nous, la mer a commencé à revenir.",
+     "style": "slow, then urgent",
+     "cta": true
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "compass"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "id": "music",
+   "audio": "File:Antonin Dvorak - symphony no. 9 in e minor 'from the new world', op. 95 - ii. largo.ogg",
+   "from": 0,
+   "len": 60,
+   "gain": 4.0
+  }
+ ],
+ "hf": {
+  "style": "doku",
+  "custom": "hf_real"
+ },
+ "hf_open": {
+  "tpl": "plain",
+  "name": "hook"
+ },
+ "comic": {
+  "dir": "scripts/comic/ep502",
+  "tag": "LOW TIDE · PART 1",
+  "title_until": "staircase",
+  "look": "raw",
+  "next": "PART 2",
+  "next_at": "back+0.9",
+  "events": {
+   "miles": [
+    0,
+    "miles"
+   ],
+   "staircase": [
+    0,
+    "staircase"
+   ],
+   "ran": [
+    1,
+    "ran"
+   ],
+   "seabed": [
+    1,
+    "seabed"
+   ],
+   "door": [
+    2,
+    "door"
+   ],
+   "footprints": [
+    2,
+    "footprints"
+   ],
+   "compass": [
+    3,
+    "compass"
+   ],
+   "pointed": [
+    3,
+    "pointed"
+   ],
+   "behind": [
+    3,
+    "behind"
+   ],
+   "back": [
+    3,
+    "back"
+   ]
+  },
+  "shots": [
+   {
+    "from": 0,
+    "to": "ran-0.2",
+    "zoom": [
+     1.0,
+     1.15
+    ],
+    "focus": [
+     [
+      0.5,
+      0.55
+     ],
+     [
+      0.5,
+      0.6
+     ]
+    ],
+    "fx": {
+     "sting": "staircase"
+    },
+    "vid": "clips/stairs.webm",
+    "rate": 0.5
+   },
+   {
+    "from": "ran-0.2",
+    "to": "door-0.2",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "focus": [
+     [
+      0.5,
+      0.45
+     ],
+     [
+      0.5,
+      0.45
+     ]
+    ],
+    "fx": {},
+    "vid": "clips/run.webm",
+    "rate": 0.5
+   },
+   {
+    "from": "door-0.2",
+    "to": "compass-0.2",
+    "zoom": [
+     1.0,
+     1.15
+    ],
+    "focus": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.5,
+      0.48
+     ]
+    ],
+    "fx": {
+     "glow": [
+      0.5,
+      0.47,
+      0.25,
+      "#ffb35a"
+     ]
+    },
+    "vid": "clips/door.webm",
+    "rate": 0.5
+   },
+   {
+    "from": "compass-0.2",
+    "to": "end",
+    "zoom": [
+     1.0,
+     1.18
+    ],
+    "focus": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.5,
+      0.5
+     ]
+    ],
+    "fx": {
+     "heartbeat": true,
+     "sting": "back"
+    },
+    "vid": "clips/compass.webm",
+    "rate": 0.5
+   }
+  ],
+  "cues": [
+   [
+    "staircase",
+    0,
+    "hit",
+    0.8
+   ],
+   [
+    "ran",
+    0,
+    "whoosh",
+    0.6
+   ],
+   [
+    "footprints",
+    0,
+    "thump",
+    0.6
+   ],
+   [
+    "pointed",
+    0,
+    "glitch",
+    0.5
+   ],
+   [
+    "behind",
+    0,
+    "riser",
+    0.7
+   ],
+   [
+    "back",
+    0,
+    "boom",
+    0.9
+   ]
+  ]
+ }
+}

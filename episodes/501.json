@@ -1,0 +1,299 @@
+{
+ "ep": 501,
+ "title": "ONE HOUR AHEAD · Part 2",
+ "format": "mini-series",
+ "series": "ONE HOUR AHEAD",
+ "channel": "ome",
+ "engine": "hyperframes",
+ "oneAsk": true,
+ "voice": "gemini",
+ "gemini_voice": "Kore",
+ "gemini_wpm": 150,
+ "speed": 1.0,
+ "mood": "calm",
+ "prog": 0,
+ "langs": [
+  "en",
+  "de",
+  "es",
+  "fr"
+ ],
+ "gemini_style": "scared teenage girl telling it fast and quiet, close to the mic, tense and real",
+ "hook": [],
+ "cta": {
+  "q": "Why does he want grandma's camera?"
+ },
+ "vo_open": [
+  {
+   "at": 0.15,
+   "text": "The next photo showed him. Already inside my house.",
+   "cap": "The next photo showed *him.* Already *inside* my house.",
+   "de": "Das nächste Foto zeigte ihn. Schon in meinem Haus.",
+   "es": "La siguiente foto lo mostraba a él. Ya dentro de mi casa.",
+   "fr": "La photo suivante le montrait. Déjà dans ma maison.",
+   "style": "frightened whisper, fast"
+  }
+ ],
+ "scenes": [
+  {
+   "dur": 1.0,
+   "beat": "barricade",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "I had locked the door. Pushed the dresser against it. But in the photo, he was climbing the attic ladder.",
+     "cap": "I had *locked* the door. Pushed the dresser against it. But in the photo, he was climbing the *attic ladder.*",
+     "de": "Ich hatte die Tür abgeschlossen. Die Kommode davorgeschoben. Aber auf dem Foto kletterte er die Dachbodenleiter hoch.",
+     "es": "Había cerrado la puerta. Puse la cómoda delante. Pero en la foto, él subía la escalera del ático.",
+     "fr": "J’avais fermé la porte à clé. Poussé la commode contre elle. Mais sur la photo, il montait l’échelle du grenier."
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "barricade"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "target",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "Not toward me. Toward the attic. Toward the camera.",
+     "cap": "Not toward me. Toward the attic. Toward the *camera.*",
+     "de": "Nicht zu mir. Zum Dachboden. Zur Kamera.",
+     "es": "No hacia mí. Hacia el ático. Hacia la cámara.",
+     "fr": "Pas vers moi. Vers le grenier. Vers l’appareil."
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "target"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "name",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "I flipped it over. Scratched into the bottom was grandma's name. And one word. Hide.",
+     "cap": "I flipped it over. Scratched into the bottom was *grandma's name.* And one word. *Hide.*",
+     "de": "Ich drehte sie um. In den Boden geritzt: Omas Name. Und ein Wort. Versteck dich.",
+     "es": "La di la vuelta. Grabado en el fondo estaba el nombre de la abuela. Y una palabra. Escóndete.",
+     "fr": "Je l’ai retourné. Gravé dessous, le nom de mamie. Et un mot. Cache-toi.",
+     "style": "slow, horrified whisper",
+     "cta": true
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "name"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "id": "music",
+   "audio": "File:Satie - Gnossienne 1.ogg",
+   "from": 20,
+   "len": 60,
+   "gain": 4.0
+  }
+ ],
+ "hf": {
+  "style": "doku",
+  "custom": "hf_real"
+ },
+ "hf_open": {
+  "tpl": "plain",
+  "name": "hook"
+ },
+ "comic": {
+  "dir": "scripts/comic/ep501",
+  "tag": "ONE HOUR AHEAD · PART 2",
+  "title_until": "inside",
+  "look": "raw",
+  "next": "PART 3",
+  "next_at": "hide+0.9",
+  "events": {
+   "him": [
+    0,
+    "him"
+   ],
+   "inside": [
+    0,
+    "inside"
+   ],
+   "locked": [
+    1,
+    "locked"
+   ],
+   "ladder": [
+    1,
+    "ladder"
+   ],
+   "toward": [
+    2,
+    "toward"
+   ],
+   "camera": [
+    2,
+    "camera"
+   ],
+   "flipped": [
+    3,
+    "flipped"
+   ],
+   "name": [
+    3,
+    "name"
+   ],
+   "hide": [
+    3,
+    "hide"
+   ]
+  },
+  "shots": [
+   {
+    "from": 0,
+    "to": "locked-0.2",
+    "zoom": [
+     1.0,
+     1.15
+    ],
+    "focus": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.5,
+      0.46
+     ]
+    ],
+    "fx": {
+     "flicker": true
+    },
+    "vid": "clips/photo.webm",
+    "rate": 0.5
+   },
+   {
+    "from": "locked-0.2",
+    "to": "ladder-0.2",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "focus": [
+     [
+      0.5,
+      0.45
+     ],
+     [
+      0.5,
+      0.45
+     ]
+    ],
+    "fx": {
+     "knock": "ladder"
+    },
+    "vid": "clips/dresser.webm",
+    "rate": 0.5
+   },
+   {
+    "from": "ladder-0.2",
+    "to": "flipped-0.2",
+    "zoom": [
+     1.0,
+     1.12
+    ],
+    "focus": [
+     [
+      0.5,
+      0.4
+     ],
+     [
+      0.5,
+      0.35
+     ]
+    ],
+    "fx": {
+     "heartbeat": true
+    },
+    "vid": "clips/ladder.webm",
+    "rate": 0.5
+   },
+   {
+    "from": "flipped-0.2",
+    "to": "end",
+    "zoom": [
+     1.0,
+     1.2
+    ],
+    "focus": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.5,
+      0.5
+     ]
+    ],
+    "fx": {
+     "flicker": true,
+     "note": {
+      "at": "name",
+      "lines": [
+       "EVELYN",
+       "",
+       "HIDE."
+      ]
+     },
+     "sting": "hide"
+    },
+    "vid": "clips/bottom.webm",
+    "rate": 0.5
+   }
+  ],
+  "cues": [
+   [
+    "inside",
+    0,
+    "hit",
+    0.8
+   ],
+   [
+    "locked",
+    0,
+    "thump",
+    0.7
+   ],
+   [
+    "ladder",
+    0,
+    "riser",
+    0.6
+   ],
+   [
+    "camera",
+    0,
+    "whoosh",
+    0.6
+   ],
+   [
+    "name",
+    0,
+    "paper",
+    0.6
+   ],
+   [
+    "hide",
+    0,
+    "hit",
+    0.9
+   ]
+  ]
+ }
+}
