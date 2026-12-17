@@ -20,3 +20,6 @@ passes, he is gone, and the shop has been closed for three years.
 
 **Published parts:**
 - #503 Part 1: yellow umbrella + notes that know her diary; "look across the street"; boy in a grey scarf in the bookshop window holding a drawing of her; a bus passes, he's gone; shop closed three years. ?: Who is the boy in the window?
+- #506 Part 2: the bookshop door is unlocked; hundreds of drawings of her at the bus stop, one for every rainy day, each dated; on the counter a note, ink still wet: "Wait for the rain. — T." ?: Why can he only come when it rains?
+- #509 Part 3: next rain Theo is really at the stop, shy, blushes; three years ago at this stop he pushed a girl away from a bus: her (she never saw his face). The rain stops, he fades mid-word. ?: Is Theo a ghost?
+- #512 Part 4: not a ghost: Ivy finds him in a hospital bed, in a coma since that day; the nurse says he only moves when it rains. Forecast: no rain for weeks; on Friday his family takes him far away (TRANSFER). ?: How can Ivy reach Theo without rain?

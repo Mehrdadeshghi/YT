@@ -1,0 +1,298 @@
+{
+ "ep": 507,
+ "title": "ONE HOUR AHEAD · Part 4",
+ "format": "mini-series",
+ "series": "ONE HOUR AHEAD",
+ "channel": "ome",
+ "engine": "hyperframes",
+ "oneAsk": true,
+ "voice": "gemini",
+ "gemini_voice": "Kore",
+ "gemini_wpm": 150,
+ "speed": 1.0,
+ "mood": "calm",
+ "prog": 0,
+ "langs": [
+  "en",
+  "de",
+  "es",
+  "fr"
+ ],
+ "gemini_style": "scared teenage girl telling it fast and quiet, close to the mic, tense and real",
+ "hook": [],
+ "cta": {
+  "q": "Should Mia give her the camera?"
+ },
+ "vo_open": [
+  {
+   "at": 0.15,
+   "text": "She isn't my grandma. Not exactly.",
+   "cap": "She *isn't* my grandma. Not *exactly.*",
+   "de": "Sie ist nicht meine Oma. Nicht ganz.",
+   "es": "No es mi abuela. No exactamente.",
+   "fr": "Ce n’est pas ma mamie. Pas vraiment.",
+   "style": "frightened whisper, fast"
+  }
+ ],
+ "scenes": [
+  {
+   "dur": 1.0,
+   "beat": "bag",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "In the camera bag, I found her old photos. A house on fire.",
+     "cap": "In the camera bag, I found her old photos. A house on *fire.*",
+     "de": "In der Kameratasche fand ich ihre alten Fotos. Ein brennendes Haus.",
+     "es": "En la bolsa de la cámara encontré sus fotos viejas. Una casa en llamas.",
+     "fr": "Dans le sac de l’appareil, j’ai trouvé ses vieilles photos. Une maison en feu."
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "bag"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "note",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "On the back, grandma wrote: I changed this hour. I got out.",
+     "cap": "On the back, grandma wrote: *I changed this hour.* I got out.",
+     "de": "Auf der Rückseite schrieb Oma: Ich habe diese Stunde geändert. Ich kam raus.",
+     "es": "Detrás, la abuela escribió: Cambié esta hora. Salí.",
+     "fr": "Au dos, mamie avait écrit : J’ai changé cette heure. Je suis sortie."
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "note"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "other",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "The woman on the ladder is the grandma who didn't.",
+     "cap": "The woman on the ladder is the grandma who *didn't.*",
+     "de": "Die Frau auf der Leiter ist die Oma, die es nicht schaffte.",
+     "es": "La mujer de la escalera es la abuela que no salió.",
+     "fr": "La femme sur l’échelle, c’est la mamie qui n’est pas sortie."
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "other"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "stakes",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "If she undoes that hour, I'm never born. And she was already climbing.",
+     "cap": "If she undoes that hour, I'm *never born.* And she was already *climbing.*",
+     "de": "Wenn sie diese Stunde rückgängig macht, werde ich nie geboren. Und sie kletterte schon.",
+     "es": "Si deshace esa hora, yo nunca nazco. Y ya estaba subiendo.",
+     "fr": "Si elle annule cette heure, je ne nais jamais. Et elle montait déjà.",
+     "style": "slow, horrified whisper",
+     "cta": true
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "stakes"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "id": "music",
+   "audio": "File:Satie - Gnossienne 1.ogg",
+   "from": 60,
+   "len": 60,
+   "gain": 4.0
+  }
+ ],
+ "hf": {
+  "style": "doku",
+  "custom": "hf_real"
+ },
+ "hf_open": {
+  "tpl": "plain",
+  "name": "hook"
+ },
+ "comic": {
+  "dir": "scripts/comic/ep507",
+  "tag": "ONE HOUR AHEAD · PART 4",
+  "title_until": "exactly",
+  "look": "raw",
+  "next": "PART 5",
+  "next_at": "climbing+0.9",
+  "events": {
+   "grandma": [
+    0,
+    "grandma"
+   ],
+   "exactly": [
+    0,
+    "exactly"
+   ],
+   "bag": [
+    1,
+    "bag"
+   ],
+   "fire": [
+    1,
+    "fire"
+   ],
+   "back": [
+    2,
+    "back"
+   ],
+   "wrote": [
+    2,
+    "wrote"
+   ],
+   "woman": [
+    3,
+    "woman"
+   ],
+   "undoes": [
+    4,
+    "undoes"
+   ],
+   "born": [
+    4,
+    "born"
+   ],
+   "climbing": [
+    4,
+    "climbing"
+   ]
+  },
+  "shots": [
+   {
+    "from": 0,
+    "to": "back-0.2",
+    "zoom": [
+     1.0,
+     1.15
+    ],
+    "focus": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.5,
+      0.46
+     ]
+    ],
+    "fx": {
+     "flicker": true,
+     "glow": [
+      0.5,
+      0.6,
+      260,
+      "#ff7a2e"
+     ]
+    },
+    "vid": "clips/bag.webm",
+    "rate": 0.5
+   },
+   {
+    "from": "back-0.2",
+    "to": "woman-0.2",
+    "zoom": [
+     1.0,
+     1.2
+    ],
+    "focus": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.5,
+      0.5
+     ]
+    ],
+    "fx": {
+     "note": {
+      "at": "wrote",
+      "lines": [
+       "I CHANGED THIS HOUR.",
+       "",
+       "I GOT OUT.",
+       "— E."
+      ]
+     }
+    },
+    "vid": "clips/note.webm",
+    "rate": 0.5
+   },
+   {
+    "from": "woman-0.2",
+    "to": "end",
+    "zoom": [
+     1.0,
+     1.15
+    ],
+    "focus": [
+     [
+      0.5,
+      0.45
+     ],
+     [
+      0.5,
+      0.4
+     ]
+    ],
+    "fx": {
+     "heartbeat": true,
+     "sting": "climbing"
+    },
+    "vid": "clips/climb.webm",
+    "rate": 0.5
+   }
+  ],
+  "cues": [
+   [
+    "exactly",
+    0,
+    "hit",
+    0.7
+   ],
+   [
+    "fire",
+    0,
+    "whoosh",
+    0.6
+   ],
+   [
+    "wrote",
+    0,
+    "paper",
+    0.6
+   ],
+   [
+    "born",
+    0,
+    "thump",
+    0.8
+   ],
+   [
+    "climbing",
+    0,
+    "hit",
+    0.9
+   ]
+  ]
+ }
+}

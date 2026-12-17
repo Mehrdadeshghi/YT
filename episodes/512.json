@@ -1,0 +1,323 @@
+{
+ "ep": 512,
+ "title": "YELLOW UMBRELLA · Part 4",
+ "format": "mini-series",
+ "series": "YELLOW UMBRELLA",
+ "channel": "ome",
+ "engine": "hyperframes",
+ "oneAsk": true,
+ "voice": "gemini",
+ "gemini_voice": "Aoede",
+ "gemini_wpm": 150,
+ "speed": 1.0,
+ "mood": "calm",
+ "prog": 0,
+ "langs": [
+  "en",
+  "de",
+  "es",
+  "fr"
+ ],
+ "gemini_style": "soft, wondering teenage girl telling it close to the mic, a little breathless, warm and real",
+ "hook": [],
+ "cta": {
+  "q": "How can Ivy reach Theo without rain?"
+ },
+ "vo_open": [
+  {
+   "at": 0.15,
+   "text": "Theo isn't a ghost. I found him in a hospital bed.",
+   "cap": "Theo isn't a *ghost.* I found him in a *hospital bed.*",
+   "de": "Theo ist kein Geist. Ich fand ihn in einem Krankenhausbett.",
+   "es": "Theo no es un fantasma. Lo encontré en una cama de hospital.",
+   "fr": "Theo n’est pas un fantôme. Je l’ai trouvé dans un lit d’hôpital.",
+   "style": "urgent, shaky relief"
+  }
+ ],
+ "scenes": [
+  {
+   "dur": 1.0,
+   "beat": "coma",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "In a coma. Since that day at the bus stop.",
+     "cap": "In a *coma.* Since that day at the bus stop.",
+     "de": "Im Koma. Seit jenem Tag an der Bushaltestelle.",
+     "es": "En coma. Desde aquel día en la parada.",
+     "fr": "Dans le coma. Depuis ce jour-là à l’arrêt de bus."
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "coma"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "nurse",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "The nurse whispered: he only moves when it rains.",
+     "cap": "The nurse whispered: he only *moves* when it *rains.*",
+     "de": "Die Krankenschwester flüsterte: Er bewegt sich nur, wenn es regnet.",
+     "es": "La enfermera susurró: solo se mueve cuando llueve.",
+     "fr": "L’infirmière a murmuré : il ne bouge que quand il pleut."
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "nurse"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "forecast",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "But the forecast says no rain for weeks.",
+     "cap": "But the forecast says *no rain* for weeks.",
+     "de": "Aber die Vorhersage sagt: wochenlang kein Regen.",
+     "es": "Pero el pronóstico dice que no lloverá en semanas.",
+     "fr": "Mais la météo annonce pas de pluie pendant des semaines."
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "forecast"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "friday",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "And on Friday, his family takes him far away.",
+     "cap": "And on *Friday,* his family takes him *far away.*",
+     "de": "Und am Freitag bringt seine Familie ihn weit weg.",
+     "es": "Y el viernes, su familia se lo lleva muy lejos.",
+     "fr": "Et vendredi, sa famille l’emmène très loin.",
+     "style": "slow, breaking whisper",
+     "cta": true
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "friday"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "id": "music",
+   "audio": "File:Gymnopedie No. 1..ogg",
+   "from": 0,
+   "len": 60,
+   "gain": 4.0
+  }
+ ],
+ "hf": {
+  "style": "doku",
+  "custom": "hf_real"
+ },
+ "hf_open": {
+  "tpl": "plain",
+  "name": "hook"
+ },
+ "comic": {
+  "dir": "scripts/comic/ep512",
+  "tag": "YELLOW UMBRELLA · PART 4",
+  "title_until": "hospital",
+  "look": "raw",
+  "next": "PART 5",
+  "next_at": "away+0.9",
+  "events": {
+   "ghost": [
+    0,
+    "ghost"
+   ],
+   "hospital": [
+    0,
+    "hospital"
+   ],
+   "coma": [
+    1,
+    "coma"
+   ],
+   "nurse": [
+    2,
+    "nurse"
+   ],
+   "moves": [
+    2,
+    "moves"
+   ],
+   "forecast": [
+    3,
+    "forecast"
+   ],
+   "weeks": [
+    3,
+    "weeks"
+   ],
+   "friday": [
+    4,
+    "friday"
+   ],
+   "away": [
+    4,
+    "away"
+   ]
+  },
+  "shots": [
+   {
+    "from": 0,
+    "to": "nurse-0.2",
+    "zoom": [
+     1.0,
+     1.12
+    ],
+    "focus": [
+     [
+      0.5,
+      0.45
+     ],
+     [
+      0.5,
+      0.43
+     ]
+    ],
+    "fx": {
+     "heartbeat": true,
+     "glow": [
+      0.75,
+      0.35,
+      0.2,
+      "#7affc8"
+     ]
+    },
+    "vid": "clips/bed.webm",
+    "rate": 0.5
+   },
+   {
+    "from": "nurse-0.2",
+    "to": "forecast-0.2",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "focus": [
+     [
+      0.5,
+      0.42
+     ],
+     [
+      0.5,
+      0.4
+     ]
+    ],
+    "fx": {},
+    "vid": "clips/nurse.webm",
+    "rate": 0.5
+   },
+   {
+    "from": "forecast-0.2",
+    "to": "friday-0.2",
+    "zoom": [
+     1.0,
+     1.12
+    ],
+    "focus": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.5,
+      0.5
+     ]
+    ],
+    "fx": {
+     "sign": {
+      "at": "weeks",
+      "txt": "NO RAIN",
+      "sub": "FOR WEEKS",
+      "y": 520
+     }
+    },
+    "vid": "clips/phone.webm",
+    "rate": 0.5
+   },
+   {
+    "from": "friday-0.2",
+    "to": "end",
+    "zoom": [
+     1.0,
+     1.12
+    ],
+    "focus": [
+     [
+      0.5,
+      0.45
+     ],
+     [
+      0.5,
+      0.42
+     ]
+    ],
+    "fx": {
+     "sign": {
+      "at": "friday",
+      "txt": "TRANSFER",
+      "sub": "FRIDAY",
+      "y": 520,
+      "style": "ticket"
+     }
+    },
+    "vid": "clips/corridor.webm",
+    "rate": 0.5
+   }
+  ],
+  "cues": [
+   [
+    "hospital",
+    0,
+    "hit",
+    0.6
+   ],
+   [
+    "coma",
+    0,
+    "thump",
+    0.7
+   ],
+   [
+    "moves",
+    0,
+    "riser",
+    0.6
+   ],
+   [
+    "weeks",
+    0,
+    "stamp",
+    0.7
+   ],
+   [
+    "friday",
+    0,
+    "boom",
+    0.8
+   ],
+   [
+    "away",
+    0,
+    "hit",
+    0.7
+   ]
+  ]
+ }
+}

@@ -1,0 +1,313 @@
+{
+ "ep": 510,
+ "title": "ONE HOUR AHEAD · Part 5",
+ "format": "mini-series",
+ "series": "ONE HOUR AHEAD",
+ "channel": "ome",
+ "engine": "hyperframes",
+ "oneAsk": true,
+ "voice": "gemini",
+ "gemini_voice": "Kore",
+ "gemini_wpm": 150,
+ "speed": 1.0,
+ "mood": "calm",
+ "prog": 0,
+ "langs": [
+  "en",
+  "de",
+  "es",
+  "fr"
+ ],
+ "gemini_style": "scared teenage girl telling it fast and quiet, close to the mic, tense and real",
+ "hook": [],
+ "cta": {
+  "q": "What's on the last photo?"
+ },
+ "vo_open": [
+  {
+   "at": 0.15,
+   "text": "I didn't give her the camera. I took one last photo. Of us both.",
+   "cap": "I *didn't* give her the camera. I took one *last photo.* Of us both.",
+   "de": "Ich gab ihr die Kamera nicht. Ich machte ein letztes Foto. Von uns beiden.",
+   "es": "No le di la cámara. Hice una última foto. De las dos.",
+   "fr": "Je ne lui ai pas donné l’appareil. J’ai pris une dernière photo. De nous deux.",
+   "style": "quiet, determined whisper"
+  }
+ ],
+ "scenes": [
+  {
+   "dur": 1.0,
+   "beat": "future",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "One hour ahead, she was gone. And the camera lay smashed on the floor.",
+     "cap": "One hour ahead, she was *gone.* And the camera lay *smashed* on the floor.",
+     "de": "Eine Stunde später war sie weg. Und die Kamera lag zertrümmert am Boden.",
+     "es": "Una hora después, ella ya no estaba. Y la cámara estaba rota en el suelo.",
+     "fr": "Une heure plus tard, elle avait disparu. Et l’appareil gisait brisé par terre."
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "future"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "smash",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "So I did it myself. I smashed it.",
+     "cap": "So I did it *myself.* I *smashed* it.",
+     "de": "Also tat ich es selbst. Ich zerschlug sie.",
+     "es": "Así que lo hice yo. La rompí.",
+     "fr": "Alors je l’ai fait moi-même. Je l’ai fracassé."
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "smash"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "empty",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "When I looked up, the ladder was empty.",
+     "cap": "When I looked up, the ladder was *empty.*",
+     "de": "Als ich aufsah, war die Leiter leer.",
+     "es": "Cuando levanté la vista, la escalera estaba vacía.",
+     "fr": "Quand j’ai levé les yeux, l’échelle était vide."
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "empty"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "hook",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "Then the broken camera clicked. One more photo slid out.",
+     "cap": "Then the *broken* camera *clicked.* One more photo slid out.",
+     "de": "Dann klickte die kaputte Kamera. Noch ein Foto glitt heraus.",
+     "es": "Entonces la cámara rota disparó. Salió una foto más.",
+     "fr": "Puis l’appareil cassé s’est déclenché. Une photo de plus est sortie.",
+     "style": "slow, stunned whisper",
+     "cta": true
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "hook"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "id": "music",
+   "audio": "File:Satie - Gnossienne 1.ogg",
+   "from": 80,
+   "len": 60,
+   "gain": 4.0
+  }
+ ],
+ "hf": {
+  "style": "doku",
+  "custom": "hf_real"
+ },
+ "hf_open": {
+  "tpl": "plain",
+  "name": "hook"
+ },
+ "comic": {
+  "dir": "scripts/comic/ep510",
+  "tag": "ONE HOUR AHEAD · FINALE",
+  "title_until": "both",
+  "look": "raw",
+  "next": "THE END?",
+  "next_at": "out+0.9",
+  "events": {
+   "give": [
+    0,
+    "give"
+   ],
+   "both": [
+    0,
+    "both"
+   ],
+   "gone": [
+    1,
+    "gone"
+   ],
+   "smashed": [
+    1,
+    "smashed"
+   ],
+   "myself": [
+    2,
+    "myself"
+   ],
+   "smash": [
+    2,
+    "smashed"
+   ],
+   "looked": [
+    3,
+    "looked"
+   ],
+   "empty": [
+    3,
+    "empty"
+   ],
+   "clicked": [
+    4,
+    "clicked"
+   ],
+   "out": [
+    4,
+    "out"
+   ]
+  },
+  "shots": [
+   {
+    "from": 0,
+    "to": "gone-0.2",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "focus": [
+     [
+      0.5,
+      0.45
+     ],
+     [
+      0.5,
+      0.45
+     ]
+    ],
+    "fx": {
+     "flicker": true
+    },
+    "vid": "clips/both.webm",
+    "rate": 0.5
+   },
+   {
+    "from": "gone-0.2",
+    "to": "myself-0.2",
+    "zoom": [
+     1.0,
+     1.2
+    ],
+    "focus": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.5,
+      0.5
+     ]
+    ],
+    "fx": {
+     "sting": "smashed"
+    },
+    "vid": "clips/future.webm",
+    "rate": 0.5
+   },
+   {
+    "from": "myself-0.2",
+    "to": "looked-0.2",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "focus": [
+     [
+      0.5,
+      0.55
+     ],
+     [
+      0.5,
+      0.55
+     ]
+    ],
+    "fx": {
+     "sting": "smash"
+    },
+    "vid": "clips/smash.webm",
+    "rate": 0.5
+   },
+   {
+    "from": "looked-0.2",
+    "to": "end",
+    "zoom": [
+     1.0,
+     1.15
+    ],
+    "focus": [
+     [
+      0.5,
+      0.55
+     ],
+     [
+      0.5,
+      0.5
+     ]
+    ],
+    "fx": {
+     "flicker": true,
+     "sting": "out"
+    },
+    "vid": "clips/last.webm",
+    "rate": 0.5
+   }
+  ],
+  "cues": [
+   [
+    "both",
+    0,
+    "whoosh",
+    0.6
+   ],
+   [
+    "gone",
+    0,
+    "hit",
+    0.7
+   ],
+   [
+    "smash",
+    0,
+    "crack",
+    0.9
+   ],
+   [
+    "empty",
+    0,
+    "riser",
+    0.5
+   ],
+   [
+    "clicked",
+    0,
+    "glitch",
+    0.5
+   ],
+   [
+    "out",
+    0,
+    "hit",
+    0.9
+   ]
+  ]
+ }
+}

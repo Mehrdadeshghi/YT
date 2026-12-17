@@ -1,0 +1,36 @@
+{
+ "clips": [
+  {
+   "name": "bed",
+   "image_prompt": "2D hand-drawn anime style illustration, soft rainy city light, warm and muted colours, soft film grain, a 17-year-old boy with short sandy-blond hair, freckles and a long grey scarf asleep in a hospital bed, pale, a heart monitor glowing beside him, medium close-up, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, soft rainy city light, warm and muted colours, soft film grain. the heart monitor blinks, the curtain sways gently, a 17-year-old boy with short sandy-blond hair, freckles and a long grey scarf's chest rises and falls slowly, camera slowly pushes in Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  },
+  {
+   "name": "nurse",
+   "image_prompt": "2D hand-drawn anime style illustration, soft rainy city light, warm and muted colours, soft film grain, a kind middle-aged woman with short grey curls and light blue scrubs by a hospital window, leaning in and whispering, soft grey light, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, soft rainy city light, warm and muted colours, soft film grain. a kind middle-aged woman with short grey curls and light blue scrubs leans closer and whispers, then pulls the curtain aside to show the grey sky Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  },
+  {
+   "name": "phone",
+   "image_prompt": "2D hand-drawn anime style illustration, soft rainy city light, warm and muted colours, soft film grain, a phone weather app full of sun icons, held in a 17-year-old girl with long wavy auburn hair, a cream knitted beanie and a navy duffle coat's trembling hand, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, soft rainy city light, warm and muted colours, soft film grain. a 17-year-old girl with long wavy auburn hair, a cream knitted beanie and a navy duffle coat's thumb scrolls the forecast, sun icon after sun icon slides past, her hand trembles Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  },
+  {
+   "name": "corridor",
+   "image_prompt": "2D hand-drawn anime style illustration, soft rainy city light, warm and muted colours, soft film grain, a folded yellow umbrella gripped in a 17-year-old girl with long wavy auburn hair, a cream knitted beanie and a navy duffle coat's hand, bright sunny hospital corridor, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, soft rainy city light, warm and muted colours, soft film grain. a 17-year-old girl with long wavy auburn hair, a cream knitted beanie and a navy duffle coat grips the yellow umbrella tighter and walks toward camera down the corridor, harsh sunlight streams through the windows Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  }
+ ]
+}

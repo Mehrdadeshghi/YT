@@ -1,0 +1,303 @@
+{
+ "ep": 504,
+ "title": "ONE HOUR AHEAD · Part 3",
+ "format": "mini-series",
+ "series": "ONE HOUR AHEAD",
+ "channel": "ome",
+ "engine": "hyperframes",
+ "oneAsk": true,
+ "voice": "gemini",
+ "gemini_voice": "Kore",
+ "gemini_wpm": 150,
+ "speed": 1.0,
+ "mood": "calm",
+ "prog": 0,
+ "langs": [
+  "en",
+  "de",
+  "es",
+  "fr"
+ ],
+ "gemini_style": "scared teenage girl telling it fast and quiet, close to the mic, tense and real",
+ "hook": [],
+ "cta": {
+  "q": "How is grandma alive?"
+ },
+ "vo_open": [
+  {
+   "at": 0.15,
+   "text": "I took a photo of him through the attic hatch.",
+   "cap": "I took a *photo* of him through the *attic hatch.*",
+   "de": "Ich machte ein Foto von ihm durch die Dachbodenluke.",
+   "es": "Le hice una foto por la trampilla del ático.",
+   "fr": "Je l’ai pris en photo par la trappe du grenier.",
+   "style": "frightened whisper, fast"
+  }
+ ],
+ "scenes": [
+  {
+   "dur": 1.0,
+   "beat": "flash",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "Flash. He froze on the ladder. The photo slid out.",
+     "cap": "*Flash.* He *froze* on the ladder. The photo slid out.",
+     "de": "Blitz. Er erstarrte auf der Leiter. Das Foto glitt heraus.",
+     "es": "Flash. Se quedó quieto en la escalera. La foto salió.",
+     "fr": "Flash. Il s’est figé sur l’échelle. La photo est sortie."
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "flash"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "reveal",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "One hour ahead, his hood was down. It was grandma.",
+     "cap": "One hour ahead, his hood was *down.* It was *grandma.*",
+     "de": "Eine Stunde später war die Kapuze unten. Es war Oma.",
+     "es": "Una hora después, tenía la capucha bajada. Era la abuela.",
+     "fr": "Une heure plus tard, la capuche était baissée. C’était mamie."
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "reveal"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "buried",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "My grandma. We buried her last winter.",
+     "cap": "My grandma. We *buried* her last winter.",
+     "de": "Meine Oma. Wir haben sie letzten Winter beerdigt.",
+     "es": "Mi abuela. La enterramos el invierno pasado.",
+     "fr": "Ma mamie. On l’a enterrée l’hiver dernier."
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "buried"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "name",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "Then she looked up at the hatch. And said my name.",
+     "cap": "Then she looked up at the hatch. And said *my name.*",
+     "de": "Dann sah sie hoch zur Luke. Und sagte meinen Namen.",
+     "es": "Entonces miró hacia la trampilla. Y dijo mi nombre.",
+     "fr": "Puis elle a levé les yeux vers la trappe. Et a dit mon nom.",
+     "style": "slow, horrified whisper",
+     "cta": true
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "name"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "id": "music",
+   "audio": "File:Satie - Gnossienne 1.ogg",
+   "from": 40,
+   "len": 60,
+   "gain": 4.0
+  }
+ ],
+ "hf": {
+  "style": "doku",
+  "custom": "hf_real"
+ },
+ "hf_open": {
+  "tpl": "plain",
+  "name": "hook"
+ },
+ "comic": {
+  "dir": "scripts/comic/ep504",
+  "tag": "ONE HOUR AHEAD · PART 3",
+  "title_until": "hatch",
+  "look": "raw",
+  "next": "PART 4",
+  "next_at": "name+0.9",
+  "events": {
+   "photo": [
+    0,
+    "photo"
+   ],
+   "hatch": [
+    0,
+    "hatch"
+   ],
+   "flash": [
+    1,
+    "flash"
+   ],
+   "slid": [
+    1,
+    "slid"
+   ],
+   "hood": [
+    2,
+    "hood"
+   ],
+   "grandma": [
+    2,
+    "grandma"
+   ],
+   "buried": [
+    3,
+    "buried"
+   ],
+   "looked": [
+    4,
+    "looked"
+   ],
+   "name": [
+    4,
+    "name"
+   ]
+  },
+  "shots": [
+   {
+    "from": 0,
+    "to": "hood-0.2",
+    "zoom": [
+     1.0,
+     1.12
+    ],
+    "focus": [
+     [
+      0.5,
+      0.45
+     ],
+     [
+      0.5,
+      0.45
+     ]
+    ],
+    "fx": {
+     "flicker": true
+    },
+    "vid": "clips/hatch.webm",
+    "rate": 0.5
+   },
+   {
+    "from": "hood-0.2",
+    "to": "buried-0.2",
+    "zoom": [
+     1.0,
+     1.2
+    ],
+    "focus": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.5,
+      0.46
+     ]
+    ],
+    "fx": {
+     "sting": "grandma"
+    },
+    "vid": "clips/reveal.webm",
+    "rate": 0.5
+   },
+   {
+    "from": "buried-0.2",
+    "to": "looked-0.2",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "focus": [
+     [
+      0.5,
+      0.4
+     ],
+     [
+      0.5,
+      0.4
+     ]
+    ],
+    "fx": {
+     "heartbeat": true
+    },
+    "vid": "clips/shock.webm",
+    "rate": 0.5
+   },
+   {
+    "from": "looked-0.2",
+    "to": "end",
+    "zoom": [
+     1.0,
+     1.15
+    ],
+    "focus": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.5,
+      0.45
+     ]
+    ],
+    "fx": {
+     "flicker": true,
+     "sting": "name"
+    },
+    "vid": "clips/lookup.webm",
+    "rate": 0.5
+   }
+  ],
+  "cues": [
+   [
+    "flash",
+    0,
+    "whoosh",
+    0.7
+   ],
+   [
+    "slid",
+    0,
+    "paper",
+    0.6
+   ],
+   [
+    "grandma",
+    0,
+    "hit",
+    0.9
+   ],
+   [
+    "buried",
+    0,
+    "thump",
+    0.6
+   ],
+   [
+    "name",
+    0,
+    "hit",
+    0.9
+   ]
+  ]
+ }
+}

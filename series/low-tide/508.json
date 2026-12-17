@@ -1,0 +1,247 @@
+{
+ "ep": 508,
+ "series": "LOW TIDE",
+ "slug": "low-tide",
+ "part": 3,
+ "parts": 5,
+ "genre": "adventure",
+ "voice": "Puck",
+ "voice_style": "excited, breathless teenage boy telling it fast, close to the mic, wonder turning into fear",
+ "wpm": 150,
+ "music": "File:Antonin Dvorak - symphony no. 9 in e minor 'from the new world', op. 95 - ii. largo.ogg",
+ "music_from": 0,
+ "music_gain": 4.0,
+ "music_credit": "Antonín Dvořák, Symphony No. 9 \"From the New World\", II. Largo (public domain recording)",
+ "style": "2D hand-drawn anime style illustration, cinematic moonlit lighting, deep blue and silver colours, soft film grain",
+ "chars": {
+  "jun": "a 15-year-old boy with messy black hair, a yellow rain jacket and a brass compass on a chain around his neck",
+  "ada": "a 16-year-old girl with long red braids, a thick blue fisherman sweater and a headlamp",
+  "keeper": "an old man with a white beard, a black wool peacoat and an old brass lantern"
+ },
+ "title": "The man who vanished 40 years ago walked out of the dark 🏮 (Part 3)",
+ "alt": "LOW TIDE · Part 3: The keeper #shorts",
+ "title_de": "Der Mann, der vor 40 Jahren verschwand, kam aus dem Dunkel 🏮 (Teil 3)",
+ "title_es": "El hombre desaparecido hace 40 años salió de la oscuridad 🏮 (Parte 3)",
+ "title_fr": "L’homme disparu il y a 40 ans est sorti du noir 🏮 (Partie 3)",
+ "desc": "A lantern comes out of the dark, held by an old man with a chisel: the island's lighthouse keeper, who vanished forty years ago. He knows Jun's compass. It is his. He lost it the night he came down. And he hasn't aged a single day.",
+ "q": "How did he survive 40 years down there?",
+ "pin": "How did he survive 40 years down there? 🏮 Part 4 tomorrow.",
+ "open": {
+  "text": "A lantern came out of the dark. The man holding it had a chisel.",
+  "cap": "A *lantern* came out of the dark. The man holding it had a *chisel.*",
+  "de": "Eine Laterne kam aus der Dunkelheit. Der Mann, der sie trug, hatte einen Meißel.",
+  "es": "Un farol salió de la oscuridad. El hombre que lo llevaba tenía un cincel.",
+  "fr": "Une lanterne est sortie du noir. L’homme qui la tenait avait un burin.",
+  "style": "hushed, tense, fast"
+ },
+ "scenes": [
+  {
+   "beat": "keeper",
+   "text": "White beard. Black coat. The lighthouse keeper. He vanished forty years ago.",
+   "cap": "White beard. Black coat. The *lighthouse keeper.* He *vanished* forty years ago.",
+   "de": "Weißer Bart. Schwarzer Mantel. Der Leuchtturmwärter. Er verschwand vor vierzig Jahren.",
+   "es": "Barba blanca. Abrigo negro. El farero. Desapareció hace cuarenta años.",
+   "fr": "Barbe blanche. Manteau noir. Le gardien du phare. Disparu depuis quarante ans."
+  },
+  {
+   "beat": "compass",
+   "text": "He looked at my compass and smiled. That's mine, he said. I lost it the night I came down.",
+   "cap": "He looked at my *compass* and smiled. That's *mine,* he said. I lost it the night I came down.",
+   "de": "Er sah meinen Kompass an und lächelte. Der gehört mir, sagte er. Ich habe ihn verloren, in der Nacht, als ich herunterkam.",
+   "es": "Miró mi brújula y sonrió. Es mía, dijo. La perdí la noche que bajé.",
+   "fr": "Il a regardé ma boussole et a souri. Elle est à moi, a-t-il dit. Je l’ai perdue la nuit où je suis descendu."
+  },
+  {
+   "beat": "aged",
+   "text": "Forty years. And he hadn't aged a single day.",
+   "cap": "Forty years. And he hadn't *aged* a single *day.*",
+   "de": "Vierzig Jahre. Und er war keinen einzigen Tag älter geworden.",
+   "es": "Cuarenta años. Y no había envejecido ni un solo día.",
+   "fr": "Quarante ans. Et il n’avait pas vieilli d’un seul jour.",
+   "style": "slow, stunned whisper"
+  }
+ ],
+ "events": {
+  "lantern": [
+   0,
+   "lantern"
+  ],
+  "chisel": [
+   0,
+   "chisel"
+  ],
+  "keeper": [
+   1,
+   "keeper"
+  ],
+  "vanished": [
+   1,
+   "vanished"
+  ],
+  "compass": [
+   2,
+   "compass"
+  ],
+  "mine": [
+   2,
+   "mine"
+  ],
+  "aged": [
+   3,
+   "aged"
+  ],
+  "day": [
+   3,
+   "day"
+  ]
+ },
+ "until": "chisel",
+ "end": "day+0.9",
+ "shots": [
+  {
+   "name": "lantern",
+   "from": 0,
+   "to": "keeper-0.2",
+   "draw": "an old brass lantern glowing in a pitch-dark stone hall, held up by {keeper} walking toward the camera",
+   "move": "{keeper} walks slowly toward the camera holding the lantern up, the warm light swings across the stone walls, shadows sway",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "focus": [
+    [
+     0.5,
+     0.45
+    ],
+    [
+     0.5,
+     0.42
+    ]
+   ],
+   "fx": {
+    "glow": [
+     0.5,
+     0.4,
+     0.22,
+     "#ffb35a"
+    ],
+    "sting": "chisel"
+   }
+  },
+  {
+   "name": "backs",
+   "from": "keeper-0.2",
+   "to": "compass-0.2",
+   "draw": "{jun} and {ada} backing against a carved stone wall, warm lantern light on their scared faces, dark hall",
+   "move": "{jun} and {ada} press back slowly against the wall, warm lantern light grows on their faces, {ada}'s headlamp beam shakes",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "focus": [
+    [
+     0.5,
+     0.45
+    ],
+    [
+     0.5,
+     0.45
+    ]
+   ],
+   "fx": {
+    "flicker": true
+   }
+  },
+  {
+   "name": "compass",
+   "from": "compass-0.2",
+   "to": "aged-0.2",
+   "draw": "a brass compass on a chain lying in {keeper}'s wrinkled open hand, warm lantern light, close-up",
+   "move": "{keeper}'s wrinkled fingers close gently around the compass, the needle spins, lantern light flickers on the brass",
+   "zoom": [
+    1.0,
+    1.18
+   ],
+   "focus": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ]
+  },
+  {
+   "name": "keeper",
+   "from": "aged-0.2",
+   "to": "end",
+   "draw": "{keeper} raising his lantern in a dark stone hall, calm sad smile, medium close-up",
+   "move": "{keeper} slowly raises the lantern, its flame flickers, dust floats in the warm light, camera slowly pushes in",
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "focus": [
+    [
+     0.5,
+     0.42
+    ],
+    [
+     0.5,
+     0.4
+    ]
+   ],
+   "fx": {
+    "heartbeat": true,
+    "sign": {
+     "at": "aged",
+     "txt": "40 YEARS",
+     "sub": "NOT ONE DAY OLDER",
+     "y": 1500
+    },
+    "sting": "day"
+   }
+  }
+ ],
+ "cues": [
+  [
+   "lantern",
+   0,
+   "riser",
+   0.6
+  ],
+  [
+   "chisel",
+   0,
+   "hit",
+   0.8
+  ],
+  [
+   "vanished",
+   0,
+   "whoosh",
+   0.6
+  ],
+  [
+   "mine",
+   0,
+   "thump",
+   0.7
+  ],
+  [
+   "aged",
+   0,
+   "stamp",
+   0.7
+  ],
+  [
+   "day",
+   0,
+   "boom",
+   0.9
+  ]
+ ],
+ "tags": "#shorts #story #animation #adventure"
+}

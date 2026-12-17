@@ -1,0 +1,297 @@
+{
+ "ep": 508,
+ "title": "LOW TIDE · Part 3",
+ "format": "mini-series",
+ "series": "LOW TIDE",
+ "channel": "ome",
+ "engine": "hyperframes",
+ "oneAsk": true,
+ "voice": "gemini",
+ "gemini_voice": "Puck",
+ "gemini_wpm": 150,
+ "speed": 1.0,
+ "mood": "calm",
+ "prog": 0,
+ "langs": [
+  "en",
+  "de",
+  "es",
+  "fr"
+ ],
+ "gemini_style": "excited, breathless teenage boy telling it fast, close to the mic, wonder turning into fear",
+ "hook": [],
+ "cta": {
+  "q": "How did he survive 40 years down there?"
+ },
+ "vo_open": [
+  {
+   "at": 0.15,
+   "text": "A lantern came out of the dark. The man holding it had a chisel.",
+   "cap": "A *lantern* came out of the dark. The man holding it had a *chisel.*",
+   "de": "Eine Laterne kam aus der Dunkelheit. Der Mann, der sie trug, hatte einen Meißel.",
+   "es": "Un farol salió de la oscuridad. El hombre que lo llevaba tenía un cincel.",
+   "fr": "Une lanterne est sortie du noir. L’homme qui la tenait avait un burin.",
+   "style": "hushed, tense, fast"
+  }
+ ],
+ "scenes": [
+  {
+   "dur": 1.0,
+   "beat": "keeper",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "White beard. Black coat. The lighthouse keeper. He vanished forty years ago.",
+     "cap": "White beard. Black coat. The *lighthouse keeper.* He *vanished* forty years ago.",
+     "de": "Weißer Bart. Schwarzer Mantel. Der Leuchtturmwärter. Er verschwand vor vierzig Jahren.",
+     "es": "Barba blanca. Abrigo negro. El farero. Desapareció hace cuarenta años.",
+     "fr": "Barbe blanche. Manteau noir. Le gardien du phare. Disparu depuis quarante ans."
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "keeper"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "compass",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "He looked at my compass and smiled. That's mine, he said. I lost it the night I came down.",
+     "cap": "He looked at my *compass* and smiled. That's *mine,* he said. I lost it the night I came down.",
+     "de": "Er sah meinen Kompass an und lächelte. Der gehört mir, sagte er. Ich habe ihn verloren, in der Nacht, als ich herunterkam.",
+     "es": "Miró mi brújula y sonrió. Es mía, dijo. La perdí la noche que bajé.",
+     "fr": "Il a regardé ma boussole et a souri. Elle est à moi, a-t-il dit. Je l’ai perdue la nuit où je suis descendu."
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "compass"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "aged",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "Forty years. And he hadn't aged a single day.",
+     "cap": "Forty years. And he hadn't *aged* a single *day.*",
+     "de": "Vierzig Jahre. Und er war keinen einzigen Tag älter geworden.",
+     "es": "Cuarenta años. Y no había envejecido ni un solo día.",
+     "fr": "Quarante ans. Et il n’avait pas vieilli d’un seul jour.",
+     "style": "slow, stunned whisper",
+     "cta": true
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "aged"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "id": "music",
+   "audio": "File:Antonin Dvorak - symphony no. 9 in e minor 'from the new world', op. 95 - ii. largo.ogg",
+   "from": 0,
+   "len": 60,
+   "gain": 4.0
+  }
+ ],
+ "hf": {
+  "style": "doku",
+  "custom": "hf_real"
+ },
+ "hf_open": {
+  "tpl": "plain",
+  "name": "hook"
+ },
+ "comic": {
+  "dir": "scripts/comic/ep508",
+  "tag": "LOW TIDE · PART 3",
+  "title_until": "chisel",
+  "look": "raw",
+  "next": "PART 4",
+  "next_at": "day+0.9",
+  "events": {
+   "lantern": [
+    0,
+    "lantern"
+   ],
+   "chisel": [
+    0,
+    "chisel"
+   ],
+   "keeper": [
+    1,
+    "keeper"
+   ],
+   "vanished": [
+    1,
+    "vanished"
+   ],
+   "compass": [
+    2,
+    "compass"
+   ],
+   "mine": [
+    2,
+    "mine"
+   ],
+   "aged": [
+    3,
+    "aged"
+   ],
+   "day": [
+    3,
+    "day"
+   ]
+  },
+  "shots": [
+   {
+    "from": 0,
+    "to": "keeper-0.2",
+    "zoom": [
+     1.0,
+     1.12
+    ],
+    "focus": [
+     [
+      0.5,
+      0.45
+     ],
+     [
+      0.5,
+      0.42
+     ]
+    ],
+    "fx": {
+     "glow": [
+      0.5,
+      0.4,
+      0.22,
+      "#ffb35a"
+     ],
+     "sting": "chisel"
+    },
+    "vid": "clips/lantern.webm",
+    "rate": 0.5
+   },
+   {
+    "from": "keeper-0.2",
+    "to": "compass-0.2",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "focus": [
+     [
+      0.5,
+      0.45
+     ],
+     [
+      0.5,
+      0.45
+     ]
+    ],
+    "fx": {
+     "flicker": true
+    },
+    "vid": "clips/backs.webm",
+    "rate": 0.5
+   },
+   {
+    "from": "compass-0.2",
+    "to": "aged-0.2",
+    "zoom": [
+     1.0,
+     1.18
+    ],
+    "focus": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.5,
+      0.5
+     ]
+    ],
+    "fx": {},
+    "vid": "clips/compass.webm",
+    "rate": 0.5
+   },
+   {
+    "from": "aged-0.2",
+    "to": "end",
+    "zoom": [
+     1.0,
+     1.15
+    ],
+    "focus": [
+     [
+      0.5,
+      0.42
+     ],
+     [
+      0.5,
+      0.4
+     ]
+    ],
+    "fx": {
+     "heartbeat": true,
+     "sign": {
+      "at": "aged",
+      "txt": "40 YEARS",
+      "sub": "NOT ONE DAY OLDER",
+      "y": 1500
+     },
+     "sting": "day"
+    },
+    "vid": "clips/keeper.webm",
+    "rate": 0.5
+   }
+  ],
+  "cues": [
+   [
+    "lantern",
+    0,
+    "riser",
+    0.6
+   ],
+   [
+    "chisel",
+    0,
+    "hit",
+    0.8
+   ],
+   [
+    "vanished",
+    0,
+    "whoosh",
+    0.6
+   ],
+   [
+    "mine",
+    0,
+    "thump",
+    0.7
+   ],
+   [
+    "aged",
+    0,
+    "stamp",
+    0.7
+   ],
+   [
+    "day",
+    0,
+    "boom",
+    0.9
+   ]
+  ]
+ }
+}

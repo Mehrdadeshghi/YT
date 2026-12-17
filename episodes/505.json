@@ -1,0 +1,297 @@
+{
+ "ep": 505,
+ "title": "LOW TIDE · Part 2",
+ "format": "mini-series",
+ "series": "LOW TIDE",
+ "channel": "ome",
+ "engine": "hyperframes",
+ "oneAsk": true,
+ "voice": "gemini",
+ "gemini_voice": "Puck",
+ "gemini_wpm": 150,
+ "speed": 1.0,
+ "mood": "calm",
+ "prog": 0,
+ "langs": [
+  "en",
+  "de",
+  "es",
+  "fr"
+ ],
+ "gemini_style": "excited, breathless teenage boy telling it fast, close to the mic, wonder turning into fear",
+ "hook": [],
+ "cta": {
+  "q": "Who carved Jun's name?"
+ },
+ "vo_open": [
+  {
+   "at": 0.15,
+   "text": "We went through the door. Behind us, the sea swallowed the stairs.",
+   "cap": "We went through the *door.* Behind us, the sea *swallowed* the stairs.",
+   "de": "Wir gingen durch die Tür. Hinter uns verschluckte das Meer die Treppe.",
+   "es": "Cruzamos la puerta. Detrás de nosotros, el mar se tragó la escalera.",
+   "fr": "Nous avons franchi la porte. Derrière nous, la mer a avalé l’escalier.",
+   "style": "breathless, fast, scared"
+  }
+ ],
+ "scenes": [
+  {
+   "dur": 1.0,
+   "beat": "trapped",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "We were trapped. But inside it was dry. A stone hall, under the sea.",
+     "cap": "We were *trapped.* But inside it was *dry.* A stone hall, under the sea.",
+     "de": "Wir saßen fest. Aber drinnen war es trocken. Eine Halle aus Stein, unter dem Meer.",
+     "es": "Estábamos atrapados. Pero dentro estaba seco. Una sala de piedra, bajo el mar.",
+     "fr": "Nous étions piégés. Mais dedans, c’était sec. Une salle de pierre, sous la mer."
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "trapped"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "names",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "The walls were covered in names. Islanders lost at sea. Hundreds.",
+     "cap": "The walls were covered in *names.* Islanders *lost at sea.* Hundreds.",
+     "de": "Die Wände waren voller Namen. Inselbewohner, die auf See geblieben waren. Hunderte.",
+     "es": "Las paredes estaban cubiertas de nombres. Isleños perdidos en el mar. Cientos.",
+     "fr": "Les murs étaient couverts de noms. Des insulaires disparus en mer. Des centaines."
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "names"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "mine",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "The newest name was carved fresh. Stone dust still falling. It said Jun. Mine.",
+     "cap": "The *newest* name was carved fresh. Stone dust still falling. It said *JUN.* Mine.",
+     "de": "Der neueste Name war frisch eingemeißelt. Steinstaub rieselte noch. Da stand Jun. Meiner.",
+     "es": "El nombre más nuevo estaba recién tallado. Aún caía polvo de piedra. Decía Jun. El mío.",
+     "fr": "Le nom le plus récent venait d’être gravé. La poussière tombait encore. C’était écrit Jun. Le mien.",
+     "style": "slow, horrified whisper",
+     "cta": true
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "mine"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "id": "music",
+   "audio": "File:Antonin Dvorak - symphony no. 9 in e minor 'from the new world', op. 95 - ii. largo.ogg",
+   "from": 0,
+   "len": 60,
+   "gain": 4.0
+  }
+ ],
+ "hf": {
+  "style": "doku",
+  "custom": "hf_real"
+ },
+ "hf_open": {
+  "tpl": "plain",
+  "name": "hook"
+ },
+ "comic": {
+  "dir": "scripts/comic/ep505",
+  "tag": "LOW TIDE · PART 2",
+  "title_until": "swallowed",
+  "look": "raw",
+  "next": "PART 3",
+  "next_at": "mine+0.9",
+  "events": {
+   "door": [
+    0,
+    "door"
+   ],
+   "swallowed": [
+    0,
+    "swallowed"
+   ],
+   "trapped": [
+    1,
+    "trapped"
+   ],
+   "dry": [
+    1,
+    "dry"
+   ],
+   "names": [
+    2,
+    "names"
+   ],
+   "hundreds": [
+    2,
+    "hundreds"
+   ],
+   "newest": [
+    3,
+    "newest"
+   ],
+   "dust": [
+    3,
+    "dust"
+   ],
+   "said": [
+    3,
+    "said"
+   ],
+   "mine": [
+    3,
+    "mine"
+   ]
+  },
+  "shots": [
+   {
+    "from": 0,
+    "to": "trapped-0.2",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "focus": [
+     [
+      0.5,
+      0.45
+     ],
+     [
+      0.5,
+      0.45
+     ]
+    ],
+    "fx": {
+     "sting": "swallowed"
+    },
+    "vid": "clips/swallow.webm",
+    "rate": 0.5
+   },
+   {
+    "from": "trapped-0.2",
+    "to": "names-0.2",
+    "zoom": [
+     1.0,
+     1.12
+    ],
+    "focus": [
+     [
+      0.5,
+      0.45
+     ],
+     [
+      0.5,
+      0.42
+     ]
+    ],
+    "fx": {},
+    "vid": "clips/hall.webm",
+    "rate": 0.5
+   },
+   {
+    "from": "names-0.2",
+    "to": "newest-0.2",
+    "zoom": [
+     1.0,
+     1.15
+    ],
+    "focus": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.5,
+      0.48
+     ]
+    ],
+    "fx": {},
+    "vid": "clips/names.webm",
+    "rate": 0.5
+   },
+   {
+    "from": "newest-0.2",
+    "to": "end",
+    "zoom": [
+     1.0,
+     1.2
+    ],
+    "focus": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.5,
+      0.5
+     ]
+    ],
+    "fx": {
+     "heartbeat": true,
+     "sign": {
+      "at": "said",
+      "txt": "JUN",
+      "sub": "CARVED TONIGHT",
+      "y": 520
+     },
+     "sting": "mine"
+    },
+    "vid": "clips/fresh.webm",
+    "rate": 0.5
+   }
+  ],
+  "cues": [
+   [
+    "swallowed",
+    0,
+    "boom",
+    0.8
+   ],
+   [
+    "trapped",
+    0,
+    "thump",
+    0.6
+   ],
+   [
+    "names",
+    0,
+    "whoosh",
+    0.5
+   ],
+   [
+    "newest",
+    0,
+    "riser",
+    0.6
+   ],
+   [
+    "said",
+    0,
+    "stamp",
+    0.8
+   ],
+   [
+    "mine",
+    0,
+    "hit",
+    0.9
+   ]
+  ]
+ }
+}

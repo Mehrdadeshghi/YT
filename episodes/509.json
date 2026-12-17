@@ -1,0 +1,332 @@
+{
+ "ep": 509,
+ "title": "YELLOW UMBRELLA · Part 3",
+ "format": "mini-series",
+ "series": "YELLOW UMBRELLA",
+ "channel": "ome",
+ "engine": "hyperframes",
+ "oneAsk": true,
+ "voice": "gemini",
+ "gemini_voice": "Aoede",
+ "gemini_wpm": 150,
+ "speed": 1.0,
+ "mood": "calm",
+ "prog": 0,
+ "langs": [
+  "en",
+  "de",
+  "es",
+  "fr"
+ ],
+ "gemini_style": "soft, wondering teenage girl telling it close to the mic, a little breathless, warm and real",
+ "hook": [],
+ "cta": {
+  "q": "Is Theo a ghost?"
+ },
+ "vo_open": [
+  {
+   "at": 0.15,
+   "text": "The next rain, he was sitting at my bus stop. Real.",
+   "cap": "The next rain, he was sitting at my bus stop. *Real.*",
+   "de": "Beim nächsten Regen saß er an meiner Bushaltestelle. Echt.",
+   "es": "La siguiente lluvia, él estaba sentado en mi parada. De verdad.",
+   "fr": "À la pluie suivante, il était assis à mon arrêt de bus. Pour de vrai.",
+   "style": "breathless, amazed"
+  }
+ ],
+ "scenes": [
+  {
+   "dur": 1.0,
+   "beat": "shy",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "His name was Theo. He blushed when I said hi.",
+     "cap": "His name was *Theo.* He blushed when I said hi.",
+     "de": "Er hieß Theo. Er wurde rot, als ich Hallo sagte.",
+     "es": "Se llamaba Theo. Se sonrojó cuando le dije hola.",
+     "fr": "Il s’appelait Theo. Il a rougi quand j’ai dit salut."
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "shy"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "bus",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "Three years ago, right here, he pushed a girl away from a bus.",
+     "cap": "Three years ago, right here, he *pushed a girl* away from a *bus.*",
+     "de": "Vor drei Jahren, genau hier, hat er ein Mädchen vor einem Bus weggestoßen.",
+     "es": "Hace tres años, justo aquí, apartó a una chica de un autobús.",
+     "fr": "Il y a trois ans, juste ici, il a poussé une fille loin d’un bus."
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "bus"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "me",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "That girl was me. I never saw his face.",
+     "cap": "That girl was *me.* I never saw his *face.*",
+     "de": "Das Mädchen war ich. Ich habe sein Gesicht nie gesehen.",
+     "es": "Esa chica era yo. Nunca vi su cara.",
+     "fr": "Cette fille, c’était moi. Je n’ai jamais vu son visage."
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "me"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "fade",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "Then the rain stopped. And he faded in the middle of a word.",
+     "cap": "Then the rain *stopped.* And he *faded* in the middle of a word.",
+     "de": "Dann hörte der Regen auf. Und er verblasste mitten im Wort.",
+     "es": "Entonces dejó de llover. Y él se desvaneció a mitad de una palabra.",
+     "fr": "Puis la pluie s’est arrêtée. Et il s’est effacé au milieu d’un mot.",
+     "style": "slow, stunned whisper",
+     "cta": true
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "fade"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "id": "music",
+   "audio": "File:Gymnopedie No. 1..ogg",
+   "from": 0,
+   "len": 60,
+   "gain": 4.0
+  }
+ ],
+ "hf": {
+  "style": "doku",
+  "custom": "hf_real"
+ },
+ "hf_open": {
+  "tpl": "plain",
+  "name": "hook"
+ },
+ "comic": {
+  "dir": "scripts/comic/ep509",
+  "tag": "YELLOW UMBRELLA · PART 3",
+  "title_until": "real",
+  "look": "raw",
+  "next": "PART 4",
+  "next_at": "word+0.9",
+  "events": {
+   "stop": [
+    0,
+    "stop"
+   ],
+   "real": [
+    0,
+    "real"
+   ],
+   "theo": [
+    1,
+    "theo"
+   ],
+   "blushed": [
+    1,
+    "blushed"
+   ],
+   "pushed": [
+    2,
+    "pushed"
+   ],
+   "bus": [
+    2,
+    "bus"
+   ],
+   "me": [
+    3,
+    "me"
+   ],
+   "face": [
+    3,
+    "face"
+   ],
+   "stopped": [
+    4,
+    "stopped"
+   ],
+   "faded": [
+    4,
+    "faded"
+   ],
+   "word": [
+    4,
+    "word"
+   ]
+  },
+  "shots": [
+   {
+    "from": 0,
+    "to": "pushed-0.2",
+    "zoom": [
+     1.0,
+     1.12
+    ],
+    "focus": [
+     [
+      0.5,
+      0.42
+     ],
+     [
+      0.5,
+      0.4
+     ]
+    ],
+    "fx": {
+     "rain": [
+      0,
+      0,
+      1,
+      1
+     ]
+    },
+    "vid": "clips/bench.webm",
+    "rate": 0.5
+   },
+   {
+    "from": "pushed-0.2",
+    "to": "me-0.2",
+    "zoom": [
+     1.0,
+     1.15
+    ],
+    "focus": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.5,
+      0.5
+     ]
+    ],
+    "fx": {
+     "rain": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "sting": "bus"
+    },
+    "vid": "clips/flashback.webm",
+    "rate": 0.5
+   },
+   {
+    "from": "me-0.2",
+    "to": "stopped-0.2",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "focus": [
+     [
+      0.5,
+      0.42
+     ],
+     [
+      0.5,
+      0.4
+     ]
+    ],
+    "fx": {
+     "rain": [
+      0,
+      0,
+      1,
+      1
+     ]
+    },
+    "vid": "clips/ivy.webm",
+    "rate": 0.5
+   },
+   {
+    "from": "stopped-0.2",
+    "to": "end",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "focus": [
+     [
+      0.5,
+      0.45
+     ],
+     [
+      0.5,
+      0.45
+     ]
+    ],
+    "fx": {
+     "glitch": "faded"
+    },
+    "vid": "clips/fade.webm",
+    "rate": 0.5
+   }
+  ],
+  "cues": [
+   [
+    "stop",
+    0,
+    "ding",
+    0.5
+   ],
+   [
+    "blushed",
+    0,
+    "paper",
+    0.4
+   ],
+   [
+    "bus",
+    0,
+    "whoosh",
+    0.9
+   ],
+   [
+    "me",
+    0,
+    "hit",
+    0.7
+   ],
+   [
+    "stopped",
+    0,
+    "riser",
+    0.6
+   ],
+   [
+    "faded",
+    0,
+    "glitch",
+    0.8
+   ]
+  ]
+ }
+}

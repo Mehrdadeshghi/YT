@@ -1,0 +1,36 @@
+{
+ "clips": [
+  {
+   "name": "bench",
+   "image_prompt": "2D hand-drawn anime style illustration, soft rainy city light, warm and muted colours, soft film grain, a 17-year-old boy with short sandy-blond hair, freckles and a long grey scarf sitting on a rainy bus stop bench, shy smile, medium close-up, soft grey light, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, soft rainy city light, warm and muted colours, soft film grain. a 17-year-old boy with short sandy-blond hair, freckles and a long grey scarf looks up and gives a shy little wave, rain pours down behind the shelter, camera slowly pushes in Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  },
+  {
+   "name": "flashback",
+   "image_prompt": "2D hand-drawn anime style illustration, soft rainy city light, warm and muted colours, soft film grain, bright bus headlights rushing through heavy rain, a 17-year-old boy with short sandy-blond hair, freckles and a long grey scarf shoving a girl back onto the pavement, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, soft rainy city light, warm and muted colours, soft film grain. the bus speeds past in a spray of water, a 17-year-old boy with short sandy-blond hair, freckles and a long grey scarf stumbles forward, rain streaks sideways, camera shakes Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  },
+  {
+   "name": "ivy",
+   "image_prompt": "2D hand-drawn anime style illustration, soft rainy city light, warm and muted colours, soft film grain, a 17-year-old girl with long wavy auburn hair, a cream knitted beanie and a navy duffle coat at a rainy bus stop, hand over her mouth, eyes full of tears, medium close-up, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, soft rainy city light, warm and muted colours, soft film grain. a 17-year-old girl with long wavy auburn hair, a cream knitted beanie and a navy duffle coat slowly lowers her hand, a tear rolls down her cheek, rain falls behind her Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  },
+  {
+   "name": "fade",
+   "image_prompt": "2D hand-drawn anime style illustration, soft rainy city light, warm and muted colours, soft film grain, a 17-year-old boy with short sandy-blond hair, freckles and a long grey scarf half transparent on a wet bus stop bench, sunlight breaking through clouds, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, soft rainy city light, warm and muted colours, soft film grain. the rain stops, sunlight sweeps across the wet bench, a 17-year-old boy with short sandy-blond hair, freckles and a long grey scarf fades and turns see-through, camera still Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  }
+ ]
+}

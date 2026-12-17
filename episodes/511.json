@@ -1,0 +1,316 @@
+{
+ "ep": 511,
+ "title": "LOW TIDE · Part 4",
+ "format": "mini-series",
+ "series": "LOW TIDE",
+ "channel": "ome",
+ "engine": "hyperframes",
+ "oneAsk": true,
+ "voice": "gemini",
+ "gemini_voice": "Puck",
+ "gemini_wpm": 150,
+ "speed": 1.0,
+ "mood": "calm",
+ "prog": 0,
+ "langs": [
+  "en",
+  "de",
+  "es",
+  "fr"
+ ],
+ "gemini_style": "excited, breathless teenage boy telling it fast, close to the mic, wonder turning into fear",
+ "hook": [],
+ "cta": {
+  "q": "Does Ada stay down there?"
+ },
+ "vo_open": [
+  {
+   "at": 0.15,
+   "text": "Down here, time stands still. That's how he survived.",
+   "cap": "Down here, time stands *still.* That's how he *survived.*",
+   "de": "Hier unten steht die Zeit still. So hat er überlebt.",
+   "es": "Aquí abajo, el tiempo se detiene. Así sobrevivió.",
+   "fr": "Ici, en bas, le temps s’arrête. C’est comme ça qu’il a survécu.",
+   "style": "hushed, then fast"
+  }
+ ],
+ "scenes": [
+  {
+   "dur": 1.0,
+   "beat": "stairs",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "Then the water drained. The stairs were back. We ran for the door.",
+     "cap": "Then the water *drained.* The stairs were *back.* We ran for the door.",
+     "de": "Dann lief das Wasser ab. Die Treppe war wieder da. Wir rannten zur Tür.",
+     "es": "Entonces el agua se fue. La escalera había vuelto. Corrimos hacia la puerta.",
+     "fr": "Puis l’eau s’est retirée. L’escalier était revenu. Nous avons couru vers la porte."
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "stairs"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "rule",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "He grabbed my arm. The door only lets out as many as came in.",
+     "cap": "He *grabbed* my arm. The door only lets out as many as *came in.*",
+     "de": "Er packte meinen Arm. Die Tür lässt nur so viele hinaus, wie mit dieser Flut hereinkamen.",
+     "es": "Me agarró del brazo. La puerta solo deja salir a tantos como entraron en esa marea.",
+     "fr": "Il m’a attrapé le bras. La porte ne laisse sortir que ceux qui sont entrés avec cette marée."
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "rule"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "math",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "Two came in. Three want out. One stays, with the compass.",
+     "cap": "*Two* came in. *Three* want out. One *stays,* with the compass.",
+     "de": "Zwei kamen herein. Drei wollen hinaus. Einer bleibt, mit dem Kompass.",
+     "es": "Entraron dos. Tres quieren salir. Uno se queda, con la brújula.",
+     "fr": "Deux sont entrés. Trois veulent sortir. L’un reste, avec la boussole."
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "math"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "ada",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "Ada ripped the compass off my neck. And stepped back from the door.",
+     "cap": "Ada *ripped* the compass off my neck. And stepped *back* from the door.",
+     "de": "Ada riss mir den Kompass vom Hals. Und trat von der Tür zurück.",
+     "es": "Ada me arrancó la brújula del cuello. Y se apartó de la puerta.",
+     "fr": "Ada m’a arraché la boussole du cou. Et a reculé loin de la porte.",
+     "style": "slow, shocked",
+     "cta": true
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "ada"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "id": "music",
+   "audio": "File:Antonin Dvorak - symphony no. 9 in e minor 'from the new world', op. 95 - ii. largo.ogg",
+   "from": 0,
+   "len": 60,
+   "gain": 4.0
+  }
+ ],
+ "hf": {
+  "style": "doku",
+  "custom": "hf_real"
+ },
+ "hf_open": {
+  "tpl": "plain",
+  "name": "hook"
+ },
+ "comic": {
+  "dir": "scripts/comic/ep511",
+  "tag": "LOW TIDE · PART 4",
+  "title_until": "survived",
+  "look": "raw",
+  "next": "PART 5",
+  "next_at": "door+0.9",
+  "events": {
+   "still": [
+    0,
+    "still"
+   ],
+   "survived": [
+    0,
+    "survived"
+   ],
+   "drained": [
+    1,
+    "drained"
+   ],
+   "ran": [
+    1,
+    "ran"
+   ],
+   "grabbed": [
+    2,
+    "grabbed"
+   ],
+   "stays": [
+    3,
+    "stays"
+   ],
+   "ripped": [
+    4,
+    "ripped"
+   ],
+   "stepped": [
+    4,
+    "stepped"
+   ],
+   "door": [
+    4,
+    "door"
+   ]
+  },
+  "shots": [
+   {
+    "from": 0,
+    "to": "drained-0.2",
+    "zoom": [
+     1.0,
+     1.12
+    ],
+    "focus": [
+     [
+      0.5,
+      0.45
+     ],
+     [
+      0.5,
+      0.42
+     ]
+    ],
+    "fx": {},
+    "vid": "clips/still.webm",
+    "rate": 0.5
+   },
+   {
+    "from": "drained-0.2",
+    "to": "grabbed-0.2",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "focus": [
+     [
+      0.5,
+      0.45
+     ],
+     [
+      0.5,
+      0.45
+     ]
+    ],
+    "fx": {},
+    "vid": "clips/stairs.webm",
+    "rate": 0.5
+   },
+   {
+    "from": "grabbed-0.2",
+    "to": "ripped-0.2",
+    "zoom": [
+     1.0,
+     1.12
+    ],
+    "focus": [
+     [
+      0.5,
+      0.45
+     ],
+     [
+      0.5,
+      0.45
+     ]
+    ],
+    "fx": {
+     "sign": {
+      "at": "stays",
+      "txt": "ONE STAYS",
+      "sub": "2 CAME IN · 3 WANT OUT",
+      "y": 1500
+     }
+    },
+    "vid": "clips/grab.webm",
+    "rate": 0.5
+   },
+   {
+    "from": "ripped-0.2",
+    "to": "end",
+    "zoom": [
+     1.0,
+     1.15
+    ],
+    "focus": [
+     [
+      0.5,
+      0.45
+     ],
+     [
+      0.5,
+      0.45
+     ]
+    ],
+    "fx": {
+     "heartbeat": true,
+     "sting": "door"
+    },
+    "vid": "clips/ada.webm",
+    "rate": 0.5
+   }
+  ],
+  "cues": [
+   [
+    "survived",
+    0,
+    "hit",
+    0.7
+   ],
+   [
+    "drained",
+    0,
+    "whoosh",
+    0.6
+   ],
+   [
+    "ran",
+    0,
+    "riser",
+    0.5
+   ],
+   [
+    "grabbed",
+    0,
+    "thump",
+    0.8
+   ],
+   [
+    "stays",
+    0,
+    "stamp",
+    0.8
+   ],
+   [
+    "ripped",
+    0,
+    "crack",
+    0.8
+   ],
+   [
+    "door",
+    0,
+    "boom",
+    0.9
+   ]
+  ]
+ }
+}

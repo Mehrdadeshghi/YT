@@ -1,0 +1,36 @@
+{
+ "clips": [
+  {
+   "name": "both",
+   "image_prompt": "2D hand-drawn anime style illustration, cinematic moody lighting, muted colours, soft film grain, an old boxy instant camera held up at arm's length by a 17-year-old girl with a short black bob haircut, round glasses and an oversized mustard-yellow sweater, a tall figure in a long dark grey raincoat with the hood up, face hidden in deep shadow standing close behind her, dark attic at night, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, cinematic moody lighting, muted colours, soft film grain. a 17-year-old girl with a short black bob haircut, round glasses and an oversized mustard-yellow sweater presses the shutter, a bright camera flash lights up the attic, a tall figure in a long dark grey raincoat with the hood up, face hidden in deep shadow stands still behind her, dust floats Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  },
+  {
+   "name": "future",
+   "image_prompt": "2D hand-drawn anime style illustration, cinematic moody lighting, muted colours, soft film grain, an instant photo lying on a wooden attic floor, the photo shows a smashed camera on floorboards, moonlight, close-up, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, cinematic moody lighting, muted colours, soft film grain. moonlight flickers over the photo, dust floats in the light, camera slowly pushes in Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  },
+  {
+   "name": "smash",
+   "image_prompt": "2D hand-drawn anime style illustration, cinematic moody lighting, muted colours, soft film grain, an old boxy instant camera smashing on a wooden attic floor, broken pieces flying, a 17-year-old girl with a short black bob haircut, round glasses and an oversized mustard-yellow sweater kneeling above it, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, cinematic moody lighting, muted colours, soft film grain. a 17-year-old girl with a short black bob haircut, round glasses and an oversized mustard-yellow sweater slams the camera down onto the floor, plastic pieces and glass fly, dust bursts up, the camera shakes Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  },
+  {
+   "name": "last",
+   "image_prompt": "2D hand-drawn anime style illustration, cinematic moody lighting, muted colours, soft film grain, a broken instant camera on a wooden attic floor with a new photo sliding out, an empty ladder in the open hatch behind, moonlight, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, cinematic moody lighting, muted colours, soft film grain. a new photo slowly slides out of the broken camera, moonlight flickers, dust floats, camera slowly pushes in Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  }
+ ]
+}

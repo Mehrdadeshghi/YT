@@ -20,7 +20,7 @@ slot = `{"current": "<slug>" or null, "series": "<TITLE>", "genre": "...", "part
    - request older than 10 h, no issue, no ledger entry → the render failed: re-add `requests/series/<prev>.txt` (see step 5) instead of a
      new part. If it already failed twice (two re-adds in git log), simplify that part (3 shots, one `still`) before re-adding; never skip
      a part, the story must stay in order.
-3. A slot with `current: null` (or whose series just had its finale): start a NEW series there (see "New series"), genre different from
+3. A slot with `current: null`, or whose finale is already in `uploads/youtube_ome.json` (not just written): start a NEW series there (see "New series"), genre different from
    the two other running series and from the last ended one.
 4. Per part: write `series/<slug>/<ep>.json` (format below; `ep` = `next_ep`, then `next_ep + 1`), run
    `python3 scripts/series_ep.py series/<slug>/<ep>.json` and fix every error. Update the bible (one line: reveal + cliffhanger) and the slot.

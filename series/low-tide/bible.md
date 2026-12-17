@@ -20,3 +20,6 @@ seabed. Jun and his best friend Ada run out to it and find a door at the bottom,
 
 **Published parts:**
 - #502 Part 1: sea gone two miles, stone staircase into the seabed; door at the bottom with fresh bare footprints going in; Jun's compass points at the door; the sea starts coming back. ?: Through the door, or back to the beach?
+- #505 Part 2: through the door, the sea swallows the stairs — trapped; a dry stone hall under the sea, walls carved with names of islanders lost at sea; the newest name is freshly carved: JUN. ?: Who carved Jun's name?
+- #508 Part 3: a lantern comes out of the dark, the man holds a chisel — the lighthouse keeper who vanished forty years ago; the compass is his, lost the night he came down; he hasn't aged a single day. ?: How did he survive 40 years down there?
+- #511 Part 4: time stands still down here; next low tide the stairs return, but the keeper grabs Jun: the door lets out only as many as came in on that tide — two came in, three want out, one stays with the compass; Ada rips the compass off Jun's neck and steps back. ?: Does Ada stay down there?

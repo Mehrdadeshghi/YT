@@ -24,3 +24,6 @@ the future. The first photo shows a hooded stranger in a dark raincoat standing 
 **Published parts:**
 - #500 Part 1: photo with the stranger behind Mia, dated 11 PM tonight; window photo comes out smashed; camera clicks by itself → front door wide open. ?: Who is coming in one hour?
 - #501 Part 2: Mia barricades the front door; next photo shows the stranger already inside, climbing the attic ladder — he wants the camera, not her. Scratched under the camera: grandma's name (EVELYN) and "HIDE." ?: Why does he want grandma's camera?
+- #504 Part 3: Mia photographs the stranger through the attic hatch; the photo, one hour ahead, shows the hood down: it is grandma, buried last winter. She looks up at the hatch and says Mia's name. ?: How is grandma alive?
+- #507 Part 4: camera bag holds grandma's old photos of a house on fire, back says "I CHANGED THIS HOUR. I GOT OUT." The stranger is the grandma who didn't get out; if she undoes that hour, Mia is never born — and she is already climbing. ?: Should Mia give her the camera?
+- #510 Part 5 (finale): Mia photographs herself with the stranger; one hour ahead the stranger is gone and the camera lies smashed, so Mia smashes it herself; the ladder is empty. Small hook: the broken camera clicks and one more photo slides out. ?: What's on the last photo? (season 2?)

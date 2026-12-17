@@ -1,0 +1,36 @@
+{
+ "clips": [
+  {
+   "name": "still",
+   "image_prompt": "2D hand-drawn anime style illustration, cinematic moonlit lighting, deep blue and silver colours, soft film grain, dust frozen in mid-air around an old man with a white beard, a black wool peacoat and an old brass lantern sitting on a stone floor, old brass lantern beside him, dark stone hall, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, cinematic moonlit lighting, deep blue and silver colours, soft film grain. dust hangs frozen in the air, the lantern flame barely moves, an old man with a white beard, a black wool peacoat and an old brass lantern breathes slowly and lifts his head, camera slowly pushes in Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  },
+  {
+   "name": "stairs",
+   "image_prompt": "2D hand-drawn anime style illustration, cinematic moonlit lighting, deep blue and silver colours, soft film grain, a 15-year-old boy with messy black hair, a yellow rain jacket and a brass compass on a chain around his neck and a 16-year-old girl with long red braids, a thick blue fisherman sweater and a headlamp running up wet stone steps toward moonlight, seawater draining around their feet, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, cinematic moonlit lighting, deep blue and silver colours, soft film grain. a 15-year-old boy with messy black hair, a yellow rain jacket and a brass compass on a chain around his neck and a 16-year-old girl with long red braids, a thick blue fisherman sweater and a headlamp run up the wet steps toward the camera, seawater drains and splashes around their feet, moonlight above Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  },
+  {
+   "name": "grab",
+   "image_prompt": "2D hand-drawn anime style illustration, cinematic moonlit lighting, deep blue and silver colours, soft film grain, an old man with a white beard, a black wool peacoat and an old brass lantern's hand gripping a 15-year-old boy with messy black hair, a yellow rain jacket and a brass compass on a chain around his neck's arm at an old stone doorway, lantern light, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, cinematic moonlit lighting, deep blue and silver colours, soft film grain. an old man with a white beard, a black wool peacoat and an old brass lantern's hand grips a 15-year-old boy with messy black hair, a yellow rain jacket and a brass compass on a chain around his neck's arm and pulls him back, the lantern swings, shadows sway across the doorway Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  },
+  {
+   "name": "ada",
+   "image_prompt": "2D hand-drawn anime style illustration, cinematic moonlit lighting, deep blue and silver colours, soft film grain, a brass compass on a chain clutched in a 16-year-old girl with long red braids, a thick blue fisherman sweater and a headlamp's fist, a 16-year-old girl with long red braids, a thick blue fisherman sweater and a headlamp stepping back into the dark, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, cinematic moonlit lighting, deep blue and silver colours, soft film grain. a 16-year-old girl with long red braids, a thick blue fisherman sweater and a headlamp yanks the compass chain tight in her fist and steps back into the dark, her braids swing, her headlamp beam shakes Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  }
+ ]
+}

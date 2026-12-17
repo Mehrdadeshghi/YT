@@ -1,0 +1,36 @@
+{
+ "clips": [
+  {
+   "name": "hatch",
+   "image_prompt": "2D hand-drawn anime style illustration, cinematic moody lighting, muted colours, soft film grain, an old boxy instant camera pointed down through an open attic hatch by a 17-year-old girl with a short black bob haircut, round glasses and an oversized mustard-yellow sweater, dark hallway below, night, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, cinematic moody lighting, muted colours, soft film grain. a 17-year-old girl with a short black bob haircut, round glasses and an oversized mustard-yellow sweater leans over the hatch and presses the shutter, a bright camera flash lights the dark hallway below, dust floats, camera still Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  },
+  {
+   "name": "reveal",
+   "image_prompt": "2D hand-drawn anime style illustration, cinematic moody lighting, muted colours, soft film grain, an instant photo held in a 17-year-old girl with a short black bob haircut, round glasses and an oversized mustard-yellow sweater's trembling hands, the photo shows a small elderly woman with silver hair in a bun and a green cardigan on a wooden ladder, dim attic at night, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, cinematic moody lighting, muted colours, soft film grain. a 17-year-old girl with a short black bob haircut, round glasses and an oversized mustard-yellow sweater's hands tremble as she lifts the instant photo closer, the lamp light flickers over it, camera slowly pushes in Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  },
+  {
+   "name": "shock",
+   "image_prompt": "2D hand-drawn anime style illustration, cinematic moody lighting, muted colours, soft film grain, a 17-year-old girl with a short black bob haircut, round glasses and an oversized mustard-yellow sweater covering her mouth with both hands in shock, dim attic at night, rain on a small round window behind her, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, cinematic moody lighting, muted colours, soft film grain. a 17-year-old girl with a short black bob haircut, round glasses and an oversized mustard-yellow sweater steps back and presses her hands to her mouth, her shoulders shake, rain streams down the round window behind her, camera still Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  },
+  {
+   "name": "lookup",
+   "image_prompt": "2D hand-drawn anime style illustration, cinematic moody lighting, muted colours, soft film grain, a tall figure in a long dark grey raincoat with the hood up, face hidden in deep shadow at the bottom of a wooden attic ladder looking straight up, seen from above through a hatch, dark hallway, moonlight, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, cinematic moody lighting, muted colours, soft film grain. a tall figure in a long dark grey raincoat with the hood up, face hidden in deep shadow slowly lifts the hooded head up toward the hatch, water drips from the raincoat, moonlight flickers, camera slowly pushes in Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  }
+ ]
+}

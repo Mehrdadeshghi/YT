@@ -1,0 +1,28 @@
+{
+ "clips": [
+  {
+   "name": "bag",
+   "image_prompt": "2D hand-drawn anime style illustration, cinematic moody lighting, muted colours, soft film grain, old instant photos spilling from a worn leather camera bag in a 17-year-old girl with a short black bob haircut, round glasses and an oversized mustard-yellow sweater's hands, the top photo shows a burning house at night, dim attic, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, cinematic moody lighting, muted colours, soft film grain. a 17-year-old girl with a short black bob haircut, round glasses and an oversized mustard-yellow sweater pulls the photos out of the bag, they slide onto the wooden floor, the lamp light flickers, camera slowly pushes in Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  },
+  {
+   "name": "note",
+   "image_prompt": "2D hand-drawn anime style illustration, cinematic moody lighting, muted colours, soft film grain, the back of an old instant photo with faded handwriting, held in a 17-year-old girl with a short black bob haircut, round glasses and an oversized mustard-yellow sweater's fingers, warm desk lamp light, close-up, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, cinematic moody lighting, muted colours, soft film grain. a 17-year-old girl with a short black bob haircut, round glasses and an oversized mustard-yellow sweater's fingers tilt the photo toward the lamp, dust floats in the light, camera slowly pushes in Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  },
+  {
+   "name": "climb",
+   "image_prompt": "2D hand-drawn anime style illustration, cinematic moody lighting, muted colours, soft film grain, a tall figure in a long dark grey raincoat with the hood up, face hidden in deep shadow climbing a wooden attic ladder toward an open hatch, seen from above, dark hallway, moonlight, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, cinematic moody lighting, muted colours, soft film grain. a tall figure in a long dark grey raincoat with the hood up, face hidden in deep shadow climbs up the ladder rung by rung toward the hatch, water drips from the raincoat, moonlight flickers, camera still Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  }
+ ]
+}

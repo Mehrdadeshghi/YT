@@ -1,0 +1,36 @@
+{
+ "clips": [
+  {
+   "name": "door",
+   "image_prompt": "2D hand-drawn anime style illustration, soft rainy city light, warm and muted colours, soft film grain, a dusty bookshop door swinging open under a 17-year-old girl with long wavy auburn hair, a cream knitted beanie and a navy duffle coat's hand, dark shop inside, rainy street behind her, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, soft rainy city light, warm and muted colours, soft film grain. a 17-year-old girl with long wavy auburn hair, a cream knitted beanie and a navy duffle coat pushes the door and it swings slowly open, rain falls behind her, dust drifts in the doorway, camera slowly pushes in Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  },
+  {
+   "name": "walls",
+   "image_prompt": "2D hand-drawn anime style illustration, soft rainy city light, warm and muted colours, soft film grain, hundreds of pencil drawings pinned on bookshop walls, a 17-year-old girl with long wavy auburn hair, a cream knitted beanie and a navy duffle coat walking past them, dim lamp light, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, soft rainy city light, warm and muted colours, soft film grain. a 17-year-old girl with long wavy auburn hair, a cream knitted beanie and a navy duffle coat walks slowly along the wall of drawings, loose papers flutter, dust floats in the lamp light, camera tracks with her Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  },
+  {
+   "name": "note",
+   "image_prompt": "2D hand-drawn anime style illustration, soft rainy city light, warm and muted colours, soft film grain, a small handwritten note on a dusty shop counter, a 17-year-old girl with long wavy auburn hair, a cream knitted beanie and a navy duffle coat's hand picking it up, soft lamp light, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, soft rainy city light, warm and muted colours, soft film grain. a 17-year-old girl with long wavy auburn hair, a cream knitted beanie and a navy duffle coat's fingers lift the note off the counter, the wet ink glistens, dust drifts in the lamp light Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  },
+  {
+   "name": "sky",
+   "image_prompt": "2D hand-drawn anime style illustration, soft rainy city light, warm and muted colours, soft film grain, a 17-year-old girl with long wavy auburn hair, a cream knitted beanie and a navy duffle coat at a dusty bookshop window looking up at grey rain clouds, medium close-up, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, soft rainy city light, warm and muted colours, soft film grain. a 17-year-old girl with long wavy auburn hair, a cream knitted beanie and a navy duffle coat presses her hand to the glass, grey clouds drift over the street, first raindrops hit the window Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  }
+ ]
+}

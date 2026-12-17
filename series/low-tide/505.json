@@ -1,0 +1,245 @@
+{
+ "ep": 505,
+ "series": "LOW TIDE",
+ "slug": "low-tide",
+ "part": 2,
+ "parts": 5,
+ "genre": "adventure",
+ "voice": "Puck",
+ "voice_style": "excited, breathless teenage boy telling it fast, close to the mic, wonder turning into fear",
+ "wpm": 150,
+ "music": "File:Antonin Dvorak - symphony no. 9 in e minor 'from the new world', op. 95 - ii. largo.ogg",
+ "music_from": 0,
+ "music_gain": 4.0,
+ "music_credit": "Antonín Dvořák, Symphony No. 9 \"From the New World\", II. Largo (public domain recording)",
+ "style": "2D hand-drawn anime style illustration, cinematic moonlit lighting, deep blue and silver colours, soft film grain",
+ "chars": {
+  "jun": "a 15-year-old boy with messy black hair, a yellow rain jacket and a brass compass on a chain around his neck",
+  "ada": "a 16-year-old girl with long red braids, a thick blue fisherman sweater and a headlamp"
+ },
+ "title": "The sea closed the stairs. The wall had MY name on it 🌊 (Part 2)",
+ "alt": "LOW TIDE · Part 2: The hall of names #shorts",
+ "title_de": "Das Meer schloss die Treppe. An der Wand stand MEIN Name 🌊 (Teil 2)",
+ "title_es": "El mar cerró la escalera. En la pared estaba MI nombre 🌊 (Parte 2)",
+ "title_fr": "La mer a refermé l’escalier. Sur le mur, il y avait MON nom 🌊 (Partie 2)",
+ "desc": "Jun and Ada run through the door just as the sea swallows the staircase. They are trapped under the seabed, in a dry stone hall whose walls are carved with the names of islanders lost at sea. The newest name is still fresh, stone dust falling. It says JUN.",
+ "q": "Who carved Jun's name?",
+ "pin": "Who carved Jun's name? 🌊 Part 3 tomorrow.",
+ "open": {
+  "text": "We went through the door. Behind us, the sea swallowed the stairs.",
+  "cap": "We went through the *door.* Behind us, the sea *swallowed* the stairs.",
+  "de": "Wir gingen durch die Tür. Hinter uns verschluckte das Meer die Treppe.",
+  "es": "Cruzamos la puerta. Detrás de nosotros, el mar se tragó la escalera.",
+  "fr": "Nous avons franchi la porte. Derrière nous, la mer a avalé l’escalier.",
+  "style": "breathless, fast, scared"
+ },
+ "scenes": [
+  {
+   "beat": "trapped",
+   "text": "We were trapped. But inside it was dry. A stone hall, under the sea.",
+   "cap": "We were *trapped.* But inside it was *dry.* A stone hall, under the sea.",
+   "de": "Wir saßen fest. Aber drinnen war es trocken. Eine Halle aus Stein, unter dem Meer.",
+   "es": "Estábamos atrapados. Pero dentro estaba seco. Una sala de piedra, bajo el mar.",
+   "fr": "Nous étions piégés. Mais dedans, c’était sec. Une salle de pierre, sous la mer."
+  },
+  {
+   "beat": "names",
+   "text": "The walls were covered in names. Islanders lost at sea. Hundreds.",
+   "cap": "The walls were covered in *names.* Islanders *lost at sea.* Hundreds.",
+   "de": "Die Wände waren voller Namen. Inselbewohner, die auf See geblieben waren. Hunderte.",
+   "es": "Las paredes estaban cubiertas de nombres. Isleños perdidos en el mar. Cientos.",
+   "fr": "Les murs étaient couverts de noms. Des insulaires disparus en mer. Des centaines."
+  },
+  {
+   "beat": "mine",
+   "text": "The newest name was carved fresh. Stone dust still falling. It said Jun. Mine.",
+   "cap": "The *newest* name was carved fresh. Stone dust still falling. It said *JUN.* Mine.",
+   "de": "Der neueste Name war frisch eingemeißelt. Steinstaub rieselte noch. Da stand Jun. Meiner.",
+   "es": "El nombre más nuevo estaba recién tallado. Aún caía polvo de piedra. Decía Jun. El mío.",
+   "fr": "Le nom le plus récent venait d’être gravé. La poussière tombait encore. C’était écrit Jun. Le mien.",
+   "style": "slow, horrified whisper"
+  }
+ ],
+ "events": {
+  "door": [
+   0,
+   "door"
+  ],
+  "swallowed": [
+   0,
+   "swallowed"
+  ],
+  "trapped": [
+   1,
+   "trapped"
+  ],
+  "dry": [
+   1,
+   "dry"
+  ],
+  "names": [
+   2,
+   "names"
+  ],
+  "hundreds": [
+   2,
+   "hundreds"
+  ],
+  "newest": [
+   3,
+   "newest"
+  ],
+  "dust": [
+   3,
+   "dust"
+  ],
+  "said": [
+   3,
+   "said"
+  ],
+  "mine": [
+   3,
+   "mine"
+  ]
+ },
+ "until": "swallowed",
+ "end": "mine+0.9",
+ "shots": [
+  {
+   "name": "swallow",
+   "from": 0,
+   "to": "trapped-0.2",
+   "draw": "seawater pouring down old stone steps behind {jun} running through a stone doorway toward the camera, moonlight, spray",
+   "move": "{jun} runs through the doorway toward the camera, seawater rushes down the steps behind him and floods over the stairs, spray flies, camera tracks back",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "focus": [
+    [
+     0.5,
+     0.45
+    ],
+    [
+     0.5,
+     0.45
+    ]
+   ],
+   "fx": {
+    "sting": "swallowed"
+   }
+  },
+  {
+   "name": "hall",
+   "from": "trapped-0.2",
+   "to": "names-0.2",
+   "draw": "a vast dry stone hall under the sea, {ada} walking in with her headlamp beam cutting the dark, carved walls, deep blue shadows",
+   "move": "{ada} walks slowly forward, her headlamp beam sweeps across the dark walls, dust floats in the light, camera slowly pushes in",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "focus": [
+    [
+     0.5,
+     0.45
+    ],
+    [
+     0.5,
+     0.42
+    ]
+   ]
+  },
+  {
+   "name": "names",
+   "from": "names-0.2",
+   "to": "newest-0.2",
+   "draw": "a stone wall carved with hundreds of names, {jun}'s hand sliding over the letters, headlamp light, close-up",
+   "move": "{jun}'s fingers slide slowly over the carved letters, headlamp light moves across the wall, dust trickles down",
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "focus": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.48
+    ]
+   ]
+  },
+  {
+   "name": "fresh",
+   "from": "newest-0.2",
+   "to": "end",
+   "draw": "freshly carved letters in a stone wall with pale stone dust falling from them, headlamp light, close-up",
+   "move": "pale stone dust trickles from the fresh letters, small chips fall, the headlamp beam trembles, camera slowly pushes in",
+   "zoom": [
+    1.0,
+    1.2
+   ],
+   "focus": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "fx": {
+    "heartbeat": true,
+    "sign": {
+     "at": "said",
+     "txt": "JUN",
+     "sub": "CARVED TONIGHT",
+     "y": 520
+    },
+    "sting": "mine"
+   }
+  }
+ ],
+ "cues": [
+  [
+   "swallowed",
+   0,
+   "boom",
+   0.8
+  ],
+  [
+   "trapped",
+   0,
+   "thump",
+   0.6
+  ],
+  [
+   "names",
+   0,
+   "whoosh",
+   0.5
+  ],
+  [
+   "newest",
+   0,
+   "riser",
+   0.6
+  ],
+  [
+   "said",
+   0,
+   "stamp",
+   0.8
+  ],
+  [
+   "mine",
+   0,
+   "hit",
+   0.9
+  ]
+ ],
+ "tags": "#shorts #story #animation #adventure"
+}

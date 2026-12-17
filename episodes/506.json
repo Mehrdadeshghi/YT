@@ -1,0 +1,338 @@
+{
+ "ep": 506,
+ "title": "YELLOW UMBRELLA · Part 2",
+ "format": "mini-series",
+ "series": "YELLOW UMBRELLA",
+ "channel": "ome",
+ "engine": "hyperframes",
+ "oneAsk": true,
+ "voice": "gemini",
+ "gemini_voice": "Aoede",
+ "gemini_wpm": 150,
+ "speed": 1.0,
+ "mood": "calm",
+ "prog": 0,
+ "langs": [
+  "en",
+  "de",
+  "es",
+  "fr"
+ ],
+ "gemini_style": "soft, wondering teenage girl telling it close to the mic, a little breathless, warm and real",
+ "hook": [],
+ "cta": {
+  "q": "Why can he only come when it rains?"
+ },
+ "vo_open": [
+  {
+   "at": 0.15,
+   "text": "I crossed the street. The bookshop door was unlocked.",
+   "cap": "I crossed the street. The bookshop door was *unlocked.*",
+   "de": "Ich ging über die Straße. Die Tür der Buchhandlung war offen.",
+   "es": "Crucé la calle. La puerta de la librería no estaba cerrada.",
+   "fr": "J’ai traversé la rue. La porte de la librairie n’était pas fermée.",
+   "style": "quick, nervous, hushed"
+  }
+ ],
+ "scenes": [
+  {
+   "dur": 1.0,
+   "beat": "drawings",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "Inside, hundreds of drawings. All of me. At my bus stop.",
+     "cap": "Inside, *hundreds of drawings.* All of *me.* At my bus stop.",
+     "de": "Drinnen Hunderte Zeichnungen. Alle von mir. An meiner Bushaltestelle.",
+     "es": "Dentro, cientos de dibujos. Todos de mí. En mi parada.",
+     "fr": "À l’intérieur, des centaines de dessins. Tous de moi. À mon arrêt de bus."
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "drawings"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "dated",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "One for every rainy day. Each one dated.",
+     "cap": "One for every *rainy day.* Each one *dated.*",
+     "de": "Eine für jeden Regentag. Jede mit Datum.",
+     "es": "Uno por cada día de lluvia. Cada uno con fecha.",
+     "fr": "Un pour chaque jour de pluie. Chacun daté."
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "dated"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "note",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "On the counter, a note. The ink still wet.",
+     "cap": "On the counter, a *note.* The ink still *wet.*",
+     "de": "Auf der Theke ein Zettel. Die Tinte noch feucht.",
+     "es": "En el mostrador, una nota. La tinta aún húmeda.",
+     "fr": "Sur le comptoir, un mot. L’encre encore humide."
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "note"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "rain",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "It said: wait for the rain. Why can he only come when it rains?",
+     "cap": "It said: *wait for the rain.* Why can he only come when it *rains?*",
+     "de": "Darauf stand: Warte auf den Regen. Warum kann er nur kommen, wenn es regnet?",
+     "es": "Decía: espera a la lluvia. ¿Por qué solo puede venir cuando llueve?",
+     "fr": "Il disait : attends la pluie. Pourquoi ne peut-il venir que quand il pleut ?",
+     "style": "slow, wondering whisper",
+     "cta": true
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "rain"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "id": "music",
+   "audio": "File:Gymnopedie No. 1..ogg",
+   "from": 0,
+   "len": 60,
+   "gain": 4.0
+  }
+ ],
+ "hf": {
+  "style": "doku",
+  "custom": "hf_real"
+ },
+ "hf_open": {
+  "tpl": "plain",
+  "name": "hook"
+ },
+ "comic": {
+  "dir": "scripts/comic/ep506",
+  "tag": "YELLOW UMBRELLA · PART 2",
+  "title_until": "unlocked",
+  "look": "raw",
+  "next": "PART 3",
+  "next_at": "rains+0.9",
+  "events": {
+   "door": [
+    0,
+    "door"
+   ],
+   "unlocked": [
+    0,
+    "unlocked"
+   ],
+   "drawings": [
+    1,
+    "drawings"
+   ],
+   "me": [
+    1,
+    "me"
+   ],
+   "rainy": [
+    2,
+    "rainy"
+   ],
+   "dated": [
+    2,
+    "dated"
+   ],
+   "counter": [
+    3,
+    "counter"
+   ],
+   "wet": [
+    3,
+    "wet"
+   ],
+   "wait": [
+    4,
+    "wait"
+   ],
+   "why": [
+    4,
+    "why"
+   ],
+   "rains": [
+    4,
+    "rains"
+   ]
+  },
+  "shots": [
+   {
+    "from": 0,
+    "to": "drawings-0.2",
+    "zoom": [
+     1.0,
+     1.15
+    ],
+    "focus": [
+     [
+      0.5,
+      0.45
+     ],
+     [
+      0.5,
+      0.42
+     ]
+    ],
+    "fx": {
+     "rain": [
+      0,
+      0,
+      1,
+      0.4
+     ]
+    },
+    "vid": "clips/door.webm",
+    "rate": 0.5
+   },
+   {
+    "from": "drawings-0.2",
+    "to": "counter-0.2",
+    "zoom": [
+     1.0,
+     1.12
+    ],
+    "focus": [
+     [
+      0.5,
+      0.45
+     ],
+     [
+      0.5,
+      0.45
+     ]
+    ],
+    "fx": {
+     "glow": [
+      0.5,
+      0.3,
+      0.3,
+      "#ffcf7a"
+     ]
+    },
+    "vid": "clips/walls.webm",
+    "rate": 0.5
+   },
+   {
+    "from": "counter-0.2",
+    "to": "why-0.2",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "focus": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.5,
+      0.48
+     ]
+    ],
+    "fx": {
+     "note": {
+      "at": "wait",
+      "lines": [
+       "Wait for",
+       "the rain.",
+       "— T."
+      ]
+     }
+    },
+    "vid": "clips/note.webm",
+    "rate": 0.5
+   },
+   {
+    "from": "why-0.2",
+    "to": "end",
+    "zoom": [
+     1.0,
+     1.12
+    ],
+    "focus": [
+     [
+      0.5,
+      0.42
+     ],
+     [
+      0.5,
+      0.4
+     ]
+    ],
+    "fx": {
+     "rain": [
+      0,
+      0,
+      1,
+      1
+     ]
+    },
+    "vid": "clips/sky.webm",
+    "rate": 0.5
+   }
+  ],
+  "cues": [
+   [
+    "door",
+    0,
+    "thump",
+    0.6
+   ],
+   [
+    "drawings",
+    0,
+    "paper",
+    0.7
+   ],
+   [
+    "dated",
+    0,
+    "stamp",
+    0.6
+   ],
+   [
+    "wet",
+    0,
+    "ding",
+    0.5
+   ],
+   [
+    "wait",
+    0,
+    "riser",
+    0.6
+   ],
+   [
+    "rains",
+    0,
+    "hit",
+    0.8
+   ]
+  ]
+ }
+}

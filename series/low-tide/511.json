@@ -1,0 +1,255 @@
+{
+ "ep": 511,
+ "series": "LOW TIDE",
+ "slug": "low-tide",
+ "part": 4,
+ "parts": 5,
+ "genre": "adventure",
+ "voice": "Puck",
+ "voice_style": "excited, breathless teenage boy telling it fast, close to the mic, wonder turning into fear",
+ "wpm": 150,
+ "music": "File:Antonin Dvorak - symphony no. 9 in e minor 'from the new world', op. 95 - ii. largo.ogg",
+ "music_from": 0,
+ "music_gain": 4.0,
+ "music_credit": "Antonín Dvořák, Symphony No. 9 \"From the New World\", II. Largo (public domain recording)",
+ "style": "2D hand-drawn anime style illustration, cinematic moonlit lighting, deep blue and silver colours, soft film grain",
+ "chars": {
+  "jun": "a 15-year-old boy with messy black hair, a yellow rain jacket and a brass compass on a chain around his neck",
+  "ada": "a 16-year-old girl with long red braids, a thick blue fisherman sweater and a headlamp",
+  "keeper": "an old man with a white beard, a black wool peacoat and an old brass lantern"
+ },
+ "title": "Two came in. Three want out. One has to STAY 🌊 (Part 4)",
+ "alt": "LOW TIDE · Part 4: One stays #shorts",
+ "title_de": "Zwei kamen rein. Drei wollen raus. Einer muss BLEIBEN 🌊 (Teil 4)",
+ "title_es": "Entraron dos. Tres quieren salir. Uno tiene que QUEDARSE 🌊 (Parte 4)",
+ "title_fr": "Deux sont entrés. Trois veulent sortir. L’un doit RESTER 🌊 (Partie 4)",
+ "desc": "Down here time stands still, that's how the keeper survived. At the next low tide the stairs come back and Jun and Ada run for the door. But the keeper stops them: the door only lets out as many as came in on that tide. Two came in, three want out. One stays, with the compass. Then Ada rips the compass off Jun's neck.",
+ "q": "Does Ada stay down there?",
+ "pin": "Does Ada stay down there? 🌊 Part 5 tomorrow.",
+ "open": {
+  "text": "Down here, time stands still. That's how he survived.",
+  "cap": "Down here, time stands *still.* That's how he *survived.*",
+  "de": "Hier unten steht die Zeit still. So hat er überlebt.",
+  "es": "Aquí abajo, el tiempo se detiene. Así sobrevivió.",
+  "fr": "Ici, en bas, le temps s’arrête. C’est comme ça qu’il a survécu.",
+  "style": "hushed, then fast"
+ },
+ "scenes": [
+  {
+   "beat": "stairs",
+   "text": "Then the water drained. The stairs were back. We ran for the door.",
+   "cap": "Then the water *drained.* The stairs were *back.* We ran for the door.",
+   "de": "Dann lief das Wasser ab. Die Treppe war wieder da. Wir rannten zur Tür.",
+   "es": "Entonces el agua se fue. La escalera había vuelto. Corrimos hacia la puerta.",
+   "fr": "Puis l’eau s’est retirée. L’escalier était revenu. Nous avons couru vers la porte."
+  },
+  {
+   "beat": "rule",
+   "text": "He grabbed my arm. The door only lets out as many as came in.",
+   "cap": "He *grabbed* my arm. The door only lets out as many as *came in.*",
+   "de": "Er packte meinen Arm. Die Tür lässt nur so viele hinaus, wie mit dieser Flut hereinkamen.",
+   "es": "Me agarró del brazo. La puerta solo deja salir a tantos como entraron en esa marea.",
+   "fr": "Il m’a attrapé le bras. La porte ne laisse sortir que ceux qui sont entrés avec cette marée."
+  },
+  {
+   "beat": "math",
+   "text": "Two came in. Three want out. One stays, with the compass.",
+   "cap": "*Two* came in. *Three* want out. One *stays,* with the compass.",
+   "de": "Zwei kamen herein. Drei wollen hinaus. Einer bleibt, mit dem Kompass.",
+   "es": "Entraron dos. Tres quieren salir. Uno se queda, con la brújula.",
+   "fr": "Deux sont entrés. Trois veulent sortir. L’un reste, avec la boussole."
+  },
+  {
+   "beat": "ada",
+   "text": "Ada ripped the compass off my neck. And stepped back from the door.",
+   "cap": "Ada *ripped* the compass off my neck. And stepped *back* from the door.",
+   "de": "Ada riss mir den Kompass vom Hals. Und trat von der Tür zurück.",
+   "es": "Ada me arrancó la brújula del cuello. Y se apartó de la puerta.",
+   "fr": "Ada m’a arraché la boussole du cou. Et a reculé loin de la porte.",
+   "style": "slow, shocked"
+  }
+ ],
+ "events": {
+  "still": [
+   0,
+   "still"
+  ],
+  "survived": [
+   0,
+   "survived"
+  ],
+  "drained": [
+   1,
+   "drained"
+  ],
+  "ran": [
+   1,
+   "ran"
+  ],
+  "grabbed": [
+   2,
+   "grabbed"
+  ],
+  "stays": [
+   3,
+   "stays"
+  ],
+  "ripped": [
+   4,
+   "ripped"
+  ],
+  "stepped": [
+   4,
+   "stepped"
+  ],
+  "door": [
+   4,
+   "door"
+  ]
+ },
+ "until": "survived",
+ "end": "door+0.9",
+ "shots": [
+  {
+   "name": "still",
+   "from": 0,
+   "to": "drained-0.2",
+   "draw": "dust frozen in mid-air around {keeper} sitting on a stone floor, old brass lantern beside him, dark stone hall",
+   "move": "dust hangs frozen in the air, the lantern flame barely moves, {keeper} breathes slowly and lifts his head, camera slowly pushes in",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "focus": [
+    [
+     0.5,
+     0.45
+    ],
+    [
+     0.5,
+     0.42
+    ]
+   ]
+  },
+  {
+   "name": "stairs",
+   "from": "drained-0.2",
+   "to": "grabbed-0.2",
+   "draw": "{jun} and {ada} running up wet stone steps toward moonlight, seawater draining around their feet",
+   "move": "{jun} and {ada} run up the wet steps toward the camera, seawater drains and splashes around their feet, moonlight above",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    [
+     0.5,
+     0.45
+    ],
+    [
+     0.5,
+     0.45
+    ]
+   ]
+  },
+  {
+   "name": "grab",
+   "from": "grabbed-0.2",
+   "to": "ripped-0.2",
+   "draw": "{keeper}'s hand gripping {jun}'s arm at an old stone doorway, lantern light",
+   "move": "{keeper}'s hand grips {jun}'s arm and pulls him back, the lantern swings, shadows sway across the doorway",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "focus": [
+    [
+     0.5,
+     0.45
+    ],
+    [
+     0.5,
+     0.45
+    ]
+   ],
+   "fx": {
+    "sign": {
+     "at": "stays",
+     "txt": "ONE STAYS",
+     "sub": "2 CAME IN · 3 WANT OUT",
+     "y": 1500
+    }
+   }
+  },
+  {
+   "name": "ada",
+   "from": "ripped-0.2",
+   "to": "end",
+   "draw": "a brass compass on a chain clutched in {ada}'s fist, {ada} stepping back into the dark",
+   "move": "{ada} yanks the compass chain tight in her fist and steps back into the dark, her braids swing, her headlamp beam shakes",
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "focus": [
+    [
+     0.5,
+     0.45
+    ],
+    [
+     0.5,
+     0.45
+    ]
+   ],
+   "fx": {
+    "heartbeat": true,
+    "sting": "door"
+   }
+  }
+ ],
+ "cues": [
+  [
+   "survived",
+   0,
+   "hit",
+   0.7
+  ],
+  [
+   "drained",
+   0,
+   "whoosh",
+   0.6
+  ],
+  [
+   "ran",
+   0,
+   "riser",
+   0.5
+  ],
+  [
+   "grabbed",
+   0,
+   "thump",
+   0.8
+  ],
+  [
+   "stays",
+   0,
+   "stamp",
+   0.8
+  ],
+  [
+   "ripped",
+   0,
+   "crack",
+   0.8
+  ],
+  [
+   "door",
+   0,
+   "boom",
+   0.9
+  ]
+ ],
+ "tags": "#shorts #story #animation #adventure"
+}

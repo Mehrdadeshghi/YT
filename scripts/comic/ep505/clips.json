@@ -1,0 +1,36 @@
+{
+ "clips": [
+  {
+   "name": "swallow",
+   "image_prompt": "2D hand-drawn anime style illustration, cinematic moonlit lighting, deep blue and silver colours, soft film grain, seawater pouring down old stone steps behind a 15-year-old boy with messy black hair, a yellow rain jacket and a brass compass on a chain around his neck running through a stone doorway toward the camera, moonlight, spray, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, cinematic moonlit lighting, deep blue and silver colours, soft film grain. a 15-year-old boy with messy black hair, a yellow rain jacket and a brass compass on a chain around his neck runs through the doorway toward the camera, seawater rushes down the steps behind him and floods over the stairs, spray flies, camera tracks back Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  },
+  {
+   "name": "hall",
+   "image_prompt": "2D hand-drawn anime style illustration, cinematic moonlit lighting, deep blue and silver colours, soft film grain, a vast dry stone hall under the sea, a 16-year-old girl with long red braids, a thick blue fisherman sweater and a headlamp walking in with her headlamp beam cutting the dark, carved walls, deep blue shadows, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, cinematic moonlit lighting, deep blue and silver colours, soft film grain. a 16-year-old girl with long red braids, a thick blue fisherman sweater and a headlamp walks slowly forward, her headlamp beam sweeps across the dark walls, dust floats in the light, camera slowly pushes in Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  },
+  {
+   "name": "names",
+   "image_prompt": "2D hand-drawn anime style illustration, cinematic moonlit lighting, deep blue and silver colours, soft film grain, a stone wall carved with hundreds of names, a 15-year-old boy with messy black hair, a yellow rain jacket and a brass compass on a chain around his neck's hand sliding over the letters, headlamp light, close-up, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, cinematic moonlit lighting, deep blue and silver colours, soft film grain. a 15-year-old boy with messy black hair, a yellow rain jacket and a brass compass on a chain around his neck's fingers slide slowly over the carved letters, headlamp light moves across the wall, dust trickles down Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  },
+  {
+   "name": "fresh",
+   "image_prompt": "2D hand-drawn anime style illustration, cinematic moonlit lighting, deep blue and silver colours, soft film grain, freshly carved letters in a stone wall with pale stone dust falling from them, headlamp light, close-up, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, cinematic moonlit lighting, deep blue and silver colours, soft film grain. pale stone dust trickles from the fresh letters, small chips fall, the headlamp beam trembles, camera slowly pushes in Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  }
+ ]
+}
