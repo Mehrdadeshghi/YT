@@ -185,8 +185,8 @@
    "name": "ada",
    "from": "ripped-0.2",
    "to": "end",
-   "draw": "a brass compass on a chain clutched in {ada}'s fist, {ada} stepping back into the dark",
-   "move": "{ada} yanks the compass chain tight in her fist and steps back into the dark, her braids swing, her headlamp beam shakes",
+   "draw": "glowing brass compass on a chain held up in {ada}'s fist, close-up of {ada} with her headlamp on, warm lantern light on her face, dark stone doorway behind her",
+   "move": "{ada} lifts the glowing compass in her fist, then steps back into the dark doorway, her braids swing, her headlamp beam shakes",
    "zoom": [
     1.0,
     1.15
