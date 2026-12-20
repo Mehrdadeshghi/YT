@@ -1,0 +1,344 @@
+{
+ "ep": 514,
+ "title": "YELLOW UMBRELLA · Part 5",
+ "format": "mini-series",
+ "series": "YELLOW UMBRELLA",
+ "channel": "ome",
+ "engine": "hyperframes",
+ "oneAsk": true,
+ "voice": "gemini",
+ "gemini_voice": "Aoede",
+ "gemini_wpm": 150,
+ "speed": 1.0,
+ "mood": "calm",
+ "prog": 0,
+ "langs": [
+  "en",
+  "de",
+  "es",
+  "fr"
+ ],
+ "gemini_style": "soft, wondering teenage girl telling it close to the mic, a little breathless, warm and real",
+ "hook": [],
+ "cta": {
+  "q": "Who left the red umbrella?"
+ },
+ "vo_open": [
+  {
+   "at": 0.15,
+   "text": "No rain for weeks. So I brought him the umbrella.",
+   "cap": "*No rain* for weeks. So I brought him the *umbrella.*",
+   "de": "Wochenlang kein Regen. Also brachte ich ihm den Schirm.",
+   "es": "Semanas sin lluvia. Así que le llevé el paraguas.",
+   "fr": "Pas de pluie pendant des semaines. Alors je lui ai apporté le parapluie.",
+   "style": "determined, quiet"
+  }
+ ],
+ "scenes": [
+  {
+   "dur": 1.0,
+   "beat": "diary",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "I opened it over his bed and read him my diary page about him.",
+     "cap": "I *opened* it over his bed and read him my *diary* page about him.",
+     "de": "Ich spannte ihn über seinem Bett auf und las ihm meine Tagebuchseite über ihn vor.",
+     "es": "Lo abrí sobre su cama y le leí la página de mi diario sobre él.",
+     "fr": "Je l’ai ouvert au-dessus de son lit et je lui ai lu la page de mon journal sur lui."
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "diary"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "rain",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "Outside, the window went dark. And it started to rain.",
+     "cap": "Outside, the window went *dark.* And it started to *rain.*",
+     "de": "Draußen wurde das Fenster dunkel. Und es fing an zu regnen.",
+     "es": "Fuera, la ventana se oscureció. Y empezó a llover.",
+     "fr": "Dehors, la fenêtre s’est assombrie. Et il s’est mis à pleuvoir.",
+     "style": "hushed wonder"
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "rain"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "wake",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "His fingers squeezed mine. He opened his eyes and said: Ivy.",
+     "cap": "His fingers *squeezed* mine. He opened his eyes and said: *Ivy.*",
+     "de": "Seine Finger drückten meine. Er öffnete die Augen und sagte: Ivy.",
+     "es": "Sus dedos apretaron los míos. Abrió los ojos y dijo: Ivy.",
+     "fr": "Ses doigts ont serré les miens. Il a ouvert les yeux et a dit : Ivy.",
+     "style": "slow, tearful joy"
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "wake"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "hook",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "Next morning, at my bus stop, a red umbrella was waiting. Not his writing.",
+     "cap": "Next morning, at my bus stop, a *red* umbrella was waiting. Not his *writing.*",
+     "de": "Am nächsten Morgen wartete an meiner Haltestelle ein roter Schirm. Nicht seine Schrift.",
+     "es": "A la mañana siguiente, en mi parada, esperaba un paraguas rojo. No era su letra.",
+     "fr": "Le lendemain matin, à mon arrêt, un parapluie rouge m’attendait. Pas son écriture.",
+     "style": "slow, puzzled whisper",
+     "cta": true
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "hook"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "id": "music",
+   "audio": "File:Gymnopedie No. 1..ogg",
+   "from": 0,
+   "len": 60,
+   "gain": 4.0
+  }
+ ],
+ "hf": {
+  "style": "doku",
+  "custom": "hf_real"
+ },
+ "hf_open": {
+  "tpl": "plain",
+  "name": "hook"
+ },
+ "comic": {
+  "dir": "scripts/comic/ep514",
+  "tag": "YELLOW UMBRELLA · FINALE",
+  "title_until": "umbrella",
+  "look": "raw",
+  "next": "THE END?",
+  "next_at": "writing+0.9",
+  "events": {
+   "umbrella": [
+    0,
+    "umbrella"
+   ],
+   "opened": [
+    1,
+    "opened"
+   ],
+   "diary": [
+    1,
+    "diary"
+   ],
+   "dark": [
+    2,
+    "dark"
+   ],
+   "rain": [
+    2,
+    "rain"
+   ],
+   "squeezed": [
+    3,
+    "squeezed"
+   ],
+   "ivy": [
+    3,
+    "ivy"
+   ],
+   "red": [
+    4,
+    "red"
+   ],
+   "waiting": [
+    4,
+    "waiting"
+   ],
+   "writing": [
+    4,
+    "writing"
+   ]
+  },
+  "shots": [
+   {
+    "from": 0,
+    "to": "dark-0.2",
+    "zoom": [
+     1.0,
+     1.12
+    ],
+    "focus": [
+     [
+      0.5,
+      0.42
+     ],
+     [
+      0.5,
+      0.4
+     ]
+    ],
+    "fx": {},
+    "vid": "clips/open.webm",
+    "rate": 0.5
+   },
+   {
+    "from": "dark-0.2",
+    "to": "squeezed-0.2",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "focus": [
+     [
+      0.5,
+      0.45
+     ],
+     [
+      0.5,
+      0.45
+     ]
+    ],
+    "fx": {
+     "rain": [
+      0,
+      0,
+      1,
+      1
+     ]
+    },
+    "vid": "clips/rain.webm",
+    "rate": 0.5
+   },
+   {
+    "from": "squeezed-0.2",
+    "to": "red-0.2",
+    "zoom": [
+     1.0,
+     1.12
+    ],
+    "focus": [
+     [
+      0.5,
+      0.42
+     ],
+     [
+      0.5,
+      0.4
+     ]
+    ],
+    "fx": {
+     "heartbeat": true,
+     "glow": [
+      0.78,
+      0.3,
+      0.18,
+      "#7affc8"
+     ]
+    },
+    "vid": "clips/wake.webm",
+    "rate": 0.5
+   },
+   {
+    "from": "red-0.2",
+    "to": "end",
+    "zoom": [
+     1.0,
+     1.15
+    ],
+    "focus": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.5,
+      0.47
+     ]
+    ],
+    "fx": {
+     "rain": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "note": {
+      "at": "waiting",
+      "lines": [
+       "NOW IT'S",
+       "MY TURN.",
+       "",
+       "— R."
+      ]
+     },
+     "sting": "writing"
+    },
+    "vid": "clips/red.webm",
+    "rate": 0.5
+   }
+  ],
+  "cues": [
+   [
+    "umbrella",
+    0,
+    "whoosh",
+    0.6
+   ],
+   [
+    "diary",
+    0,
+    "paper",
+    0.6
+   ],
+   [
+    "rain",
+    0,
+    "riser",
+    0.6
+   ],
+   [
+    "squeezed",
+    0,
+    "thump",
+    0.7
+   ],
+   [
+    "ivy",
+    0,
+    "hit",
+    0.8
+   ],
+   [
+    "red",
+    0,
+    "hit",
+    0.7
+   ],
+   [
+    "writing",
+    0,
+    "boom",
+    0.8
+   ]
+  ]
+ }
+}

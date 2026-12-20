@@ -1,0 +1,36 @@
+{
+ "clips": [
+  {
+   "name": "open",
+   "image_prompt": "2D hand-drawn anime style illustration, soft rainy city light, warm and muted colours, soft film grain, an open yellow umbrella held by a 17-year-old girl with long wavy auburn hair, a cream knitted beanie and a navy duffle coat over a hospital bed, bright sunny hospital room, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, soft rainy city light, warm and muted colours, soft film grain. a 17-year-old girl with long wavy auburn hair, a cream knitted beanie and a navy duffle coat opens the yellow umbrella wide over the bed and starts reading from a small diary, sunlight on her face, camera slowly pushes in Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  },
+  {
+   "name": "rain",
+   "image_prompt": "2D hand-drawn anime style illustration, soft rainy city light, warm and muted colours, soft film grain, rain streaming down a hospital window, dark storm clouds outside, warm lamp light inside, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, soft rainy city light, warm and muted colours, soft film grain. the sky darkens, raindrops hit and stream down the glass faster and faster, a soft lightning flash Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  },
+  {
+   "name": "wake",
+   "image_prompt": "2D hand-drawn anime style illustration, soft rainy city light, warm and muted colours, soft film grain, a 17-year-old boy with short sandy-blond hair, freckles and a long grey scarf in a hospital bed slowly opening his eyes, his hand holding a girl's hand, medium close-up, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, soft rainy city light, warm and muted colours, soft film grain. a 17-year-old boy with short sandy-blond hair, freckles and a long grey scarf's fingers squeeze the hand, his eyes slowly open, rain light ripples on the wall, the heart monitor blinks faster Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  },
+  {
+   "name": "red",
+   "image_prompt": "2D hand-drawn anime style illustration, soft rainy city light, warm and muted colours, soft film grain, a red umbrella leaning against a bus stop bench with a folded note tied to it, rainy street, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, soft rainy city light, warm and muted colours, soft film grain. rain falls, the note flutters in the wind, the red umbrella sways slightly, camera slowly pushes in Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  }
+ ]
+}

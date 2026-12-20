@@ -1,0 +1,327 @@
+{
+ "ep": 513,
+ "title": "LOW TIDE · Part 5",
+ "format": "mini-series",
+ "series": "LOW TIDE",
+ "channel": "ome",
+ "engine": "hyperframes",
+ "oneAsk": true,
+ "voice": "gemini",
+ "gemini_voice": "Puck",
+ "gemini_wpm": 150,
+ "speed": 1.0,
+ "mood": "calm",
+ "prog": 0,
+ "langs": [
+  "en",
+  "de",
+  "es",
+  "fr"
+ ],
+ "gemini_style": "excited, breathless teenage boy telling it fast, close to the mic, fear turning into awe",
+ "hook": [],
+ "cta": {
+  "q": "Who sent the compass back?"
+ },
+ "vo_open": [
+  {
+   "at": 0.15,
+   "text": "Ada held the compass. But the needle didn't point at her.",
+   "cap": "Ada held the compass. But the *needle* didn't point at *her.*",
+   "de": "Ada hielt den Kompass. Aber die Nadel zeigte nicht auf sie.",
+   "es": "Ada sostenía la brújula. Pero la aguja no la señalaba a ella.",
+   "fr": "Ada tenait la boussole. Mais l’aiguille ne la désignait pas.",
+   "style": "hushed, then fast"
+  }
+ ],
+ "scenes": [
+  {
+   "dur": 1.0,
+   "beat": "needle",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "It swung to the keeper. It points at whoever has to stay.",
+     "cap": "It swung to the *keeper.* It points at whoever has to *stay.*",
+     "de": "Sie schwang zum Wächter. Sie zeigt auf den, der bleiben muss.",
+     "es": "Giró hacia el farero. Señala a quien tiene que quedarse.",
+     "fr": "Elle a tourné vers le gardien. Elle désigne celui qui doit rester."
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "needle"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "choice",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "He smiled and closed his hand. Go. I'll keep the door.",
+     "cap": "He *smiled* and closed his hand. Go. I'll keep the *door.*",
+     "de": "Er lächelte und schloss die Hand. Geht. Ich hüte die Tür.",
+     "es": "Sonrió y cerró la mano. Id. Yo cuidaré la puerta.",
+     "fr": "Il a souri et fermé la main. Partez. Je garde la porte.",
+     "style": "warm, slower"
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "choice"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "run",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "We ran up the stairs as the sea came roaring back.",
+     "cap": "We *ran* up the stairs as the sea came *roaring* back.",
+     "de": "Wir rannten die Treppe hinauf, als das Meer zurückdonnerte.",
+     "es": "Subimos corriendo mientras el mar volvía rugiendo.",
+     "fr": "Nous avons monté l’escalier en courant, la mer revenait en grondant.",
+     "style": "fast, breathless"
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "run"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "hook",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "At home, my pocket was heavy. The compass was back. Pointing out to sea.",
+     "cap": "At home, my pocket was *heavy.* The compass was *back.* Pointing out to *sea.*",
+     "de": "Zu Hause war meine Tasche schwer. Der Kompass war zurück. Er zeigte aufs Meer.",
+     "es": "En casa, mi bolsillo pesaba. La brújula había vuelto. Señalando al mar.",
+     "fr": "À la maison, ma poche était lourde. La boussole était revenue. Pointée vers la mer.",
+     "style": "slow, stunned whisper",
+     "cta": true
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "hook"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "id": "music",
+   "audio": "File:Antonin Dvorak - symphony no. 9 in e minor 'from the new world', op. 95 - ii. largo.ogg",
+   "from": 0,
+   "len": 60,
+   "gain": 4.0
+  }
+ ],
+ "hf": {
+  "style": "doku",
+  "custom": "hf_real"
+ },
+ "hf_open": {
+  "tpl": "plain",
+  "name": "hook"
+ },
+ "comic": {
+  "dir": "scripts/comic/ep513",
+  "tag": "LOW TIDE · FINALE",
+  "title_until": "needle",
+  "look": "raw",
+  "next": "THE END?",
+  "next_at": "sea+0.9",
+  "events": {
+   "needle": [
+    0,
+    "needle"
+   ],
+   "keeper": [
+    1,
+    "keeper"
+   ],
+   "stay": [
+    1,
+    "stay"
+   ],
+   "smiled": [
+    2,
+    "smiled"
+   ],
+   "door": [
+    2,
+    "door"
+   ],
+   "ran": [
+    3,
+    "ran"
+   ],
+   "roaring": [
+    3,
+    "roaring"
+   ],
+   "pocket": [
+    4,
+    "pocket"
+   ],
+   "back": [
+    4,
+    "back"
+   ],
+   "sea": [
+    4,
+    "sea"
+   ]
+  },
+  "shots": [
+   {
+    "from": 0,
+    "to": "smiled-0.2",
+    "zoom": [
+     1.0,
+     1.15
+    ],
+    "focus": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.5,
+      0.47
+     ]
+    ],
+    "fx": {
+     "glow": [
+      0.5,
+      0.5,
+      0.18,
+      "#ffd27a"
+     ]
+    },
+    "vid": "clips/needle.webm",
+    "rate": 0.5
+   },
+   {
+    "from": "smiled-0.2",
+    "to": "ran-0.2",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "focus": [
+     [
+      0.5,
+      0.42
+     ],
+     [
+      0.5,
+      0.4
+     ]
+    ],
+    "fx": {},
+    "vid": "clips/keeper.webm",
+    "rate": 0.5
+   },
+   {
+    "from": "ran-0.2",
+    "to": "pocket-0.2",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "focus": [
+     [
+      0.5,
+      0.45
+     ],
+     [
+      0.5,
+      0.45
+     ]
+    ],
+    "fx": {},
+    "vid": "clips/run.webm",
+    "rate": 0.5
+   },
+   {
+    "from": "pocket-0.2",
+    "to": "end",
+    "zoom": [
+     1.0,
+     1.15
+    ],
+    "focus": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.5,
+      0.47
+     ]
+    ],
+    "fx": {
+     "glow": [
+      0.5,
+      0.5,
+      0.15,
+      "#ffd27a"
+     ],
+     "sting": "sea"
+    },
+    "vid": "clips/home.webm",
+    "rate": 0.5
+   }
+  ],
+  "cues": [
+   [
+    "needle",
+    0,
+    "hit",
+    0.7
+   ],
+   [
+    "keeper",
+    0,
+    "whoosh",
+    0.6
+   ],
+   [
+    "door",
+    0,
+    "thump",
+    0.7
+   ],
+   [
+    "ran",
+    0,
+    "riser",
+    0.5
+   ],
+   [
+    "roaring",
+    0,
+    "boom",
+    0.9
+   ],
+   [
+    "back",
+    0,
+    "ding",
+    0.6
+   ],
+   [
+    "sea",
+    0,
+    "hit",
+    0.9
+   ]
+  ]
+ }
+}

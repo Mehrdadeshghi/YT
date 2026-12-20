@@ -1,5 +1,5 @@
 {
- "next_ep": 513,
+ "next_ep": 515,
  "genres_done": [
   "sci-fi thriller (SENT TOMORROW, #229-#233)",
   "horror (LAST STOP, #234-#238)"
@@ -16,15 +16,15 @@
    "current": "low-tide",
    "series": "LOW TIDE",
    "genre": "adventure",
-   "part": 4,
-   "last_ep": 511
+   "part": 5,
+   "last_ep": 513
   },
   {
    "current": "yellow-umbrella",
    "series": "YELLOW UMBRELLA",
    "genre": "love story",
-   "part": 4,
-   "last_ep": 512
+   "part": 5,
+   "last_ep": 514
   }
  ]
 }

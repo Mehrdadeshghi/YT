@@ -1,0 +1,36 @@
+{
+ "clips": [
+  {
+   "name": "needle",
+   "image_prompt": "2D hand-drawn anime style illustration, cinematic moonlit lighting, deep blue and silver colours, soft film grain, a glowing brass compass in a 16-year-old girl with long red braids, a thick blue fisherman sweater and a headlamp's open palm, the needle swinging, lantern light, dark stone hall, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, cinematic moonlit lighting, deep blue and silver colours, soft film grain. the compass needle spins and swings away from a 16-year-old girl with long red braids, a thick blue fisherman sweater and a headlamp, her palm trembles, lantern light flickers, camera slowly pushes in Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  },
+  {
+   "name": "keeper",
+   "image_prompt": "2D hand-drawn anime style illustration, cinematic moonlit lighting, deep blue and silver colours, soft film grain, an old man with a white beard, a black wool peacoat and an old brass lantern smiling gently, the brass compass in his hand, old stone doorway, lantern light, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, cinematic moonlit lighting, deep blue and silver colours, soft film grain. an old man with a white beard, a black wool peacoat and an old brass lantern closes his fingers around the compass, raises his lantern and nods, then steps back into the doorway Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  },
+  {
+   "name": "run",
+   "image_prompt": "2D hand-drawn anime style illustration, cinematic moonlit lighting, deep blue and silver colours, soft film grain, a 15-year-old boy with messy black hair, a yellow rain jacket and a brass compass on a chain around his neck and a 16-year-old girl with long red braids, a thick blue fisherman sweater and a headlamp running up wet stone steps toward moonlight, a huge wave rising behind them, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, cinematic moonlit lighting, deep blue and silver colours, soft film grain. a 15-year-old boy with messy black hair, a yellow rain jacket and a brass compass on a chain around his neck and a 16-year-old girl with long red braids, a thick blue fisherman sweater and a headlamp run up the steps toward the camera, the wave crashes behind them, sea spray flies Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  },
+  {
+   "name": "home",
+   "image_prompt": "2D hand-drawn anime style illustration, cinematic moonlit lighting, deep blue and silver colours, soft film grain, a brass compass on a chain in a 15-year-old boy with messy black hair, a yellow rain jacket and a brass compass on a chain around his neck's open hand by a bedroom window, the dark night sea outside, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, cinematic moonlit lighting, deep blue and silver colours, soft film grain. the compass needle slowly turns and points at the window, curtains move in the wind, a 15-year-old boy with messy black hair, a yellow rain jacket and a brass compass on a chain around his neck's hand trembles, camera slowly pushes in Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  }
+ ]
+}
