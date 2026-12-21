@@ -1,0 +1,36 @@
+{
+ "clips": [
+  {
+   "name": "order",
+   "image_prompt": "2D hand-drawn anime style illustration, cinematic night lighting, neon and sodium streetlight, rain, muted colours, soft film grain, a glowing smartphone in a 19-year-old young man with short buzzed brown hair, a black bomber jacket and a big orange delivery backpack's hand on a bicycle handlebar, rainy night street, neon light, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, cinematic night lighting, neon and sodium streetlight, rain, muted colours, soft film grain. a 19-year-old young man with short buzzed brown hair, a black bomber jacket and a big orange delivery backpack's thumb taps the phone screen, rain falls, neon light flickers on the wet street, camera slowly pushes in Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  },
+  {
+   "name": "note",
+   "image_prompt": "2D hand-drawn anime style illustration, cinematic night lighting, neon and sodium streetlight, rain, muted colours, soft film grain, a small cardboard box with a handwritten note taped on top, held in a 19-year-old young man with short buzzed brown hair, a black bomber jacket and a big orange delivery backpack's hands, dim apartment building entrance at night, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, cinematic night lighting, neon and sodium streetlight, rain, muted colours, soft film grain. a 19-year-old young man with short buzzed brown hair, a black bomber jacket and a big orange delivery backpack's hands tremble and tilt the box toward the light, the hallway light flickers, camera slowly pushes in Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  },
+  {
+   "name": "window",
+   "image_prompt": "2D hand-drawn anime style illustration, cinematic night lighting, neon and sodium streetlight, rain, muted colours, soft film grain, a lit kitchen window high in a dark apartment building, a man in a black bomber jacket with the hood of a grey sweatshirt up, face hidden in shadow standing inside, seen from the rainy street below, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, cinematic night lighting, neon and sodium streetlight, rain, muted colours, soft film grain. a man in a black bomber jacket with the hood of a grey sweatshirt up, face hidden in shadow slowly walks across the lit kitchen behind the glass, rain falls past the window, the kitchen light flickers, camera slowly pushes in Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  },
+  {
+   "name": "buzz",
+   "image_prompt": "2D hand-drawn anime style illustration, cinematic night lighting, neon and sodium streetlight, rain, muted colours, soft film grain, close-up of a 19-year-old young man with short buzzed brown hair, a black bomber jacket and a big orange delivery backpack staring at a glowing phone in the rain at night, frightened, face lit blue by the screen, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, cinematic night lighting, neon and sodium streetlight, rain, muted colours, soft film grain. a 19-year-old young man with short buzzed brown hair, a black bomber jacket and a big orange delivery backpack's eyes widen and he grips the phone tighter, rain runs down his face, the screen glow pulses, camera slowly pushes in Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  }
+ ]
+}

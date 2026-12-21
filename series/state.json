@@ -1,16 +1,17 @@
 {
- "next_ep": 515,
+ "next_ep": 516,
  "genres_done": [
   "sci-fi thriller (SENT TOMORROW, #229-#233)",
-  "horror (LAST STOP, #234-#238)"
+  "horror (LAST STOP, #234-#238)",
+  "mystery (ONE HOUR AHEAD, #500-#510)"
  ],
  "slots": [
   {
-   "current": "one-hour-ahead",
-   "series": "ONE HOUR AHEAD",
-   "genre": "mystery",
-   "part": 5,
-   "last_ep": 510
+   "current": "last-delivery",
+   "series": "LAST DELIVERY",
+   "genre": "thriller",
+   "part": 1,
+   "last_ep": 515
   },
   {
    "current": "low-tide",

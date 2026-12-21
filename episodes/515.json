@@ -1,0 +1,335 @@
+{
+ "ep": 515,
+ "title": "LAST DELIVERY · Part 1",
+ "format": "mini-series",
+ "series": "LAST DELIVERY",
+ "channel": "ome",
+ "engine": "hyperframes",
+ "oneAsk": true,
+ "voice": "gemini",
+ "gemini_voice": "Fenrir",
+ "gemini_wpm": 140,
+ "speed": 1.0,
+ "mood": "calm",
+ "prog": 0,
+ "langs": [
+  "en",
+  "de",
+  "es",
+  "fr"
+ ],
+ "gemini_style": "tense young man telling it fast and low, close to the mic, out of breath, real fear",
+ "hook": [],
+ "cta": {
+  "q": "Who is in Sam's apartment?"
+ },
+ "vo_open": [
+  {
+   "at": 0.15,
+   "text": "My delivery app sent me to my own apartment. Recipient: me.",
+   "cap": "My delivery app sent me to my *own apartment.* Recipient: *me.*",
+   "de": "Meine Liefer-App schickte mich zu meiner eigenen Wohnung. Empfänger: ich.",
+   "es": "Mi app de reparto me mandó a mi propio piso. Destinatario: yo.",
+   "fr": "Mon appli de livraison m’a envoyé à mon propre appartement. Destinataire : moi.",
+   "style": "low, tense, fast"
+  }
+ ],
+ "scenes": [
+  {
+   "dur": 1.0,
+   "beat": "note",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "A note was taped to the box. Don't go inside. He's already there.",
+     "cap": "A note was taped to the box. *Don't go inside.* He's *already there.*",
+     "de": "Auf dem Karton klebte ein Zettel. Geh nicht rein. Er ist schon da.",
+     "es": "Había una nota pegada a la caja. No entres. Él ya está dentro.",
+     "fr": "Un mot était scotché sur le carton. N’entre pas. Il est déjà là."
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "note"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "window",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "I looked up at my window. Someone was in my kitchen. Wearing my jacket.",
+     "cap": "I looked up at my window. Someone was in my *kitchen.* Wearing *my jacket.*",
+     "de": "Ich sah zu meinem Fenster hoch. Jemand war in meiner Küche. In meiner Jacke.",
+     "es": "Miré a mi ventana. Había alguien en mi cocina. Con mi chaqueta.",
+     "fr": "J’ai levé les yeux vers ma fenêtre. Quelqu’un était dans ma cuisine. Avec ma veste."
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "window"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "order",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "Then my phone buzzed. New order. Pickup: my apartment. Item: me.",
+     "cap": "Then my phone *buzzed.* New order. Pickup: my apartment. *Item: me.*",
+     "de": "Dann vibrierte mein Handy. Neue Bestellung. Abholung: meine Wohnung. Ware: ich.",
+     "es": "Entonces vibró mi móvil. Nuevo pedido. Recogida: mi piso. Artículo: yo.",
+     "fr": "Puis mon téléphone a vibré. Nouvelle commande. Retrait : mon appartement. Article : moi.",
+     "style": "slow, horrified whisper on the last words",
+     "cta": true
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "order"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "id": "music",
+   "audio": "File:Ludwig van Beethoven - sonata no. 14 in c sharp minor 'moonlight', op. 27 no. 2 - i. adagio sostenuto.ogg",
+   "from": 0,
+   "len": 60,
+   "gain": 4.0
+  }
+ ],
+ "hf": {
+  "style": "doku",
+  "custom": "hf_real"
+ },
+ "hf_open": {
+  "tpl": "plain",
+  "name": "hook"
+ },
+ "comic": {
+  "dir": "scripts/comic/ep515",
+  "tag": "LAST DELIVERY · PART 1",
+  "title_until": "recipient",
+  "look": "raw",
+  "next": "PART 2",
+  "next_at": "item+1.2",
+  "events": {
+   "apartment": [
+    0,
+    "apartment"
+   ],
+   "recipient": [
+    0,
+    "recipient"
+   ],
+   "note": [
+    1,
+    "note"
+   ],
+   "inside": [
+    1,
+    "inside"
+   ],
+   "already": [
+    1,
+    "already"
+   ],
+   "window": [
+    2,
+    "window"
+   ],
+   "kitchen": [
+    2,
+    "kitchen"
+   ],
+   "jacket": [
+    2,
+    "jacket"
+   ],
+   "buzzed": [
+    3,
+    "buzzed"
+   ],
+   "pickup": [
+    3,
+    "pickup"
+   ],
+   "item": [
+    3,
+    "item"
+   ]
+  },
+  "shots": [
+   {
+    "from": 0,
+    "to": "note-0.2",
+    "zoom": [
+     1.0,
+     1.15
+    ],
+    "focus": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.5,
+      0.47
+     ]
+    ],
+    "fx": {
+     "flicker": true,
+     "sign": {
+      "at": "recipient",
+      "style": "ticket",
+      "sub": "NEW ORDER · DELIVER TO",
+      "txt": "SAM",
+      "foot": "YOUR OWN ADDRESS",
+      "y": 560
+     }
+    },
+    "vid": "clips/order.webm",
+    "rate": 0.5
+   },
+   {
+    "from": "note-0.2",
+    "to": "window-0.2",
+    "zoom": [
+     1.0,
+     1.12
+    ],
+    "focus": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.5,
+      0.48
+     ]
+    ],
+    "fx": {
+     "heartbeat": true,
+     "note": {
+      "at": "inside",
+      "lines": [
+       "DON'T GO INSIDE.",
+       "",
+       "HE'S ALREADY",
+       "THERE."
+      ]
+     }
+    },
+    "vid": "clips/note.webm",
+    "rate": 0.5
+   },
+   {
+    "from": "window-0.2",
+    "to": "buzzed-0.2",
+    "zoom": [
+     1.0,
+     1.18
+    ],
+    "focus": [
+     [
+      0.5,
+      0.4
+     ],
+     [
+      0.5,
+      0.36
+     ]
+    ],
+    "fx": {
+     "rain": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "sting": "jacket"
+    },
+    "vid": "clips/window.webm",
+    "rate": 0.5
+   },
+   {
+    "from": "buzzed-0.2",
+    "to": "end",
+    "zoom": [
+     1.0,
+     1.15
+    ],
+    "focus": [
+     [
+      0.5,
+      0.42
+     ],
+     [
+      0.5,
+      0.4
+     ]
+    ],
+    "fx": {
+     "rain": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "sign": {
+      "at": "pickup",
+      "style": "ticket",
+      "sub": "NEW ORDER · PICKUP: YOUR HOME",
+      "txt": "ITEM: YOU",
+      "foot": "ACCEPT?",
+      "y": 1300
+     },
+     "sting": "item"
+    },
+    "vid": "clips/buzz.webm",
+    "rate": 0.5
+   }
+  ],
+  "cues": [
+   [
+    "recipient",
+    0,
+    "ding",
+    0.7
+   ],
+   [
+    "inside",
+    0,
+    "paper",
+    0.6
+   ],
+   [
+    "kitchen",
+    0,
+    "hit",
+    0.7
+   ],
+   [
+    "jacket",
+    0,
+    "thump",
+    0.8
+   ],
+   [
+    "buzzed",
+    0,
+    "glitch",
+    0.5
+   ],
+   [
+    "item",
+    0,
+    "hit",
+    0.9
+   ]
+  ]
+ }
+}
