@@ -1,0 +1,36 @@
+{
+ "clips": [
+  {
+   "name": "scope",
+   "image_prompt": "2D hand-drawn anime style illustration, cinematic desert night, deep indigo sky full of stars, silver moonlight, soft film grain, an old brass telescope on a flat rooftop, a 16-year-old boy with short black hair, round glasses and a mustard-yellow hoodie looking into the eyepiece, desert town at night, starry sky, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, cinematic desert night, deep indigo sky full of stars, silver moonlight, soft film grain. a 16-year-old boy with short black hair, round glasses and a mustard-yellow hoodie leans into the eyepiece and slowly turns the focus knob, wind moves his hoodie strings, stars twinkle, camera slowly pushes in Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  },
+  {
+   "name": "rise",
+   "image_prompt": "2D hand-drawn anime style illustration, cinematic desert night, deep indigo sky full of stars, silver moonlight, soft film grain, two moons over a dark desert horizon, one huge grey moon rising beside the normal small moon, starry night, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, cinematic desert night, deep indigo sky full of stars, silver moonlight, soft film grain. the huge grey moon slowly rises above the horizon and grows larger, stars twinkle, thin clouds drift, camera slowly pushes in Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  },
+  {
+   "name": "windows",
+   "image_prompt": "2D hand-drawn anime style illustration, cinematic desert night, deep indigo sky full of stars, silver moonlight, soft film grain, rows of glowing yellow windows on a grey cratered moon surface, black starry space, telescope view, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, cinematic desert night, deep indigo sky full of stars, silver moonlight, soft film grain. the yellow windows light up one by one across the grey surface, faint dust drifts, camera slowly pushes in Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  },
+  {
+   "name": "visitor",
+   "image_prompt": "2D hand-drawn anime style illustration, cinematic desert night, deep indigo sky full of stars, silver moonlight, soft film grain, a glowing round window on a grey moon surface, a tall figure in a silver space suit with a mirrored helmet visor, face hidden standing inside behind a small telescope, black space, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, cinematic desert night, deep indigo sky full of stars, silver moonlight, soft film grain. a tall figure in a silver space suit with a mirrored helmet visor, face hidden slowly leans toward the small telescope, the window light pulses softly, stars twinkle, camera slowly pushes in Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  }
+ ]
+}

@@ -26,3 +26,4 @@ fail. The one who warns him (Rosa) always writes on paper, never in the app.
 
 **Published parts:**
 - #515 Part 1: order to Sam's own apartment, recipient Sam; note on the box "DON'T GO INSIDE. HE'S ALREADY THERE."; someone in his kitchen wearing his jacket; new order: pickup his apartment, item: him. ?: Who is in Sam's apartment?
+- #516 Part 2: Sam opens the box instead: a copy of his own keys and an instant photo of him asleep, taken last night; Rosa (courier) brakes next to him: she got the same order a month ago, then her brother vanished; the app freezes, account locked, live location shared with "customer". ?: Who is the customer tracking Sam?

@@ -1,0 +1,302 @@
+{
+ "ep": 517,
+ "title": "SECOND MOON · Part 1",
+ "format": "mini-series",
+ "series": "SECOND MOON",
+ "channel": "ome",
+ "engine": "hyperframes",
+ "oneAsk": true,
+ "voice": "gemini",
+ "gemini_voice": "Puck",
+ "gemini_wpm": 145,
+ "speed": 1.0,
+ "mood": "calm",
+ "prog": 0,
+ "langs": [
+  "en",
+  "de",
+  "es",
+  "fr"
+ ],
+ "gemini_style": "breathless teenage boy telling it fast and quiet, close to the mic, awe turning into fear",
+ "hook": [],
+ "cta": {
+  "q": "Who is looking back from the second moon?"
+ },
+ "vo_open": [
+  {
+   "at": 0.15,
+   "text": "Through my grandpa's telescope, there's a second moon. Without it, the sky is empty.",
+   "cap": "Through my grandpa's telescope, there's a *second moon.* Without it, the sky is *empty.*",
+   "de": "Durch das Teleskop meines Opas sieht man einen zweiten Mond. Ohne ist der Himmel leer.",
+   "es": "Por el telescopio de mi abuelo se ve una segunda luna. Sin él, el cielo está vacío.",
+   "fr": "Dans le télescope de mon grand-père, il y a une deuxième lune. Sans lui, le ciel est vide.",
+   "style": "hushed, amazed, fast"
+  }
+ ],
+ "scenes": [
+  {
+   "dur": 1.0,
+   "beat": "rise",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "Every night it rises over the desert. Every night, it's closer.",
+     "cap": "Every night it rises over the desert. Every night, it's *closer.*",
+     "de": "Jede Nacht geht er über der Wüste auf. Jede Nacht ist er näher.",
+     "es": "Cada noche sale sobre el desierto. Cada noche, está más cerca.",
+     "fr": "Chaque nuit, elle se lève sur le désert. Chaque nuit, elle est plus proche."
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "rise"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "windows",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "Tonight I saw windows on it. Lit windows.",
+     "cap": "Tonight I saw *windows* on it. *Lit* windows.",
+     "de": "Heute Nacht sah ich Fenster darauf. Erleuchtete Fenster.",
+     "es": "Esta noche vi ventanas en ella. Ventanas encendidas.",
+     "fr": "Cette nuit, j’y ai vu des fenêtres. Des fenêtres allumées."
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "windows"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "back",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "Someone stood in one of them. Looking back at me. Through a telescope.",
+     "cap": "Someone stood in one of them. *Looking back* at me. Through a *telescope.*",
+     "de": "In einem stand jemand. Und sah zu mir zurück. Durch ein Teleskop.",
+     "es": "Alguien estaba en una de ellas. Mirándome. A través de un telescopio.",
+     "fr": "Quelqu’un se tenait dans l’une d’elles. Et me regardait. À travers un télescope.",
+     "style": "slow, frightened whisper on the last words",
+     "cta": true
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "back"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "id": "music",
+   "audio": "File:Antonin Dvorak - symphony no. 9 in e minor 'from the new world', op. 95 - ii. largo.ogg",
+   "from": 0,
+   "len": 60,
+   "gain": 4.0
+  }
+ ],
+ "hf": {
+  "style": "doku",
+  "custom": "hf_real"
+ },
+ "hf_open": {
+  "tpl": "plain",
+  "name": "hook"
+ },
+ "comic": {
+  "dir": "scripts/comic/ep517",
+  "tag": "SECOND MOON · PART 1",
+  "title_until": "empty",
+  "look": "raw",
+  "next": "PART 2",
+  "next_at": "telescope+1.2",
+  "events": {
+   "moon": [
+    0,
+    "moon"
+   ],
+   "empty": [
+    0,
+    "empty"
+   ],
+   "rises": [
+    1,
+    "rises"
+   ],
+   "closer": [
+    1,
+    "closer"
+   ],
+   "windows": [
+    2,
+    "windows"
+   ],
+   "lit": [
+    2,
+    "lit"
+   ],
+   "someone": [
+    3,
+    "someone"
+   ],
+   "back": [
+    3,
+    "back"
+   ],
+   "telescope": [
+    3,
+    "telescope"
+   ]
+  },
+  "shots": [
+   {
+    "from": 0,
+    "to": "rises-0.2",
+    "zoom": [
+     1.0,
+     1.12
+    ],
+    "focus": [
+     [
+      0.5,
+      0.45
+     ],
+     [
+      0.5,
+      0.43
+     ]
+    ],
+    "fx": {
+     "glow": [
+      0.75,
+      0.15,
+      160,
+      "#cfd8ff"
+     ]
+    },
+    "vid": "clips/scope.webm",
+    "rate": 0.5
+   },
+   {
+    "from": "rises-0.2",
+    "to": "windows-0.2",
+    "zoom": [
+     1.0,
+     1.2
+    ],
+    "focus": [
+     [
+      0.5,
+      0.45
+     ],
+     [
+      0.5,
+      0.4
+     ]
+    ],
+    "fx": {
+     "glow": [
+      0.5,
+      0.4,
+      260,
+      "#dfe6ff"
+     ],
+     "sting": "closer"
+    },
+    "vid": "clips/rise.webm",
+    "rate": 0.5
+   },
+   {
+    "from": "windows-0.2",
+    "to": "someone-0.2",
+    "zoom": [
+     1.0,
+     1.18
+    ],
+    "focus": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.5,
+      0.48
+     ]
+    ],
+    "fx": {
+     "flicker": true
+    },
+    "vid": "clips/windows.webm",
+    "rate": 0.5
+   },
+   {
+    "from": "someone-0.2",
+    "to": "end",
+    "zoom": [
+     1.0,
+     1.2
+    ],
+    "focus": [
+     [
+      0.5,
+      0.45
+     ],
+     [
+      0.5,
+      0.42
+     ]
+    ],
+    "fx": {
+     "heartbeat": true,
+     "sting": "telescope"
+    },
+    "vid": "clips/visitor.webm",
+    "rate": 0.5
+   }
+  ],
+  "cues": [
+   [
+    "moon",
+    0,
+    "riser",
+    0.6
+   ],
+   [
+    "empty",
+    0,
+    "hit",
+    0.6
+   ],
+   [
+    "closer",
+    0,
+    "thump",
+    0.7
+   ],
+   [
+    "windows",
+    0,
+    "ding",
+    0.6
+   ],
+   [
+    "back",
+    0,
+    "hit",
+    0.8
+   ],
+   [
+    "telescope",
+    0,
+    "boom",
+    0.8
+   ]
+  ]
+ }
+}

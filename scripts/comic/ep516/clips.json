@@ -1,0 +1,36 @@
+{
+ "clips": [
+  {
+   "name": "keys",
+   "image_prompt": "2D hand-drawn anime style illustration, cinematic night lighting, neon and sodium streetlight, rain, muted colours, soft film grain, a ring of brass keys in an open cardboard box held in a 19-year-old young man with short buzzed brown hair, a black bomber jacket and a big orange delivery backpack's hands, dim apartment building entrance at night, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, cinematic night lighting, neon and sodium streetlight, rain, muted colours, soft film grain. a 19-year-old young man with short buzzed brown hair, a black bomber jacket and a big orange delivery backpack's hands lift the keys out of the box, the keys swing and glint, the hallway light flickers, camera slowly pushes in Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  },
+  {
+   "name": "photo",
+   "image_prompt": "2D hand-drawn anime style illustration, cinematic night lighting, neon and sodium streetlight, rain, muted colours, soft film grain, an instant photo of a young man asleep in bed, held in a 19-year-old young man with short buzzed brown hair, a black bomber jacket and a big orange delivery backpack's trembling hands, dark entrance at night, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, cinematic night lighting, neon and sodium streetlight, rain, muted colours, soft film grain. a 19-year-old young man with short buzzed brown hair, a black bomber jacket and a big orange delivery backpack's hands tremble and turn the photo toward the light, the light flickers, camera slowly pushes in Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  },
+  {
+   "name": "rosa",
+   "image_prompt": "2D hand-drawn anime style illustration, cinematic night lighting, neon and sodium streetlight, rain, muted colours, soft film grain, a 19-year-old young woman with a dark curly ponytail, a silver bike helmet and a teal windbreaker on a bicycle stopping on a rainy neon street at night, serious face, medium close-up, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, cinematic night lighting, neon and sodium streetlight, rain, muted colours, soft film grain. a 19-year-old young woman with a dark curly ponytail, a silver bike helmet and a teal windbreaker brakes and puts one foot down on the wet street, rain falls, neon light flickers, camera still Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  },
+  {
+   "name": "lock",
+   "image_prompt": "2D hand-drawn anime style illustration, cinematic night lighting, neon and sodium streetlight, rain, muted colours, soft film grain, close-up of a 19-year-old young man with short buzzed brown hair, a black bomber jacket and a big orange delivery backpack staring at a glowing phone in the rain at night, frightened, face lit red by the screen, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, cinematic night lighting, neon and sodium streetlight, rain, muted colours, soft film grain. a 19-year-old young man with short buzzed brown hair, a black bomber jacket and a big orange delivery backpack grips the phone tighter and his breath fogs, rain runs down his face, the red screen glow pulses, camera slowly pushes in Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  }
+ ]
+}

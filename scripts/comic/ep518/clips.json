@@ -1,0 +1,37 @@
+{
+ "clips": [
+  {
+   "name": "tag",
+   "image_prompt": "2D hand-drawn anime style illustration, warm cosy suburban colours, golden evening light, playful, soft film grain, a fat orange tabby cat with a white patch over one eye and a tiny blue collar sitting on a kitchen table, a 14-year-old girl with a short blonde bob, big round red glasses and an oversized green raincoat leaning in to read the tag on his collar, cosy morning kitchen, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, warm cosy suburban colours, golden evening light, playful, soft film grain. a 14-year-old girl with a short blonde bob, big round red glasses and an oversized green raincoat leans closer and lifts the tiny collar tag with one finger, a fat orange tabby cat with a white patch over one eye and a tiny blue collar blinks slowly and swishes his tail, camera slowly pushes in Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  },
+  {
+   "name": "note",
+   "image_prompt": "2D hand-drawn anime style illustration, warm cosy suburban colours, golden evening light, playful, soft film grain, a tiny paper note held between a 14-year-old girl with a short blonde bob, big round red glasses and an oversized green raincoat's fingers, cosy kitchen table, morning light, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, warm cosy suburban colours, golden evening light, playful, soft film grain. almost still, slow breathing Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61,
+   "still": true
+  },
+  {
+   "name": "cam",
+   "image_prompt": "2D hand-drawn anime style illustration, warm cosy suburban colours, golden evening light, playful, soft film grain, a fat orange tabby cat with a white patch over one eye and a tiny blue collar walking along a garden fence with a smartphone taped to his collar, suburban street at dusk, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, warm cosy suburban colours, golden evening light, playful, soft film grain. a fat orange tabby cat with a white patch over one eye and a tiny blue collar trots along the fence toward the camera, tail swaying, the taped phone bounces, street lamps flicker on, camera still Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  },
+  {
+   "name": "door",
+   "image_prompt": "2D hand-drawn anime style illustration, warm cosy suburban colours, golden evening light, playful, soft film grain, an old woman with a purple hair bun, a pearl necklace and a flowery cardigan at an open front door at night bowing politely, warm light behind her, seen from cat height, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, warm cosy suburban colours, golden evening light, playful, soft film grain. an old woman with a purple hair bun, a pearl necklace and a flowery cardigan bows slowly and politely, the porch light flickers warmly, moths flutter, camera slowly pushes in Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  }
+ ]
+}

@@ -1,0 +1,329 @@
+{
+ "ep": 516,
+ "title": "LAST DELIVERY · Part 2",
+ "format": "mini-series",
+ "series": "LAST DELIVERY",
+ "channel": "ome",
+ "engine": "hyperframes",
+ "oneAsk": true,
+ "voice": "gemini",
+ "gemini_voice": "Fenrir",
+ "gemini_wpm": 140,
+ "speed": 1.0,
+ "mood": "calm",
+ "prog": 0,
+ "langs": [
+  "en",
+  "de",
+  "es",
+  "fr"
+ ],
+ "gemini_style": "tense young man telling it fast and low, close to the mic, out of breath, real fear",
+ "hook": [],
+ "cta": {
+  "q": "Who is the customer tracking Sam?"
+ },
+ "vo_open": [
+  {
+   "at": 0.15,
+   "text": "I didn't go up. I opened the box. My own keys were inside.",
+   "cap": "I didn't go up. I opened the box. My *own keys* were inside.",
+   "de": "Ich ging nicht hoch. Ich öffnete den Karton. Drin waren meine eigenen Schlüssel.",
+   "es": "No subí. Abrí la caja. Dentro estaban mis propias llaves.",
+   "fr": "Je ne suis pas monté. J’ai ouvert le carton. Dedans, mes propres clés.",
+   "style": "low, tense, fast"
+  }
+ ],
+ "scenes": [
+  {
+   "dur": 1.0,
+   "beat": "photo",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "Under them, a photo of me asleep. Taken last night.",
+     "cap": "Under them, a *photo of me asleep.* Taken *last night.*",
+     "de": "Darunter ein Foto von mir im Schlaf. Aufgenommen letzte Nacht.",
+     "es": "Debajo, una foto mía dormido. Tomada anoche.",
+     "fr": "En dessous, une photo de moi endormi. Prise la nuit dernière."
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "photo"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "rosa",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "A courier braked next to me. Rosa. She got the same order a month ago. Then her brother vanished.",
+     "cap": "A courier braked next to me. *Rosa.* She got the *same order* a month ago. Then her brother *vanished.*",
+     "de": "Eine Kurierin bremste neben mir. Rosa. Sie bekam vor einem Monat dieselbe Bestellung. Dann verschwand ihr Bruder.",
+     "es": "Una repartidora frenó a mi lado. Rosa. Recibió el mismo pedido hace un mes. Luego su hermano desapareció.",
+     "fr": "Une livreuse a freiné à côté de moi. Rosa. Elle a reçu la même commande il y a un mois. Puis son frère a disparu."
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "rosa"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "lock",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "Then my app froze. Account locked. Sharing your live location with: customer.",
+     "cap": "Then my app *froze.* Account *locked.* Sharing your live location with: *customer.*",
+     "de": "Dann fror meine App ein. Konto gesperrt. Dein Live-Standort wird geteilt mit: Kunde.",
+     "es": "Entonces mi app se congeló. Cuenta bloqueada. Compartiendo tu ubicación en vivo con: cliente.",
+     "fr": "Puis mon appli a gelé. Compte bloqué. Position en direct partagée avec : client.",
+     "style": "slow, horrified whisper on the last word",
+     "cta": true
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "lock"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "id": "music",
+   "audio": "File:Ludwig van Beethoven - sonata no. 14 in c sharp minor 'moonlight', op. 27 no. 2 - i. adagio sostenuto.ogg",
+   "from": 30,
+   "len": 60,
+   "gain": 4.0
+  }
+ ],
+ "hf": {
+  "style": "doku",
+  "custom": "hf_real"
+ },
+ "hf_open": {
+  "tpl": "plain",
+  "name": "hook"
+ },
+ "comic": {
+  "dir": "scripts/comic/ep516",
+  "tag": "LAST DELIVERY · PART 2",
+  "title_until": "keys",
+  "look": "raw",
+  "next": "PART 3",
+  "next_at": "customer+1.2",
+  "events": {
+   "box": [
+    0,
+    "box"
+   ],
+   "keys": [
+    0,
+    "keys"
+   ],
+   "photo": [
+    1,
+    "photo"
+   ],
+   "asleep": [
+    1,
+    "asleep"
+   ],
+   "night": [
+    1,
+    "night"
+   ],
+   "braked": [
+    2,
+    "braked"
+   ],
+   "rosa": [
+    2,
+    "rosa"
+   ],
+   "order": [
+    2,
+    "order"
+   ],
+   "vanished": [
+    2,
+    "vanished"
+   ],
+   "froze": [
+    3,
+    "froze"
+   ],
+   "locked": [
+    3,
+    "locked"
+   ],
+   "customer": [
+    3,
+    "customer"
+   ]
+  },
+  "shots": [
+   {
+    "from": 0,
+    "to": "photo-0.2",
+    "zoom": [
+     1.0,
+     1.15
+    ],
+    "focus": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.5,
+      0.47
+     ]
+    ],
+    "fx": {
+     "flicker": true
+    },
+    "vid": "clips/keys.webm",
+    "rate": 0.5
+   },
+   {
+    "from": "photo-0.2",
+    "to": "braked-0.2",
+    "zoom": [
+     1.0,
+     1.18
+    ],
+    "focus": [
+     [
+      0.5,
+      0.48
+     ],
+     [
+      0.5,
+      0.45
+     ]
+    ],
+    "fx": {
+     "heartbeat": true,
+     "sting": "night"
+    },
+    "vid": "clips/photo.webm",
+    "rate": 0.5
+   },
+   {
+    "from": "braked-0.2",
+    "to": "froze-0.2",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "focus": [
+     [
+      0.5,
+      0.42
+     ],
+     [
+      0.5,
+      0.4
+     ]
+    ],
+    "fx": {
+     "rain": [
+      0,
+      0,
+      1,
+      1
+     ]
+    },
+    "vid": "clips/rosa.webm",
+    "rate": 0.5
+   },
+   {
+    "from": "froze-0.2",
+    "to": "end",
+    "zoom": [
+     1.0,
+     1.15
+    ],
+    "focus": [
+     [
+      0.5,
+      0.42
+     ],
+     [
+      0.5,
+      0.4
+     ]
+    ],
+    "fx": {
+     "rain": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "glitch": "froze",
+     "sign": {
+      "at": "locked",
+      "style": "ticket",
+      "sub": "ACCOUNT LOCKED · LIVE LOCATION SHARED WITH",
+      "txt": "CUSTOMER",
+      "foot": "TRACKING…",
+      "y": 1300
+     },
+     "sting": "customer"
+    },
+    "vid": "clips/lock.webm",
+    "rate": 0.5
+   }
+  ],
+  "cues": [
+   [
+    "keys",
+    0,
+    "hit",
+    0.7
+   ],
+   [
+    "photo",
+    0,
+    "paper",
+    0.6
+   ],
+   [
+    "night",
+    0,
+    "thump",
+    0.8
+   ],
+   [
+    "braked",
+    0,
+    "whoosh",
+    0.6
+   ],
+   [
+    "vanished",
+    0,
+    "hit",
+    0.7
+   ],
+   [
+    "froze",
+    0,
+    "glitch",
+    0.6
+   ],
+   [
+    "customer",
+    0,
+    "hit",
+    0.9
+   ]
+  ]
+ }
+}

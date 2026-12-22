@@ -1,0 +1,23 @@
+# NINE LIVES — comedy-mystery, 5 parts (series autopilot, from #518)
+
+**Premise:** Lena (14) is sure her fat orange cat Mango is just lazy — until he comes home wearing a name tag that says ROGER and a polite note
+from "his other family". She tapes her phone to his collar and discovers he has a dinner in six houses on her street. And at the last door, an
+old lady greets him as "Detective".
+
+**Season rule:** no magic: Mango is just a very smart cat, and every clue he brings home comes from one of his secret lives on the street —
+the neighbours all have their own name for him.
+
+**Characters (fixed looks, use these exact words):**
+- lena (hero, narrator, deadpan): a 14-year-old girl with a short blonde bob, big round red glasses and an oversized green raincoat
+- mango: a fat orange tabby cat with a white patch over one eye and a tiny blue collar
+- plum: an old woman with a purple hair bun, a pearl necklace and a flowery cardigan (Mrs. Plum)
+
+**Outline:**
+1. Tag "Hi, I'm Roger" + note "Please stop feeding him. Sincerely, his other family"; phone taped to the collar: six houses, six dinners; last door: an old lady bows, "Good evening, Detective." ?: why "Detective"?
+2. Mrs. Plum explains: the street pays Mango in tuna to find lost things, he never fails. Escalation: her diamond ring vanished last night — and Lena's phone footage shows Mango carrying it into Lena's house. ?: did Mango steal it?
+3. Under Lena's bed: Mango's stash, every lost thing of the street, neatly sorted with sticky labels — but no ring. Escalation: the whole street is at the door, angry. ?: where is the ring?
+4. Reveal: the footage time stamp is wrong — a second orange cat, identical except a white tail tip, is the thief. Escalation: the neighbours call animal control for Mango, tomorrow at 9. ?: how do you prove which cat is which?
+5. Finale: Lena's tuna trap catches the twin — it belongs to Mrs. Plum, who trained it so Mango would be blamed and she'd get him to herself; the ring is in her cardigan pocket. Mango cleared. Small hook: Mango comes home with a new tag: "CASE 2. BRING THE GIRL."
+
+**Published parts:**
+- #518 Part 1: Mango comes home with a tag "Hi, I'm Roger", note on the back "Please stop feeding him. Sincerely, his other family"; Lena tapes her phone to his collar: six houses, six dinners; at the last door an old lady bows: "Good evening, Detective." ?: Why does the whole street call Mango "Detective"?

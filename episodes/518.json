@@ -1,0 +1,318 @@
+{
+ "ep": 518,
+ "title": "NINE LIVES · Part 1",
+ "format": "mini-series",
+ "series": "NINE LIVES",
+ "channel": "ome",
+ "engine": "hyperframes",
+ "oneAsk": true,
+ "voice": "gemini",
+ "gemini_voice": "Leda",
+ "gemini_wpm": 150,
+ "speed": 1.0,
+ "mood": "calm",
+ "prog": 0,
+ "langs": [
+  "en",
+  "de",
+  "es",
+  "fr"
+ ],
+ "gemini_style": "deadpan, curious teenage girl telling it fast with dry humour, close to the mic, a little outraged",
+ "hook": [],
+ "cta": {
+  "q": "Why does the whole street call Mango 'Detective'?"
+ },
+ "vo_open": [
+  {
+   "at": 0.15,
+   "text": "My cat came home with a new name tag. It said: Hi, I'm Roger.",
+   "cap": "My cat came home with a *new name tag.* It said: Hi, I'm *Roger.*",
+   "de": "Meine Katze kam mit einem neuen Namensschild nach Hause. Darauf stand: Hallo, ich bin Roger.",
+   "es": "Mi gato volvió a casa con una placa nueva. Decía: Hola, soy Roger.",
+   "fr": "Mon chat est rentré avec une nouvelle médaille. Elle disait : Salut, moi c’est Roger.",
+   "style": "deadpan, fast, a little offended"
+  }
+ ],
+ "scenes": [
+  {
+   "dur": 1.0,
+   "beat": "note",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "On the back: Please stop feeding him. Sincerely, his other family.",
+     "cap": "On the back: Please *stop feeding him.* Sincerely, his *other family.*",
+     "de": "Hinten drauf: Bitte hört auf, ihn zu füttern. Mit freundlichen Grüßen, seine andere Familie.",
+     "es": "Por detrás: Por favor, dejen de darle de comer. Atentamente, su otra familia.",
+     "fr": "Au dos : Merci d’arrêter de le nourrir. Cordialement, son autre famille."
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "note"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "cam",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "So I taped my phone to his collar. He visited six houses. Six dinners.",
+     "cap": "So I taped my *phone* to his collar. He visited six houses. *Six dinners.*",
+     "de": "Also klebte ich mein Handy an sein Halsband. Er besuchte sechs Häuser. Sechs Abendessen.",
+     "es": "Así que le pegué mi móvil al collar. Visitó seis casas. Seis cenas.",
+     "fr": "Alors j’ai scotché mon téléphone à son collier. Il a visité six maisons. Six dîners."
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "cam"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "door",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "At the last door, an old lady bowed and said: Good evening, Detective.",
+     "cap": "At the last door, an old lady *bowed* and said: Good evening, *Detective.*",
+     "de": "An der letzten Tür verbeugte sich eine alte Dame und sagte: Guten Abend, Detektiv.",
+     "es": "En la última puerta, una señora mayor hizo una reverencia y dijo: Buenas noches, detective.",
+     "fr": "À la dernière porte, une vieille dame s’est inclinée et a dit : Bonsoir, détective.",
+     "style": "slow, baffled, deadpan on the last word",
+     "cta": true
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "door"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "id": "music",
+   "audio": "File:Kevin MacLeod - Scheming Weasel (faster).wav",
+   "from": 0,
+   "len": 60,
+   "gain": 1.0
+  }
+ ],
+ "hf": {
+  "style": "doku",
+  "custom": "hf_real"
+ },
+ "hf_open": {
+  "tpl": "plain",
+  "name": "hook"
+ },
+ "comic": {
+  "dir": "scripts/comic/ep518",
+  "tag": "NINE LIVES · PART 1",
+  "title_until": "roger",
+  "look": "raw",
+  "next": "PART 2",
+  "next_at": "detective+1.2",
+  "events": {
+   "tag": [
+    0,
+    "tag"
+   ],
+   "roger": [
+    0,
+    "roger"
+   ],
+   "back": [
+    1,
+    "back"
+   ],
+   "feeding": [
+    1,
+    "feeding"
+   ],
+   "family": [
+    1,
+    "family"
+   ],
+   "taped": [
+    2,
+    "taped"
+   ],
+   "houses": [
+    2,
+    "houses"
+   ],
+   "dinners": [
+    2,
+    "dinners"
+   ],
+   "door": [
+    3,
+    "door"
+   ],
+   "bowed": [
+    3,
+    "bowed"
+   ],
+   "detective": [
+    3,
+    "detective"
+   ]
+  },
+  "shots": [
+   {
+    "from": 0,
+    "to": "back-0.2",
+    "zoom": [
+     1.0,
+     1.12
+    ],
+    "focus": [
+     [
+      0.5,
+      0.48
+     ],
+     [
+      0.5,
+      0.46
+     ]
+    ],
+    "fx": {
+     "sign": {
+      "at": "roger",
+      "style": "ticket",
+      "sub": "HI, I'M",
+      "txt": "ROGER",
+      "foot": "NOT MANGO",
+      "y": 1300
+     }
+    },
+    "vid": "clips/tag.webm",
+    "rate": 0.5
+   },
+   {
+    "from": "back-0.2",
+    "to": "taped-0.2",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "focus": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.5,
+      0.48
+     ]
+    ],
+    "fx": {
+     "note": {
+      "at": "feeding",
+      "lines": [
+       "PLEASE STOP",
+       "FEEDING HIM.",
+       "",
+       "SINCERELY,",
+       "HIS OTHER FAMILY"
+      ]
+     }
+    },
+    "img": "note.jpg"
+   },
+   {
+    "from": "taped-0.2",
+    "to": "door-0.2",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "focus": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.5,
+      0.5
+     ]
+    ],
+    "fx": {
+     "glow": [
+      0.2,
+      0.2,
+      120,
+      "#ffd27a"
+     ]
+    },
+    "vid": "clips/cam.webm",
+    "rate": 0.5
+   },
+   {
+    "from": "door-0.2",
+    "to": "end",
+    "zoom": [
+     1.0,
+     1.12
+    ],
+    "focus": [
+     [
+      0.5,
+      0.4
+     ],
+     [
+      0.5,
+      0.38
+     ]
+    ],
+    "fx": {
+     "sting": "detective"
+    },
+    "vid": "clips/door.webm",
+    "rate": 0.5
+   }
+  ],
+  "cues": [
+   [
+    "roger",
+    0,
+    "ding",
+    0.7
+   ],
+   [
+    "feeding",
+    0,
+    "paper",
+    0.6
+   ],
+   [
+    "taped",
+    0,
+    "whoosh",
+    0.5
+   ],
+   [
+    "dinners",
+    0,
+    "stamp",
+    0.7
+   ],
+   [
+    "bowed",
+    0,
+    "whoosh",
+    0.5
+   ],
+   [
+    "detective",
+    0,
+    "hit",
+    0.9
+   ]
+  ]
+ }
+}
