@@ -1,0 +1,37 @@
+{
+ "clips": [
+  {
+   "name": "notebook",
+   "image_prompt": "2D hand-drawn anime style illustration, cinematic desert night, deep indigo sky full of stars, silver moonlight, soft film grain, an old leather notebook with an ink drawing of a moon with windows, open in a 16-year-old boy with short black hair, round glasses and a mustard-yellow hoodie's hands, rooftop at night, flashlight, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, cinematic desert night, deep indigo sky full of stars, silver moonlight, soft film grain. a 16-year-old boy with short black hair, round glasses and a mustard-yellow hoodie's hands turn the yellowed pages, the flashlight beam wobbles, the wind lifts a page corner, camera slowly pushes in Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  },
+  {
+   "name": "page",
+   "image_prompt": "2D hand-drawn anime style illustration, cinematic desert night, deep indigo sky full of stars, silver moonlight, soft film grain, a yellowed notebook page with shaky handwriting under a flashlight beam, rooftop at night, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, cinematic desert night, deep indigo sky full of stars, silver moonlight, soft film grain. almost still, slow breathing Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61,
+   "still": true
+  },
+  {
+   "name": "mira",
+   "image_prompt": "2D hand-drawn anime style illustration, cinematic desert night, deep indigo sky full of stars, silver moonlight, soft film grain, a 16-year-old girl with a long black braid, a denim jacket and a yellow walkie-talkie looking into an old brass telescope on a flat rooftop at night, starry desert sky, medium close-up, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, cinematic desert night, deep indigo sky full of stars, silver moonlight, soft film grain. a 16-year-old girl with a long black braid, a denim jacket and a yellow walkie-talkie pulls back from the eyepiece in shock, her braid swings, the walkie-talkie on her belt blinks, stars twinkle, camera still Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  },
+  {
+   "name": "fall",
+   "image_prompt": "2D hand-drawn anime style illustration, cinematic desert night, deep indigo sky full of stars, silver moonlight, soft film grain, a bright light falling from the starry night sky into the dark desert beyond a small town, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, cinematic desert night, deep indigo sky full of stars, silver moonlight, soft film grain. a glowing light streaks down across the sky and hits the desert, a flash and a rising dust cloud, town lights flicker, camera still Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  }
+ ]
+}

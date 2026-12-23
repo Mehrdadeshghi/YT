@@ -1,0 +1,333 @@
+{
+ "ep": 520,
+ "title": "SECOND MOON · Part 2",
+ "format": "mini-series",
+ "series": "SECOND MOON",
+ "channel": "ome",
+ "engine": "hyperframes",
+ "oneAsk": true,
+ "voice": "gemini",
+ "gemini_voice": "Puck",
+ "gemini_wpm": 145,
+ "speed": 1.0,
+ "mood": "calm",
+ "prog": 0,
+ "langs": [
+  "en",
+  "de",
+  "es",
+  "fr"
+ ],
+ "gemini_style": "breathless teenage boy telling it fast and quiet, close to the mic, awe turning into fear",
+ "hook": [],
+ "cta": {
+  "q": "What landed in the desert?"
+ },
+ "vo_open": [
+  {
+   "at": 0.15,
+   "text": "Who was looking back? My grandpa knew. He saw that moon fifty years ago.",
+   "cap": "Who was looking back? My *grandpa knew.* He saw that moon *50 years ago.*",
+   "de": "Wer zurückschaute? Mein Opa wusste es. Er sah diesen Mond vor fünfzig Jahren.",
+   "es": "¿Quién miraba? Mi abuelo lo sabía. Vio esa luna hace cincuenta años.",
+   "fr": "Qui me regardait ? Mon grand-père le savait. Il a vu cette lune il y a cinquante ans.",
+   "style": "hushed, fast, urgent"
+  }
+ ],
+ "scenes": [
+  {
+   "dur": 1.0,
+   "beat": "notebook",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "His notebook was in the telescope case. Same moon. Same windows.",
+     "cap": "His *notebook* was in the telescope case. Same moon. *Same windows.*",
+     "de": "Sein Notizbuch lag im Teleskopkoffer. Derselbe Mond. Dieselben Fenster.",
+     "es": "Su cuaderno estaba en el estuche del telescopio. La misma luna. Las mismas ventanas.",
+     "fr": "Son carnet était dans l’étui du télescope. La même lune. Les mêmes fenêtres."
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "notebook"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "page",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "Last page: It came for me. I looked back.",
+     "cap": "Last page: *It came for me.* I looked back.",
+     "de": "Letzte Seite: Er kam mich holen. Ich habe zurückgeschaut.",
+     "es": "Última página: Vino a por mí. Yo le devolví la mirada.",
+     "fr": "Dernière page : Elle est venue pour moi. J’ai regardé en retour.",
+     "style": "slow, reading it out, scared"
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "page"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "fall",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "Mira looked too, and went pale. Then a light fell from the moon. And landed in the desert, right outside town.",
+     "cap": "Mira looked too, and went *pale.* Then a *light fell* from the moon. And landed in the desert, *right outside town.*",
+     "de": "Mira sah auch hin und wurde blass. Dann fiel ein Licht vom Mond. Und landete in der Wüste, direkt vor der Stadt.",
+     "es": "Mira también miró y se puso pálida. Entonces una luz cayó de la luna. Y aterrizó en el desierto, justo a las afueras del pueblo.",
+     "fr": "Mira a regardé aussi, et elle a pâli. Puis une lumière est tombée de la lune. Et s’est posée dans le désert, juste à côté de la ville.",
+     "style": "fast, then a frightened whisper on the last words",
+     "cta": true
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "fall"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "id": "music",
+   "audio": "File:Antonin Dvorak - symphony no. 9 in e minor 'from the new world', op. 95 - ii. largo.ogg",
+   "from": 40,
+   "len": 60,
+   "gain": 4.0
+  }
+ ],
+ "hf": {
+  "style": "doku",
+  "custom": "hf_real"
+ },
+ "hf_open": {
+  "tpl": "plain",
+  "name": "hook"
+ },
+ "comic": {
+  "dir": "scripts/comic/ep520",
+  "tag": "SECOND MOON · PART 2",
+  "title_until": "knew",
+  "look": "raw",
+  "next": "PART 3",
+  "next_at": "town+1.2",
+  "events": {
+   "grandpa": [
+    0,
+    "grandpa"
+   ],
+   "knew": [
+    0,
+    "knew"
+   ],
+   "moon": [
+    0,
+    "moon"
+   ],
+   "notebook": [
+    1,
+    "notebook"
+   ],
+   "windows": [
+    1,
+    "windows"
+   ],
+   "page": [
+    2,
+    "page"
+   ],
+   "came": [
+    2,
+    "came"
+   ],
+   "back": [
+    2,
+    "back"
+   ],
+   "mira": [
+    3,
+    "mira"
+   ],
+   "pale": [
+    3,
+    "pale"
+   ],
+   "light": [
+    3,
+    "light"
+   ],
+   "landed": [
+    3,
+    "landed"
+   ],
+   "town": [
+    3,
+    "town"
+   ]
+  },
+  "shots": [
+   {
+    "from": 0,
+    "to": "page-0.2",
+    "zoom": [
+     1.0,
+     1.15
+    ],
+    "focus": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.5,
+      0.47
+     ]
+    ],
+    "fx": {
+     "glow": [
+      0.5,
+      0.5,
+      200,
+      "#fff1c4"
+     ]
+    },
+    "vid": "clips/notebook.webm",
+    "rate": 0.5
+   },
+   {
+    "from": "page-0.2",
+    "to": "mira-0.2",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "focus": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.5,
+      0.48
+     ]
+    ],
+    "fx": {
+     "note": {
+      "at": "came",
+      "lines": [
+       "IT CAME",
+       "FOR ME.",
+       "",
+       "I LOOKED",
+       "BACK."
+      ]
+     },
+     "sting": "back"
+    },
+    "img": "page.jpg"
+   },
+   {
+    "from": "mira-0.2",
+    "to": "light-0.2",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "focus": [
+     [
+      0.5,
+      0.45
+     ],
+     [
+      0.5,
+      0.43
+     ]
+    ],
+    "fx": {
+     "heartbeat": true
+    },
+    "vid": "clips/mira.webm",
+    "rate": 0.5
+   },
+   {
+    "from": "light-0.2",
+    "to": "end",
+    "zoom": [
+     1.0,
+     1.15
+    ],
+    "focus": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.5,
+      0.55
+     ]
+    ],
+    "fx": {
+     "glow": [
+      0.55,
+      0.6,
+      240,
+      "#cfe0ff"
+     ],
+     "sting": "landed"
+    },
+    "vid": "clips/fall.webm",
+    "rate": 0.5
+   }
+  ],
+  "cues": [
+   [
+    "grandpa",
+    0,
+    "hit",
+    0.6
+   ],
+   [
+    "notebook",
+    0,
+    "paper",
+    0.6
+   ],
+   [
+    "windows",
+    0,
+    "ding",
+    0.5
+   ],
+   [
+    "came",
+    0,
+    "thump",
+    0.8
+   ],
+   [
+    "pale",
+    0,
+    "hit",
+    0.6
+   ],
+   [
+    "light",
+    0,
+    "riser",
+    0.6
+   ],
+   [
+    "landed",
+    0,
+    "boom",
+    0.9
+   ]
+  ]
+ }
+}

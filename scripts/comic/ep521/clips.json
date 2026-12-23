@@ -1,0 +1,37 @@
+{
+ "clips": [
+  {
+   "name": "tuna",
+   "image_prompt": "2D hand-drawn anime style illustration, warm cosy suburban colours, golden evening light, playful, soft film grain, a can of tuna held up by an old woman with a purple hair bun, a pearl necklace and a flowery cardigan at her front door, a fat orange tabby cat with a white patch over one eye and a tiny blue collar sitting at her feet, warm porch light at night, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, warm cosy suburban colours, golden evening light, playful, soft film grain. an old woman with a purple hair bun, a pearl necklace and a flowery cardigan proudly holds up the tuna can and taps it, a fat orange tabby cat with a white patch over one eye and a tiny blue collar licks his lips and swishes his tail, moths flutter, camera slowly pushes in Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  },
+  {
+   "name": "cases",
+   "image_prompt": "2D hand-drawn anime style illustration, warm cosy suburban colours, golden evening light, playful, soft film grain, a fat orange tabby cat with a white patch over one eye and a tiny blue collar sitting proudly beside a pile of found keys and glasses with a tiny hamster on top, cosy living room, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, warm cosy suburban colours, golden evening light, playful, soft film grain. a fat orange tabby cat with a white patch over one eye and a tiny blue collar pushes a key ring forward with his paw, the hamster wiggles its nose, a fat orange tabby cat with a white patch over one eye and a tiny blue collar blinks smugly, camera still Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  },
+  {
+   "name": "ring",
+   "image_prompt": "2D hand-drawn anime style illustration, warm cosy suburban colours, golden evening light, playful, soft film grain, an empty open velvet ring box on a dresser, lamp light at night, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, warm cosy suburban colours, golden evening light, playful, soft film grain. almost still, slow breathing Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61,
+   "still": true
+  },
+  {
+   "name": "footage",
+   "image_prompt": "2D hand-drawn anime style illustration, warm cosy suburban colours, golden evening light, playful, soft film grain, a diamond ring sparkling in the mouth of a fat orange tabby cat with a white patch over one eye and a tiny blue collar squeezing through a cat flap at night, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, warm cosy suburban colours, golden evening light, playful, soft film grain. a fat orange tabby cat with a white patch over one eye and a tiny blue collar squeezes through the cat flap with the ring in his mouth, the ring sparkles, the flap swings behind him, camera still Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  }
+ ]
+}

@@ -21,3 +21,4 @@ the neighbours all have their own name for him.
 
 **Published parts:**
 - #518 Part 1: Mango comes home with a tag "Hi, I'm Roger", note on the back "Please stop feeding him. Sincerely, his other family"; Lena tapes her phone to his collar: six houses, six dinners; at the last door an old lady bows: "Good evening, Detective." ?: Why does the whole street call Mango "Detective"?
+- #521 Part 2: Mrs. Plum explains: the street pays Mango in tuna to find lost things (keys, glasses, one hamster twice), he never failed a case; last night her diamond ring vanished; Lena's phone footage shows Mango carrying a ring through the cat flap into her own house. ?: Did Mango steal the ring?

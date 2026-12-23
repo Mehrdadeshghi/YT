@@ -1,0 +1,334 @@
+{
+ "ep": 521,
+ "title": "NINE LIVES · Part 2",
+ "format": "mini-series",
+ "series": "NINE LIVES",
+ "channel": "ome",
+ "engine": "hyperframes",
+ "oneAsk": true,
+ "voice": "gemini",
+ "gemini_voice": "Leda",
+ "gemini_wpm": 150,
+ "speed": 1.0,
+ "mood": "calm",
+ "prog": 0,
+ "langs": [
+  "en",
+  "de",
+  "es",
+  "fr"
+ ],
+ "gemini_style": "deadpan, curious teenage girl telling it fast with dry humour, close to the mic, a little outraged",
+ "hook": [],
+ "cta": {
+  "q": "Did Mango steal the ring?"
+ },
+ "vo_open": [
+  {
+   "at": 0.15,
+   "text": "Why Detective? Mrs. Plum explained. The whole street pays my cat in tuna. To find lost things.",
+   "cap": "Why Detective? Mrs. Plum explained. The whole street pays my cat in *tuna.* To find *lost things.*",
+   "de": "Warum Detektiv? Frau Plum erklärte es. Die ganze Straße bezahlt meine Katze mit Thunfisch. Damit er verlorene Sachen findet.",
+   "es": "¿Por qué detective? La señora Plum me lo explicó. Toda la calle le paga atún a mi gato. Para encontrar cosas perdidas.",
+   "fr": "Pourquoi détective ? Mme Plum m’a expliqué. Toute la rue paie mon chat en thon. Pour retrouver des objets perdus.",
+   "style": "deadpan, fast, mildly impressed"
+  }
+ ],
+ "scenes": [
+  {
+   "dur": 1.0,
+   "beat": "cases",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "Keys. Glasses. One hamster, twice. He has never failed a case.",
+     "cap": "Keys. Glasses. One hamster, *twice.* He has *never failed* a case.",
+     "de": "Schlüssel. Brillen. Ein Hamster, zweimal. Er hat noch nie einen Fall vermasselt.",
+     "es": "Llaves. Gafas. Un hámster, dos veces. Nunca ha fallado un caso.",
+     "fr": "Des clés. Des lunettes. Un hamster, deux fois. Il n’a jamais raté une affaire."
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "cases"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "ring",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "But last night, her diamond ring vanished.",
+     "cap": "But last night, her *diamond ring* vanished.",
+     "de": "Aber letzte Nacht verschwand ihr Diamantring.",
+     "es": "Pero anoche, su anillo de diamantes desapareció.",
+     "fr": "Mais la nuit dernière, sa bague en diamant a disparu."
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "ring"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "footage",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "So I checked my phone footage. There's Mango. Carrying a ring. Into my house.",
+     "cap": "So I checked my phone footage. There's *Mango.* Carrying a *ring.* Into *my house.*",
+     "de": "Also schaute ich mein Handyvideo an. Da ist Mango. Mit einem Ring. Auf dem Weg in mein Haus.",
+     "es": "Así que revisé el vídeo de mi móvil. Ahí está Mango. Con un anillo. Entrando en mi casa.",
+     "fr": "Alors j’ai regardé la vidéo de mon téléphone. Voilà Mango. Avec une bague. Qui entre dans ma maison.",
+     "style": "slow, deadpan disbelief on the last words",
+     "cta": true
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "footage"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "id": "music",
+   "audio": "File:Kevin MacLeod - Scheming Weasel (faster).wav",
+   "from": 20,
+   "len": 60,
+   "gain": 1.0
+  }
+ ],
+ "hf": {
+  "style": "doku",
+  "custom": "hf_real"
+ },
+ "hf_open": {
+  "tpl": "plain",
+  "name": "hook"
+ },
+ "comic": {
+  "dir": "scripts/comic/ep521",
+  "tag": "NINE LIVES · PART 2",
+  "title_until": "tuna",
+  "look": "raw",
+  "next": "PART 3",
+  "next_at": "house+1.2",
+  "events": {
+   "detective": [
+    0,
+    "detective"
+   ],
+   "plum": [
+    0,
+    "plum"
+   ],
+   "tuna": [
+    0,
+    "tuna"
+   ],
+   "lost": [
+    0,
+    "lost"
+   ],
+   "keys": [
+    1,
+    "keys"
+   ],
+   "hamster": [
+    1,
+    "hamster"
+   ],
+   "twice": [
+    1,
+    "twice"
+   ],
+   "failed": [
+    1,
+    "failed"
+   ],
+   "diamond": [
+    2,
+    "diamond"
+   ],
+   "vanished": [
+    2,
+    "vanished"
+   ],
+   "footage": [
+    3,
+    "footage"
+   ],
+   "mango": [
+    3,
+    "mango"
+   ],
+   "carrying": [
+    3,
+    "carrying"
+   ],
+   "house": [
+    3,
+    "house"
+   ]
+  },
+  "shots": [
+   {
+    "from": 0,
+    "to": "keys-0.2",
+    "zoom": [
+     1.0,
+     1.12
+    ],
+    "focus": [
+     [
+      0.5,
+      0.45
+     ],
+     [
+      0.5,
+      0.43
+     ]
+    ],
+    "fx": {
+     "sign": {
+      "at": "tuna",
+      "style": "ticket",
+      "sub": "PAYMENT",
+      "txt": "TUNA",
+      "foot": "PER CASE",
+      "y": 1300
+     }
+    },
+    "vid": "clips/tuna.webm",
+    "rate": 0.5
+   },
+   {
+    "from": "keys-0.2",
+    "to": "diamond-0.2",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "focus": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.5,
+      0.5
+     ]
+    ],
+    "fx": {
+     "glow": [
+      0.8,
+      0.2,
+      120,
+      "#ffd27a"
+     ]
+    },
+    "vid": "clips/cases.webm",
+    "rate": 0.5
+   },
+   {
+    "from": "diamond-0.2",
+    "to": "footage-0.2",
+    "zoom": [
+     1.0,
+     1.12
+    ],
+    "focus": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.5,
+      0.48
+     ]
+    ],
+    "fx": {
+     "sting": "vanished"
+    },
+    "img": "ring.jpg"
+   },
+   {
+    "from": "footage-0.2",
+    "to": "end",
+    "zoom": [
+     1.0,
+     1.12
+    ],
+    "focus": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.5,
+      0.48
+     ]
+    ],
+    "fx": {
+     "glitch": "footage",
+     "glow": [
+      0.5,
+      0.45,
+      90,
+      "#ffffff"
+     ],
+     "sting": "house"
+    },
+    "vid": "clips/footage.webm",
+    "rate": 0.5
+   }
+  ],
+  "cues": [
+   [
+    "tuna",
+    0,
+    "ding",
+    0.7
+   ],
+   [
+    "twice",
+    0,
+    "stamp",
+    0.6
+   ],
+   [
+    "failed",
+    0,
+    "stamp",
+    0.7
+   ],
+   [
+    "vanished",
+    0,
+    "hit",
+    0.8
+   ],
+   [
+    "footage",
+    0,
+    "glitch",
+    0.5
+   ],
+   [
+    "carrying",
+    0,
+    "whoosh",
+    0.5
+   ],
+   [
+    "house",
+    0,
+    "hit",
+    0.9
+   ]
+  ]
+ }
+}

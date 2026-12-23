@@ -1,0 +1,328 @@
+{
+ "ep": 519,
+ "title": "LAST DELIVERY · Part 3",
+ "format": "mini-series",
+ "series": "LAST DELIVERY",
+ "channel": "ome",
+ "engine": "hyperframes",
+ "oneAsk": true,
+ "voice": "gemini",
+ "gemini_voice": "Fenrir",
+ "gemini_wpm": 140,
+ "speed": 1.0,
+ "mood": "calm",
+ "prog": 0,
+ "langs": [
+  "en",
+  "de",
+  "es",
+  "fr"
+ ],
+ "gemini_style": "tense young man telling it fast and low, close to the mic, out of breath, real fear",
+ "hook": [],
+ "cta": {
+  "q": "What happens to the crossed-out couriers?"
+ },
+ "vo_open": [
+  {
+   "at": 0.15,
+   "text": "The customer had no name. Just an address. The restaurant where every order I ever had started.",
+   "cap": "The customer had *no name.* Just an address. The restaurant where *every order* I ever had started.",
+   "de": "Der Kunde hatte keinen Namen. Nur eine Adresse. Das Restaurant, bei dem jede meiner Bestellungen anfing.",
+   "es": "El cliente no tenía nombre. Solo una dirección. El restaurante donde empezaban todos mis pedidos.",
+   "fr": "Le client n’avait pas de nom. Juste une adresse. Le restaurant d’où partaient toutes mes commandes.",
+   "style": "low, tense, fast"
+  }
+ ],
+ "scenes": [
+  {
+   "dur": 1.0,
+   "beat": "wall",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "It closed a year ago. Inside, a whole wall of couriers. Crossed out.",
+     "cap": "It *closed* a year ago. Inside, a whole *wall of couriers.* Crossed out.",
+     "de": "Es hat vor einem Jahr zugemacht. Drinnen eine ganze Wand voller Kuriere. Durchgestrichen.",
+     "es": "Cerró hace un año. Dentro, una pared entera de repartidores. Tachados.",
+     "fr": "Fermé depuis un an. À l’intérieur, un mur entier de livreurs. Barrés."
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "wall"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "brother",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "Rosa froze. Her brother was on it. Crossed out.",
+     "cap": "Rosa froze. Her *brother* was on it. *Crossed out.*",
+     "de": "Rosa erstarrte. Ihr Bruder hing dort. Durchgestrichen.",
+     "es": "Rosa se quedó helada. Su hermano estaba ahí. Tachado.",
+     "fr": "Rosa s’est figée. Son frère était dessus. Barré."
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "brother"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "date",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "Mine was next. With today's date. Behind us, the door locked.",
+     "cap": "Mine was *next.* With *today's date.* Behind us, the door *locked.*",
+     "de": "Meins war das nächste. Mit dem heutigen Datum. Hinter uns verriegelte die Tür.",
+     "es": "La mía era la siguiente. Con la fecha de hoy. Detrás de nosotros, la puerta se cerró.",
+     "fr": "La mienne était la suivante. Avec la date d’aujourd’hui. Derrière nous, la porte s’est verrouillée.",
+     "style": "slow, horrified whisper on the last word",
+     "cta": true
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "date"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "id": "music",
+   "audio": "File:Ludwig van Beethoven - sonata no. 14 in c sharp minor 'moonlight', op. 27 no. 2 - i. adagio sostenuto.ogg",
+   "from": 60,
+   "len": 60,
+   "gain": 4.0
+  }
+ ],
+ "hf": {
+  "style": "doku",
+  "custom": "hf_real"
+ },
+ "hf_open": {
+  "tpl": "plain",
+  "name": "hook"
+ },
+ "comic": {
+  "dir": "scripts/comic/ep519",
+  "tag": "LAST DELIVERY · PART 3",
+  "title_until": "address",
+  "look": "raw",
+  "next": "PART 4",
+  "next_at": "locked+1.2",
+  "events": {
+   "name": [
+    0,
+    "name"
+   ],
+   "address": [
+    0,
+    "address"
+   ],
+   "restaurant": [
+    0,
+    "restaurant"
+   ],
+   "closed": [
+    1,
+    "closed"
+   ],
+   "wall": [
+    1,
+    "wall"
+   ],
+   "crossed": [
+    1,
+    "crossed"
+   ],
+   "froze": [
+    2,
+    "froze"
+   ],
+   "brother": [
+    2,
+    "brother"
+   ],
+   "mine": [
+    3,
+    "mine"
+   ],
+   "next": [
+    3,
+    "next"
+   ],
+   "date": [
+    3,
+    "date"
+   ],
+   "door": [
+    3,
+    "door"
+   ],
+   "locked": [
+    3,
+    "locked"
+   ]
+  },
+  "shots": [
+   {
+    "from": 0,
+    "to": "closed-0.2",
+    "zoom": [
+     1.0,
+     1.12
+    ],
+    "focus": [
+     [
+      0.5,
+      0.48
+     ],
+     [
+      0.5,
+      0.45
+     ]
+    ],
+    "fx": {
+     "flicker": true,
+     "rain": [
+      0,
+      0,
+      1,
+      1
+     ]
+    },
+    "vid": "clips/outside.webm",
+    "rate": 0.5
+   },
+   {
+    "from": "closed-0.2",
+    "to": "froze-0.2",
+    "zoom": [
+     1.0,
+     1.18
+    ],
+    "focus": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.5,
+      0.47
+     ]
+    ],
+    "fx": {
+     "heartbeat": true,
+     "sting": "crossed"
+    },
+    "vid": "clips/wall.webm",
+    "rate": 0.5
+   },
+   {
+    "from": "froze-0.2",
+    "to": "mine-0.2",
+    "zoom": [
+     1.0,
+     1.15
+    ],
+    "focus": [
+     [
+      0.5,
+      0.42
+     ],
+     [
+      0.5,
+      0.4
+     ]
+    ],
+    "fx": {
+     "heartbeat": true
+    },
+    "vid": "clips/rosa.webm",
+    "rate": 0.5
+   },
+   {
+    "from": "mine-0.2",
+    "to": "end",
+    "zoom": [
+     1.0,
+     1.2
+    ],
+    "focus": [
+     [
+      0.5,
+      0.48
+     ],
+     [
+      0.5,
+      0.45
+     ]
+    ],
+    "fx": {
+     "sign": {
+      "at": "date",
+      "style": "ticket",
+      "sub": "NEXT",
+      "txt": "TODAY",
+      "foot": "SAM",
+      "y": 1300
+     },
+     "knock": "locked",
+     "sting": "locked"
+    },
+    "vid": "clips/date.webm",
+    "rate": 0.5
+   }
+  ],
+  "cues": [
+   [
+    "address",
+    0,
+    "hit",
+    0.6
+   ],
+   [
+    "restaurant",
+    0,
+    "thump",
+    0.6
+   ],
+   [
+    "wall",
+    0,
+    "riser",
+    0.5
+   ],
+   [
+    "crossed",
+    0,
+    "hit",
+    0.7
+   ],
+   [
+    "brother",
+    0,
+    "thump",
+    0.8
+   ],
+   [
+    "date",
+    0,
+    "stamp",
+    0.8
+   ],
+   [
+    "locked",
+    0,
+    "boom",
+    0.9
+   ]
+  ]
+ }
+}

@@ -21,3 +21,4 @@ see back. The more people look, the closer it comes.
 
 **Published parts:**
 - #517 Part 1: through grandpa's telescope, a second moon; without it the sky is empty; it rises closer every night; tonight lit windows; someone stands in one, looking back at Kai through a telescope. ?: Who is looking back from the second moon?
+- #520 Part 2: grandpa knew who looks back: his notebook in the telescope case, 50 years old, same moon, same windows; last page "IT CAME FOR ME. I LOOKED BACK."; Mira looks too and goes pale; a light falls from the moon and lands in the desert right outside town. ?: What landed in the desert?

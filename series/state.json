@@ -1,5 +1,5 @@
 {
- "next_ep": 519,
+ "next_ep": 522,
  "genres_done": [
   "sci-fi thriller (SENT TOMORROW, #229-#233)",
   "horror (LAST STOP, #234-#238)",
@@ -12,22 +12,22 @@
    "current": "last-delivery",
    "series": "LAST DELIVERY",
    "genre": "thriller",
-   "part": 2,
-   "last_ep": 516
+   "part": 3,
+   "last_ep": 519
   },
   {
    "current": "second-moon",
    "series": "SECOND MOON",
    "genre": "sci-fi",
-   "part": 1,
-   "last_ep": 517
+   "part": 2,
+   "last_ep": 520
   },
   {
    "current": "nine-lives",
    "series": "NINE LIVES",
    "genre": "comedy-mystery",
-   "part": 1,
-   "last_ep": 518
+   "part": 2,
+   "last_ep": 521
   }
  ]
 }
