@@ -1,0 +1,303 @@
+{
+ "ep": 524,
+ "title": "NINE LIVES · Part 3",
+ "format": "mini-series",
+ "series": "NINE LIVES",
+ "channel": "ome",
+ "engine": "hyperframes",
+ "oneAsk": true,
+ "voice": "gemini",
+ "gemini_voice": "Leda",
+ "gemini_wpm": 150,
+ "speed": 1.0,
+ "mood": "calm",
+ "prog": 0,
+ "langs": [
+  "en",
+  "de",
+  "es",
+  "fr"
+ ],
+ "gemini_style": "deadpan, curious teenage girl telling it fast with dry humour, close to the mic, a little outraged",
+ "hook": [],
+ "cta": {
+  "q": "Where is Mrs. Plum's ring?"
+ },
+ "vo_open": [
+  {
+   "at": 0.15,
+   "text": "Did Mango steal it? I followed the trail. Under my bed.",
+   "cap": "Did Mango *steal* it? I followed the trail. *Under my bed.*",
+   "de": "Hat Mango ihn gestohlen? Ich folgte der Spur. Unter mein Bett.",
+   "es": "¿Lo robó Mango? Seguí el rastro. Debajo de mi cama.",
+   "fr": "Mango l’a volée ? J’ai suivi la piste. Sous mon lit.",
+   "style": "deadpan, fast, suspicious"
+  }
+ ],
+ "scenes": [
+  {
+   "dur": 1.0,
+   "beat": "stash",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "His secret stash. Every lost thing on our street. Sorted. With labels.",
+     "cap": "His *secret stash.* Every lost thing on our street. Sorted. *With labels.*",
+     "de": "Sein geheimes Lager. Alles, was in unserer Straße verloren ging. Sortiert. Mit Etiketten.",
+     "es": "Su escondite secreto. Todo lo perdido de nuestra calle. Ordenado. Con etiquetas.",
+     "fr": "Sa planque secrète. Tout ce qu’on a perdu dans notre rue. Trié. Avec des étiquettes."
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "stash"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "noring",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "Socks. Remote controls. Mr. Bell's dentures. But no ring.",
+     "cap": "Socks. Remote controls. Mr. Bell's *dentures.* But *no ring.*",
+     "de": "Socken. Fernbedienungen. Herr Bells Gebiss. Aber kein Ring.",
+     "es": "Calcetines. Mandos a distancia. La dentadura del señor Bell. Pero ningún anillo.",
+     "fr": "Des chaussettes. Des télécommandes. Le dentier de M. Bell. Mais pas de bague.",
+     "style": "deadpan list, then a beat of confusion"
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "noring"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "door",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "Then the doorbell rang. The whole street was outside. And nobody brought tuna.",
+     "cap": "Then the *doorbell* rang. The *whole street* was outside. And nobody brought *tuna.*",
+     "de": "Dann klingelte es. Die ganze Straße stand draußen. Und niemand hatte Thunfisch dabei.",
+     "es": "Entonces sonó el timbre. Toda la calle estaba fuera. Y nadie traía atún.",
+     "fr": "Puis on a sonné. Toute la rue était dehors. Et personne n’avait apporté de thon.",
+     "style": "fast, then very dry on the last words",
+     "cta": true
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "door"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "id": "music",
+   "audio": "File:Kevin MacLeod - Scheming Weasel (faster).wav",
+   "from": 40,
+   "len": 60,
+   "gain": 1.0
+  }
+ ],
+ "hf": {
+  "style": "doku",
+  "custom": "hf_real"
+ },
+ "hf_open": {
+  "tpl": "plain",
+  "name": "hook"
+ },
+ "comic": {
+  "dir": "scripts/comic/ep524",
+  "tag": "NINE LIVES · PART 3",
+  "title_until": "trail",
+  "look": "raw",
+  "next": "PART 4",
+  "next_at": "tuna+1.2",
+  "events": {
+   "steal": [
+    0,
+    "steal"
+   ],
+   "trail": [
+    0,
+    "trail"
+   ],
+   "bed": [
+    0,
+    "bed"
+   ],
+   "stash": [
+    1,
+    "stash"
+   ],
+   "sorted": [
+    1,
+    "sorted"
+   ],
+   "labels": [
+    1,
+    "labels"
+   ],
+   "socks": [
+    2,
+    "socks"
+   ],
+   "dentures": [
+    2,
+    "dentures"
+   ],
+   "ring": [
+    2,
+    "ring"
+   ],
+   "doorbell": [
+    3,
+    "doorbell"
+   ],
+   "street": [
+    3,
+    "street"
+   ],
+   "tuna": [
+    3,
+    "tuna"
+   ]
+  },
+  "shots": [
+   {
+    "from": 0,
+    "to": "stash-0.2",
+    "zoom": [
+     1.0,
+     1.12
+    ],
+    "focus": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.5,
+      0.48
+     ]
+    ],
+    "fx": {
+     "glow": [
+      0.45,
+      0.6,
+      150,
+      "#fff1c4"
+     ]
+    },
+    "vid": "clips/bed.webm",
+    "rate": 0.5
+   },
+   {
+    "from": "stash-0.2",
+    "to": "doorbell-0.2",
+    "zoom": [
+     1.0,
+     1.15
+    ],
+    "focus": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.5,
+      0.48
+     ]
+    ],
+    "fx": {
+     "sign": {
+      "at": "ring",
+      "style": "ticket",
+      "sub": "CASE FILE",
+      "txt": "NO RING",
+      "foot": "MR. BELL'S TEETH: FOUND",
+      "y": 1300
+     },
+     "sting": "ring"
+    },
+    "vid": "clips/stash.webm",
+    "rate": 0.5
+   },
+   {
+    "from": "doorbell-0.2",
+    "to": "end",
+    "zoom": [
+     1.0,
+     1.15
+    ],
+    "focus": [
+     [
+      0.5,
+      0.48
+     ],
+     [
+      0.5,
+      0.45
+     ]
+    ],
+    "fx": {
+     "knock": [
+      "doorbell",
+      "street"
+     ],
+     "flicker": true
+    },
+    "vid": "clips/door.webm",
+    "rate": 0.5
+   }
+  ],
+  "cues": [
+   [
+    "steal",
+    0,
+    "hit",
+    0.6
+   ],
+   [
+    "bed",
+    0,
+    "whoosh",
+    0.5
+   ],
+   [
+    "labels",
+    0,
+    "paper",
+    0.7
+   ],
+   [
+    "dentures",
+    0,
+    "ding",
+    0.6
+   ],
+   [
+    "ring",
+    0,
+    "hit",
+    0.8
+   ],
+   [
+    "doorbell",
+    0,
+    "ding",
+    0.8
+   ],
+   [
+    "tuna",
+    0,
+    "stamp",
+    0.9
+   ]
+  ]
+ }
+}

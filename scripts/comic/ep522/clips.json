@@ -1,0 +1,36 @@
+{
+ "clips": [
+  {
+   "name": "door",
+   "image_prompt": "2D hand-drawn anime style illustration, cinematic night lighting, neon and sodium streetlight, rain, muted colours, soft film grain, a narrow storage room door bursting open in a dark abandoned restaurant kitchen, a 19-year-old young woman with a dark curly ponytail, a silver bike helmet and a teal windbreaker pushing it with her shoulder, flashlight, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, cinematic night lighting, neon and sodium streetlight, rain, muted colours, soft film grain. a 19-year-old young woman with a dark curly ponytail, a silver bike helmet and a teal windbreaker shoves the door open with her shoulder, dust bursts into the flashlight beam, the door swings wide, camera still Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  },
+  {
+   "name": "theo",
+   "image_prompt": "2D hand-drawn anime style illustration, cinematic night lighting, neon and sodium streetlight, rain, muted colours, soft film grain, a 21-year-old young man with a short dark curly beard, a torn teal courier vest and a bruised cheek tied to a wooden chair with rope in a dark storage room, flashlight beam on his face, medium close-up, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, cinematic night lighting, neon and sodium streetlight, rain, muted colours, soft film grain. a 21-year-old young man with a short dark curly beard, a torn teal courier vest and a bruised cheek slowly lifts his head and squints into the flashlight, the rope strains as he pulls, his lips move in a whisper, camera slowly pushes in Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  },
+  {
+   "name": "kitchen",
+   "image_prompt": "2D hand-drawn anime style illustration, cinematic night lighting, neon and sodium streetlight, rain, muted colours, soft film grain, a man in a black bomber jacket with the hood of a grey sweatshirt up, face hidden in deep shadow standing in a small apartment kitchen at night typing on a glowing phone, open fridge light, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, cinematic night lighting, neon and sodium streetlight, rain, muted colours, soft film grain. a man in a black bomber jacket with the hood of a grey sweatshirt up, face hidden in deep shadow types on the glowing phone with his thumb, the fridge light flickers, rain runs down the window behind him, camera slowly pushes in Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  },
+  {
+   "name": "sirens",
+   "image_prompt": "2D hand-drawn anime style illustration, cinematic night lighting, neon and sodium streetlight, rain, muted colours, soft film grain, close-up of a 19-year-old young man with short buzzed brown hair, a black bomber jacket and a big orange delivery backpack staring at his glowing phone in a dark restaurant, red and blue police light on his face, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, cinematic night lighting, neon and sodium streetlight, rain, muted colours, soft film grain. red and blue light sweeps across a 19-year-old young man with short buzzed brown hair, a black bomber jacket and a big orange delivery backpack's face, his hand holding the phone trembles, his breath fogs, camera slowly pushes in Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  }
+ ]
+}

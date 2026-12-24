@@ -1,0 +1,28 @@
+{
+ "clips": [
+  {
+   "name": "bed",
+   "image_prompt": "2D hand-drawn anime style illustration, warm cosy suburban colours, golden evening light, playful, soft film grain, a 14-year-old girl with a short blonde bob, big round red glasses and an oversized green raincoat lying flat on a bedroom floor peeking under a bed with a flashlight, cosy bedroom at night, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, warm cosy suburban colours, golden evening light, playful, soft film grain. a 14-year-old girl with a short blonde bob, big round red glasses and an oversized green raincoat lifts the bedspread and shines the flashlight under the bed, her eyes widen behind her red glasses, camera still Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  },
+  {
+   "name": "stash",
+   "image_prompt": "2D hand-drawn anime style illustration, warm cosy suburban colours, golden evening light, playful, soft film grain, a fat orange tabby cat with a white patch over one eye and a tiny blue collar sitting on a neat pile of socks, keys and remote controls with yellow sticky labels under a bed, flashlight beam, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, warm cosy suburban colours, golden evening light, playful, soft film grain. a fat orange tabby cat with a white patch over one eye and a tiny blue collar sits proudly on the pile and swishes his tail, a sticky label flutters, the flashlight beam wobbles, camera slowly pushes in Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  },
+  {
+   "name": "door",
+   "image_prompt": "2D hand-drawn anime style illustration, warm cosy suburban colours, golden evening light, playful, soft film grain, a front door at night with many flashlight beams shining through its frosted glass window, hallway, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, warm cosy suburban colours, golden evening light, playful, soft film grain. the front door shakes as fists knock, flashlight beams sweep through the frosted glass, the hall light flickers, camera slowly pushes in Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  }
+ ]
+}

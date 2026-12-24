@@ -1,0 +1,337 @@
+{
+ "ep": 523,
+ "title": "SECOND MOON · Part 3",
+ "format": "mini-series",
+ "series": "SECOND MOON",
+ "channel": "ome",
+ "engine": "hyperframes",
+ "oneAsk": true,
+ "voice": "gemini",
+ "gemini_voice": "Puck",
+ "gemini_wpm": 145,
+ "speed": 1.0,
+ "mood": "calm",
+ "prog": 0,
+ "langs": [
+  "en",
+  "de",
+  "es",
+  "fr"
+ ],
+ "gemini_style": "breathless teenage boy telling it fast and quiet, close to the mic, awe turning into fear",
+ "hook": [],
+ "cta": {
+  "q": "Why did the second moon choose Kai?"
+ },
+ "vo_open": [
+  {
+   "at": 0.15,
+   "text": "What landed was a pod. Smooth as a mirror. Still humming.",
+   "cap": "What landed was a *pod.* Smooth as a *mirror.* Still humming.",
+   "de": "Was gelandet war, war eine Kapsel. Glatt wie ein Spiegel. Sie summte noch.",
+   "es": "Lo que aterrizó era una cápsula. Lisa como un espejo. Todavía zumbaba.",
+   "fr": "Ce qui avait atterri, c’était une capsule. Lisse comme un miroir. Elle bourdonnait encore.",
+   "style": "hushed, fast, awed"
+  }
+ ],
+ "scenes": [
+  {
+   "dur": 1.0,
+   "beat": "visitor",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "It opened. Someone in a silver suit stepped out. In the visor, I saw myself.",
+     "cap": "It opened. Someone in a *silver suit* stepped out. In the visor, I saw *myself.*",
+     "de": "Sie öffnete sich. Jemand in einem silbernen Anzug stieg aus. Im Visier sah ich mich selbst.",
+     "es": "Se abrió. Alguien con un traje plateado salió. En el visor, me vi a mí mismo.",
+     "fr": "Elle s’est ouverte. Quelqu’un en combinaison argentée est sorti. Dans la visière, je me suis vu."
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "visitor"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "voice",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "Then it said my name. In my grandpa's voice. He never died. He left with it.",
+     "cap": "Then it said my name. In my *grandpa's voice.* He never died. He *left with it.*",
+     "de": "Dann sagte es meinen Namen. Mit der Stimme meines Opas. Er ist nie gestorben. Er ist mitgegangen.",
+     "es": "Entonces dijo mi nombre. Con la voz de mi abuelo. Nunca murió. Se fue con ella.",
+     "fr": "Puis ça a dit mon prénom. Avec la voix de mon grand-père. Il n’est jamais mort. Il est parti avec elle.",
+     "style": "slow, stunned"
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "voice"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "chosen",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "Tonight, it takes one watcher. And it chose me.",
+     "cap": "Tonight, it takes *one watcher.* And it chose *me.*",
+     "de": "Heute Nacht nimmt er einen Beobachter mit. Und er hat mich gewählt.",
+     "es": "Esta noche se lleva a un observador. Y me eligió a mí.",
+     "fr": "Ce soir, elle emporte un observateur. Et elle m’a choisi.",
+     "style": "frightened whisper on the last word",
+     "cta": true
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "chosen"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "id": "music",
+   "audio": "File:Antonin Dvorak - symphony no. 9 in e minor 'from the new world', op. 95 - ii. largo.ogg",
+   "from": 80,
+   "len": 60,
+   "gain": 4.0
+  }
+ ],
+ "hf": {
+  "style": "doku",
+  "custom": "hf_real"
+ },
+ "hf_open": {
+  "tpl": "plain",
+  "name": "hook"
+ },
+ "comic": {
+  "dir": "scripts/comic/ep523",
+  "tag": "SECOND MOON · PART 3",
+  "title_until": "mirror",
+  "look": "raw",
+  "next": "PART 4",
+  "next_at": "chose+1.4",
+  "events": {
+   "pod": [
+    0,
+    "pod"
+   ],
+   "mirror": [
+    0,
+    "mirror"
+   ],
+   "humming": [
+    0,
+    "humming"
+   ],
+   "opened": [
+    1,
+    "opened"
+   ],
+   "silver": [
+    1,
+    "silver"
+   ],
+   "visor": [
+    1,
+    "visor"
+   ],
+   "myself": [
+    1,
+    "myself"
+   ],
+   "name": [
+    2,
+    "name"
+   ],
+   "voice": [
+    2,
+    "voice"
+   ],
+   "died": [
+    2,
+    "died"
+   ],
+   "left": [
+    2,
+    "left"
+   ],
+   "tonight": [
+    3,
+    "tonight"
+   ],
+   "watcher": [
+    3,
+    "watcher"
+   ],
+   "chose": [
+    3,
+    "chose"
+   ]
+  },
+  "shots": [
+   {
+    "from": 0,
+    "to": "opened-0.2",
+    "zoom": [
+     1.0,
+     1.12
+    ],
+    "focus": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.5,
+      0.47
+     ]
+    ],
+    "fx": {
+     "glow": [
+      0.5,
+      0.6,
+      220,
+      "#cfe0ff"
+     ]
+    },
+    "vid": "clips/pod.webm",
+    "rate": 0.5
+   },
+   {
+    "from": "opened-0.2",
+    "to": "visor-0.2",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "focus": [
+     [
+      0.5,
+      0.45
+     ],
+     [
+      0.5,
+      0.43
+     ]
+    ],
+    "fx": {
+     "glow": [
+      0.5,
+      0.4,
+      260,
+      "#ffffff"
+     ],
+     "sting": "silver"
+    },
+    "vid": "clips/hatch.webm",
+    "rate": 0.5
+   },
+   {
+    "from": "visor-0.2",
+    "to": "tonight-0.2",
+    "zoom": [
+     1.0,
+     1.18
+    ],
+    "focus": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.5,
+      0.48
+     ]
+    ],
+    "fx": {
+     "heartbeat": true,
+     "glitch": "voice"
+    },
+    "vid": "clips/visor.webm",
+    "rate": 0.5
+   },
+   {
+    "from": "tonight-0.2",
+    "to": "end",
+    "zoom": [
+     1.0,
+     1.15
+    ],
+    "focus": [
+     [
+      0.5,
+      0.42
+     ],
+     [
+      0.5,
+      0.4
+     ]
+    ],
+    "fx": {
+     "sign": {
+      "at": "chose",
+      "style": "ticket",
+      "sub": "TONIGHT",
+      "txt": "KAI",
+      "foot": "CHOSEN",
+      "y": 1300
+     },
+     "sting": "chose"
+    },
+    "vid": "clips/chosen.webm",
+    "rate": 0.5
+   }
+  ],
+  "cues": [
+   [
+    "pod",
+    0,
+    "hit",
+    0.6
+   ],
+   [
+    "humming",
+    0,
+    "riser",
+    0.5
+   ],
+   [
+    "opened",
+    0,
+    "whoosh",
+    0.6
+   ],
+   [
+    "myself",
+    0,
+    "hit",
+    0.7
+   ],
+   [
+    "voice",
+    0,
+    "glitch",
+    0.6
+   ],
+   [
+    "died",
+    0,
+    "thump",
+    0.8
+   ],
+   [
+    "chose",
+    0,
+    "boom",
+    0.9
+   ]
+  ]
+ }
+}

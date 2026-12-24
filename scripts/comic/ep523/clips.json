@@ -1,0 +1,36 @@
+{
+ "clips": [
+  {
+   "name": "pod",
+   "image_prompt": "2D hand-drawn anime style illustration, cinematic desert night, deep indigo sky full of stars, silver moonlight, soft film grain, a mirrored silver pod in a smoking desert crater at night, a 16-year-old boy with short black hair, round glasses and a mustard-yellow hoodie and a 16-year-old girl with a long black braid, a denim jacket and a yellow walkie-talkie at the crater edge with a flashlight, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, cinematic desert night, deep indigo sky full of stars, silver moonlight, soft film grain. a 16-year-old boy with short black hair, round glasses and a mustard-yellow hoodie and a 16-year-old girl with a long black braid, a denim jacket and a yellow walkie-talkie creep slowly toward the pod, steam rises from the crater, the flashlight beam glints on the mirror surface, camera still Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  },
+  {
+   "name": "hatch",
+   "image_prompt": "2D hand-drawn anime style illustration, cinematic desert night, deep indigo sky full of stars, silver moonlight, soft film grain, a tall figure in a silver space suit with a mirrored helmet visor, face hidden stepping out of an open mirrored pod hatch in the desert at night, steam, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, cinematic desert night, deep indigo sky full of stars, silver moonlight, soft film grain. the hatch slides open, a tall figure in a silver space suit with a mirrored helmet visor, face hidden steps out slowly onto the sand, white steam swirls around the suit, camera still Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  },
+  {
+   "name": "visor",
+   "image_prompt": "2D hand-drawn anime style illustration, cinematic desert night, deep indigo sky full of stars, silver moonlight, soft film grain, a mirrored helmet visor reflecting a boy with round glasses and a mustard-yellow hoodie, extreme close-up, desert night, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, cinematic desert night, deep indigo sky full of stars, silver moonlight, soft film grain. the reflection in the mirrored visor trembles, stars slide across the curved glass, a soft light pulses inside the helmet, camera slowly pushes in Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  },
+  {
+   "name": "chosen",
+   "image_prompt": "2D hand-drawn anime style illustration, cinematic desert night, deep indigo sky full of stars, silver moonlight, soft film grain, close-up of a 16-year-old boy with short black hair, round glasses and a mustard-yellow hoodie frozen in fear in the desert at night, silver light on his face and glasses, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, cinematic desert night, deep indigo sky full of stars, silver moonlight, soft film grain. a growing silver light washes over a 16-year-old boy with short black hair, round glasses and a mustard-yellow hoodie's face, he steps back, the wind ruffles his hair and hoodie, camera slowly pushes in Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  }
+ ]
+}
