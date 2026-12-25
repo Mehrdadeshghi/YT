@@ -1,0 +1,36 @@
+{
+ "clips": [
+  {
+   "name": "notes",
+   "image_prompt": "2D hand-drawn anime style illustration, cinematic night lighting, neon and sodium streetlight, rain, muted colours, soft film grain, handwritten paper notes on a police car hood, a 19-year-old young woman with a dark curly ponytail, a silver bike helmet and a teal windbreaker slapping them down one by one, rainy night street, red and blue light, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, cinematic night lighting, neon and sodium streetlight, rain, muted colours, soft film grain. a 19-year-old young woman with a dark curly ponytail, a silver bike helmet and a teal windbreaker slaps the paper notes down on the wet car hood one after another, rain splashes, red and blue light sweeps over the paper, camera still Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  },
+  {
+   "name": "cctv",
+   "image_prompt": "2D hand-drawn anime style illustration, cinematic night lighting, neon and sodium streetlight, rain, muted colours, soft film grain, a black bomber jacket being pulled on by a man in a black bomber jacket with the hood of a grey sweatshirt up, face hidden in deep shadow, grainy security camera view from above, empty restaurant at night, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, cinematic night lighting, neon and sodium streetlight, rain, muted colours, soft film grain. a man in a black bomber jacket with the hood of a grey sweatshirt up, face hidden in deep shadow pulls the black bomber jacket over his shoulders, the security video flickers with static lines, camera still Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  },
+  {
+   "name": "free",
+   "image_prompt": "2D hand-drawn anime style illustration, cinematic night lighting, neon and sodium streetlight, rain, muted colours, soft film grain, a 21-year-old young man with a short dark curly beard, a torn teal courier vest and a bruised cheek hugging a 19-year-old young woman with a dark curly ponytail, a silver bike helmet and a teal windbreaker on a rainy street at night, red and blue police light, medium shot, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, cinematic night lighting, neon and sodium streetlight, rain, muted colours, soft film grain. a 19-year-old young woman with a dark curly ponytail, a silver bike helmet and a teal windbreaker runs into a 21-year-old young man with a short dark curly beard, a torn teal courier vest and a bruised cheek's arms and they hug tightly, rain falls, red and blue light sweeps over them, camera slowly pushes in Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  },
+  {
+   "name": "ping",
+   "image_prompt": "2D hand-drawn anime style illustration, cinematic night lighting, neon and sodium streetlight, rain, muted colours, soft film grain, close-up of a 19-year-old young man with short buzzed brown hair, a black bomber jacket and a big orange delivery backpack staring at his glowing phone on a rainy street at night, cold blue screen light on his face, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, cinematic night lighting, neon and sodium streetlight, rain, muted colours, soft film grain. the phone screen lights up a 19-year-old young man with short buzzed brown hair, a black bomber jacket and a big orange delivery backpack's face, his eyes widen, rain drips from his hair, camera slowly pushes in Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  }
+ ]
+}

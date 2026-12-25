@@ -1,0 +1,36 @@
+{
+ "clips": [
+  {
+   "name": "rule",
+   "image_prompt": "2D hand-drawn anime style illustration, cinematic desert night, deep indigo sky full of stars, silver moonlight, soft film grain, a tall figure in a silver space suit with a mirrored helmet visor, face hidden kneeling in front of a 16-year-old boy with short black hair, round glasses and a mustard-yellow hoodie in the desert at night, pointing up at a huge silver moon, medium shot, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, cinematic desert night, deep indigo sky full of stars, silver moonlight, soft film grain. a tall figure in a silver space suit with a mirrored helmet visor, face hidden slowly raises a gloved hand and points up at the moon, a 16-year-old boy with short black hair, round glasses and a mustard-yellow hoodie listens with wide eyes, wind blows sand across the ground, camera still Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  },
+  {
+   "name": "cover",
+   "image_prompt": "2D hand-drawn anime style illustration, cinematic desert night, deep indigo sky full of stars, silver moonlight, soft film grain, an old brass telescope being covered with a grey cloth by a 16-year-old boy with short black hair, round glasses and a mustard-yellow hoodie on a flat rooftop at night, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, cinematic desert night, deep indigo sky full of stars, silver moonlight, soft film grain. a 16-year-old boy with short black hair, round glasses and a mustard-yellow hoodie pulls the grey cloth over the brass telescope, the cloth flaps in the wind, stars twinkle above, camera still Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  },
+  {
+   "name": "video",
+   "image_prompt": "2D hand-drawn anime style illustration, cinematic desert night, deep indigo sky full of stars, silver moonlight, soft film grain, a glowing phone in a 16-year-old girl with a long black braid, a denim jacket and a yellow walkie-talkie's hands showing a video of a moon with lit windows, rooftop at night, close-up, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, cinematic desert night, deep indigo sky full of stars, silver moonlight, soft film grain. a 16-year-old girl with a long black braid, a denim jacket and a yellow walkie-talkie holds up the glowing phone, notification lights flash on her face, her hand trembles, camera slowly pushes in Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  },
+  {
+   "name": "town",
+   "image_prompt": "2D hand-drawn anime style illustration, cinematic desert night, deep indigo sky full of stars, silver moonlight, soft film grain, a huge silver moon with lit windows above a small desert town, tiny people on every rooftop holding up glowing phones, wide shot, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, cinematic desert night, deep indigo sky full of stars, silver moonlight, soft film grain. phone lights switch on across the rooftops one after another, the moon grows bigger and brighter in the sky, camera slowly tilts up Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  }
+ ]
+}

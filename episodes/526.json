@@ -1,0 +1,352 @@
+{
+ "ep": 526,
+ "title": "SECOND MOON · Part 4",
+ "format": "mini-series",
+ "series": "SECOND MOON",
+ "channel": "ome",
+ "engine": "hyperframes",
+ "oneAsk": true,
+ "voice": "gemini",
+ "gemini_voice": "Puck",
+ "gemini_wpm": 145,
+ "speed": 1.0,
+ "mood": "calm",
+ "prog": 0,
+ "langs": [
+  "en",
+  "de",
+  "es",
+  "fr"
+ ],
+ "gemini_style": "breathless teenage boy telling it fast and quiet, close to the mic, fear turning into panic",
+ "hook": [],
+ "cta": {
+  "q": "How do you stop a whole town from looking?"
+ },
+ "vo_open": [
+  {
+   "at": 0.15,
+   "text": "It chose me because I looked the longest. Every single night.",
+   "cap": "It chose me because I looked the *longest.* Every single *night.*",
+   "de": "Er hat mich gewählt, weil ich am längsten geschaut habe. Jede einzelne Nacht.",
+   "es": "Me eligió porque fui el que más miró. Cada noche.",
+   "fr": "Elle m’a choisi parce que j’ai regardé le plus longtemps. Chaque nuit.",
+   "style": "hushed, fast, guilty"
+  }
+ ],
+ "scenes": [
+  {
+   "dur": 1.0,
+   "beat": "rule",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "Grandpa said: if nobody looks through a lens until dawn, it has to leave.",
+     "cap": "Grandpa said: if *nobody looks* through a lens until *dawn,* it has to leave.",
+     "de": "Opa sagte: Wenn bis zum Morgengrauen niemand durch eine Linse schaut, muss er gehen.",
+     "es": "El abuelo dijo: si nadie mira por una lente hasta el amanecer, tiene que irse.",
+     "fr": "Papi a dit : si personne ne regarde à travers une lentille jusqu’à l’aube, elle doit partir.",
+     "style": "slower, hopeful"
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "rule"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "video",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "So I covered the telescope. But Mira's phone lit up. Her video was everywhere.",
+     "cap": "So I *covered* the telescope. But Mira's phone lit up. Her video was *everywhere.*",
+     "de": "Also deckte ich das Teleskop ab. Aber Miras Handy leuchtete auf. Ihr Video war überall.",
+     "es": "Así que tapé el telescopio. Pero el móvil de Mira se encendió. Su vídeo estaba en todas partes.",
+     "fr": "Alors j’ai couvert le télescope. Mais le téléphone de Mira s’est allumé. Sa vidéo était partout."
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "video"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "town",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "Now the whole town is on the rooftops. Phones pointed at the sky. And it's coming closer. Fast.",
+     "cap": "Now the *whole town* is on the rooftops. Phones pointed at the sky. And it's coming *closer.* Fast.",
+     "de": "Jetzt steht die ganze Stadt auf den Dächern. Handys auf den Himmel gerichtet. Und er kommt näher. Schnell.",
+     "es": "Ahora todo el pueblo está en las azoteas. Móviles apuntando al cielo. Y se acerca. Rápido.",
+     "fr": "Maintenant toute la ville est sur les toits. Téléphones pointés vers le ciel. Et elle se rapproche. Vite.",
+     "style": "panicked, fast, a whisper on the last word",
+     "cta": true
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "town"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "id": "music",
+   "audio": "File:Antonin Dvorak - symphony no. 9 in e minor 'from the new world', op. 95 - ii. largo.ogg",
+   "from": 110,
+   "len": 60,
+   "gain": 4.0
+  }
+ ],
+ "hf": {
+  "style": "doku",
+  "custom": "hf_real"
+ },
+ "hf_open": {
+  "tpl": "plain",
+  "name": "hook"
+ },
+ "comic": {
+  "dir": "scripts/comic/ep526",
+  "tag": "SECOND MOON · PART 4",
+  "title_until": "longest",
+  "look": "raw",
+  "next": "PART 5",
+  "next_at": "fast+1.4",
+  "events": {
+   "chose": [
+    0,
+    "chose"
+   ],
+   "longest": [
+    0,
+    "longest"
+   ],
+   "grandpa": [
+    1,
+    "grandpa"
+   ],
+   "nobody": [
+    1,
+    "nobody"
+   ],
+   "dawn": [
+    1,
+    "dawn"
+   ],
+   "leave": [
+    1,
+    "leave"
+   ],
+   "covered": [
+    2,
+    "covered"
+   ],
+   "phone": [
+    2,
+    "phone"
+   ],
+   "everywhere": [
+    2,
+    "everywhere"
+   ],
+   "town": [
+    3,
+    "town"
+   ],
+   "rooftops": [
+    3,
+    "rooftops"
+   ],
+   "sky": [
+    3,
+    "sky"
+   ],
+   "closer": [
+    3,
+    "closer"
+   ],
+   "fast": [
+    3,
+    "fast"
+   ]
+  },
+  "shots": [
+   {
+    "from": 0,
+    "to": "covered-0.2",
+    "zoom": [
+     1.0,
+     1.12
+    ],
+    "focus": [
+     [
+      0.5,
+      0.48
+     ],
+     [
+      0.5,
+      0.45
+     ]
+    ],
+    "fx": {
+     "glow": [
+      0.5,
+      0.18,
+      240,
+      "#cfe0ff"
+     ],
+     "sign": {
+      "at": "dawn",
+      "txt": "UNTIL DAWN",
+      "sub": "NOBODY LOOKS",
+      "y": 1300
+     }
+    },
+    "vid": "clips/rule.webm",
+    "rate": 0.5
+   },
+   {
+    "from": "covered-0.2",
+    "to": "phone-0.2",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "focus": [
+     [
+      0.5,
+      0.47
+     ],
+     [
+      0.5,
+      0.45
+     ]
+    ],
+    "fx": {
+     "sting": "covered"
+    },
+    "vid": "clips/cover.webm",
+    "rate": 0.5
+   },
+   {
+    "from": "phone-0.2",
+    "to": "town-0.2",
+    "zoom": [
+     1.0,
+     1.15
+    ],
+    "focus": [
+     [
+      0.5,
+      0.45
+     ],
+     [
+      0.5,
+      0.43
+     ]
+    ],
+    "fx": {
+     "flicker": true,
+     "msg": {
+      "at": "everywhere",
+      "txt": "2.4M views · 'SECOND MOON IS REAL'",
+      "from": "TRENDING"
+     }
+    },
+    "vid": "clips/video.webm",
+    "rate": 0.5
+   },
+   {
+    "from": "town-0.2",
+    "to": "end",
+    "zoom": [
+     1.0,
+     1.18
+    ],
+    "focus": [
+     [
+      0.5,
+      0.55
+     ],
+     [
+      0.5,
+      0.35
+     ]
+    ],
+    "fx": {
+     "heartbeat": true,
+     "glow": [
+      0.5,
+      0.25,
+      320,
+      "#e6eeff"
+     ],
+     "sting": "closer"
+    },
+    "vid": "clips/town.webm",
+    "rate": 0.5
+   }
+  ],
+  "cues": [
+   [
+    "chose",
+    0,
+    "hit",
+    0.6
+   ],
+   [
+    "longest",
+    0,
+    "thump",
+    0.7
+   ],
+   [
+    "dawn",
+    0,
+    "riser",
+    0.5
+   ],
+   [
+    "covered",
+    0,
+    "whoosh",
+    0.6
+   ],
+   [
+    "phone",
+    0,
+    "ding",
+    0.6
+   ],
+   [
+    "everywhere",
+    0,
+    "hit",
+    0.7
+   ],
+   [
+    "rooftops",
+    0,
+    "riser",
+    0.6
+   ],
+   [
+    "closer",
+    0,
+    "thump",
+    0.8
+   ],
+   [
+    "fast",
+    0,
+    "boom",
+    0.9
+   ]
+  ]
+ }
+}
