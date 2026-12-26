@@ -1,0 +1,37 @@
+{
+ "clips": [
+  {
+   "name": "laptop",
+   "image_prompt": "2D hand-drawn anime style illustration, warm cosy suburban colours, golden evening light, playful, soft film grain, a laptop screen with grainy night footage of an orange cat, a 14-year-old girl with a short blonde bob, big round red glasses and an oversized green raincoat leaning close to it in a dark bedroom, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, warm cosy suburban colours, golden evening light, playful, soft film grain. a 14-year-old girl with a short blonde bob, big round red glasses and an oversized green raincoat leans toward the laptop and taps a key, the screen light flickers on her red glasses, camera slowly pushes in Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  },
+  {
+   "name": "face",
+   "image_prompt": "2D hand-drawn anime style illustration, warm cosy suburban colours, golden evening light, playful, soft film grain, a fat orange tabby cat with a white patch over one eye and a tiny blue collar asleep lying across the face of a 14-year-old girl with a short blonde bob, big round red glasses and an oversized green raincoat in bed, cosy bedroom at night, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, warm cosy suburban colours, golden evening light, playful, soft film grain. almost still, slow breathing Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61,
+   "still": true
+  },
+  {
+   "name": "twin",
+   "image_prompt": "2D hand-drawn anime style illustration, warm cosy suburban colours, golden evening light, playful, soft film grain, a fat orange tabby cat with a white patch over one eye and a white tip on its tail walking along a moonlit garden fence with a diamond ring in its mouth, night, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, warm cosy suburban colours, golden evening light, playful, soft film grain. a fat orange tabby cat with a white patch over one eye and a white tip on its tail walks along the fence, its white tail tip swishes, the diamond ring glints in the moonlight, camera slowly pushes in Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  },
+  {
+   "name": "plum",
+   "image_prompt": "2D hand-drawn anime style illustration, warm cosy suburban colours, golden evening light, playful, soft film grain, an old woman with a purple hair bun, a pearl necklace and a flowery cardigan at a front door at night holding up a phone with a stern face, flashlight beams behind her, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, warm cosy suburban colours, golden evening light, playful, soft film grain. an old woman with a purple hair bun, a pearl necklace and a flowery cardigan raises the phone toward the camera, flashlight beams sweep behind her, the porch light flickers, camera slowly pushes in Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "clips": [
+  {
+   "name": "rooftops",
+   "image_prompt": "2D hand-drawn anime style illustration, cinematic desert night, deep indigo sky full of stars, silver moonlight, soft film grain, a 16-year-old boy with short black hair, round glasses and a mustard-yellow hoodie on a flat rooftop at night looking down at a small desert town full of glowing phone lights, a huge silver moon above, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, cinematic desert night, deep indigo sky full of stars, silver moonlight, soft film grain. a 16-year-old boy with short black hair, round glasses and a mustard-yellow hoodie grips the rooftop edge, phone lights twinkle across the town, the moon grows bigger in the sky, camera slowly pushes in Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  },
+  {
+   "name": "siren",
+   "image_prompt": "2D hand-drawn anime style illustration, cinematic desert night, deep indigo sky full of stars, silver moonlight, soft film grain, a big red lever pulled down by a 16-year-old girl with a long black braid, a denim jacket and a yellow walkie-talkie under a tall siren pole at night, red warning lights, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, cinematic desert night, deep indigo sky full of stars, silver moonlight, soft film grain. a 16-year-old girl with a long black braid, a denim jacket and a yellow walkie-talkie pulls the red lever down with both hands, red warning lights spin and flash over her, her braid swings, camera shakes slightly Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  },
+  {
+   "name": "goodbye",
+   "image_prompt": "2D hand-drawn anime style illustration, cinematic desert night, deep indigo sky full of stars, silver moonlight, soft film grain, a tall figure in a silver space suit with a mirrored helmet visor, face hidden touching the round glasses of a 16-year-old boy with short black hair, round glasses and a mustard-yellow hoodie with a gloved finger in the desert at dawn, mirrored pod behind, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, cinematic desert night, deep indigo sky full of stars, silver moonlight, soft film grain. a tall figure in a silver space suit with a mirrored helmet visor, face hidden gently taps a 16-year-old boy with short black hair, round glasses and a mustard-yellow hoodie's glasses with a gloved finger and steps back toward the mirrored pod, the sky slowly turns pink with dawn, camera still Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  },
+  {
+   "name": "third",
+   "image_prompt": "2D hand-drawn anime style illustration, cinematic desert night, deep indigo sky full of stars, silver moonlight, soft film grain, a grey cloth being pulled off an old brass telescope by a 16-year-old boy with short black hair, round glasses and a mustard-yellow hoodie on a rooftop under a starry night sky, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, cinematic desert night, deep indigo sky full of stars, silver moonlight, soft film grain. a 16-year-old boy with short black hair, round glasses and a mustard-yellow hoodie pulls the grey cloth off the brass telescope and leans to the eyepiece, a faint new light appears among the stars, camera slowly pushes in Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  }
+ ]
+}

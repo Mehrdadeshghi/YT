@@ -1,0 +1,324 @@
+{
+ "ep": 527,
+ "title": "SAME VOICE · Part 1",
+ "format": "mini-series",
+ "series": "SAME VOICE",
+ "channel": "ome",
+ "engine": "hyperframes",
+ "oneAsk": true,
+ "voice": "gemini",
+ "gemini_voice": "Kore",
+ "gemini_wpm": 140,
+ "speed": 1.0,
+ "mood": "calm",
+ "prog": 0,
+ "langs": [
+  "en",
+  "de",
+  "es",
+  "fr"
+ ],
+ "gemini_style": "scared teenage girl telling it fast and hushed, close to the mic, trying not to be heard",
+ "hook": [],
+ "cta": {
+  "q": "Who is standing behind Noor?"
+ },
+ "vo_open": [
+  {
+   "at": 0.15,
+   "text": "The baby monitor was singing in my voice. And I was downstairs.",
+   "cap": "The baby monitor was singing in *my voice.* And I was *downstairs.*",
+   "de": "Das Babyfon sang mit meiner Stimme. Und ich war unten.",
+   "es": "El vigilabebés cantaba con mi voz. Y yo estaba abajo.",
+   "fr": "Le babyphone chantait avec ma voix. Et j'étais en bas.",
+   "style": "hushed, fast, frozen"
+  }
+ ],
+ "scenes": [
+  {
+   "dur": 1.0,
+   "beat": "run",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "I hadn't sung a note all night. So I ran upstairs.",
+     "cap": "I hadn't sung a *note* all night. So I *ran* upstairs.",
+     "de": "Ich hatte den ganzen Abend keinen Ton gesungen. Also rannte ich nach oben.",
+     "es": "No había cantado ni una nota en toda la noche. Así que corrí arriba.",
+     "fr": "Je n'avais pas chanté une note de la soirée. Alors j'ai couru en haut.",
+     "style": "fast, breathless"
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "run"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "theo",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "Theo was awake. He whispered: you just sang to me.",
+     "cap": "Theo was *awake.* He whispered: you just *sang* to me.",
+     "de": "Theo war wach. Er flüsterte: Du hast mir gerade vorgesungen.",
+     "es": "Theo estaba despierto. Susurró: me acabas de cantar.",
+     "fr": "Theo était réveillé. Il a chuchoté : tu viens de me chanter une chanson.",
+     "style": "a whisper on his line"
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "theo"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "behind",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "Then he pointed behind me. And said: you're still standing there.",
+     "cap": "Then he pointed *behind me.* And said: you're *still standing there.*",
+     "de": "Dann zeigte er hinter mich. Und sagte: Du stehst immer noch da.",
+     "es": "Luego señaló detrás de mí. Y dijo: sigues ahí de pie.",
+     "fr": "Puis il a pointé derrière moi. Et il a dit : tu es toujours là, debout.",
+     "style": "very slow, terrified whisper at the end",
+     "cta": true
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "behind"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "id": "music",
+   "audio": "File:Ludwig van Beethoven - sonata no. 14 in c sharp minor 'moonlight', op. 27 no. 2 - i. adagio sostenuto.ogg",
+   "from": 0,
+   "len": 60,
+   "gain": 4.0
+  }
+ ],
+ "hf": {
+  "style": "doku",
+  "custom": "hf_real"
+ },
+ "hf_open": {
+  "tpl": "plain",
+  "name": "hook"
+ },
+ "comic": {
+  "dir": "scripts/comic/ep527",
+  "tag": "SAME VOICE · PART 1",
+  "title_until": "downstairs",
+  "look": "raw",
+  "next": "PART 2",
+  "next_at": "standing+1.3",
+  "events": {
+   "monitor": [
+    0,
+    "monitor"
+   ],
+   "voice": [
+    0,
+    "voice"
+   ],
+   "downstairs": [
+    0,
+    "downstairs"
+   ],
+   "note": [
+    1,
+    "note"
+   ],
+   "ran": [
+    1,
+    "ran"
+   ],
+   "upstairs": [
+    1,
+    "upstairs"
+   ],
+   "theo": [
+    2,
+    "theo"
+   ],
+   "awake": [
+    2,
+    "awake"
+   ],
+   "sang": [
+    2,
+    "sang"
+   ],
+   "pointed": [
+    3,
+    "pointed"
+   ],
+   "behind": [
+    3,
+    "behind"
+   ],
+   "standing": [
+    3,
+    "standing"
+   ]
+  },
+  "shots": [
+   {
+    "from": 0,
+    "to": "ran-0.2",
+    "zoom": [
+     1.0,
+     1.15
+    ],
+    "focus": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.5,
+      0.46
+     ]
+    ],
+    "fx": {
+     "glow": [
+      0.5,
+      0.58,
+      160,
+      "#bfe3ff"
+     ],
+     "sting": "voice"
+    },
+    "vid": "clips/monitor.webm",
+    "rate": 0.5
+   },
+   {
+    "from": "ran-0.2",
+    "to": "theo-0.2",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "focus": [
+     [
+      0.5,
+      0.45
+     ],
+     [
+      0.5,
+      0.42
+     ]
+    ],
+    "fx": {
+     "heartbeat": true
+    },
+    "vid": "clips/stairs.webm",
+    "rate": 0.5
+   },
+   {
+    "from": "theo-0.2",
+    "to": "pointed-0.2",
+    "zoom": [
+     1.0,
+     1.15
+    ],
+    "focus": [
+     [
+      0.5,
+      0.45
+     ],
+     [
+      0.5,
+      0.42
+     ]
+    ],
+    "fx": {
+     "flicker": true,
+     "glow": [
+      0.75,
+      0.6,
+      130,
+      "#ffd98a"
+     ]
+    },
+    "vid": "clips/theo.webm",
+    "rate": 0.5
+   },
+   {
+    "from": "pointed-0.2",
+    "to": "end",
+    "zoom": [
+     1.0,
+     1.18
+    ],
+    "focus": [
+     [
+      0.5,
+      0.45
+     ],
+     [
+      0.5,
+      0.4
+     ]
+    ],
+    "fx": {
+     "heartbeat": true,
+     "flicker": true,
+     "sting": "standing"
+    },
+    "vid": "clips/behind.webm",
+    "rate": 0.5
+   }
+  ],
+  "cues": [
+   [
+    "monitor",
+    0,
+    "hit",
+    0.6
+   ],
+   [
+    "voice",
+    0,
+    "thump",
+    0.7
+   ],
+   [
+    "ran",
+    0,
+    "whoosh",
+    0.6
+   ],
+   [
+    "theo",
+    0,
+    "riser",
+    0.4
+   ],
+   [
+    "sang",
+    0,
+    "hit",
+    0.7
+   ],
+   [
+    "behind",
+    0,
+    "riser",
+    0.6
+   ],
+   [
+    "standing",
+    0,
+    "boom",
+    0.9
+   ]
+  ]
+ }
+}

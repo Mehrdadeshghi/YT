@@ -1,0 +1,354 @@
+{
+ "ep": 528,
+ "title": "SECOND MOON · Part 5",
+ "format": "mini-series",
+ "series": "SECOND MOON",
+ "channel": "ome",
+ "engine": "hyperframes",
+ "oneAsk": true,
+ "voice": "gemini",
+ "gemini_voice": "Puck",
+ "gemini_wpm": 145,
+ "speed": 1.0,
+ "mood": "calm",
+ "prog": 0,
+ "langs": [
+  "en",
+  "de",
+  "es",
+  "fr"
+ ],
+ "gemini_style": "breathless teenage boy telling it fast and close to the mic, panic turning into relief, then a quiet shiver at the end",
+ "hook": [],
+ "cta": {
+  "q": "What does the third moon want?"
+ },
+ "vo_open": [
+  {
+   "at": 0.15,
+   "text": "You can't stop a whole town from looking. You make it look down.",
+   "cap": "You can't stop a whole town from looking. You make it *look down.*",
+   "de": "Man kann eine ganze Stadt nicht vom Schauen abhalten. Man bringt sie dazu, nach unten zu schauen.",
+   "es": "No puedes impedir que todo un pueblo mire. Haces que mire hacia abajo.",
+   "fr": "On ne peut pas empêcher toute une ville de regarder. On la fait regarder en bas.",
+   "style": "fast, determined"
+  }
+ ],
+ "scenes": [
+  {
+   "dur": 1.0,
+   "beat": "siren",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "Mira hit the town siren. Every head, every phone, turned down to the streets.",
+     "cap": "Mira hit the *town siren.* Every head, every phone, turned *down* to the streets.",
+     "de": "Mira löste die Stadtsirene aus. Jeder Kopf, jedes Handy drehte sich nach unten zu den Straßen.",
+     "es": "Mira activó la sirena del pueblo. Cada cabeza, cada móvil, se giró hacia las calles.",
+     "fr": "Mira a déclenché la sirène de la ville. Chaque tête, chaque téléphone s'est tourné vers les rues.",
+     "style": "loud, fast"
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "siren"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "goodbye",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "Grandpa tapped my glasses. Stop looking up, Kai. Then he flew back alone. At dawn, the sky was empty.",
+     "cap": "Grandpa tapped my glasses. *Stop looking up,* Kai. Then he flew back *alone.* At dawn, the sky was *empty.*",
+     "de": "Opa tippte an meine Brille. Hör auf, nach oben zu schauen, Kai. Dann flog er allein zurück. Im Morgengrauen war der Himmel leer.",
+     "es": "El abuelo tocó mis gafas. Deja de mirar arriba, Kai. Luego volvió solo. Al amanecer, el cielo estaba vacío.",
+     "fr": "Papi a tapoté mes lunettes. Arrête de regarder en haut, Kai. Puis il est reparti seul. À l'aube, le ciel était vide.",
+     "style": "slow, soft, sad relief"
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "goodbye"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "hook",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "Weeks later, I uncovered the lens. Just once. There's a third moon.",
+     "cap": "Weeks later, I *uncovered* the lens. Just once. There's a *third moon.*",
+     "de": "Wochen später nahm ich das Tuch vom Teleskop. Nur einmal. Da ist ein dritter Mond.",
+     "es": "Semanas después, destapé la lente. Solo una vez. Hay una tercera luna.",
+     "fr": "Des semaines plus tard, j'ai découvert la lentille. Une seule fois. Il y a une troisième lune.",
+     "style": "quiet, then a shiver on the last words",
+     "cta": true
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "hook"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "id": "music",
+   "audio": "File:Antonin Dvorak - symphony no. 9 in e minor 'from the new world', op. 95 - ii. largo.ogg",
+   "from": 150,
+   "len": 60,
+   "gain": 4.0
+  }
+ ],
+ "hf": {
+  "style": "doku",
+  "custom": "hf_real"
+ },
+ "hf_open": {
+  "tpl": "plain",
+  "name": "hook"
+ },
+ "comic": {
+  "dir": "scripts/comic/ep528",
+  "tag": "SECOND MOON · FINALE",
+  "title_until": "down",
+  "look": "raw",
+  "next": "THE END?",
+  "next_at": "moon+1.4",
+  "events": {
+   "stop": [
+    0,
+    "stop"
+   ],
+   "down": [
+    0,
+    "down"
+   ],
+   "mira": [
+    1,
+    "mira"
+   ],
+   "siren": [
+    1,
+    "siren"
+   ],
+   "streets": [
+    1,
+    "streets"
+   ],
+   "grandpa": [
+    2,
+    "grandpa"
+   ],
+   "glasses": [
+    2,
+    "glasses"
+   ],
+   "alone": [
+    2,
+    "alone"
+   ],
+   "dawn": [
+    2,
+    "dawn"
+   ],
+   "empty": [
+    2,
+    "empty"
+   ],
+   "weeks": [
+    3,
+    "weeks"
+   ],
+   "uncovered": [
+    3,
+    "uncovered"
+   ],
+   "once": [
+    3,
+    "once"
+   ],
+   "moon": [
+    3,
+    "moon"
+   ]
+  },
+  "shots": [
+   {
+    "from": 0,
+    "to": "mira-0.2",
+    "zoom": [
+     1.0,
+     1.12
+    ],
+    "focus": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.5,
+      0.45
+     ]
+    ],
+    "fx": {
+     "glow": [
+      0.5,
+      0.18,
+      260,
+      "#e6eeff"
+     ]
+    },
+    "vid": "clips/rooftops.webm",
+    "rate": 0.5
+   },
+   {
+    "from": "mira-0.2",
+    "to": "grandpa-0.2",
+    "zoom": [
+     1.0,
+     1.12
+    ],
+    "focus": [
+     [
+      0.5,
+      0.48
+     ],
+     [
+      0.5,
+      0.45
+     ]
+    ],
+    "fx": {
+     "flicker": true,
+     "glow": [
+      0.5,
+      0.2,
+      200,
+      "#ff4a3a"
+     ],
+     "sting": "siren"
+    },
+    "vid": "clips/siren.webm",
+    "rate": 0.5
+   },
+   {
+    "from": "grandpa-0.2",
+    "to": "weeks-0.2",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "focus": [
+     [
+      0.5,
+      0.47
+     ],
+     [
+      0.5,
+      0.45
+     ]
+    ],
+    "fx": {
+     "glow": [
+      0.5,
+      0.85,
+      300,
+      "#ffc79a"
+     ]
+    },
+    "vid": "clips/goodbye.webm",
+    "rate": 0.5
+   },
+   {
+    "from": "weeks-0.2",
+    "to": "end",
+    "zoom": [
+     1.0,
+     1.18
+    ],
+    "focus": [
+     [
+      0.5,
+      0.45
+     ],
+     [
+      0.5,
+      0.35
+     ]
+    ],
+    "fx": {
+     "heartbeat": true,
+     "glow": [
+      0.7,
+      0.15,
+      120,
+      "#cfe0ff"
+     ],
+     "sign": {
+      "at": "moon",
+      "txt": "MOON #3",
+      "sub": "ONLY THROUGH THE LENS",
+      "y": 1300
+     },
+     "sting": "moon"
+    },
+    "vid": "clips/third.webm",
+    "rate": 0.5
+   }
+  ],
+  "cues": [
+   [
+    "stop",
+    0,
+    "hit",
+    0.6
+   ],
+   [
+    "down",
+    0,
+    "thump",
+    0.7
+   ],
+   [
+    "siren",
+    0,
+    "boom",
+    0.8
+   ],
+   [
+    "streets",
+    0,
+    "whoosh",
+    0.5
+   ],
+   [
+    "glasses",
+    0,
+    "ding",
+    0.5
+   ],
+   [
+    "empty",
+    0,
+    "riser",
+    0.4
+   ],
+   [
+    "uncovered",
+    0,
+    "whoosh",
+    0.6
+   ],
+   [
+    "moon",
+    0,
+    "boom",
+    0.9
+   ]
+  ]
+ }
+}

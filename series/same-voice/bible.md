@@ -1,0 +1,22 @@
+# SAME VOICE — horror, 5 parts (series autopilot, from #527)
+
+**Premise:** Noor (17) babysits six-year-old Theo in an old house at night. From the kitchen she hears the baby monitor singing Theo's lullaby —
+in her own voice — while she hasn't sung a note. Something in the house copies every voice it hears through the monitor, and it is using hers
+to get close to Theo.
+
+**Season rule:** it can only speak in voices it has heard through the baby monitor, and it can never enter a room while the light is on.
+
+**Characters (fixed looks, use these exact words):**
+- noor (hero, narrator): a 17-year-old girl with long dark wavy hair, a mustard knit beanie and a burgundy cardigan
+- theo: a 6-year-old boy with messy red hair and green dinosaur pyjamas
+- (the thing is never shown as a face: only a tall dark shadow of a girl on the wall)
+
+**Outline:**
+1. Monitor sings in Noor's voice while she is downstairs; Theo awake: "you just sang to me"; he points behind her: "you're still standing there". ?: who is standing behind Noor?
+2. Light on: nobody there, only the shadow vanishing. Taped inside the monitor's battery lid, a note from last year's babysitter Ivy: "IT LEARNS YOUR VOICE. KEEP THE LIGHTS ON." Escalation: the power goes out; the monitor speaks in Theo's mother's voice: "Noor, open the front door, it's me." ?: is it really his mother at the door?
+3. A text from his mother: "Still at dinner, two more hours." Reveal: Ivy vanished after babysitting here; Theo: "Ivy still sings to me sometimes". Escalation: from the dark nursery, Noor's own voice calls "Theo, come down, it's me" and Theo climbs out of bed toward it. ?: how does Noor stop Theo from following her voice?
+4. Noor and Theo agree on a secret word, whispered far from the monitor; reveal: it can't copy what it hasn't heard. Escalation: seconds later the monitor whispers the secret word back — it heard. ?: where is it listening from?
+5. Finale: it listens through the receiver Noor carries in her own pocket; she smashes it, Theo and she fill the hallway with phone flashlights, the shadow fades with Ivy's voice saying "thank you"; the parents come home. Small hook: at home, Noor's voicemail has a new message — her own voice, singing the lullaby.
+
+**Published parts:**
+- #527 Part 1: the baby monitor sings in Noor's voice while she is downstairs; she hasn't sung a note; she runs up; Theo is awake: "you just sang to me"; he points behind her: "you're still standing there" (a tall shadow of a girl on the wall raises a hand). ?: Who is standing behind Noor?

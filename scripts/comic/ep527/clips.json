@@ -1,0 +1,36 @@
+{
+ "clips": [
+  {
+   "name": "monitor",
+   "image_prompt": "2D hand-drawn anime style illustration, dark suburban house at night, cold blue moonlight, warm dim nightlight, soft film grain, a white baby monitor glowing on a dark kitchen counter, a 17-year-old girl with long dark wavy hair, a mustard knit beanie and a burgundy cardigan behind it staring at it in shock, night, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, dark suburban house at night, cold blue moonlight, warm dim nightlight, soft film grain. the sound lights on the baby monitor pulse, a 17-year-old girl with long dark wavy hair, a mustard knit beanie and a burgundy cardigan slowly steps back from the counter with wide eyes, camera slowly pushes in Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  },
+  {
+   "name": "stairs",
+   "image_prompt": "2D hand-drawn anime style illustration, dark suburban house at night, cold blue moonlight, warm dim nightlight, soft film grain, a 17-year-old girl with long dark wavy hair, a mustard knit beanie and a burgundy cardigan running up a dark narrow staircase toward the camera, holding a white baby monitor, moonlight, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, dark suburban house at night, cold blue moonlight, warm dim nightlight, soft film grain. a 17-year-old girl with long dark wavy hair, a mustard knit beanie and a burgundy cardigan runs up the stairs toward the camera, her cardigan swings, moonlight stripes slide over her, camera moves back Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  },
+  {
+   "name": "theo",
+   "image_prompt": "2D hand-drawn anime style illustration, dark suburban house at night, cold blue moonlight, warm dim nightlight, soft film grain, a 6-year-old boy with messy red hair and green dinosaur pyjamas sitting up in a small bed in a dark nursery, blanket pulled to his chin, star nightlight, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, dark suburban house at night, cold blue moonlight, warm dim nightlight, soft film grain. a 6-year-old boy with messy red hair and green dinosaur pyjamas pulls the blanket up to his chin and whispers, the star nightlight flickers, camera slowly pushes in Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  },
+  {
+   "name": "behind",
+   "image_prompt": "2D hand-drawn anime style illustration, dark suburban house at night, cold blue moonlight, warm dim nightlight, soft film grain, a tall dark shadow of a girl on the nursery wall behind a 17-year-old girl with long dark wavy hair, a mustard knit beanie and a burgundy cardigan, who stands frozen facing the camera, night, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, dark suburban house at night, cold blue moonlight, warm dim nightlight, soft film grain. the shadow on the wall behind a 17-year-old girl with long dark wavy hair, a mustard knit beanie and a burgundy cardigan slowly raises one hand, a 17-year-old girl with long dark wavy hair, a mustard knit beanie and a burgundy cardigan holds her breath with wide eyes, nightlight flickers, camera slowly pushes in Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  }
+ ]
+}

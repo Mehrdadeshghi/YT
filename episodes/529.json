@@ -1,0 +1,336 @@
+{
+ "ep": 529,
+ "title": "NINE LIVES · Part 4",
+ "format": "mini-series",
+ "series": "NINE LIVES",
+ "channel": "ome",
+ "engine": "hyperframes",
+ "oneAsk": true,
+ "voice": "gemini",
+ "gemini_voice": "Leda",
+ "gemini_wpm": 150,
+ "speed": 1.0,
+ "mood": "calm",
+ "prog": 0,
+ "langs": [
+  "en",
+  "de",
+  "es",
+  "fr"
+ ],
+ "gemini_style": "deadpan, curious teenage girl telling it fast with dry humour, close to the mic, outraged and then alarmed",
+ "hook": [],
+ "cta": {
+  "q": "How do you prove which cat is which?"
+ },
+ "vo_open": [
+  {
+   "at": 0.15,
+   "text": "The ring wasn't under my bed. So I rewatched the footage.",
+   "cap": "The ring *wasn't* under my bed. So I *rewatched* the footage.",
+   "de": "Der Ring war nicht unter meinem Bett. Also schaute ich das Video nochmal.",
+   "es": "El anillo no estaba bajo mi cama. Así que volví a ver el vídeo.",
+   "fr": "La bague n'était pas sous mon lit. Alors j'ai revu la vidéo.",
+   "style": "deadpan, fast"
+  }
+ ],
+ "scenes": [
+  {
+   "dur": 1.0,
+   "beat": "alibi",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "Time stamp: ten fifteen. At ten fifteen, Mango was asleep on my face.",
+     "cap": "Time stamp: *10:15.* At 10:15, Mango was *asleep on my face.*",
+     "de": "Zeitstempel: zehn Uhr fünfzehn. Um zehn Uhr fünfzehn schlief Mango auf meinem Gesicht.",
+     "es": "Marca de tiempo: diez y cuarto. A las diez y cuarto, Mango dormía sobre mi cara.",
+     "fr": "Horodatage : dix heures quinze. À dix heures quinze, Mango dormait sur mon visage.",
+     "style": "very dry"
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "alibi"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "twin",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "Zoom in. Same fat orange cat. Except this one has a white tail tip. Mango doesn't.",
+     "cap": "Zoom in. Same fat orange cat. Except this one has a *white tail tip.* Mango *doesn't.*",
+     "de": "Reinzoomen. Gleicher dicker orangefarbener Kater. Nur hat dieser eine weiße Schwanzspitze. Mango nicht.",
+     "es": "Zoom. El mismo gato naranja y gordo. Pero este tiene la punta de la cola blanca. Mango no.",
+     "fr": "Zoom. Le même gros chat orange. Sauf que celui-ci a le bout de la queue blanc. Pas Mango.",
+     "style": "slower, a detective realising"
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "twin"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "control",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "I opened the door to explain. Mrs. Plum held up her phone. Animal control. Tomorrow morning.",
+     "cap": "I opened the door to explain. Mrs. Plum held up her phone. *Animal control.* Tomorrow *morning.*",
+     "de": "Ich öffnete die Tür, um es zu erklären. Frau Plum hielt ihr Handy hoch. Tierkontrolle. Morgen früh.",
+     "es": "Abrí la puerta para explicarlo. La señora Plum levantó su móvil. Control de animales. Mañana por la mañana.",
+     "fr": "J'ai ouvert la porte pour expliquer. Mme Plum a levé son téléphone. La fourrière. Demain matin.",
+     "style": "fast, then alarmed on the last words",
+     "cta": true
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "control"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "id": "music",
+   "audio": "File:Kevin MacLeod - Scheming Weasel (faster).wav",
+   "from": 60,
+   "len": 60,
+   "gain": 1.0
+  }
+ ],
+ "hf": {
+  "style": "doku",
+  "custom": "hf_real"
+ },
+ "hf_open": {
+  "tpl": "plain",
+  "name": "hook"
+ },
+ "comic": {
+  "dir": "scripts/comic/ep529",
+  "tag": "NINE LIVES · PART 4",
+  "title_until": "rewatched",
+  "look": "raw",
+  "next": "PART 5",
+  "next_at": "morning+1.3",
+  "events": {
+   "ring": [
+    0,
+    "ring"
+   ],
+   "rewatched": [
+    0,
+    "rewatched"
+   ],
+   "footage": [
+    0,
+    "footage"
+   ],
+   "stamp": [
+    1,
+    "stamp"
+   ],
+   "asleep": [
+    1,
+    "asleep"
+   ],
+   "face": [
+    1,
+    "face"
+   ],
+   "zoom": [
+    2,
+    "zoom"
+   ],
+   "tip": [
+    2,
+    "tip"
+   ],
+   "doesn't": [
+    2,
+    "doesn't"
+   ],
+   "opened": [
+    3,
+    "opened"
+   ],
+   "phone": [
+    3,
+    "phone"
+   ],
+   "control": [
+    3,
+    "control"
+   ],
+   "morning": [
+    3,
+    "morning"
+   ]
+  },
+  "shots": [
+   {
+    "from": 0,
+    "to": "asleep-0.2",
+    "zoom": [
+     1.0,
+     1.12
+    ],
+    "focus": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.5,
+      0.46
+     ]
+    ],
+    "fx": {
+     "glow": [
+      0.5,
+      0.5,
+      180,
+      "#cfe6ff"
+     ]
+    },
+    "vid": "clips/laptop.webm",
+    "rate": 0.5
+   },
+   {
+    "from": "asleep-0.2",
+    "to": "zoom-0.2",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "focus": [
+     [
+      0.5,
+      0.45
+     ],
+     [
+      0.5,
+      0.43
+     ]
+    ],
+    "fx": {},
+    "img": "face.jpg"
+   },
+   {
+    "from": "zoom-0.2",
+    "to": "opened-0.2",
+    "zoom": [
+     1.0,
+     1.15
+    ],
+    "focus": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.6,
+      0.55
+     ]
+    ],
+    "fx": {
+     "sign": {
+      "at": "tip",
+      "style": "ticket",
+      "sub": "SUSPECT #2",
+      "txt": "WHITE TAIL TIP",
+      "foot": "MANGO: NO TIP",
+      "y": 1300
+     },
+     "sting": "tip"
+    },
+    "vid": "clips/twin.webm",
+    "rate": 0.5
+   },
+   {
+    "from": "opened-0.2",
+    "to": "end",
+    "zoom": [
+     1.0,
+     1.15
+    ],
+    "focus": [
+     [
+      0.5,
+      0.45
+     ],
+     [
+      0.5,
+      0.42
+     ]
+    ],
+    "fx": {
+     "flicker": true,
+     "msg": {
+      "at": "control",
+      "txt": "Animal Control · tomorrow 9:00 AM · pickup: orange cat",
+      "from": "BOOKED"
+     },
+     "sting": "morning"
+    },
+    "vid": "clips/plum.webm",
+    "rate": 0.5
+   }
+  ],
+  "cues": [
+   [
+    "ring",
+    0,
+    "hit",
+    0.5
+   ],
+   [
+    "rewatched",
+    0,
+    "whoosh",
+    0.5
+   ],
+   [
+    "face",
+    0,
+    "thump",
+    0.6
+   ],
+   [
+    "zoom",
+    0,
+    "whoosh",
+    0.6
+   ],
+   [
+    "tip",
+    0,
+    "ding",
+    0.8
+   ],
+   [
+    "opened",
+    0,
+    "thump",
+    0.5
+   ],
+   [
+    "control",
+    0,
+    "stamp",
+    0.9
+   ],
+   [
+    "morning",
+    0,
+    "hit",
+    0.7
+   ]
+  ]
+ }
+}
