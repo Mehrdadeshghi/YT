@@ -1,0 +1,338 @@
+{
+ "ep": 530,
+ "title": "SAME VOICE · Part 2",
+ "format": "mini-series",
+ "series": "SAME VOICE",
+ "channel": "ome",
+ "engine": "hyperframes",
+ "oneAsk": true,
+ "voice": "gemini",
+ "gemini_voice": "Kore",
+ "gemini_wpm": 140,
+ "speed": 1.0,
+ "mood": "calm",
+ "prog": 0,
+ "langs": [
+  "en",
+  "de",
+  "es",
+  "fr"
+ ],
+ "gemini_style": "scared teenage girl telling it fast and hushed, close to the mic, trying not to be heard",
+ "hook": [],
+ "cta": {
+  "q": "Is it really Theo's mom at the front door?"
+ },
+ "vo_open": [
+  {
+   "at": 0.15,
+   "text": "Who was behind me? I hit the light. Nobody. Just a shadow, sliding off the wall.",
+   "cap": "Who was behind me? I hit the *light.* Nobody. Just a *shadow,* sliding off the wall.",
+   "de": "Wer stand hinter mir? Ich machte das Licht an. Niemand. Nur ein Schatten, der von der Wand glitt.",
+   "es": "¿Quién estaba detrás de mí? Encendí la luz. Nadie. Solo una sombra, deslizándose por la pared.",
+   "fr": "Qui était derrière moi ? J'ai allumé la lumière. Personne. Juste une ombre qui glissait du mur.",
+   "style": "hushed, fast, shaking"
+  }
+ ],
+ "scenes": [
+  {
+   "dur": 1.0,
+   "beat": "note",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "Inside the monitor's battery lid, a note. From last year's babysitter, Ivy.",
+     "cap": "Inside the monitor's battery lid, a *note.* From last year's babysitter, *Ivy.*",
+     "de": "Im Batteriefach des Babyfons ein Zettel. Von der Babysitterin vom letzten Jahr, Ivy.",
+     "es": "Dentro de la tapa de las pilas del vigilabebés, una nota. De la niñera del año pasado, Ivy.",
+     "fr": "Dans le couvercle des piles du babyphone, un mot. De la baby-sitter de l'an dernier, Ivy.",
+     "style": "slower, reading"
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "note"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "rule",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "It learns your voice. Keep the lights on.",
+     "cap": "It *learns your voice.* Keep the *lights on.*",
+     "de": "Es lernt deine Stimme. Lass das Licht an.",
+     "es": "Aprende tu voz. Deja las luces encendidas.",
+     "fr": "Ça apprend ta voix. Laisse les lumières allumées.",
+     "style": "reading the note, cold whisper"
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "rule"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "door",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "Then the power went out. And the monitor spoke in Theo's mom's voice: Noor, open the front door. It's me.",
+     "cap": "Then the *power went out.* And the monitor spoke in *Theo's mom's voice:* Noor, open the *front door.* It's me.",
+     "de": "Dann fiel der Strom aus. Und das Babyfon sprach mit der Stimme von Theos Mama: Noor, mach die Haustür auf. Ich bin's.",
+     "es": "Entonces se fue la luz. Y el vigilabebés habló con la voz de la madre de Theo: Noor, abre la puerta. Soy yo.",
+     "fr": "Puis le courant a sauté. Et le babyphone a parlé avec la voix de la mère de Theo : Noor, ouvre la porte. C'est moi.",
+     "style": "fast, then a sweet calm motherly voice on her words",
+     "cta": true
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "door"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "id": "music",
+   "audio": "File:Ludwig van Beethoven - sonata no. 14 in c sharp minor 'moonlight', op. 27 no. 2 - i. adagio sostenuto.ogg",
+   "from": 40,
+   "len": 60,
+   "gain": 4.0
+  }
+ ],
+ "hf": {
+  "style": "doku",
+  "custom": "hf_real"
+ },
+ "hf_open": {
+  "tpl": "plain",
+  "name": "hook"
+ },
+ "comic": {
+  "dir": "scripts/comic/ep530",
+  "tag": "SAME VOICE · PART 2",
+  "title_until": "nobody",
+  "look": "raw",
+  "next": "PART 3",
+  "next_at": "me+1.3",
+  "events": {
+   "behind": [
+    0,
+    "behind"
+   ],
+   "light": [
+    0,
+    "light"
+   ],
+   "nobody": [
+    0,
+    "nobody"
+   ],
+   "shadow": [
+    0,
+    "shadow"
+   ],
+   "lid": [
+    1,
+    "lid"
+   ],
+   "note": [
+    1,
+    "note"
+   ],
+   "ivy": [
+    1,
+    "ivy"
+   ],
+   "learns": [
+    2,
+    "learns"
+   ],
+   "lights": [
+    2,
+    "lights"
+   ],
+   "power": [
+    3,
+    "power"
+   ],
+   "voice": [
+    3,
+    "voice"
+   ],
+   "door": [
+    3,
+    "door"
+   ],
+   "me": [
+    3,
+    "me"
+   ]
+  },
+  "shots": [
+   {
+    "from": 0,
+    "to": "lid-0.2",
+    "zoom": [
+     1.0,
+     1.12
+    ],
+    "focus": [
+     [
+      0.5,
+      0.45
+     ],
+     [
+      0.5,
+      0.42
+     ]
+    ],
+    "fx": {
+     "flicker": true,
+     "sting": "nobody"
+    },
+    "vid": "clips/light.webm",
+    "rate": 0.5
+   },
+   {
+    "from": "lid-0.2",
+    "to": "power-0.2",
+    "zoom": [
+     1.0,
+     1.15
+    ],
+    "focus": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.5,
+      0.46
+     ]
+    ],
+    "fx": {
+     "note": {
+      "at": "learns",
+      "lines": [
+       "IT LEARNS",
+       "YOUR VOICE.",
+       "KEEP THE",
+       "LIGHTS ON.",
+       "— Ivy"
+      ]
+     }
+    },
+    "vid": "clips/note.webm",
+    "rate": 0.5
+   },
+   {
+    "from": "power-0.2",
+    "to": "voice-0.2",
+    "zoom": [
+     1.0,
+     1.12
+    ],
+    "focus": [
+     [
+      0.5,
+      0.45
+     ],
+     [
+      0.5,
+      0.42
+     ]
+    ],
+    "fx": {
+     "heartbeat": true,
+     "glitch": "power"
+    },
+    "vid": "clips/dark.webm",
+    "rate": 0.5
+   },
+   {
+    "from": "voice-0.2",
+    "to": "end",
+    "zoom": [
+     1.0,
+     1.18
+    ],
+    "focus": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.5,
+      0.6
+     ]
+    ],
+    "fx": {
+     "glow": [
+      0.5,
+      0.45,
+      150,
+      "#9dffb8"
+     ],
+     "knock": "door",
+     "sting": "me"
+    },
+    "vid": "clips/monitor.webm",
+    "rate": 0.5
+   }
+  ],
+  "cues": [
+   [
+    "behind",
+    0,
+    "hit",
+    0.5
+   ],
+   [
+    "light",
+    0,
+    "thump",
+    0.6
+   ],
+   [
+    "shadow",
+    0,
+    "whoosh",
+    0.6
+   ],
+   [
+    "note",
+    0,
+    "paper",
+    0.7
+   ],
+   [
+    "learns",
+    0,
+    "riser",
+    0.5
+   ],
+   [
+    "power",
+    0,
+    "crack",
+    0.8
+   ],
+   [
+    "voice",
+    0,
+    "riser",
+    0.5
+   ],
+   [
+    "me",
+    0,
+    "boom",
+    0.9
+   ]
+  ]
+ }
+}

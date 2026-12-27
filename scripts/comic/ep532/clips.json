@@ -1,0 +1,36 @@
+{
+ "clips": [
+  {
+   "name": "trap",
+   "image_prompt": "2D hand-drawn anime style illustration, warm cosy suburban colours, golden evening light, playful, soft film grain, a tuna can inside a wire cat trap on a moonlit lawn, a 14-year-old girl with a short blonde bob, big round red glasses and an oversized green raincoat kneeling beside it with a flashlight, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, warm cosy suburban colours, golden evening light, playful, soft film grain. a 14-year-old girl with a short blonde bob, big round red glasses and an oversized green raincoat slides the tuna can into the trap and backs away slowly, the flashlight beam wobbles, camera slowly pushes in Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  },
+  {
+   "name": "caught",
+   "image_prompt": "2D hand-drawn anime style illustration, warm cosy suburban colours, golden evening light, playful, soft film grain, a fat orange tabby cat with a white patch over one eye and a white tip on its tail inside a closed wire cat trap on a lawn at night, a gold tag on its collar, flashlight beam, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, warm cosy suburban colours, golden evening light, playful, soft film grain. a fat orange tabby cat with a white patch over one eye and a white tip on its tail paws at the trap door and swishes its white-tipped tail, the flashlight beam shakes, camera slowly pushes in Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  },
+  {
+   "name": "pocket",
+   "image_prompt": "2D hand-drawn anime style illustration, warm cosy suburban colours, golden evening light, playful, soft film grain, a diamond ring in the open cardigan pocket of an old woman with a purple hair bun, a pearl necklace and a flowery cardigan, front porch at night, flashlight beams, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, warm cosy suburban colours, golden evening light, playful, soft film grain. an old woman with a purple hair bun, a pearl necklace and a flowery cardigan clutches her cardigan pocket, the diamond ring glints, flashlight beams sweep over her, camera slowly pushes in Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  },
+  {
+   "name": "tag",
+   "image_prompt": "2D hand-drawn anime style illustration, warm cosy suburban colours, golden evening light, playful, soft film grain, a fat orange tabby cat with a white patch over one eye and a tiny blue collar sitting on a doormat with a new paper tag on his blue collar, a 14-year-old girl with a short blonde bob, big round red glasses and an oversized green raincoat kneeling beside him, morning, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, warm cosy suburban colours, golden evening light, playful, soft film grain. a fat orange tabby cat with a white patch over one eye and a tiny blue collar lifts his chin to show the tag, a 14-year-old girl with a short blonde bob, big round red glasses and an oversized green raincoat leans in and pushes up her red glasses, morning sunlight, camera slowly pushes in Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  }
+ ]
+}

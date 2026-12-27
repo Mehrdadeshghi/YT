@@ -1,34 +1,35 @@
 {
- "next_ep": 530,
+ "next_ep": 533,
  "genres_done": [
   "sci-fi thriller (SENT TOMORROW, #229-#233)",
   "horror (LAST STOP, #234-#238)",
   "mystery (ONE HOUR AHEAD, #500-#510)",
   "adventure (LOW TIDE, #502-#513)",
   "love story (YELLOW UMBRELLA, #503-#514)",
-  "thriller (LAST DELIVERY, #515-#525)"
+  "thriller (LAST DELIVERY, #515-#525)",
+  "sci-fi (SECOND MOON, #517-#528)"
  ],
  "slots": [
   {
    "current": "same-voice",
    "series": "SAME VOICE",
    "genre": "horror",
-   "part": 1,
-   "last_ep": 527
+   "part": 2,
+   "last_ep": 530
   },
   {
-   "current": "second-moon",
-   "series": "SECOND MOON",
-   "genre": "sci-fi",
-   "part": 5,
-   "last_ep": 528
+   "current": "due-date",
+   "series": "DUE DATE",
+   "genre": "mystery",
+   "part": 1,
+   "last_ep": 531
   },
   {
    "current": "nine-lives",
    "series": "NINE LIVES",
    "genre": "comedy-mystery",
-   "part": 4,
-   "last_ep": 529
+   "part": 5,
+   "last_ep": 532
   }
  ]
 }

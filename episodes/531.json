@@ -1,0 +1,345 @@
+{
+ "ep": 531,
+ "title": "DUE DATE · Part 1",
+ "format": "mini-series",
+ "series": "DUE DATE",
+ "channel": "ome",
+ "engine": "hyperframes",
+ "oneAsk": true,
+ "voice": "gemini",
+ "gemini_voice": "Aoede",
+ "gemini_wpm": 145,
+ "speed": 1.0,
+ "mood": "calm",
+ "prog": 0,
+ "langs": [
+  "en",
+  "de",
+  "es",
+  "fr"
+ ],
+ "gemini_style": "curious, uneasy teenage girl telling it fast and low, close to the mic, as if the library is listening",
+ "hook": [],
+ "cta": {
+  "q": "Why can't Ada trust Mr. Crane?"
+ },
+ "vo_open": [
+  {
+   "at": 0.15,
+   "text": "A library book came back last night. The borrower card had my name. In my handwriting.",
+   "cap": "A library book came back last night. The borrower card had *my name.* In *my handwriting.*",
+   "de": "Gestern Nacht kam ein Bibliotheksbuch zurück. Auf der Ausleihkarte stand mein Name. In meiner Handschrift.",
+   "es": "Anoche devolvieron un libro de la biblioteca. La ficha de préstamo tenía mi nombre. Con mi letra.",
+   "fr": "Hier soir, un livre de la bibliothèque est revenu. La fiche d'emprunt portait mon nom. De mon écriture.",
+   "style": "low, fast, puzzled"
+  }
+ ],
+ "scenes": [
+  {
+   "dur": 1.0,
+   "beat": "date",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "The due date? June, nineteen seventy-four. Decades before I was born.",
+     "cap": "The due date? *June 1974.* Decades *before I was born.*",
+     "de": "Das Rückgabedatum? Juni neunzehnhundertvierundsiebzig. Jahrzehnte vor meiner Geburt.",
+     "es": "¿La fecha de devolución? Junio de mil novecientos setenta y cuatro. Décadas antes de que yo naciera.",
+     "fr": "La date de retour ? Juin mille neuf cent soixante-quatorze. Des décennies avant ma naissance.",
+     "style": "slower, unsettled"
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "date"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "message",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "Inside, someone had underlined words. Together they said: Ada, don't trust Mr. Crane.",
+     "cap": "Inside, someone had *underlined* words. Together they said: *Ada, don't trust Mr. Crane.*",
+     "de": "Drinnen hatte jemand Wörter unterstrichen. Zusammen ergaben sie: Ada, trau Mr. Crane nicht.",
+     "es": "Dentro, alguien había subrayado palabras. Juntas decían: Ada, no confíes en el señor Crane.",
+     "fr": "Dedans, quelqu'un avait souligné des mots. Ensemble, ils disaient : Ada, ne fais pas confiance à M. Crane.",
+     "style": "reading it out, a whisper on the message"
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "message"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "crane",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "Mr. Crane is the head librarian. He was standing right behind me. Where did you get that book?",
+     "cap": "Mr. Crane is the *head librarian.* He was standing *right behind me.* Where did you get that book?",
+     "de": "Mr. Crane ist der Bibliotheksleiter. Er stand direkt hinter mir. Woher hast du dieses Buch?",
+     "es": "El señor Crane es el bibliotecario jefe. Estaba justo detrás de mí. ¿De dónde has sacado ese libro?",
+     "fr": "M. Crane est le bibliothécaire en chef. Il était juste derrière moi. Où as-tu trouvé ce livre ?",
+     "style": "fast, then a cold slow old man's voice on his question",
+     "cta": true
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "crane"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "id": "music",
+   "audio": "File:Satie - Gnossienne 1.ogg",
+   "from": 0,
+   "len": 60,
+   "gain": 4.0
+  }
+ ],
+ "hf": {
+  "style": "doku",
+  "custom": "hf_real"
+ },
+ "hf_open": {
+  "tpl": "plain",
+  "name": "hook"
+ },
+ "comic": {
+  "dir": "scripts/comic/ep531",
+  "tag": "DUE DATE · PART 1",
+  "title_until": "name",
+  "look": "raw",
+  "next": "PART 2",
+  "next_at": "that+1.6",
+  "events": {
+   "book": [
+    0,
+    "book"
+   ],
+   "name": [
+    0,
+    "name"
+   ],
+   "handwriting": [
+    0,
+    "handwriting"
+   ],
+   "due": [
+    1,
+    "due"
+   ],
+   "june": [
+    1,
+    "june"
+   ],
+   "decades": [
+    1,
+    "decades"
+   ],
+   "born": [
+    1,
+    "born"
+   ],
+   "underlined": [
+    2,
+    "underlined"
+   ],
+   "trust": [
+    2,
+    "trust"
+   ],
+   "crane": [
+    2,
+    "crane"
+   ],
+   "librarian": [
+    3,
+    "librarian"
+   ],
+   "behind": [
+    3,
+    "behind"
+   ],
+   "where": [
+    3,
+    "where"
+   ],
+   "that": [
+    3,
+    "that"
+   ]
+  },
+  "shots": [
+   {
+    "from": 0,
+    "to": "due-0.2",
+    "zoom": [
+     1.0,
+     1.12
+    ],
+    "focus": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.5,
+      0.46
+     ]
+    ],
+    "fx": {
+     "glow": [
+      0.7,
+      0.35,
+      150,
+      "#ffd98a"
+     ],
+     "sting": "handwriting"
+    },
+    "vid": "clips/slot.webm",
+    "rate": 0.5
+   },
+   {
+    "from": "due-0.2",
+    "to": "underlined-0.2",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "focus": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.5,
+      0.47
+     ]
+    ],
+    "fx": {
+     "sign": {
+      "at": "june",
+      "style": "ticket",
+      "sub": "BORROWER: ADA",
+      "txt": "DUE JUN 1974",
+      "foot": "SAME HANDWRITING",
+      "y": 1300
+     }
+    },
+    "img": "card.jpg"
+   },
+   {
+    "from": "underlined-0.2",
+    "to": "librarian-0.2",
+    "zoom": [
+     1.0,
+     1.15
+    ],
+    "focus": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.5,
+      0.46
+     ]
+    ],
+    "fx": {
+     "note": {
+      "at": "trust",
+      "lines": [
+       "ADA,",
+       "DON'T TRUST",
+       "MR. CRANE."
+      ]
+     }
+    },
+    "vid": "clips/underline.webm",
+    "rate": 0.5
+   },
+   {
+    "from": "librarian-0.2",
+    "to": "end",
+    "zoom": [
+     1.0,
+     1.18
+    ],
+    "focus": [
+     [
+      0.5,
+      0.45
+     ],
+     [
+      0.5,
+      0.4
+     ]
+    ],
+    "fx": {
+     "heartbeat": true,
+     "flicker": true,
+     "sting": "behind"
+    },
+    "vid": "clips/crane.webm",
+    "rate": 0.5
+   }
+  ],
+  "cues": [
+   [
+    "book",
+    0,
+    "thump",
+    0.6
+   ],
+   [
+    "handwriting",
+    0,
+    "hit",
+    0.7
+   ],
+   [
+    "june",
+    0,
+    "stamp",
+    0.8
+   ],
+   [
+    "born",
+    0,
+    "riser",
+    0.4
+   ],
+   [
+    "underlined",
+    0,
+    "paper",
+    0.6
+   ],
+   [
+    "crane",
+    0,
+    "hit",
+    0.7
+   ],
+   [
+    "behind",
+    0,
+    "boom",
+    0.8
+   ],
+   [
+    "that",
+    0,
+    "riser",
+    0.5
+   ]
+  ]
+ }
+}

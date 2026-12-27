@@ -1,0 +1,37 @@
+{
+ "clips": [
+  {
+   "name": "slot",
+   "image_prompt": "2D hand-drawn anime style illustration, old town library at night, warm desk lamps, deep green shadows, dust in the air, soft film grain, a worn red library book sliding out of a brass night return slot into the hands of a 16-year-old girl with a long copper ponytail, freckles, a navy library volunteer vest and a yellow pencil behind her ear, dim library at night, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, old town library at night, warm desk lamps, deep green shadows, dust in the air, soft film grain. a 16-year-old girl with a long copper ponytail, freckles, a navy library volunteer vest and a yellow pencil behind her ear catches the book and opens the cover, an old card slides out, the desk lamp flickers, camera slowly pushes in Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  },
+  {
+   "name": "card",
+   "image_prompt": "2D hand-drawn anime style illustration, old town library at night, warm desk lamps, deep green shadows, dust in the air, soft film grain, an old library borrower card with faded stamped dates held in a 16-year-old girl with a long copper ponytail, freckles, a navy library volunteer vest and a yellow pencil behind her ear's fingers, warm lamp light, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, old town library at night, warm desk lamps, deep green shadows, dust in the air, soft film grain. almost still, slow breathing Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61,
+   "still": true
+  },
+  {
+   "name": "underline",
+   "image_prompt": "2D hand-drawn anime style illustration, old town library at night, warm desk lamps, deep green shadows, dust in the air, soft film grain, an open old book with words underlined in red pencil, a 16-year-old girl with a long copper ponytail, freckles, a navy library volunteer vest and a yellow pencil behind her ear turning a page under a desk lamp, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, old town library at night, warm desk lamps, deep green shadows, dust in the air, soft film grain. a 16-year-old girl with a long copper ponytail, freckles, a navy library volunteer vest and a yellow pencil behind her ear turns a page, her finger follows the red underlines, the lamp light flickers, camera slowly pushes in Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  },
+  {
+   "name": "crane",
+   "image_prompt": "2D hand-drawn anime style illustration, old town library at night, warm desk lamps, deep green shadows, dust in the air, soft film grain, a tall old man with slicked silver hair, a thin moustache, a grey three-piece suit and gold half-moon glasses standing in dark library shelves behind a 16-year-old girl with a long copper ponytail, freckles, a navy library volunteer vest and a yellow pencil behind her ear, who freezes facing the camera holding a red book, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, old town library at night, warm desk lamps, deep green shadows, dust in the air, soft film grain. a tall old man with slicked silver hair, a thin moustache, a grey three-piece suit and gold half-moon glasses steps closer out of the shadows behind a 16-year-old girl with a long copper ponytail, freckles, a navy library volunteer vest and a yellow pencil behind her ear, his glasses glint, a 16-year-old girl with a long copper ponytail, freckles, a navy library volunteer vest and a yellow pencil behind her ear hugs the red book to her chest, camera slowly pushes in Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  }
+ ]
+}

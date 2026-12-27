@@ -20,3 +20,4 @@ to get close to Theo.
 
 **Published parts:**
 - #527 Part 1: the baby monitor sings in Noor's voice while she is downstairs; she hasn't sung a note; she runs up; Theo is awake: "you just sang to me"; he points behind her: "you're still standing there" (a tall shadow of a girl on the wall raises a hand). ?: Who is standing behind Noor?
+- #530 Part 2: light on, nobody, only the shadow sliding off the wall; inside the monitor's battery lid a note from last year's babysitter Ivy: "IT LEARNS YOUR VOICE. KEEP THE LIGHTS ON."; the power goes out; the monitor speaks in Theo's mom's voice: "Noor, open the front door. It's me." ?: Is it really Theo's mom at the front door?

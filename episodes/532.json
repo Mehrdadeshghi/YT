@@ -1,0 +1,353 @@
+{
+ "ep": 532,
+ "title": "NINE LIVES · Part 5",
+ "format": "mini-series",
+ "series": "NINE LIVES",
+ "channel": "ome",
+ "engine": "hyperframes",
+ "oneAsk": true,
+ "voice": "gemini",
+ "gemini_voice": "Leda",
+ "gemini_wpm": 150,
+ "speed": 1.0,
+ "mood": "calm",
+ "prog": 0,
+ "langs": [
+  "en",
+  "de",
+  "es",
+  "fr"
+ ],
+ "gemini_style": "deadpan, curious teenage girl telling it fast with dry humour, close to the mic, triumphant at the end",
+ "hook": [],
+ "cta": {
+  "q": "What is Mango's second case?"
+ },
+ "vo_open": [
+  {
+   "at": 0.15,
+   "text": "How do you tell two identical cats apart? You check the tail. So I set a tuna trap.",
+   "cap": "How do you tell two *identical cats* apart? You check the *tail.* So I set a *tuna trap.*",
+   "de": "Wie unterscheidet man zwei identische Katzen? Man schaut auf den Schwanz. Also stellte ich eine Thunfischfalle auf.",
+   "es": "¿Cómo distingues a dos gatos idénticos? Miras la cola. Así que puse una trampa con atún.",
+   "fr": "Comment distinguer deux chats identiques ? On regarde la queue. Alors j'ai posé un piège au thon.",
+   "style": "deadpan, fast, very sure of herself"
+  }
+ ],
+ "scenes": [
+  {
+   "dur": 1.0,
+   "beat": "snap",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "At midnight, the trap snapped. White tail tip. Its tag said: property of Mrs. Plum.",
+     "cap": "At midnight, the trap *snapped.* White tail tip. Its tag said: *property of Mrs. Plum.*",
+     "de": "Um Mitternacht schnappte die Falle zu. Weiße Schwanzspitze. Auf der Marke stand: Eigentum von Frau Plum.",
+     "es": "A medianoche, la trampa se cerró. Punta de la cola blanca. Su placa decía: propiedad de la señora Plum.",
+     "fr": "À minuit, le piège s'est refermé. Bout de queue blanc. Sa médaille disait : propriété de Mme Plum.",
+     "style": "dry, then a stunned pause before Mrs. Plum"
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "snap"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "pocket",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "She trained him to steal, so Mango got the blame. The ring? In her cardigan pocket.",
+     "cap": "She *trained him to steal,* so Mango got the blame. The ring? In her *cardigan pocket.*",
+     "de": "Sie hatte ihn zum Stehlen trainiert, damit Mango schuld war. Der Ring? In ihrer Strickjackentasche.",
+     "es": "Lo entrenó para robar, para que Mango cargara con la culpa. ¿El anillo? En el bolsillo de su chaqueta.",
+     "fr": "Elle l'avait dressé à voler, pour que Mango soit accusé. La bague ? Dans la poche de son gilet.",
+     "style": "detective reveal, slow on the last words"
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "pocket"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "tag",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "Mango was free. Then he came home with a new tag: case two. Bring the girl.",
+     "cap": "Mango was *free.* Then he came home with a *new tag:* CASE 2. *Bring the girl.*",
+     "de": "Mango war frei. Dann kam er mit einer neuen Marke nach Hause: Fall zwei. Bring das Mädchen mit.",
+     "es": "Mango era libre. Luego volvió a casa con una placa nueva: caso dos. Trae a la chica.",
+     "fr": "Mango était libre. Puis il est rentré avec une nouvelle médaille : affaire numéro deux. Amène la fille.",
+     "style": "relieved, then slow and curious on the tag",
+     "cta": true
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "tag"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "id": "music",
+   "audio": "File:Kevin MacLeod - Scheming Weasel (faster).wav",
+   "from": 30,
+   "len": 60,
+   "gain": 1.0
+  }
+ ],
+ "hf": {
+  "style": "doku",
+  "custom": "hf_real"
+ },
+ "hf_open": {
+  "tpl": "plain",
+  "name": "hook"
+ },
+ "comic": {
+  "dir": "scripts/comic/ep532",
+  "tag": "NINE LIVES · FINALE",
+  "title_until": "tail",
+  "look": "raw",
+  "next": "THE END?",
+  "next_at": "girl+1.3",
+  "events": {
+   "identical": [
+    0,
+    "identical"
+   ],
+   "tail": [
+    0,
+    "tail"
+   ],
+   "trap": [
+    0,
+    "trap"
+   ],
+   "midnight": [
+    1,
+    "midnight"
+   ],
+   "snapped": [
+    1,
+    "snapped"
+   ],
+   "property": [
+    1,
+    "property"
+   ],
+   "plum": [
+    1,
+    "plum"
+   ],
+   "trained": [
+    2,
+    "trained"
+   ],
+   "blame": [
+    2,
+    "blame"
+   ],
+   "pocket": [
+    2,
+    "pocket"
+   ],
+   "free": [
+    3,
+    "free"
+   ],
+   "tag": [
+    3,
+    "tag"
+   ],
+   "girl": [
+    3,
+    "girl"
+   ]
+  },
+  "shots": [
+   {
+    "from": 0,
+    "to": "midnight-0.2",
+    "zoom": [
+     1.0,
+     1.12
+    ],
+    "focus": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.5,
+      0.46
+     ]
+    ],
+    "fx": {
+     "glow": [
+      0.45,
+      0.62,
+      140,
+      "#fff1c4"
+     ]
+    },
+    "vid": "clips/trap.webm",
+    "rate": 0.5
+   },
+   {
+    "from": "midnight-0.2",
+    "to": "trained-0.2",
+    "zoom": [
+     1.0,
+     1.15
+    ],
+    "focus": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.5,
+      0.46
+     ]
+    ],
+    "fx": {
+     "sign": {
+      "at": "property",
+      "style": "ticket",
+      "sub": "COLLAR TAG",
+      "txt": "MRS. PLUM",
+      "foot": "WHITE TAIL TIP: YES",
+      "y": 1300
+     },
+     "sting": "snapped"
+    },
+    "vid": "clips/caught.webm",
+    "rate": 0.5
+   },
+   {
+    "from": "trained-0.2",
+    "to": "free-0.2",
+    "zoom": [
+     1.0,
+     1.15
+    ],
+    "focus": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.5,
+      0.56
+     ]
+    ],
+    "fx": {
+     "glow": [
+      0.5,
+      0.6,
+      120,
+      "#ffffff"
+     ],
+     "sting": "pocket"
+    },
+    "vid": "clips/pocket.webm",
+    "rate": 0.5
+   },
+   {
+    "from": "free-0.2",
+    "to": "end",
+    "zoom": [
+     1.0,
+     1.15
+    ],
+    "focus": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.5,
+      0.46
+     ]
+    ],
+    "fx": {
+     "note": {
+      "at": "tag",
+      "lines": [
+       "CASE 2.",
+       "BRING",
+       "THE GIRL."
+      ]
+     },
+     "sting": "girl"
+    },
+    "vid": "clips/tag.webm",
+    "rate": 0.5
+   }
+  ],
+  "cues": [
+   [
+    "tail",
+    0,
+    "hit",
+    0.5
+   ],
+   [
+    "trap",
+    0,
+    "thump",
+    0.5
+   ],
+   [
+    "snapped",
+    0,
+    "crack",
+    0.9
+   ],
+   [
+    "plum",
+    0,
+    "stamp",
+    0.8
+   ],
+   [
+    "trained",
+    0,
+    "whoosh",
+    0.5
+   ],
+   [
+    "pocket",
+    0,
+    "ding",
+    0.8
+   ],
+   [
+    "free",
+    0,
+    "riser",
+    0.5
+   ],
+   [
+    "tag",
+    0,
+    "paper",
+    0.7
+   ],
+   [
+    "girl",
+    0,
+    "hit",
+    0.7
+   ]
+  ]
+ }
+}
