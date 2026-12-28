@@ -1,0 +1,37 @@
+{
+ "clips": [
+  {
+   "name": "crash",
+   "image_prompt": "2D hand-drawn anime style illustration, small seaside hill town, windy golden afternoon, big clouds, vivid warm colours, soft film grain, a red diamond kite crashing into a sunny backyard lawn in front of a 15-year-old boy with short black hair, round silver glasses, an orange windbreaker and a red backpack, a rolled paper map tied to its string, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, small seaside hill town, windy golden afternoon, big clouds, vivid warm colours, soft film grain. the red kite tumbles down out of the sky onto the grass, a 15-year-old boy with short black hair, round silver glasses, an orange windbreaker and a red backpack runs toward it and grabs the string, the grass blows in the wind, camera slowly pushes in Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  },
+  {
+   "name": "note",
+   "image_prompt": "2D hand-drawn anime style illustration, small seaside hill town, windy golden afternoon, big clouds, vivid warm colours, soft film grain, a small handwritten paper note in a 15-year-old boy with short black hair, round silver glasses, an orange windbreaker and a red backpack's hands, a red kite string wrapped around his fingers, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, small seaside hill town, windy golden afternoon, big clouds, vivid warm colours, soft film grain. almost still, slow breathing Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61,
+   "still": true
+  },
+  {
+   "name": "map",
+   "image_prompt": "2D hand-drawn anime style illustration, small seaside hill town, windy golden afternoon, big clouds, vivid warm colours, soft film grain, a hand-drawn treasure map with a red X on a hill and a radio tower, held open by a 15-year-old boy with short black hair, round silver glasses, an orange windbreaker and a red backpack in the wind, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, small seaside hill town, windy golden afternoon, big clouds, vivid warm colours, soft film grain. the wind flaps the map in a 15-year-old boy with short black hair, round silver glasses, an orange windbreaker and a red backpack's hands, his finger slides to the red X, clouds race overhead, camera slowly pushes in Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  },
+  {
+   "name": "grey",
+   "image_prompt": "2D hand-drawn anime style illustration, small seaside hill town, windy golden afternoon, big clouds, vivid warm colours, soft film grain, a tall thin man in a long grey coat, a grey flat cap and black leather gloves holding a camera to his face across a quiet sunny street, a white picket fence in front, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, small seaside hill town, windy golden afternoon, big clouds, vivid warm colours, soft film grain. a tall thin man in a long grey coat, a grey flat cap and black leather gloves raises the camera and presses the shutter, his long grey coat blows in the wind, a leaf blows past, camera slowly pushes in Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  }
+ ]
+}

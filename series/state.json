@@ -1,5 +1,5 @@
 {
- "next_ep": 533,
+ "next_ep": 536,
  "genres_done": [
   "sci-fi thriller (SENT TOMORROW, #229-#233)",
   "horror (LAST STOP, #234-#238)",
@@ -7,29 +7,30 @@
   "adventure (LOW TIDE, #502-#513)",
   "love story (YELLOW UMBRELLA, #503-#514)",
   "thriller (LAST DELIVERY, #515-#525)",
-  "sci-fi (SECOND MOON, #517-#528)"
+  "sci-fi (SECOND MOON, #517-#528)",
+  "comedy-mystery (NINE LIVES, #518-#532)"
  ],
  "slots": [
   {
    "current": "same-voice",
    "series": "SAME VOICE",
    "genre": "horror",
-   "part": 2,
-   "last_ep": 530
+   "part": 3,
+   "last_ep": 533
   },
   {
    "current": "due-date",
    "series": "DUE DATE",
    "genre": "mystery",
-   "part": 1,
-   "last_ep": 531
+   "part": 2,
+   "last_ep": 534
   },
   {
-   "current": "nine-lives",
-   "series": "NINE LIVES",
-   "genre": "comedy-mystery",
-   "part": 5,
-   "last_ep": 532
+   "current": "kite-map",
+   "series": "KITE MAP",
+   "genre": "adventure",
+   "part": 1,
+   "last_ep": 535
   }
  ]
 }

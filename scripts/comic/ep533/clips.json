@@ -1,0 +1,36 @@
+{
+ "clips": [
+  {
+   "name": "text",
+   "image_prompt": "2D hand-drawn anime style illustration, dark suburban house at night, cold blue moonlight, phone flashlight beams, soft film grain, a glowing phone screen in a 17-year-old girl with long dark wavy hair, a mustard knit beanie and a burgundy cardigan's hand lighting her face in a pitch dark hallway, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, dark suburban house at night, cold blue moonlight, phone flashlight beams, soft film grain. a 17-year-old girl with long dark wavy hair, a mustard knit beanie and a burgundy cardigan lifts the buzzing phone to her face, the screen light trembles on her face, camera slowly pushes in Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  },
+  {
+   "name": "whisper",
+   "image_prompt": "2D hand-drawn anime style illustration, dark suburban house at night, cold blue moonlight, phone flashlight beams, soft film grain, a 6-year-old boy with messy red hair and green dinosaur pyjamas whispering close to the camera in a dark hallway, lit by a flashlight beam from below, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, dark suburban house at night, cold blue moonlight, phone flashlight beams, soft film grain. a 6-year-old boy with messy red hair and green dinosaur pyjamas leans close and whispers, clutching a stuffed dinosaur, the flashlight beam trembles, camera slowly pushes in Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  },
+  {
+   "name": "nursery",
+   "image_prompt": "2D hand-drawn anime style illustration, dark suburban house at night, cold blue moonlight, phone flashlight beams, soft film grain, an open nursery door onto pitch black darkness, a dark upstairs hallway at night, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, dark suburban house at night, cold blue moonlight, phone flashlight beams, soft film grain. the nursery door slowly creaks further open by itself, cold blue moonlight flickers in the dark room, camera slowly pushes in Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  },
+  {
+   "name": "walk",
+   "image_prompt": "2D hand-drawn anime style illustration, dark suburban house at night, cold blue moonlight, phone flashlight beams, soft film grain, a 6-year-old boy with messy red hair and green dinosaur pyjamas walking toward the camera into a dark nursery, a 17-year-old girl with long dark wavy hair, a mustard knit beanie and a burgundy cardigan behind him in the hallway reaching out with a flashlight, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, dark suburban house at night, cold blue moonlight, phone flashlight beams, soft film grain. a 6-year-old boy with messy red hair and green dinosaur pyjamas walks slowly toward the camera with blank eyes, a 17-year-old girl with long dark wavy hair, a mustard knit beanie and a burgundy cardigan behind him reaches out her hand, the flashlight beam shakes, camera slowly pulls back Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  }
+ ]
+}

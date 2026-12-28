@@ -20,3 +20,4 @@ and they lead back to a theft in 1974 that someone was blamed for — and to who
 
 **Published parts:**
 - #531 Part 1: a red book drops through the night slot; borrower card: Ada's name in her handwriting, due June 1974, decades before she was born; underlined words inside: "Ada, don't trust Mr. Crane."; Mr. Crane, the head librarian, is standing right behind her: "Where did you get that book?" ?: Why can't Ada trust Mr. Crane?
+- #534 Part 2: Crane locks the book in his office desk: "Go home, Ada."; in the archive a 1974 staff photo: a volunteer named Ada with her face, next to a young Mr. Crane, stamped DISMISSED FOR THEFT; at midnight a second book through the slot, underlined: "He stole the map. I hid the proof." ?: Who is returning the books?

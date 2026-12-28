@@ -1,0 +1,37 @@
+{
+ "clips": [
+  {
+   "name": "lock",
+   "image_prompt": "2D hand-drawn anime style illustration, old town library at night, warm desk lamps, deep green shadows, dust in the air, soft film grain, a tall old man with slicked silver hair, a thin moustache, a grey three-piece suit and gold half-moon glasses locking a red book inside a wooden office desk drawer with a brass key, dim library office, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, old town library at night, warm desk lamps, deep green shadows, dust in the air, soft film grain. a tall old man with slicked silver hair, a thin moustache, a grey three-piece suit and gold half-moon glasses pushes the drawer shut and turns the brass key, his glasses glint in the lamp light, camera slowly pushes in Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  },
+  {
+   "name": "archive",
+   "image_prompt": "2D hand-drawn anime style illustration, old town library at night, warm desk lamps, deep green shadows, dust in the air, soft film grain, an old cardboard archive box opened by a 16-year-old girl with a long copper ponytail, freckles, a navy library volunteer vest and a yellow pencil behind her ear in a dusty basement archive, flashlight beam, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, old town library at night, warm desk lamps, deep green shadows, dust in the air, soft film grain. a 16-year-old girl with a long copper ponytail, freckles, a navy library volunteer vest and a yellow pencil behind her ear pulls an old photo out of the box and blows the dust off, dust swirls in the flashlight beam, camera slowly pushes in Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  },
+  {
+   "name": "photo",
+   "image_prompt": "2D hand-drawn anime style illustration, old town library at night, warm desk lamps, deep green shadows, dust in the air, soft film grain, an old faded black and white photo of a smiling girl with a long ponytail and a young man with a thin moustache, held in fingers, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, old town library at night, warm desk lamps, deep green shadows, dust in the air, soft film grain. almost still, slow breathing Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61,
+   "still": true
+  },
+  {
+   "name": "midnight",
+   "image_prompt": "2D hand-drawn anime style illustration, old town library at night, warm desk lamps, deep green shadows, dust in the air, soft film grain, an open old book with words underlined in red pencil in the hands of a 16-year-old girl with a long copper ponytail, freckles, a navy library volunteer vest and a yellow pencil behind her ear, a brass night return slot behind her, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, old town library at night, warm desk lamps, deep green shadows, dust in the air, soft film grain. a 16-year-old girl with a long copper ponytail, freckles, a navy library volunteer vest and a yellow pencil behind her ear flips the pages fast, her finger stops on the red underlines, the lamp light flickers, camera slowly pushes in Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  }
+ ]
+}

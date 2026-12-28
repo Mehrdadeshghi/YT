@@ -1,0 +1,327 @@
+{
+ "ep": 533,
+ "title": "SAME VOICE · Part 3",
+ "format": "mini-series",
+ "series": "SAME VOICE",
+ "channel": "ome",
+ "engine": "hyperframes",
+ "oneAsk": true,
+ "voice": "gemini",
+ "gemini_voice": "Kore",
+ "gemini_wpm": 140,
+ "speed": 1.0,
+ "mood": "calm",
+ "prog": 0,
+ "langs": [
+  "en",
+  "de",
+  "es",
+  "fr"
+ ],
+ "gemini_style": "scared teenage girl telling it fast and hushed, close to the mic, trying not to be heard",
+ "hook": [],
+ "cta": {
+  "q": "How does Noor stop Theo from following her voice?"
+ },
+ "vo_open": [
+  {
+   "at": 0.15,
+   "text": "My phone buzzed. A text from Theo's mom. Still at dinner. Two more hours.",
+   "cap": "My phone buzzed. A text from *Theo's mom.* Still at dinner. *Two more hours.*",
+   "de": "Mein Handy vibrierte. Eine Nachricht von Theos Mama. Noch beim Essen. Zwei Stunden noch.",
+   "es": "Mi móvil vibró. Un mensaje de la madre de Theo. Sigo cenando. Dos horas más.",
+   "fr": "Mon téléphone a vibré. Un message de la mère de Theo. Encore au dîner. Deux heures de plus.",
+   "style": "hushed, fast, the last words cold"
+  }
+ ],
+ "scenes": [
+  {
+   "dur": 1.0,
+   "beat": "ivy",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "So who was at the door? Theo whispered: Ivy never left. She still sings to me sometimes.",
+     "cap": "So who was at the *door?* Theo whispered: *Ivy never left.* She still *sings to me* sometimes.",
+     "de": "Wer war dann an der Tür? Theo flüsterte: Ivy ist nie gegangen. Sie singt mir manchmal noch vor.",
+     "es": "¿Entonces quién estaba en la puerta? Theo susurró: Ivy nunca se fue. Todavía me canta a veces.",
+     "fr": "Alors qui était à la porte ? Theo a chuchoté : Ivy n'est jamais partie. Elle me chante encore des chansons parfois.",
+     "style": "slower, then a small child's whisper"
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "ivy"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "call",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "Then, from the dark nursery, my own voice called: Theo, come here. It's me.",
+     "cap": "Then, from the *dark nursery,* my *own voice* called: Theo, come here. It's me.",
+     "de": "Dann rief aus dem dunklen Kinderzimmer meine eigene Stimme: Theo, komm her. Ich bin's.",
+     "es": "Entonces, desde el cuarto oscuro, mi propia voz llamó: Theo, ven aquí. Soy yo.",
+     "fr": "Puis, depuis la chambre plongée dans le noir, ma propre voix a appelé : Theo, viens. C'est moi.",
+     "style": "frozen, then a sweet copy of her own voice"
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "call"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "walk",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "And Theo let go of my hand. And walked toward it.",
+     "cap": "And Theo *let go* of my hand. And *walked toward it.*",
+     "de": "Und Theo ließ meine Hand los. Und ging darauf zu.",
+     "es": "Y Theo me soltó la mano. Y caminó hacia allí.",
+     "fr": "Et Theo a lâché ma main. Et il a marché vers la voix.",
+     "style": "barely a whisper, horrified",
+     "cta": true
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "walk"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "id": "music",
+   "audio": "File:Ludwig van Beethoven - sonata no. 14 in c sharp minor 'moonlight', op. 27 no. 2 - i. adagio sostenuto.ogg",
+   "from": 80,
+   "len": 60,
+   "gain": 4.0
+  }
+ ],
+ "hf": {
+  "style": "doku",
+  "custom": "hf_real"
+ },
+ "hf_open": {
+  "tpl": "plain",
+  "name": "hook"
+ },
+ "comic": {
+  "dir": "scripts/comic/ep533",
+  "tag": "SAME VOICE · PART 3",
+  "title_until": "dinner",
+  "look": "raw",
+  "next": "PART 4",
+  "next_at": "it+1.3",
+  "events": {
+   "buzzed": [
+    0,
+    "buzzed"
+   ],
+   "mom": [
+    0,
+    "mom"
+   ],
+   "dinner": [
+    0,
+    "dinner"
+   ],
+   "hours": [
+    0,
+    "hours"
+   ],
+   "door": [
+    1,
+    "door"
+   ],
+   "ivy": [
+    1,
+    "ivy"
+   ],
+   "sings": [
+    1,
+    "sings"
+   ],
+   "nursery": [
+    2,
+    "nursery"
+   ],
+   "voice": [
+    2,
+    "voice"
+   ],
+   "me": [
+    2,
+    "me"
+   ],
+   "let": [
+    3,
+    "let"
+   ],
+   "walked": [
+    3,
+    "walked"
+   ],
+   "it": [
+    3,
+    "it"
+   ]
+  },
+  "shots": [
+   {
+    "from": 0,
+    "to": "door-0.2",
+    "zoom": [
+     1.0,
+     1.12
+    ],
+    "focus": [
+     [
+      0.5,
+      0.45
+     ],
+     [
+      0.5,
+      0.42
+     ]
+    ],
+    "fx": {
+     "msg": {
+      "at": "mom",
+      "txt": "Still at dinner. Two more hours ❤️",
+      "from": "THEO'S MOM"
+     },
+     "sting": "hours"
+    },
+    "vid": "clips/text.webm",
+    "rate": 0.5
+   },
+   {
+    "from": "door-0.2",
+    "to": "nursery-0.2",
+    "zoom": [
+     1.0,
+     1.15
+    ],
+    "focus": [
+     [
+      0.5,
+      0.42
+     ],
+     [
+      0.5,
+      0.4
+     ]
+    ],
+    "fx": {
+     "heartbeat": true
+    },
+    "vid": "clips/whisper.webm",
+    "rate": 0.5
+   },
+   {
+    "from": "nursery-0.2",
+    "to": "let-0.2",
+    "zoom": [
+     1.0,
+     1.18
+    ],
+    "focus": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.5,
+      0.48
+     ]
+    ],
+    "fx": {
+     "flicker": true,
+     "glitch": "voice"
+    },
+    "vid": "clips/nursery.webm",
+    "rate": 0.5
+   },
+   {
+    "from": "let-0.2",
+    "to": "end",
+    "zoom": [
+     1.15,
+     1.0
+    ],
+    "focus": [
+     [
+      0.5,
+      0.45
+     ],
+     [
+      0.5,
+      0.45
+     ]
+    ],
+    "fx": {
+     "heartbeat": true,
+     "sting": "walked"
+    },
+    "vid": "clips/walk.webm",
+    "rate": 0.5
+   }
+  ],
+  "cues": [
+   [
+    "buzzed",
+    0,
+    "ding",
+    0.6
+   ],
+   [
+    "hours",
+    0,
+    "hit",
+    0.7
+   ],
+   [
+    "ivy",
+    0,
+    "whoosh",
+    0.5
+   ],
+   [
+    "sings",
+    0,
+    "riser",
+    0.4
+   ],
+   [
+    "voice",
+    0,
+    "glitch",
+    0.7
+   ],
+   [
+    "me",
+    0,
+    "hit",
+    0.7
+   ],
+   [
+    "let",
+    0,
+    "riser",
+    0.5
+   ],
+   [
+    "it",
+    0,
+    "boom",
+    0.9
+   ]
+  ]
+ }
+}
