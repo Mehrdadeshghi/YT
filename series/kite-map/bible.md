@@ -21,3 +21,4 @@ grandfather, who everyone believes was lost at sea ten years ago, to hide the pr
 
 **Published parts:**
 - #535 Part 1: a red kite crashes into Sam's backyard; tied to the string a map and a note with his name: "Follow it, Sam. Before they do."; the X is on the old radio tower on the hill above town; across the street a man in a grey coat photographs the kite — and Sam. ?: Who sent Sam the map, and who is the man in grey?
+- #538 Part 2: Sam and Bea run for the radio tower before the man in grey; under the X a rusty tin box: a folded second red kite and a photo of baby Sam with Grandpa; Grandpa was lost at sea ten years ago, but the note ("KEEP GOING, SAM. — GRANDPA, 21 DECEMBER") is in his handwriting, dated last week; a grey car stops at the bottom of the hill, on the only path down. ?: Is Sam's grandpa still alive?

@@ -1,0 +1,36 @@
+{
+ "clips": [
+  {
+   "name": "light",
+   "image_prompt": "2D hand-drawn anime style illustration, dark suburban house at night, cold blue moonlight, warm yellow light bulbs, soft film grain, a hallway light switch under a 17-year-old girl with long dark wavy hair, a mustard knit beanie and a burgundy cardigan's hand, warm light flooding a dark upstairs hallway, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, dark suburban house at night, cold blue moonlight, warm yellow light bulbs, soft film grain. a 17-year-old girl with long dark wavy hair, a mustard knit beanie and a burgundy cardigan slams the light switch, warm light floods the hallway and the shadows shrink away, camera slowly pushes in Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  },
+  {
+   "name": "whisper",
+   "image_prompt": "2D hand-drawn anime style illustration, dark suburban house at night, cold blue moonlight, warm yellow light bulbs, soft film grain, a 17-year-old girl with long dark wavy hair, a mustard knit beanie and a burgundy cardigan kneeling and whispering into a 6-year-old boy with messy red hair and green dinosaur pyjamas's ear in a small brightly lit bathroom, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, dark suburban house at night, cold blue moonlight, warm yellow light bulbs, soft film grain. a 17-year-old girl with long dark wavy hair, a mustard knit beanie and a burgundy cardigan cups her hand and whispers into a 6-year-old boy with messy red hair and green dinosaur pyjamas's ear, a 6-year-old boy with messy red hair and green dinosaur pyjamas nods slowly, the light bulb hums, camera slowly pushes in Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  },
+  {
+   "name": "monitor",
+   "image_prompt": "2D hand-drawn anime style illustration, dark suburban house at night, cold blue moonlight, warm yellow light bulbs, soft film grain, a white baby monitor on a dresser in a pitch dark nursery, its small green light glowing, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, dark suburban house at night, cold blue moonlight, warm yellow light bulbs, soft film grain. the green light of the baby monitor pulses and flickers, static lines shimmer, moonlight trembles on the wall, camera slowly pushes in Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  },
+  {
+   "name": "fear",
+   "image_prompt": "2D hand-drawn anime style illustration, dark suburban house at night, cold blue moonlight, warm yellow light bulbs, soft film grain, a 17-year-old girl with long dark wavy hair, a mustard knit beanie and a burgundy cardigan holding a 6-year-old boy with messy red hair and green dinosaur pyjamas close in a lit bathroom, staring at the locked door in horror, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, dark suburban house at night, cold blue moonlight, warm yellow light bulbs, soft film grain. a 17-year-old girl with long dark wavy hair, a mustard knit beanie and a burgundy cardigan pulls a 6-year-old boy with messy red hair and green dinosaur pyjamas tight against her, the light bulb flickers, a thin shadow moves under the door, camera slowly pulls back Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  }
+ ]
+}

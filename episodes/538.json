@@ -1,0 +1,337 @@
+{
+ "ep": 538,
+ "title": "KITE MAP · Part 2",
+ "format": "mini-series",
+ "series": "KITE MAP",
+ "channel": "ome",
+ "engine": "hyperframes",
+ "oneAsk": true,
+ "voice": "gemini",
+ "gemini_voice": "Puck",
+ "gemini_wpm": 145,
+ "speed": 1.0,
+ "mood": "calm",
+ "prog": 0,
+ "langs": [
+  "en",
+  "de",
+  "es",
+  "fr"
+ ],
+ "gemini_style": "excited, breathless teenage boy telling it fast, close to the mic, half thrilled and half scared",
+ "hook": [],
+ "cta": {
+  "q": "Is Sam's grandpa still alive?"
+ },
+ "vo_open": [
+  {
+   "at": 0.15,
+   "text": "I didn't wait for the man in grey. I grabbed Bea and we ran for the radio tower.",
+   "cap": "I didn't wait for the *man in grey.* I grabbed *Bea* and we *ran* for the radio tower.",
+   "de": "Ich wartete nicht auf den Mann in Grau. Ich schnappte mir Bea und wir rannten zum Funkturm.",
+   "es": "No esperé al hombre de gris. Agarré a Bea y corrimos hacia la torre de radio.",
+   "fr": "Je n'ai pas attendu l'homme en gris. J'ai attrapé Bea et on a couru vers la tour radio.",
+   "style": "fast, breathless, running"
+  }
+ ],
+ "scenes": [
+  {
+   "dur": 1.0,
+   "beat": "box",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "Under the X, a rusty tin box. Inside, a folded red kite. And a photo of baby me with Grandpa.",
+     "cap": "Under the X, a rusty *tin box.* Inside, a folded *red kite.* And a photo of baby me with *Grandpa.*",
+     "de": "Unter dem X eine rostige Blechdose. Darin ein gefalteter roter Drachen. Und ein Foto von mir als Baby mit Opa.",
+     "es": "Bajo la X, una caja de lata oxidada. Dentro, una cometa roja doblada. Y una foto mía de bebé con el abuelo.",
+     "fr": "Sous la croix, une boîte en fer rouillée. Dedans, un cerf-volant rouge plié. Et une photo de moi bébé avec Papi.",
+     "style": "panting, amazed"
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "box"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "note",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "Grandpa was lost at sea ten years ago. But the note was in his handwriting. Dated last week.",
+     "cap": "Grandpa was *lost at sea* ten years ago. But the note was in *his handwriting.* Dated *last week.*",
+     "de": "Opa ist vor zehn Jahren auf See verschollen. Aber der Zettel war in seiner Handschrift. Datiert letzte Woche.",
+     "es": "El abuelo se perdió en el mar hace diez años. Pero la nota era de su puño y letra. Fechada la semana pasada.",
+     "fr": "Papi a disparu en mer il y a dix ans. Mais le mot était de son écriture. Daté de la semaine dernière.",
+     "style": "slower, voice breaking on 'last week'"
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "note"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "car",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "Then a grey car stopped at the bottom of the hill. On the only path down.",
+     "cap": "Then a *grey car* stopped at the bottom of the hill. On the *only path* down.",
+     "de": "Dann hielt ein graues Auto unten am Hügel. Auf dem einzigen Weg nach unten.",
+     "es": "Entonces un coche gris paró al pie de la colina. En el único camino de bajada.",
+     "fr": "Puis une voiture grise s'est arrêtée en bas de la colline. Sur le seul chemin pour descendre.",
+     "style": "suddenly quiet and tense, the last words almost a whisper",
+     "cta": true
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "car"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "id": "music",
+   "audio": "File:Antonin Dvorak - symphony no. 9 in e minor 'from the new world', op. 95 - ii. largo.ogg",
+   "from": 60,
+   "len": 60,
+   "gain": 4.0
+  }
+ ],
+ "hf": {
+  "style": "doku",
+  "custom": "hf_real"
+ },
+ "hf_open": {
+  "tpl": "plain",
+  "name": "hook"
+ },
+ "comic": {
+  "dir": "scripts/comic/ep538",
+  "tag": "KITE MAP · PART 2",
+  "title_until": "tower",
+  "look": "raw",
+  "next": "PART 3",
+  "next_at": "down+1.3",
+  "events": {
+   "grey": [
+    0,
+    "grey"
+   ],
+   "bea": [
+    0,
+    "bea"
+   ],
+   "ran": [
+    0,
+    "ran"
+   ],
+   "tower": [
+    0,
+    "tower"
+   ],
+   "tin": [
+    1,
+    "tin"
+   ],
+   "kite": [
+    1,
+    "kite"
+   ],
+   "grandpa": [
+    1,
+    "grandpa"
+   ],
+   "sea": [
+    2,
+    "sea"
+   ],
+   "handwriting": [
+    2,
+    "handwriting"
+   ],
+   "week": [
+    2,
+    "week"
+   ],
+   "car": [
+    3,
+    "car"
+   ],
+   "stopped": [
+    3,
+    "stopped"
+   ],
+   "path": [
+    3,
+    "path"
+   ],
+   "down": [
+    3,
+    "down"
+   ]
+  },
+  "shots": [
+   {
+    "from": 0,
+    "to": "tin-0.2",
+    "zoom": [
+     1.12,
+     1.0
+    ],
+    "focus": [
+     [
+      0.5,
+      0.45
+     ],
+     [
+      0.5,
+      0.45
+     ]
+    ],
+    "fx": {
+     "sting": "tower"
+    },
+    "vid": "clips/run.webm",
+    "rate": 0.5
+   },
+   {
+    "from": "tin-0.2",
+    "to": "sea-0.2",
+    "zoom": [
+     1.0,
+     1.15
+    ],
+    "focus": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.5,
+      0.46
+     ]
+    ],
+    "fx": {
+     "glow": [
+      0.5,
+      0.5,
+      120,
+      "#ff6b5a"
+     ]
+    },
+    "vid": "clips/box.webm",
+    "rate": 0.5
+   },
+   {
+    "from": "sea-0.2",
+    "to": "car-0.2",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "focus": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.5,
+      0.47
+     ]
+    ],
+    "fx": {
+     "note": {
+      "at": "handwriting",
+      "lines": [
+       "KEEP GOING, SAM.",
+       "— GRANDPA",
+       "21 DECEMBER"
+      ]
+     },
+     "heartbeat": true
+    },
+    "img": "note.jpg"
+   },
+   {
+    "from": "car-0.2",
+    "to": "end",
+    "zoom": [
+     1.0,
+     1.2
+    ],
+    "focus": [
+     [
+      0.5,
+      0.6
+     ],
+     [
+      0.5,
+      0.6
+     ]
+    ],
+    "fx": {
+     "heartbeat": true,
+     "sting": "down"
+    },
+    "vid": "clips/car.webm",
+    "rate": 0.5
+   }
+  ],
+  "cues": [
+   [
+    "grey",
+    0,
+    "hit",
+    0.5
+   ],
+   [
+    "ran",
+    0,
+    "whoosh",
+    0.7
+   ],
+   [
+    "tin",
+    0,
+    "thump",
+    0.6
+   ],
+   [
+    "kite",
+    0,
+    "paper",
+    0.5
+   ],
+   [
+    "grandpa",
+    0,
+    "hit",
+    0.6
+   ],
+   [
+    "week",
+    0,
+    "riser",
+    0.6
+   ],
+   [
+    "car",
+    0,
+    "hit",
+    0.6
+   ],
+   [
+    "down",
+    0,
+    "boom",
+    0.9
+   ]
+  ]
+ }
+}

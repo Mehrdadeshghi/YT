@@ -1,0 +1,325 @@
+{
+ "ep": 536,
+ "title": "SAME VOICE · Part 4",
+ "format": "mini-series",
+ "series": "SAME VOICE",
+ "channel": "ome",
+ "engine": "hyperframes",
+ "oneAsk": true,
+ "voice": "gemini",
+ "gemini_voice": "Kore",
+ "gemini_wpm": 140,
+ "speed": 1.0,
+ "mood": "calm",
+ "prog": 0,
+ "langs": [
+  "en",
+  "de",
+  "es",
+  "fr"
+ ],
+ "gemini_style": "scared teenage girl telling it fast and hushed, close to the mic, trying not to be heard",
+ "hook": [],
+ "cta": {
+  "q": "Where is it listening from?"
+ },
+ "vo_open": [
+  {
+   "at": 0.15,
+   "text": "I slammed the hallway light on. Theo stopped. The voice in the nursery went silent.",
+   "cap": "I slammed the *hallway light* on. Theo *stopped.* The voice in the nursery went *silent.*",
+   "de": "Ich knallte das Flurlicht an. Theo blieb stehen. Die Stimme im Kinderzimmer verstummte.",
+   "es": "Encendí de golpe la luz del pasillo. Theo se detuvo. La voz del cuarto se calló.",
+   "fr": "J'ai allumé la lumière du couloir d'un coup. Theo s'est arrêté. La voix dans la chambre s'est tue.",
+   "style": "fast and sharp, then a breath of relief"
+  }
+ ],
+ "scenes": [
+  {
+   "dur": 1.0,
+   "beat": "word",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "We locked ourselves in the bathroom, far from the monitor. I whispered a secret word. Pancake.",
+     "cap": "We locked ourselves in the *bathroom,* far from the monitor. I whispered a *secret word.* Pancake.",
+     "de": "Wir schlossen uns im Bad ein, weit weg vom Babyfon. Ich flüsterte ein geheimes Wort. Pfannkuchen.",
+     "es": "Nos encerramos en el baño, lejos del monitor. Susurré una palabra secreta. Tortita.",
+     "fr": "On s'est enfermés dans la salle de bain, loin du babyphone. J'ai chuchoté un mot secret. Crêpe.",
+     "style": "hushed, a tiny whisper on the word"
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "word"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "rule",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "If it calls with my voice and can't say pancake, it isn't me.",
+     "cap": "If it calls with *my voice* and can't say *pancake,* it isn't me.",
+     "de": "Wenn es mit meiner Stimme ruft und Pfannkuchen nicht sagen kann, bin ich es nicht.",
+     "es": "Si llama con mi voz y no sabe decir tortita, no soy yo.",
+     "fr": "Si ça appelle avec ma voix et que ça ne dit pas crêpe, ce n'est pas moi.",
+     "style": "firm, almost hopeful"
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "rule"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "back",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "Then, down the hall, the monitor crackled. And whispered: pancake.",
+     "cap": "Then, down the hall, the *monitor crackled.* And whispered: *pancake.*",
+     "de": "Dann knisterte unten im Flur das Babyfon. Und flüsterte: Pfannkuchen.",
+     "es": "Entonces, al fondo del pasillo, el monitor crepitó. Y susurró: tortita.",
+     "fr": "Puis, au bout du couloir, le babyphone a grésillé. Et a chuchoté : crêpe.",
+     "style": "frozen, the last word a cold copy of her own whisper",
+     "cta": true
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "back"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "id": "music",
+   "audio": "File:Ludwig van Beethoven - sonata no. 14 in c sharp minor 'moonlight', op. 27 no. 2 - i. adagio sostenuto.ogg",
+   "from": 120,
+   "len": 60,
+   "gain": 4.0
+  }
+ ],
+ "hf": {
+  "style": "doku",
+  "custom": "hf_real"
+ },
+ "hf_open": {
+  "tpl": "plain",
+  "name": "hook"
+ },
+ "comic": {
+  "dir": "scripts/comic/ep536",
+  "tag": "SAME VOICE · PART 4",
+  "title_until": "silent",
+  "look": "raw",
+  "next": "PART 5",
+  "next_at": "back+1.3",
+  "events": {
+   "light": [
+    0,
+    "light"
+   ],
+   "stopped": [
+    0,
+    "stopped"
+   ],
+   "silent": [
+    0,
+    "silent"
+   ],
+   "bathroom": [
+    1,
+    "bathroom"
+   ],
+   "secret": [
+    1,
+    "secret"
+   ],
+   "pancake": [
+    1,
+    "pancake"
+   ],
+   "voice": [
+    2,
+    "voice"
+   ],
+   "say": [
+    2,
+    "say"
+   ],
+   "me": [
+    2,
+    "me"
+   ],
+   "hall": [
+    3,
+    "hall"
+   ],
+   "crackled": [
+    3,
+    "crackled"
+   ],
+   "back": [
+    3,
+    "pancake"
+   ]
+  },
+  "shots": [
+   {
+    "from": 0,
+    "to": "bathroom-0.2",
+    "zoom": [
+     1.0,
+     1.12
+    ],
+    "focus": [
+     [
+      0.5,
+      0.45
+     ],
+     [
+      0.5,
+      0.42
+     ]
+    ],
+    "fx": {
+     "sting": "silent",
+     "flicker": true
+    },
+    "vid": "clips/light.webm",
+    "rate": 0.5
+   },
+   {
+    "from": "bathroom-0.2",
+    "to": "hall-0.2",
+    "zoom": [
+     1.0,
+     1.15
+    ],
+    "focus": [
+     [
+      0.5,
+      0.45
+     ],
+     [
+      0.5,
+      0.42
+     ]
+    ],
+    "fx": {
+     "heartbeat": true,
+     "note": {
+      "at": "pancake",
+      "lines": [
+       "SECRET WORD:",
+       "PANCAKE"
+      ]
+     }
+    },
+    "vid": "clips/whisper.webm",
+    "rate": 0.5
+   },
+   {
+    "from": "hall-0.2",
+    "to": "back-0.2",
+    "zoom": [
+     1.0,
+     1.2
+    ],
+    "focus": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.5,
+      0.48
+     ]
+    ],
+    "fx": {
+     "glow": [
+      0.5,
+      0.5,
+      120,
+      "#4dff88"
+     ],
+     "glitch": "crackled"
+    },
+    "vid": "clips/monitor.webm",
+    "rate": 0.5
+   },
+   {
+    "from": "back-0.2",
+    "to": "end",
+    "zoom": [
+     1.15,
+     1.0
+    ],
+    "focus": [
+     [
+      0.5,
+      0.45
+     ],
+     [
+      0.5,
+      0.45
+     ]
+    ],
+    "fx": {
+     "sting": "back",
+     "flicker": true
+    },
+    "vid": "clips/fear.webm",
+    "rate": 0.5
+   }
+  ],
+  "cues": [
+   [
+    "light",
+    0,
+    "thump",
+    0.7
+   ],
+   [
+    "silent",
+    0,
+    "hit",
+    0.7
+   ],
+   [
+    "secret",
+    0,
+    "whoosh",
+    0.4
+   ],
+   [
+    "pancake",
+    0,
+    "ding",
+    0.4
+   ],
+   [
+    "say",
+    0,
+    "riser",
+    0.4
+   ],
+   [
+    "crackled",
+    0,
+    "glitch",
+    0.8
+   ],
+   [
+    "back",
+    0,
+    "boom",
+    0.9
+   ]
+  ]
+ }
+}

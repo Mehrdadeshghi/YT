@@ -1,0 +1,332 @@
+{
+ "ep": 537,
+ "title": "DUE DATE · Part 3",
+ "format": "mini-series",
+ "series": "DUE DATE",
+ "channel": "ome",
+ "engine": "hyperframes",
+ "oneAsk": true,
+ "voice": "gemini",
+ "gemini_voice": "Aoede",
+ "gemini_wpm": 145,
+ "speed": 1.0,
+ "mood": "calm",
+ "prog": 0,
+ "langs": [
+  "en",
+  "de",
+  "es",
+  "fr"
+ ],
+ "gemini_style": "curious, uneasy teenage girl telling it fast and low, close to the mic, as if the library is listening",
+ "hook": [],
+ "cta": {
+  "q": "What is Mr. Crane afraid of?"
+ },
+ "vo_open": [
+  {
+   "at": 0.15,
+   "text": "At midnight I opened the door behind the slot. It was my gran. In her lavender raincoat.",
+   "cap": "At midnight I opened the door behind the slot. It was *my gran.* In her *lavender raincoat.*",
+   "de": "Um Mitternacht öffnete ich die Tür hinter dem Schlitz. Es war meine Oma. In ihrem lila Regenmantel.",
+   "es": "A medianoche abrí la puerta detrás de la ranura. Era mi abuela. Con su impermeable lila.",
+   "fr": "À minuit, j'ai ouvert la porte derrière la fente. C'était ma grand-mère. Dans son imperméable lavande.",
+   "style": "low and fast, stunned on 'my gran'"
+  }
+ ],
+ "scenes": [
+  {
+   "dur": 1.0,
+   "beat": "lost",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "She'd slipped out of her care home. She looked right at me and asked: Who are you, dear?",
+     "cap": "She'd slipped out of her *care home.* She looked right at me and asked: *Who are you, dear?*",
+     "de": "Sie war aus ihrem Pflegeheim geschlüpft. Sie sah mich direkt an und fragte: Wer bist du, Liebes?",
+     "es": "Se había escapado de su residencia. Me miró y preguntó: ¿Quién eres, cielo?",
+     "fr": "Elle s'était échappée de sa maison de retraite. Elle m'a regardée et a demandé : Qui es-tu, ma chérie ?",
+     "style": "softer, sad, the question in a gentle old voice"
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "lost"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "locket",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "Inside her locket, the girl from the archive photo. Her name was Ada too. Same handwriting.",
+     "cap": "Inside her *locket,* the girl from the archive photo. Her name was *Ada too.* Same *handwriting.*",
+     "de": "In ihrem Medaillon das Mädchen vom Archivfoto. Sie hieß auch Ada. Dieselbe Handschrift.",
+     "es": "Dentro de su relicario, la chica de la foto del archivo. Ella también se llamaba Ada. La misma letra.",
+     "fr": "Dans son médaillon, la fille de la photo des archives. Elle s'appelait Ada, elle aussi. La même écriture.",
+     "style": "slow realisation, a whisper on 'Ada too'"
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "locket"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "lights",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "Then headlights swept over us. Mr. Crane's car. He'd seen us both.",
+     "cap": "Then *headlights* swept over us. *Mr. Crane's* car. He'd seen us *both.*",
+     "de": "Dann streiften Scheinwerfer über uns. Mr. Cranes Auto. Er hatte uns beide gesehen.",
+     "es": "Entonces unos faros nos barrieron. El coche del señor Crane. Nos había visto a las dos.",
+     "fr": "Puis des phares nous ont balayées. La voiture de M. Crane. Il nous avait vues toutes les deux.",
+     "style": "suddenly tense, quick, the last word dropped",
+     "cta": true
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "lights"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "id": "music",
+   "audio": "File:Satie - Gnossienne 1.ogg",
+   "from": 80,
+   "len": 60,
+   "gain": 4.0
+  }
+ ],
+ "hf": {
+  "style": "doku",
+  "custom": "hf_real"
+ },
+ "hf_open": {
+  "tpl": "plain",
+  "name": "hook"
+ },
+ "comic": {
+  "dir": "scripts/comic/ep537",
+  "tag": "DUE DATE · PART 3",
+  "title_until": "raincoat",
+  "look": "raw",
+  "next": "PART 4",
+  "next_at": "both+1.3",
+  "events": {
+   "midnight": [
+    0,
+    "midnight"
+   ],
+   "gran": [
+    0,
+    "gran"
+   ],
+   "raincoat": [
+    0,
+    "raincoat"
+   ],
+   "slipped": [
+    1,
+    "slipped"
+   ],
+   "who": [
+    1,
+    "who"
+   ],
+   "dear": [
+    1,
+    "dear"
+   ],
+   "locket": [
+    2,
+    "locket"
+   ],
+   "ada": [
+    2,
+    "ada"
+   ],
+   "handwriting": [
+    2,
+    "handwriting"
+   ],
+   "headlights": [
+    3,
+    "headlights"
+   ],
+   "car": [
+    3,
+    "car"
+   ],
+   "both": [
+    3,
+    "both"
+   ]
+  },
+  "shots": [
+   {
+    "from": 0,
+    "to": "slipped-0.2",
+    "zoom": [
+     1.0,
+     1.12
+    ],
+    "focus": [
+     [
+      0.5,
+      0.45
+     ],
+     [
+      0.5,
+      0.42
+     ]
+    ],
+    "fx": {
+     "sting": "gran",
+     "rain": [
+      0,
+      0,
+      1,
+      1
+     ]
+    },
+    "vid": "clips/slot.webm",
+    "rate": 0.5
+   },
+   {
+    "from": "slipped-0.2",
+    "to": "locket-0.2",
+    "zoom": [
+     1.0,
+     1.15
+    ],
+    "focus": [
+     [
+      0.5,
+      0.42
+     ],
+     [
+      0.5,
+      0.4
+     ]
+    ],
+    "fx": {
+     "rain": [
+      0,
+      0,
+      1,
+      1
+     ]
+    },
+    "vid": "clips/dear.webm",
+    "rate": 0.5
+   },
+   {
+    "from": "locket-0.2",
+    "to": "headlights-0.2",
+    "zoom": [
+     1.0,
+     1.12
+    ],
+    "focus": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.5,
+      0.46
+     ]
+    ],
+    "fx": {
+     "glow": [
+      0.5,
+      0.48,
+      120,
+      "#ffd98a"
+     ],
+     "heartbeat": true
+    },
+    "img": "locket.jpg"
+   },
+   {
+    "from": "headlights-0.2",
+    "to": "end",
+    "zoom": [
+     1.0,
+     1.18
+    ],
+    "focus": [
+     [
+      0.5,
+      0.42
+     ],
+     [
+      0.5,
+      0.4
+     ]
+    ],
+    "fx": {
+     "glow": [
+      0.5,
+      0.55,
+      160,
+      "#fff4c2"
+     ],
+     "sting": "both"
+    },
+    "vid": "clips/car.webm",
+    "rate": 0.5
+   }
+  ],
+  "cues": [
+   [
+    "midnight",
+    0,
+    "thump",
+    0.6
+   ],
+   [
+    "gran",
+    0,
+    "hit",
+    0.7
+   ],
+   [
+    "dear",
+    0,
+    "riser",
+    0.4
+   ],
+   [
+    "locket",
+    0,
+    "ding",
+    0.5
+   ],
+   [
+    "ada",
+    0,
+    "hit",
+    0.6
+   ],
+   [
+    "headlights",
+    0,
+    "whoosh",
+    0.7
+   ],
+   [
+    "both",
+    0,
+    "boom",
+    0.9
+   ]
+  ]
+ }
+}
