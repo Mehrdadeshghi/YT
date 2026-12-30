@@ -1,0 +1,37 @@
+{
+ "clips": [
+  {
+   "name": "launch",
+   "image_prompt": "2D hand-drawn anime style illustration, small seaside hill town, windy golden afternoon, big clouds, vivid warm colours, soft film grain, a red kite rising from a 15-year-old boy with short black hair, round silver glasses, an orange windbreaker and a red backpack's raised hands on top of a rusty radio tower, strong wind, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, small seaside hill town, windy golden afternoon, big clouds, vivid warm colours, soft film grain. a 15-year-old boy with short black hair, round silver glasses, an orange windbreaker and a red backpack lets go and the red kite shoots up into the wind, its string snaps tight, clouds race past, camera slowly tilts up Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  },
+  {
+   "name": "run",
+   "image_prompt": "2D hand-drawn anime style illustration, small seaside hill town, windy golden afternoon, big clouds, vivid warm colours, soft film grain, a 15-year-old boy with short black hair, round silver glasses, an orange windbreaker and a red backpack and a 15-year-old girl with two dark brown braids, denim overalls and a yellow bucket hat running toward the camera past an abandoned cable-car station on a hillside, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, small seaside hill town, windy golden afternoon, big clouds, vivid warm colours, soft film grain. a 15-year-old boy with short black hair, round silver glasses, an orange windbreaker and a red backpack and a 15-year-old girl with two dark brown braids, denim overalls and a yellow bucket hat run toward the camera, rusty cable-car cabins sway on the wire behind them, leaves blow past, camera slowly pulls back Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  },
+  {
+   "name": "logbook",
+   "image_prompt": "2D hand-drawn anime style illustration, small seaside hill town, windy golden afternoon, big clouds, vivid warm colours, soft film grain, a torn yellowed ship's logbook page in a 15-year-old girl with two dark brown braids, denim overalls and a yellow bucket hat's hands, a red ink signature at the bottom, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, small seaside hill town, windy golden afternoon, big clouds, vivid warm colours, soft film grain. almost still, slow breathing Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61,
+   "still": true
+  },
+  {
+   "name": "grab",
+   "image_prompt": "2D hand-drawn anime style illustration, small seaside hill town, windy golden afternoon, big clouds, vivid warm colours, soft film grain, a black leather gloved hand ripping a blue backpack from a 15-year-old girl with two dark brown braids, denim overalls and a yellow bucket hat's shoulder inside a dusty old station, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, small seaside hill town, windy golden afternoon, big clouds, vivid warm colours, soft film grain. the gloved hand yanks the backpack away, a 15-year-old girl with two dark brown braids, denim overalls and a yellow bucket hat stumbles forward and reaches after it, dust swirls in the sunbeams, camera shakes Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  }
+ ]
+}

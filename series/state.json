@@ -1,5 +1,5 @@
 {
- "next_ep": 539,
+ "next_ep": 542,
  "genres_done": [
   "sci-fi thriller (SENT TOMORROW, #229-#233)",
   "horror (LAST STOP, #234-#238)",
@@ -15,22 +15,22 @@
    "current": "same-voice",
    "series": "SAME VOICE",
    "genre": "horror",
-   "part": 4,
-   "last_ep": 536
+   "part": 5,
+   "last_ep": 539
   },
   {
    "current": "due-date",
    "series": "DUE DATE",
    "genre": "mystery",
-   "part": 3,
-   "last_ep": 537
+   "part": 4,
+   "last_ep": 540
   },
   {
    "current": "kite-map",
    "series": "KITE MAP",
    "genre": "adventure",
-   "part": 2,
-   "last_ep": 538
+   "part": 3,
+   "last_ep": 541
   }
  ]
 }

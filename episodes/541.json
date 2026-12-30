@@ -1,0 +1,335 @@
+{
+ "ep": 541,
+ "title": "KITE MAP · Part 3",
+ "format": "mini-series",
+ "series": "KITE MAP",
+ "channel": "ome",
+ "engine": "hyperframes",
+ "oneAsk": true,
+ "voice": "gemini",
+ "gemini_voice": "Puck",
+ "gemini_wpm": 145,
+ "speed": 1.0,
+ "mood": "calm",
+ "prog": 0,
+ "langs": [
+  "en",
+  "de",
+  "es",
+  "fr"
+ ],
+ "gemini_style": "excited, breathless teenage boy telling it fast, close to the mic, half thrilled and half scared",
+ "hook": [],
+ "cta": {
+  "q": "How do they follow a map they no longer have?"
+ },
+ "vo_open": [
+  {
+   "at": 0.15,
+   "text": "If Grandpa was alive, the kite knew where. I launched it from the tower. Its map unfolded in the wind.",
+   "cap": "If Grandpa was *alive,* the kite knew where. I *launched* it from the tower. Its map unfolded in the *wind.*",
+   "de": "Wenn Opa lebte, wusste der Drachen wo. Ich ließ ihn vom Turm steigen. Seine Karte entfaltete sich im Wind.",
+   "es": "Si el abuelo estaba vivo, la cometa sabía dónde. La lancé desde la torre. Su mapa se desplegó en el viento.",
+   "fr": "Si Papi était vivant, le cerf-volant savait où. Je l'ai lancé du haut de la tour. Sa carte s'est dépliée dans le vent.",
+   "style": "determined, fast, thrilled on 'wind'"
+  }
+ ],
+ "scenes": [
+  {
+   "dur": 1.0,
+   "beat": "station",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "The X: the old cable-car station. We slipped past the grey car and ran.",
+     "cap": "The X: the old *cable-car station.* We slipped past the *grey car* and *ran.*",
+     "de": "Das X: die alte Seilbahnstation. Wir schlichen am grauen Auto vorbei und rannten.",
+     "es": "La X: la vieja estación del teleférico. Pasamos a escondidas junto al coche gris y corrimos.",
+     "fr": "La croix : la vieille gare du téléphérique. On s'est faufilés devant la voiture grise et on a couru.",
+     "style": "breathless, running"
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "station"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "logbook",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "Inside, a logbook page. Grandpa's ship was sunk on purpose, for the insurance. Signed: Grey.",
+     "cap": "Inside, a *logbook page.* Grandpa's ship was sunk *on purpose,* for the insurance. Signed: *Grey.*",
+     "de": "Drinnen eine Logbuchseite. Opas Schiff wurde absichtlich versenkt, für die Versicherung. Unterschrieben: Grey.",
+     "es": "Dentro, una página de un cuaderno de bitácora. El barco del abuelo fue hundido a propósito, por el seguro. Firmado: Grey.",
+     "fr": "Dedans, une page de journal de bord. Le bateau de Papi a été coulé exprès, pour l'assurance. Signé : Grey.",
+     "style": "slower, shocked and angry, the name spat out"
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "logbook"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "grab",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "Then a gloved hand ripped Bea's backpack away. Every map was inside.",
+     "cap": "Then a *gloved hand* ripped Bea's backpack away. *Every map* was inside.",
+     "de": "Dann riss eine Hand im Handschuh Bea den Rucksack weg. Alle Karten waren darin.",
+     "es": "Entonces una mano enguantada le arrancó la mochila a Bea. Todos los mapas estaban dentro.",
+     "fr": "Puis une main gantée a arraché le sac à dos de Bea. Toutes les cartes étaient dedans.",
+     "style": "sudden and fast, then a hollow whisper at the end",
+     "cta": true
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "grab"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "id": "music",
+   "audio": "File:Antonin Dvorak - symphony no. 9 in e minor 'from the new world', op. 95 - ii. largo.ogg",
+   "from": 100,
+   "len": 60,
+   "gain": 4.0
+  }
+ ],
+ "hf": {
+  "style": "doku",
+  "custom": "hf_real"
+ },
+ "hf_open": {
+  "tpl": "plain",
+  "name": "hook"
+ },
+ "comic": {
+  "dir": "scripts/comic/ep541",
+  "tag": "KITE MAP · PART 3",
+  "title_until": "wind",
+  "look": "raw",
+  "next": "PART 4",
+  "next_at": "inside+1.3",
+  "events": {
+   "alive": [
+    0,
+    "alive"
+   ],
+   "launched": [
+    0,
+    "launched"
+   ],
+   "wind": [
+    0,
+    "wind"
+   ],
+   "station": [
+    1,
+    "station"
+   ],
+   "car": [
+    1,
+    "car"
+   ],
+   "ran": [
+    1,
+    "ran"
+   ],
+   "logbook": [
+    2,
+    "logbook"
+   ],
+   "purpose": [
+    2,
+    "purpose"
+   ],
+   "signed": [
+    2,
+    "signed"
+   ],
+   "gloved": [
+    3,
+    "gloved"
+   ],
+   "backpack": [
+    3,
+    "backpack"
+   ],
+   "inside": [
+    3,
+    "inside"
+   ]
+  },
+  "shots": [
+   {
+    "from": 0,
+    "to": "station-0.2",
+    "zoom": [
+     1.0,
+     1.12
+    ],
+    "focus": [
+     [
+      0.5,
+      0.42
+     ],
+     [
+      0.5,
+      0.36
+     ]
+    ],
+    "fx": {
+     "sting": "wind"
+    },
+    "vid": "clips/launch.webm",
+    "rate": 0.5
+   },
+   {
+    "from": "station-0.2",
+    "to": "logbook-0.2",
+    "zoom": [
+     1.12,
+     1.0
+    ],
+    "focus": [
+     [
+      0.5,
+      0.45
+     ],
+     [
+      0.5,
+      0.45
+     ]
+    ],
+    "fx": {
+     "heartbeat": true
+    },
+    "vid": "clips/run.webm",
+    "rate": 0.5
+   },
+   {
+    "from": "logbook-0.2",
+    "to": "gloved-0.2",
+    "zoom": [
+     1.0,
+     1.12
+    ],
+    "focus": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.5,
+      0.46
+     ]
+    ],
+    "fx": {
+     "note": {
+      "at": "purpose",
+      "lines": [
+       "ORDER: SINK THE SEA LARK.",
+       "CLAIM THE INSURANCE.",
+       "— GREY"
+      ]
+     },
+     "glow": [
+      0.5,
+      0.5,
+      120,
+      "#ff6b5a"
+     ]
+    },
+    "img": "logbook.jpg"
+   },
+   {
+    "from": "gloved-0.2",
+    "to": "end",
+    "zoom": [
+     1.0,
+     1.18
+    ],
+    "focus": [
+     [
+      0.5,
+      0.45
+     ],
+     [
+      0.5,
+      0.42
+     ]
+    ],
+    "fx": {
+     "sting": "inside",
+     "heartbeat": true
+    },
+    "vid": "clips/grab.webm",
+    "rate": 0.5
+   }
+  ],
+  "cues": [
+   [
+    "launched",
+    0,
+    "whoosh",
+    0.7
+   ],
+   [
+    "wind",
+    0,
+    "hit",
+    0.6
+   ],
+   [
+    "car",
+    0,
+    "thump",
+    0.5
+   ],
+   [
+    "ran",
+    0,
+    "whoosh",
+    0.6
+   ],
+   [
+    "logbook",
+    0,
+    "paper",
+    0.6
+   ],
+   [
+    "purpose",
+    0,
+    "hit",
+    0.7
+   ],
+   [
+    "signed",
+    0,
+    "stamp",
+    0.7
+   ],
+   [
+    "gloved",
+    0,
+    "crack",
+    0.7
+   ],
+   [
+    "inside",
+    0,
+    "boom",
+    0.9
+   ]
+  ]
+ }
+}

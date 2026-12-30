@@ -1,0 +1,36 @@
+{
+ "clips": [
+  {
+   "name": "pocket",
+   "image_prompt": "2D hand-drawn anime style illustration, dark suburban house at night, cold blue moonlight, warm yellow light bulbs, soft film grain, a baby monitor receiver in a 17-year-old girl with long dark wavy hair, a mustard knit beanie and a burgundy cardigan's hand, its small green light glowing, in a lit bathroom, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, dark suburban house at night, cold blue moonlight, warm yellow light bulbs, soft film grain. a 17-year-old girl with long dark wavy hair, a mustard knit beanie and a burgundy cardigan pulls the receiver out of her cardigan pocket and stares at it, its green light pulses, the bulb flickers, camera slowly pushes in Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  },
+  {
+   "name": "phones",
+   "image_prompt": "2D hand-drawn anime style illustration, dark suburban house at night, cold blue moonlight, warm yellow light bulbs, soft film grain, a 17-year-old girl with long dark wavy hair, a mustard knit beanie and a burgundy cardigan and a 6-year-old boy with messy red hair and green dinosaur pyjamas holding up bright phone flashlights in a dark upstairs hallway, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, dark suburban house at night, cold blue moonlight, warm yellow light bulbs, soft film grain. a 17-year-old girl with long dark wavy hair, a mustard knit beanie and a burgundy cardigan and a 6-year-old boy with messy red hair and green dinosaur pyjamas raise their phone flashlights, white beams sweep across the walls, dust sparkles in the light, camera slowly pushes in Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  },
+  {
+   "name": "shadow",
+   "image_prompt": "2D hand-drawn anime style illustration, dark suburban house at night, cold blue moonlight, warm yellow light bulbs, soft film grain, a tall dark shadow of a girl on a hallway wall dissolving in a beam of white light, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, dark suburban house at night, cold blue moonlight, warm yellow light bulbs, soft film grain. the shadow on the wall slowly dissolves into the bright beam like smoke, dust drifts upward, camera slowly pushes in Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  },
+  {
+   "name": "voicemail",
+   "image_prompt": "2D hand-drawn anime style illustration, dark suburban house at night, cold blue moonlight, warm yellow light bulbs, soft film grain, a glowing smartphone held by a 17-year-old girl with long dark wavy hair, a mustard knit beanie and a burgundy cardigan sitting on her bed in a dark bedroom at night, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, dark suburban house at night, cold blue moonlight, warm yellow light bulbs, soft film grain. a 17-year-old girl with long dark wavy hair, a mustard knit beanie and a burgundy cardigan slowly lifts the glowing phone to her ear, the screen light trembles on her face, moonlight on the curtains, camera slowly pushes in Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  }
+ ]
+}

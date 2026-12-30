@@ -1,0 +1,340 @@
+{
+ "ep": 539,
+ "title": "SAME VOICE · Part 5",
+ "format": "mini-series",
+ "series": "SAME VOICE",
+ "channel": "ome",
+ "engine": "hyperframes",
+ "oneAsk": true,
+ "voice": "gemini",
+ "gemini_voice": "Kore",
+ "gemini_wpm": 140,
+ "speed": 1.0,
+ "mood": "calm",
+ "prog": 0,
+ "langs": [
+  "en",
+  "de",
+  "es",
+  "fr"
+ ],
+ "gemini_style": "scared teenage girl telling it fast and hushed, close to the mic, fierce in the middle, a cold whisper at the very end",
+ "hook": [],
+ "cta": {
+  "q": "Who left Noor that voicemail?"
+ },
+ "vo_open": [
+  {
+   "at": 0.15,
+   "text": "It wasn't the monitor down the hall. It was the receiver in my own pocket. Listening all night.",
+   "cap": "It wasn't the monitor down the hall. It was the receiver in my *own pocket.* Listening *all night.*",
+   "de": "Es war nicht das Babyfon unten im Flur. Es war der Empfänger in meiner eigenen Tasche. Die ganze Nacht hörte er zu.",
+   "es": "No era el monitor del pasillo. Era el receptor de mi propio bolsillo. Escuchando toda la noche.",
+   "fr": "Ce n'était pas le babyphone au bout du couloir. C'était le récepteur dans ma propre poche. Il écoutait depuis le début.",
+   "style": "a horrified whisper, faster on 'my own pocket'"
+  }
+ ],
+ "scenes": [
+  {
+   "dur": 1.0,
+   "beat": "smash",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "I smashed it on the tiles. We lit up the hallway with both our phones.",
+     "cap": "I *smashed it* on the tiles. We lit up the hallway with *both our phones.*",
+     "de": "Ich zerschmetterte ihn auf den Fliesen. Wir leuchteten den Flur mit unseren Handys aus.",
+     "es": "Lo estrellé contra los azulejos. Iluminamos el pasillo con nuestros dos móviles.",
+     "fr": "Je l'ai fracassé sur le carrelage. On a éclairé le couloir avec nos deux téléphones.",
+     "style": "fierce, fast, out of breath"
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "smash"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "ivy",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "The shadow faded. A girl's voice whispered: thank you. It was Ivy.",
+     "cap": "The shadow *faded.* A girl's voice whispered: *thank you.* It was *Ivy.*",
+     "de": "Der Schatten verblasste. Eine Mädchenstimme flüsterte: Danke. Es war Ivy.",
+     "es": "La sombra se desvaneció. Una voz de chica susurró: gracias. Era Ivy.",
+     "fr": "L'ombre s'est effacée. Une voix de fille a chuchoté : merci. C'était Ivy.",
+     "style": "slow, soft relief, almost tearful"
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "ivy"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "voicemail",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "Theo's parents came home. Then, at home, one new voicemail. My own voice. Singing the lullaby.",
+     "cap": "Theo's parents came home. Then, at home, one new *voicemail.* My own voice. *Singing the lullaby.*",
+     "de": "Theos Eltern kamen nach Hause. Dann, bei mir zu Hause, eine neue Sprachnachricht. Meine eigene Stimme. Sie sang das Schlaflied.",
+     "es": "Los padres de Theo volvieron. Luego, en casa, un mensaje de voz nuevo. Mi propia voz. Cantando la nana.",
+     "fr": "Les parents de Theo sont rentrés. Puis, chez moi, un nouveau message vocal. Ma propre voix. Qui chantait la berceuse.",
+     "style": "calm first, then freezing, the last words a cold whisper",
+     "cta": true
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "voicemail"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "id": "music",
+   "audio": "File:Ludwig van Beethoven - sonata no. 14 in c sharp minor 'moonlight', op. 27 no. 2 - i. adagio sostenuto.ogg",
+   "from": 150,
+   "len": 60,
+   "gain": 4.0
+  }
+ ],
+ "hf": {
+  "style": "doku",
+  "custom": "hf_real"
+ },
+ "hf_open": {
+  "tpl": "plain",
+  "name": "hook"
+ },
+ "comic": {
+  "dir": "scripts/comic/ep539",
+  "tag": "SAME VOICE · FINALE",
+  "title_until": "night",
+  "look": "raw",
+  "next": "THE END?",
+  "next_at": "lullaby+1.3",
+  "events": {
+   "monitor": [
+    0,
+    "monitor"
+   ],
+   "pocket": [
+    0,
+    "pocket"
+   ],
+   "night": [
+    0,
+    "night"
+   ],
+   "smashed": [
+    1,
+    "smashed"
+   ],
+   "phones": [
+    1,
+    "phones"
+   ],
+   "faded": [
+    2,
+    "faded"
+   ],
+   "thank": [
+    2,
+    "thank"
+   ],
+   "ivy": [
+    2,
+    "ivy"
+   ],
+   "parents": [
+    3,
+    "parents"
+   ],
+   "voicemail": [
+    3,
+    "voicemail"
+   ],
+   "voice": [
+    3,
+    "voice"
+   ],
+   "lullaby": [
+    3,
+    "lullaby"
+   ]
+  },
+  "shots": [
+   {
+    "from": 0,
+    "to": "smashed-0.2",
+    "zoom": [
+     1.0,
+     1.15
+    ],
+    "focus": [
+     [
+      0.5,
+      0.45
+     ],
+     [
+      0.5,
+      0.42
+     ]
+    ],
+    "fx": {
+     "glow": [
+      0.5,
+      0.5,
+      110,
+      "#4dff88"
+     ],
+     "sting": "pocket",
+     "flicker": true
+    },
+    "vid": "clips/pocket.webm",
+    "rate": 0.5
+   },
+   {
+    "from": "smashed-0.2",
+    "to": "faded-0.2",
+    "zoom": [
+     1.0,
+     1.12
+    ],
+    "focus": [
+     [
+      0.5,
+      0.45
+     ],
+     [
+      0.5,
+      0.42
+     ]
+    ],
+    "fx": {
+     "glitch": "smashed",
+     "glow": [
+      0.5,
+      0.35,
+      160,
+      "#ffffff"
+     ]
+    },
+    "vid": "clips/phones.webm",
+    "rate": 0.5
+   },
+   {
+    "from": "faded-0.2",
+    "to": "parents-0.2",
+    "zoom": [
+     1.0,
+     1.15
+    ],
+    "focus": [
+     [
+      0.5,
+      0.45
+     ],
+     [
+      0.5,
+      0.42
+     ]
+    ],
+    "fx": {
+     "glow": [
+      0.5,
+      0.45,
+      180,
+      "#dfe9ff"
+     ]
+    },
+    "vid": "clips/shadow.webm",
+    "rate": 0.5
+   },
+   {
+    "from": "parents-0.2",
+    "to": "end",
+    "zoom": [
+     1.0,
+     1.18
+    ],
+    "focus": [
+     [
+      0.5,
+      0.42
+     ],
+     [
+      0.5,
+      0.4
+     ]
+    ],
+    "fx": {
+     "msg": {
+      "at": "voicemail",
+      "txt": "1 new voicemail · 0:42",
+      "from": "NOOR"
+     },
+     "heartbeat": true,
+     "sting": "lullaby"
+    },
+    "vid": "clips/voicemail.webm",
+    "rate": 0.5
+   }
+  ],
+  "cues": [
+   [
+    "monitor",
+    0,
+    "whoosh",
+    0.4
+   ],
+   [
+    "pocket",
+    0,
+    "hit",
+    0.8
+   ],
+   [
+    "smashed",
+    0,
+    "crack",
+    0.9
+   ],
+   [
+    "phones",
+    0,
+    "whoosh",
+    0.5
+   ],
+   [
+    "thank",
+    0,
+    "riser",
+    0.4
+   ],
+   [
+    "ivy",
+    0,
+    "ding",
+    0.5
+   ],
+   [
+    "voicemail",
+    0,
+    "ding",
+    0.5
+   ],
+   [
+    "lullaby",
+    0,
+    "boom",
+    0.9
+   ]
+  ]
+ }
+}

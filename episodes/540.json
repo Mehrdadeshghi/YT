@@ -1,0 +1,347 @@
+{
+ "ep": 540,
+ "title": "DUE DATE · Part 4",
+ "format": "mini-series",
+ "series": "DUE DATE",
+ "channel": "ome",
+ "engine": "hyperframes",
+ "oneAsk": true,
+ "voice": "gemini",
+ "gemini_voice": "Aoede",
+ "gemini_wpm": 145,
+ "speed": 1.0,
+ "mood": "calm",
+ "prog": 0,
+ "langs": [
+  "en",
+  "de",
+  "es",
+  "fr"
+ ],
+ "gemini_style": "curious, uneasy teenage girl telling it fast and low, close to the mic, as if the library is listening",
+ "hook": [],
+ "cta": {
+  "q": "Can Ada save the proof before noon?"
+ },
+ "vo_open": [
+  {
+   "at": 0.15,
+   "text": "Mr. Crane's car drove away. And suddenly Gran's eyes were clear. She said my name.",
+   "cap": "Mr. Crane's car drove away. And suddenly Gran's eyes were *clear.* She said *my name.*",
+   "de": "Mr. Cranes Auto fuhr davon. Und plötzlich waren Omas Augen klar. Sie sagte meinen Namen.",
+   "es": "El coche del señor Crane se alejó. Y de pronto los ojos de la abuela se aclararon. Dijo mi nombre.",
+   "fr": "La voiture de M. Crane s'est éloignée. Et soudain, les yeux de Mamie étaient clairs. Elle a dit mon prénom.",
+   "style": "low and tense, then warm and amazed on 'my name'"
+  }
+ ],
+ "scenes": [
+  {
+   "dur": 1.0,
+   "beat": "map",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "In nineteen seventy-four, he stole the town's founding map, sold it, and blamed her.",
+     "cap": "In 1974, he *stole* the town's *founding map,* sold it, and *blamed her.*",
+     "de": "Neunzehnhundertvierundsiebzig stahl er die Gründungskarte der Stadt, verkaufte sie und gab ihr die Schuld.",
+     "es": "En mil novecientos setenta y cuatro robó el mapa fundacional del pueblo, lo vendió y la culpó a ella.",
+     "fr": "En mille neuf cent soixante-quatorze, il a volé la carte de fondation de la ville, l'a vendue et l'a accusée.",
+     "style": "quiet anger"
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "map"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "atlas",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "She hid the buyer's receipt, with his signature, in the spine of an old atlas.",
+     "cap": "She hid the buyer's *receipt,* with *his signature,* in the spine of an old *atlas.*",
+     "de": "Sie versteckte die Quittung des Käufers, mit seiner Unterschrift, im Rücken eines alten Atlas.",
+     "es": "Escondió el recibo del comprador, con su firma, en el lomo de un viejo atlas.",
+     "fr": "Elle a caché le reçu de l'acheteur, avec sa signature, dans le dos d'un vieil atlas.",
+     "style": "a conspiratorial whisper, hopeful"
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "atlas"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "noon",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "Next morning, the atlas shelf was empty. Crane had sent the old books to be pulped. At noon.",
+     "cap": "Next morning, the atlas shelf was *empty.* Crane had sent the old books to be *pulped.* At *noon.*",
+     "de": "Am nächsten Morgen war das Atlas-Regal leer. Crane ließ die alten Bücher einstampfen. Um zwölf Uhr mittags.",
+     "es": "A la mañana siguiente, la estantería de atlas estaba vacía. Crane había mandado triturar los libros viejos. A mediodía.",
+     "fr": "Le lendemain matin, l'étagère des atlas était vide. Crane avait envoyé les vieux livres au pilon. À midi.",
+     "style": "shocked, faster, the last word dropped like a clock strike",
+     "cta": true
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "noon"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "id": "music",
+   "audio": "File:Satie - Gnossienne 1.ogg",
+   "from": 110,
+   "len": 60,
+   "gain": 4.0
+  }
+ ],
+ "hf": {
+  "style": "doku",
+  "custom": "hf_real"
+ },
+ "hf_open": {
+  "tpl": "plain",
+  "name": "hook"
+ },
+ "comic": {
+  "dir": "scripts/comic/ep540",
+  "tag": "DUE DATE · PART 4",
+  "title_until": "name",
+  "look": "raw",
+  "next": "PART 5",
+  "next_at": "noon+1.3",
+  "events": {
+   "away": [
+    0,
+    "away"
+   ],
+   "clear": [
+    0,
+    "clear"
+   ],
+   "name": [
+    0,
+    "name"
+   ],
+   "stole": [
+    1,
+    "stole"
+   ],
+   "map": [
+    1,
+    "map"
+   ],
+   "blamed": [
+    1,
+    "blamed"
+   ],
+   "receipt": [
+    2,
+    "receipt"
+   ],
+   "signature": [
+    2,
+    "signature"
+   ],
+   "atlas": [
+    2,
+    "atlas"
+   ],
+   "empty": [
+    3,
+    "empty"
+   ],
+   "pulped": [
+    3,
+    "pulped"
+   ],
+   "noon": [
+    3,
+    "noon"
+   ]
+  },
+  "shots": [
+   {
+    "from": 0,
+    "to": "stole-0.2",
+    "zoom": [
+     1.0,
+     1.15
+    ],
+    "focus": [
+     [
+      0.5,
+      0.42
+     ],
+     [
+      0.5,
+      0.4
+     ]
+    ],
+    "fx": {
+     "rain": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "sting": "name"
+    },
+    "vid": "clips/clear.webm",
+    "rate": 0.5
+   },
+   {
+    "from": "stole-0.2",
+    "to": "receipt-0.2",
+    "zoom": [
+     1.0,
+     1.12
+    ],
+    "focus": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.5,
+      0.47
+     ]
+    ],
+    "fx": {
+     "sting": "blamed",
+     "glow": [
+      0.5,
+      0.4,
+      130,
+      "#ffd98a"
+     ]
+    },
+    "vid": "clips/map.webm",
+    "rate": 0.5
+   },
+   {
+    "from": "receipt-0.2",
+    "to": "empty-0.2",
+    "zoom": [
+     1.0,
+     1.12
+    ],
+    "focus": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.5,
+      0.46
+     ]
+    ],
+    "fx": {
+     "note": {
+      "at": "signature",
+      "lines": [
+       "RECEIVED FOR TOWN MAP:",
+       "$9,000",
+       "SIGNED: CRANE · 1974"
+      ]
+     },
+     "heartbeat": true
+    },
+    "img": "receipt.jpg"
+   },
+   {
+    "from": "empty-0.2",
+    "to": "end",
+    "zoom": [
+     1.0,
+     1.18
+    ],
+    "focus": [
+     [
+      0.5,
+      0.42
+     ],
+     [
+      0.5,
+      0.4
+     ]
+    ],
+    "fx": {
+     "sign": {
+      "at": "pulped",
+      "txt": "PULPING PICK-UP",
+      "sub": "TODAY 12:00",
+      "style": "ticket"
+     },
+     "sting": "noon"
+    },
+    "vid": "clips/shelf.webm",
+    "rate": 0.5
+   }
+  ],
+  "cues": [
+   [
+    "away",
+    0,
+    "whoosh",
+    0.5
+   ],
+   [
+    "name",
+    0,
+    "hit",
+    0.7
+   ],
+   [
+    "stole",
+    0,
+    "thump",
+    0.6
+   ],
+   [
+    "blamed",
+    0,
+    "hit",
+    0.7
+   ],
+   [
+    "receipt",
+    0,
+    "paper",
+    0.6
+   ],
+   [
+    "signature",
+    0,
+    "ding",
+    0.5
+   ],
+   [
+    "empty",
+    0,
+    "hit",
+    0.6
+   ],
+   [
+    "pulped",
+    0,
+    "stamp",
+    0.7
+   ],
+   [
+    "noon",
+    0,
+    "boom",
+    0.9
+   ]
+  ]
+ }
+}
