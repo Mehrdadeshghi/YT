@@ -1,0 +1,375 @@
+{
+ "ep": 543,
+ "title": "DUE DATE · Part 5",
+ "format": "mini-series",
+ "series": "DUE DATE",
+ "channel": "ome",
+ "engine": "hyperframes",
+ "oneAsk": true,
+ "voice": "gemini",
+ "gemini_voice": "Aoede",
+ "gemini_wpm": 145,
+ "speed": 1.0,
+ "mood": "calm",
+ "prog": 0,
+ "langs": [
+  "en",
+  "de",
+  "es",
+  "fr"
+ ],
+ "gemini_style": "curious, determined teenage girl telling it fast and low, close to the mic, breathless at first, warm and moved at the end",
+ "hook": [],
+ "cta": {
+  "q": "Who will borrow the book due in 2074?"
+ },
+ "vo_open": [
+  {
+   "at": 0.15,
+   "text": "One hour till noon. I climbed into the back of the recycling truck.",
+   "cap": "One hour till *noon.* I climbed into the back of the *recycling truck.*",
+   "de": "Eine Stunde bis Mittag. Ich kletterte hinten in den Müllwagen.",
+   "es": "Una hora para el mediodía. Me subí a la parte de atrás del camión de reciclaje.",
+   "fr": "Une heure avant midi. J'ai grimpé à l'arrière du camion de recyclage.",
+   "style": "fast, breathless, determined"
+  }
+ ],
+ "scenes": [
+  {
+   "dur": 1.0,
+   "beat": "atlas",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "Under a mountain of books: the old atlas. The receipt was still in its spine.",
+     "cap": "Under a mountain of books: the old *atlas.* The receipt was *still in its spine.*",
+     "de": "Unter einem Berg Bücher: der alte Atlas. Die Quittung steckte noch im Rücken.",
+     "es": "Bajo una montaña de libros: el viejo atlas. El recibo seguía en el lomo.",
+     "fr": "Sous une montagne de livres : le vieil atlas. Le reçu était toujours dans le dos.",
+     "style": "digging, then a gasp of relief"
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "atlas"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "police",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "The police read it at the front desk. Mr. Crane didn't say a word.",
+     "cap": "The *police* read it at the front desk. Mr. Crane *didn't say a word.*",
+     "de": "Die Polizei las sie am Empfang. Mr. Crane sagte kein Wort.",
+     "es": "La policía la leyó en el mostrador. El señor Crane no dijo ni una palabra.",
+     "fr": "La police l'a lu à l'accueil. M. Crane n'a pas dit un mot.",
+     "style": "slow, quiet triumph"
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "police"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "gran",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "That night, Gran held my hand and said: Ada. And she meant me.",
+     "cap": "That night, Gran held my hand and said: *Ada.* And she *meant me.*",
+     "de": "An dem Abend hielt Oma meine Hand und sagte: Ada. Und sie meinte mich.",
+     "es": "Esa noche, la abuela me tomó la mano y dijo: Ada. Y se refería a mí.",
+     "fr": "Ce soir-là, Mamie m'a pris la main et a dit : Ada. Et c'était bien moi.",
+     "style": "warm, moved, almost crying"
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "gran"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "slot",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "Then one more book dropped through the slot. Due: twenty seventy-four.",
+     "cap": "Then *one more book* dropped through the slot. Due: *2074.*",
+     "de": "Dann fiel noch ein Buch durch den Schlitz. Rückgabe: zweitausendvierundsiebzig.",
+     "es": "Entonces cayó un libro más por la ranura. Devolución: dos mil setenta y cuatro.",
+     "fr": "Puis un livre de plus est tombé par la fente. À rendre : deux mille soixante-quatorze.",
+     "style": "hushed and curious, a small smile on the date",
+     "cta": true
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "slot"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "id": "music",
+   "audio": "File:Satie - Gnossienne 1.ogg",
+   "from": 140,
+   "len": 60,
+   "gain": 4.0
+  }
+ ],
+ "hf": {
+  "style": "doku",
+  "custom": "hf_real"
+ },
+ "hf_open": {
+  "tpl": "plain",
+  "name": "hook"
+ },
+ "comic": {
+  "dir": "scripts/comic/ep543",
+  "tag": "DUE DATE · FINALE",
+  "title_until": "truck",
+  "look": "raw",
+  "next": "THE END?",
+  "next_at": "due+1.8",
+  "events": {
+   "noon": [
+    0,
+    "noon"
+   ],
+   "truck": [
+    0,
+    "truck"
+   ],
+   "mountain": [
+    1,
+    "mountain"
+   ],
+   "atlas": [
+    1,
+    "atlas"
+   ],
+   "spine": [
+    1,
+    "spine"
+   ],
+   "police": [
+    2,
+    "police"
+   ],
+   "crane": [
+    2,
+    "crane"
+   ],
+   "word": [
+    2,
+    "word"
+   ],
+   "gran": [
+    3,
+    "gran"
+   ],
+   "ada": [
+    3,
+    "ada"
+   ],
+   "meant": [
+    3,
+    "meant"
+   ],
+   "book": [
+    4,
+    "book"
+   ],
+   "slot": [
+    4,
+    "slot"
+   ],
+   "due": [
+    4,
+    "due"
+   ]
+  },
+  "shots": [
+   {
+    "from": 0,
+    "to": "atlas-0.2",
+    "zoom": [
+     1.0,
+     1.15
+    ],
+    "focus": [
+     [
+      0.5,
+      0.42
+     ],
+     [
+      0.5,
+      0.4
+     ]
+    ],
+    "fx": {
+     "heartbeat": true,
+     "sign": {
+      "at": "noon",
+      "style": "ticket",
+      "txt": "11:00",
+      "sub": "PULPING AT 12:00",
+      "y": 420
+     }
+    },
+    "vid": "clips/truck.webm",
+    "rate": 0.5
+   },
+   {
+    "from": "atlas-0.2",
+    "to": "police-0.2",
+    "zoom": [
+     1.0,
+     1.12
+    ],
+    "focus": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.5,
+      0.46
+     ]
+    ],
+    "fx": {
+     "note": {
+      "at": "spine",
+      "lines": [
+       "RECEIVED FOR TOWN MAP:",
+       "$9,000",
+       "SIGNED: CRANE · 1974"
+      ]
+     },
+     "glow": [
+      0.5,
+      0.5,
+      130,
+      "#ffd98a"
+     ]
+    },
+    "img": "receipt.jpg"
+   },
+   {
+    "from": "police-0.2",
+    "to": "gran-0.2",
+    "zoom": [
+     1.0,
+     1.15
+    ],
+    "focus": [
+     [
+      0.5,
+      0.42
+     ],
+     [
+      0.5,
+      0.4
+     ]
+    ],
+    "fx": {
+     "glow": [
+      0.2,
+      0.3,
+      160,
+      "#5a8dff"
+     ],
+     "sting": "word"
+    },
+    "vid": "clips/crane.webm",
+    "rate": 0.5
+   },
+   {
+    "from": "gran-0.2",
+    "to": "end",
+    "zoom": [
+     1.0,
+     1.15
+    ],
+    "focus": [
+     [
+      0.5,
+      0.42
+     ],
+     [
+      0.5,
+      0.4
+     ]
+    ],
+    "fx": {
+     "sting": "slot",
+     "sign": {
+      "at": "due",
+      "style": "ticket",
+      "txt": "DUE 2074",
+      "sub": "BORROWER: ?",
+      "y": 1300
+     }
+    },
+    "vid": "clips/gran.webm",
+    "rate": 0.5
+   }
+  ],
+  "cues": [
+   [
+    "truck",
+    0,
+    "thump",
+    0.6
+   ],
+   [
+    "atlas",
+    0,
+    "hit",
+    0.6
+   ],
+   [
+    "spine",
+    0,
+    "paper",
+    0.7
+   ],
+   [
+    "police",
+    0,
+    "riser",
+    0.4
+   ],
+   [
+    "word",
+    0,
+    "hit",
+    0.7
+   ],
+   [
+    "ada",
+    0,
+    "ding",
+    0.5
+   ],
+   [
+    "slot",
+    0,
+    "thump",
+    0.7
+   ],
+   [
+    "due",
+    0,
+    "stamp",
+    0.8
+   ]
+  ]
+ }
+}

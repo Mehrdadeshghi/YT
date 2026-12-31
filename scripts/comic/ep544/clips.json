@@ -1,0 +1,36 @@
+{
+ "clips": [
+  {
+   "name": "knots",
+   "image_prompt": "2D hand-drawn anime style illustration, small seaside town, windy late afternoon, long wooden pier, vivid warm colours, soft film grain, a red kite tail of knotted string running through a 15-year-old boy with short black hair, round silver glasses, an orange windbreaker and a red backpack's fingers, windy hilltop, a 15-year-old girl with two dark brown braids, denim overalls and a yellow bucket hat beside him, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, small seaside town, windy late afternoon, long wooden pier, vivid warm colours, soft film grain. a 15-year-old boy with short black hair, round silver glasses, an orange windbreaker and a red backpack runs the knotted tail through his fingers knot by knot, the wind tugs at the red kite, a 15-year-old girl with two dark brown braids, denim overalls and a yellow bucket hat leans in, camera slowly pushes in Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  },
+  {
+   "name": "grandpa",
+   "image_prompt": "2D hand-drawn anime style illustration, small seaside town, windy late afternoon, long wooden pier, vivid warm colours, soft film grain, an old man with a white beard, a navy fisherman's sweater and a captain's cap holding a thick old logbook inside a dim wooden boathouse, sunbeams through the planks, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, small seaside town, windy late afternoon, long wooden pier, vivid warm colours, soft film grain. an old man with a white beard, a navy fisherman's sweater and a captain's cap steps toward the camera holding out the logbook, smiling with tears in his eyes, dust glitters in the sunbeams, camera slowly pushes in Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  },
+  {
+   "name": "bolt",
+   "image_prompt": "2D hand-drawn anime style illustration, small seaside town, windy late afternoon, long wooden pier, vivid warm colours, soft film grain, a black leather gloved hand sliding a rusty iron bolt shut on a wooden boathouse door, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, small seaside town, windy late afternoon, long wooden pier, vivid warm colours, soft film grain. the gloved hand slams the iron bolt shut, the wooden door shudders, sea spray flies past, camera shakes Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  },
+  {
+   "name": "water",
+   "image_prompt": "2D hand-drawn anime style illustration, small seaside town, windy late afternoon, long wooden pier, vivid warm colours, soft film grain, a 15-year-old boy with short black hair, round silver glasses, an orange windbreaker and a red backpack and a 15-year-old girl with two dark brown braids, denim overalls and a yellow bucket hat standing in rising seawater inside a dark wooden boathouse, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, small seaside town, windy late afternoon, long wooden pier, vivid warm colours, soft film grain. seawater pours in between the floorboards and rises around a 15-year-old boy with short black hair, round silver glasses, an orange windbreaker and a red backpack and a 15-year-old girl with two dark brown braids, denim overalls and a yellow bucket hat's legs, light ripples on the walls, camera slowly pushes in Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  }
+ ]
+}

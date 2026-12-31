@@ -1,0 +1,37 @@
+{
+ "clips": [
+  {
+   "name": "floor",
+   "image_prompt": "2D hand-drawn anime style illustration, quiet small-town street in early winter, warm yellow lamplight, soft blue dusk, soft film grain, a bundle of old envelopes tied with red string under a lifted floorboard, a 17-year-old girl with a short black bob with bangs, a cream turtleneck, a mustard corduroy jacket and a red knit scarf kneeling over it, lamplight, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, quiet small-town street in early winter, warm yellow lamplight, soft blue dusk, soft film grain. a 17-year-old girl with a short black bob with bangs, a cream turtleneck, a mustard corduroy jacket and a red knit scarf lifts the bundle of letters out from under the floorboard, dust floats in the lamplight, camera slowly pushes in Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  },
+  {
+   "name": "letter",
+   "image_prompt": "2D hand-drawn anime style illustration, quiet small-town street in early winter, warm yellow lamplight, soft blue dusk, soft film grain, an open handwritten love letter in a 17-year-old girl with a short black bob with bangs, a cream turtleneck, a mustard corduroy jacket and a red knit scarf's hands, cream paper, neat ink, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, quiet small-town street in early winter, warm yellow lamplight, soft blue dusk, soft film grain. almost still, slow breathing Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61,
+   "still": true
+  },
+  {
+   "name": "curtain",
+   "image_prompt": "2D hand-drawn anime style illustration, quiet small-town street in early winter, warm yellow lamplight, soft blue dusk, soft film grain, a 17-year-old boy with messy light-brown hair, a dark green parka, ink-stained fingers and a battered sketchbook standing at a lit upstairs window across a dark street at dusk, hand on the curtain, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, quiet small-town street in early winter, warm yellow lamplight, soft blue dusk, soft film grain. a 17-year-old boy with messy light-brown hair, a dark green parka, ink-stained fingers and a battered sketchbook looks straight ahead, then pulls the curtain shut, the warm window light narrows, snowflakes drift past, camera still Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  },
+  {
+   "name": "mailbox",
+   "image_prompt": "2D hand-drawn anime style illustration, quiet small-town street in early winter, warm yellow lamplight, soft blue dusk, soft film grain, a cream envelope sliding through a brass mail slot in a dark front door at night, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, quiet small-town street in early winter, warm yellow lamplight, soft blue dusk, soft film grain. the envelope slides through the brass mail slot and drops onto the doormat, the slot flap swings shut, moonlight, camera slowly pushes in Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "clips": [
+  {
+   "name": "truck",
+   "image_prompt": "2D hand-drawn anime style illustration, old town library, warm lamps, deep green shadows, soft film grain, a 16-year-old girl with a long copper ponytail, freckles, a navy library volunteer vest and a yellow pencil behind her ear digging through a mountain of old books in the open back of a recycling truck, midday sun, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, old town library, warm lamps, deep green shadows, soft film grain. a 16-year-old girl with a long copper ponytail, freckles, a navy library volunteer vest and a yellow pencil behind her ear digs with both hands and books tumble down around her, paper scraps flutter in the wind, camera slowly pushes in Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  },
+  {
+   "name": "receipt",
+   "image_prompt": "2D hand-drawn anime style illustration, old town library, warm lamps, deep green shadows, soft film grain, a yellowed receipt pulled from the cracked leather spine of a big old atlas by a girl's freckled hands, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, old town library, warm lamps, deep green shadows, soft film grain. almost still, slow breathing Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61,
+   "still": true
+  },
+  {
+   "name": "crane",
+   "image_prompt": "2D hand-drawn anime style illustration, old town library, warm lamps, deep green shadows, soft film grain, a tall old man with slicked silver hair, a thin moustache, a grey three-piece suit and gold half-moon glasses at a library front desk taking off his gold half-moon glasses, head bowed, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, old town library, warm lamps, deep green shadows, soft film grain. a tall old man with slicked silver hair, a thin moustache, a grey three-piece suit and gold half-moon glasses slowly takes off his glasses and lowers his head, blue police lights flash through the tall windows, camera slowly pushes in Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  },
+  {
+   "name": "gran",
+   "image_prompt": "2D hand-drawn anime style illustration, old town library, warm lamps, deep green shadows, soft film grain, an old woman with short white curls, a lavender raincoat and a silver locket holding a 16-year-old girl with a long copper ponytail, freckles, a navy library volunteer vest and a yellow pencil behind her ear's hand by a library window at night, warm lamplight, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, old town library, warm lamps, deep green shadows, soft film grain. an old woman with short white curls, a lavender raincoat and a silver locket squeezes a 16-year-old girl with a long copper ponytail, freckles, a navy library volunteer vest and a yellow pencil behind her ear's hand and smiles, a 16-year-old girl with a long copper ponytail, freckles, a navy library volunteer vest and a yellow pencil behind her ear smiles with tears in her eyes, the lamplight glows warmer, camera slowly pushes in Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  }
+ ]
+}

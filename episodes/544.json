@@ -1,0 +1,333 @@
+{
+ "ep": 544,
+ "title": "KITE MAP · Part 4",
+ "format": "mini-series",
+ "series": "KITE MAP",
+ "channel": "ome",
+ "engine": "hyperframes",
+ "oneAsk": true,
+ "voice": "gemini",
+ "gemini_voice": "Puck",
+ "gemini_wpm": 145,
+ "speed": 1.0,
+ "mood": "calm",
+ "prog": 0,
+ "langs": [
+  "en",
+  "de",
+  "es",
+  "fr"
+ ],
+ "gemini_style": "excited, breathless teenage boy telling it fast, close to the mic, half thrilled and half scared",
+ "hook": [],
+ "cta": {
+  "q": "How do they get out of the boathouse?"
+ },
+ "vo_open": [
+  {
+   "at": 0.15,
+   "text": "Grey had every map. But I still had the kite. And its tail was full of knots.",
+   "cap": "Grey had *every map.* But I still had *the kite.* And its tail was full of *knots.*",
+   "de": "Grey hatte alle Karten. Aber ich hatte noch den Drachen. Und sein Schwanz war voller Knoten.",
+   "es": "Grey tenía todos los mapas. Pero yo aún tenía la cometa. Y su cola estaba llena de nudos.",
+   "fr": "Grey avait toutes les cartes. Mais j'avais encore le cerf-volant. Et sa queue était pleine de nœuds.",
+   "style": "angry, then a sudden spark of hope on 'knots'"
+  }
+ ],
+ "scenes": [
+  {
+   "dur": 1.0,
+   "beat": "morse",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "Short knots and long knots. Morse code. Grandpa taught me. It spelled: boathouse.",
+     "cap": "Short knots and long knots. *Morse code.* Grandpa taught me. It spelled: *boathouse.*",
+     "de": "Kurze Knoten und lange Knoten. Morsecode. Opa hat ihn mir beigebracht. Er ergab: Bootshaus.",
+     "es": "Nudos cortos y nudos largos. Código Morse. El abuelo me lo enseñó. Decía: cobertizo de botes.",
+     "fr": "Des nœuds courts et des nœuds longs. Du morse. Papi me l'avait appris. Ça disait : hangar à bateaux.",
+     "style": "fast, counting under his breath, triumphant on the last word"
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "morse"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "grandpa",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "At the end of the pier, in the old boathouse: Grandpa. Alive. With the whole logbook.",
+     "cap": "At the end of the pier, in the old boathouse: *Grandpa.* *Alive.* With the whole *logbook.*",
+     "de": "Am Ende des Stegs, im alten Bootshaus: Opa. Lebendig. Mit dem ganzen Logbuch.",
+     "es": "Al final del muelle, en el viejo cobertizo: el abuelo. Vivo. Con todo el cuaderno de bitácora.",
+     "fr": "Au bout de la jetée, dans le vieux hangar : Papi. Vivant. Avec tout le journal de bord.",
+     "style": "slower, voice breaking with joy on 'alive'"
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "grandpa"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "bolt",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "Then the door slammed. A bolt slid shut outside. And the water was rising.",
+     "cap": "Then the door *slammed.* A *bolt* slid shut outside. And the water was *rising.*",
+     "de": "Dann knallte die Tür zu. Draußen schob sich ein Riegel vor. Und das Wasser stieg.",
+     "es": "Entonces la puerta se cerró de golpe. Un cerrojo se corrió por fuera. Y el agua subía.",
+     "fr": "Puis la porte a claqué. Un verrou a glissé dehors. Et l'eau montait.",
+     "style": "sudden and fast, then a scared whisper on 'rising'",
+     "cta": true
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "bolt"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "id": "music",
+   "audio": "File:Antonin Dvorak - symphony no. 9 in e minor 'from the new world', op. 95 - ii. largo.ogg",
+   "from": 140,
+   "len": 60,
+   "gain": 4.0
+  }
+ ],
+ "hf": {
+  "style": "doku",
+  "custom": "hf_real"
+ },
+ "hf_open": {
+  "tpl": "plain",
+  "name": "hook"
+ },
+ "comic": {
+  "dir": "scripts/comic/ep544",
+  "tag": "KITE MAP · PART 4",
+  "title_until": "knots",
+  "look": "raw",
+  "next": "PART 5",
+  "next_at": "rising+1.3",
+  "events": {
+   "map": [
+    0,
+    "map"
+   ],
+   "kite": [
+    0,
+    "kite"
+   ],
+   "knots": [
+    0,
+    "knots"
+   ],
+   "morse": [
+    1,
+    "morse"
+   ],
+   "taught": [
+    1,
+    "taught"
+   ],
+   "boathouse": [
+    1,
+    "boathouse"
+   ],
+   "pier": [
+    2,
+    "pier"
+   ],
+   "alive": [
+    2,
+    "alive"
+   ],
+   "logbook": [
+    2,
+    "logbook"
+   ],
+   "slammed": [
+    3,
+    "slammed"
+   ],
+   "bolt": [
+    3,
+    "bolt"
+   ],
+   "rising": [
+    3,
+    "rising"
+   ]
+  },
+  "shots": [
+   {
+    "from": 0,
+    "to": "pier-0.2",
+    "zoom": [
+     1.0,
+     1.15
+    ],
+    "focus": [
+     [
+      0.5,
+      0.45
+     ],
+     [
+      0.5,
+      0.42
+     ]
+    ],
+    "fx": {
+     "sting": "knots",
+     "note": {
+      "at": "boathouse",
+      "lines": [
+       "— · · ·  — — —  · —  — ...",
+       "= BOATHOUSE"
+      ]
+     }
+    },
+    "vid": "clips/knots.webm",
+    "rate": 0.5
+   },
+   {
+    "from": "pier-0.2",
+    "to": "slammed-0.2",
+    "zoom": [
+     1.0,
+     1.15
+    ],
+    "focus": [
+     [
+      0.5,
+      0.42
+     ],
+     [
+      0.5,
+      0.4
+     ]
+    ],
+    "fx": {
+     "glow": [
+      0.5,
+      0.3,
+      160,
+      "#ffd98a"
+     ],
+     "sting": "alive"
+    },
+    "vid": "clips/grandpa.webm",
+    "rate": 0.5
+   },
+   {
+    "from": "slammed-0.2",
+    "to": "rising-0.4",
+    "zoom": [
+     1.0,
+     1.12
+    ],
+    "focus": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.5,
+      0.48
+     ]
+    ],
+    "fx": {
+     "knock": [
+      "slammed",
+      "bolt"
+     ]
+    },
+    "vid": "clips/bolt.webm",
+    "rate": 0.5
+   },
+   {
+    "from": "rising-0.4",
+    "to": "end",
+    "zoom": [
+     1.0,
+     1.18
+    ],
+    "focus": [
+     [
+      0.5,
+      0.45
+     ],
+     [
+      0.5,
+      0.42
+     ]
+    ],
+    "fx": {
+     "heartbeat": true,
+     "sting": "rising"
+    },
+    "vid": "clips/water.webm",
+    "rate": 0.5
+   }
+  ],
+  "cues": [
+   [
+    "map",
+    0,
+    "thump",
+    0.5
+   ],
+   [
+    "knots",
+    0,
+    "hit",
+    0.6
+   ],
+   [
+    "morse",
+    0,
+    "ding",
+    0.5
+   ],
+   [
+    "boathouse",
+    0,
+    "hit",
+    0.7
+   ],
+   [
+    "alive",
+    0,
+    "riser",
+    0.5
+   ],
+   [
+    "slammed",
+    0,
+    "crack",
+    0.8
+   ],
+   [
+    "bolt",
+    0,
+    "thump",
+    0.7
+   ],
+   [
+    "rising",
+    0,
+    "boom",
+    0.9
+   ]
+  ]
+ }
+}

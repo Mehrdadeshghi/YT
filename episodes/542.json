@@ -1,0 +1,327 @@
+{
+ "ep": 542,
+ "title": "LETTER 47 · Part 1",
+ "format": "mini-series",
+ "series": "LETTER 47",
+ "channel": "ome",
+ "engine": "hyperframes",
+ "oneAsk": true,
+ "voice": "gemini",
+ "gemini_voice": "Leda",
+ "gemini_wpm": 145,
+ "speed": 1.0,
+ "mood": "calm",
+ "prog": 0,
+ "langs": [
+  "en",
+  "de",
+  "es",
+  "fr"
+ ],
+ "gemini_style": "warm, nervous teenage girl telling it fast and soft, close to the mic, half smiling and half scared",
+ "hook": [],
+ "cta": {
+  "q": "Who knows Rosa's name?"
+ },
+ "vo_open": [
+  {
+   "at": 0.15,
+   "text": "Under my new bedroom floor, I found forty-six love letters.",
+   "cap": "Under my new bedroom *floor,* I found *46 love letters.*",
+   "de": "Unter dem Boden meines neuen Zimmers fand ich sechsundvierzig Liebesbriefe.",
+   "es": "Bajo el suelo de mi nuevo cuarto encontré cuarenta y seis cartas de amor.",
+   "fr": "Sous le plancher de ma nouvelle chambre, j'ai trouvé quarante-six lettres d'amour.",
+   "style": "amazed whisper, fast"
+  }
+ ],
+ "scenes": [
+  {
+   "dur": 1.0,
+   "beat": "signed",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "All to the girl in the yellow house. My house. Signed: E.",
+     "cap": "All to *the girl in the yellow house.* My house. Signed: *E.*",
+     "de": "Alle an das Mädchen im gelben Haus. Mein Haus. Unterschrieben: E.",
+     "es": "Todas para la chica de la casa amarilla. Mi casa. Firmadas: E.",
+     "fr": "Toutes pour la fille de la maison jaune. Ma maison. Signées : E.",
+     "style": "soft, curious, a little smile"
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "signed"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "curtain",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "Across the street, a boy saw me at my window. Then he pulled his curtain shut.",
+     "cap": "Across the street, a *boy* saw me at my window. Then he pulled his *curtain shut.*",
+     "de": "Gegenüber sah mich ein Junge an meinem Fenster. Dann zog er seinen Vorhang zu.",
+     "es": "Al otro lado de la calle, un chico me vio en mi ventana. Luego cerró la cortina.",
+     "fr": "De l'autre côté de la rue, un garçon m'a vue à ma fenêtre. Puis il a tiré son rideau.",
+     "style": "slower, heart racing"
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "curtain"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "mailbox",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "That night, one more letter dropped through my mailbox. This one had my name on it.",
+     "cap": "That night, *one more letter* dropped through my mailbox. This one had *my name* on it.",
+     "de": "In dieser Nacht fiel noch ein Brief durch meinen Briefschlitz. Auf diesem stand mein Name.",
+     "es": "Esa noche cayó una carta más por mi buzón. Esta tenía mi nombre.",
+     "fr": "Cette nuit-là, une lettre de plus est tombée dans ma boîte. Celle-ci portait mon prénom.",
+     "style": "hushed, the last words almost breathless",
+     "cta": true
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "mailbox"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "id": "music",
+   "audio": "File:Chopin - Nocturne-op-55-no-1.ogg",
+   "from": 0,
+   "len": 60,
+   "gain": 4.0
+  }
+ ],
+ "hf": {
+  "style": "doku",
+  "custom": "hf_real"
+ },
+ "hf_open": {
+  "tpl": "plain",
+  "name": "hook"
+ },
+ "comic": {
+  "dir": "scripts/comic/ep542",
+  "tag": "LETTER 47 · PART 1",
+  "title_until": "letters",
+  "look": "raw",
+  "next": "PART 2",
+  "next_at": "name+1.3",
+  "events": {
+   "floor": [
+    0,
+    "floor"
+   ],
+   "letters": [
+    0,
+    "letters"
+   ],
+   "yellow": [
+    1,
+    "yellow"
+   ],
+   "house": [
+    1,
+    "house"
+   ],
+   "signed": [
+    1,
+    "signed"
+   ],
+   "boy": [
+    2,
+    "boy"
+   ],
+   "window": [
+    2,
+    "window"
+   ],
+   "curtain": [
+    2,
+    "curtain"
+   ],
+   "night": [
+    3,
+    "night"
+   ],
+   "dropped": [
+    3,
+    "dropped"
+   ],
+   "name": [
+    3,
+    "name"
+   ]
+  },
+  "shots": [
+   {
+    "from": 0,
+    "to": "yellow-0.2",
+    "zoom": [
+     1.0,
+     1.15
+    ],
+    "focus": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.5,
+      0.46
+     ]
+    ],
+    "fx": {
+     "glow": [
+      0.5,
+      0.55,
+      150,
+      "#ffd98a"
+     ],
+     "sting": "letters"
+    },
+    "vid": "clips/floor.webm",
+    "rate": 0.5
+   },
+   {
+    "from": "yellow-0.2",
+    "to": "boy-0.2",
+    "zoom": [
+     1.0,
+     1.12
+    ],
+    "focus": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.5,
+      0.46
+     ]
+    ],
+    "fx": {
+     "note": {
+      "at": "house",
+      "lines": [
+       "TO THE GIRL IN",
+       "THE YELLOW HOUSE —",
+       "I'LL TRY AGAIN TOMORROW.",
+       "E."
+      ]
+     },
+     "heartbeat": true
+    },
+    "img": "letter.jpg"
+   },
+   {
+    "from": "boy-0.2",
+    "to": "night-0.2",
+    "zoom": [
+     1.0,
+     1.12
+    ],
+    "focus": [
+     [
+      0.5,
+      0.42
+     ],
+     [
+      0.5,
+      0.4
+     ]
+    ],
+    "fx": {
+     "sting": "curtain"
+    },
+    "vid": "clips/curtain.webm",
+    "rate": 0.5
+   },
+   {
+    "from": "night-0.2",
+    "to": "end",
+    "zoom": [
+     1.0,
+     1.18
+    ],
+    "focus": [
+     [
+      0.5,
+      0.45
+     ],
+     [
+      0.5,
+      0.5
+     ]
+    ],
+    "fx": {
+     "sign": {
+      "at": "name",
+      "style": "ticket",
+      "txt": "TO: ROSA",
+      "sub": "LETTER 47",
+      "y": 1300
+     },
+     "sting": "name"
+    },
+    "vid": "clips/mailbox.webm",
+    "rate": 0.5
+   }
+  ],
+  "cues": [
+   [
+    "floor",
+    0,
+    "thump",
+    0.5
+   ],
+   [
+    "letters",
+    0,
+    "hit",
+    0.6
+   ],
+   [
+    "signed",
+    0,
+    "paper",
+    0.6
+   ],
+   [
+    "boy",
+    0,
+    "riser",
+    0.4
+   ],
+   [
+    "curtain",
+    0,
+    "whoosh",
+    0.6
+   ],
+   [
+    "dropped",
+    0,
+    "paper",
+    0.7
+   ],
+   [
+    "name",
+    0,
+    "boom",
+    0.9
+   ]
+  ]
+ }
+}
