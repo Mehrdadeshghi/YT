@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="en">
+<!-- Test #245: Vox-style explainer, pictures drawn in code (claude-drawing-skill, MIT), motion built on the Bang Motion
+     collage rig (bangtutorial/bang-motion, MIT): one paper world, a camera that travels over it, word-synced beats.
+     Pure function of tl.time(); window.OPENER.seek(t) for frame export. ?debug=1 scrub, ?clean=1 no autoplay. -->
+<head>
+<meta charset="utf-8">
+<title>The Sunday America reset time — test #245</title>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Special+Elite&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#1f1b17;--cream:#f1e6cc;--acc:#d8402e;--acc2:#2d5d7b}
+html,body{margin:0;height:100%;background:#0a0a0a;overflow:hidden}
+#stage{position:absolute;left:50%;top:50%;width:1080px;height:1920px;overflow:hidden;background:#8a7658;font-family:Oswald,sans-serif;color:var(--ink)}
+#world{position:absolute;left:0;top:0;width:2400px;height:5400px;transform-origin:0 0;will-change:transform}
+#board{position:absolute;left:0;top:0;width:2400px;height:5400px}
+#filters{position:fixed;width:0;height:0}
+.cut{position:absolute;opacity:0;filter:drop-shadow(0 26px 30px rgba(31,27,23,.38))}
+.cut img{display:block;width:100%}
+svg.layer{position:absolute;overflow:visible}
+.big{position:absolute;font-weight:700;line-height:.9;letter-spacing:-.01em;color:var(--ink);opacity:0;white-space:nowrap}
+.lbl{position:absolute;font-family:"Special Elite",monospace;font-size:40px;letter-spacing:.06em;color:var(--ink);opacity:0;white-space:nowrap;background:var(--cream);padding:8px 16px;box-shadow:0 6px 14px rgba(31,27,23,.25)}
+.ghost{position:absolute;font-weight:700;font-size:420px;line-height:.8;color:rgba(31,27,23,.10);white-space:nowrap;opacity:0}
+.stamp{position:absolute;opacity:0;border:10px solid var(--acc);color:var(--acc);font-weight:700;padding:14px 34px;text-align:center;line-height:.95;border-radius:10px;mix-blend-mode:multiply;filter:url(#rough)}
+.tape{position:absolute;width:200px;height:56px;background:rgba(236,226,196,.72);box-shadow:0 2px 4px rgba(0,0,0,.12)}
+/* overlays outside the camera rig */
+#chip{position:absolute;left:44px;top:200px;font-family:"Special Elite",monospace;font-size:30px;letter-spacing:.08em;color:#fff;background:rgba(31,27,23,.72);padding:8px 16px;border-radius:6px}
+#chip b{color:var(--acc);font-weight:400}
+#cap{position:absolute;left:60px;right:60px;top:1290px;text-align:center;font-weight:600;font-size:70px;line-height:1.05;color:#fff;-webkit-text-stroke:10px #15110e;paint-order:stroke fill;text-shadow:0 6px 0 #15110e}
+#cap span{display:inline-block;margin:0 .12em;opacity:0}
+#cap span.k{color:#ffd9a8}
+.vig{position:absolute;inset:0;pointer-events:none;background:radial-gradient(75% 60% at 50% 45%,transparent 60%,rgba(20,14,8,.35) 100%)}
+.grainfx{position:absolute;inset:-40px;pointer-events:none;opacity:.22;mix-blend-mode:multiply;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='260' height='260'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .3 0 0 0 0 .24 0 0 0 0 .16 0 0 0 .55 0'/%3E%3C/filter%3E%3Crect width='260' height='260' filter='url(%23n)'/%3E%3C/svg%3E")}
+#dbg{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);display:none;gap:12px;align-items:center;padding:10px 16px;border-radius:14px;background:rgba(14,16,22,.9);color:#cfd5e3;font:13px system-ui;z-index:50}
+#dbg input{width:420px}
+</style>
+</head>
+<body>
+<svg id="filters"><defs>
+  <filter id="rough" x="-10%" y="-10%" width="120%" height="120%"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="4"/><feDisplacementMap in="SourceGraphic" scale="7"/></filter>
+</defs></svg>
+<div id="stage">
+  <div id="world">
+    <img id="board" src="board.jpg" alt="">
+    <!-- A: hook (centre 600,1000) -->
+    <div class="ghost" id="g1883" style="left:20px;top:300px">1883</div>
+    <div class="cut" id="watch" style="left:330px;top:620px;width:540px"><img src="watch.png" alt=""></div>
+    <svg class="layer" id="clocksA" style="left:0;top:0;width:1200px;height:1800px"></svg>
+    <svg class="layer" id="strike" style="left:0;top:0;width:1200px;height:1800px"><path id="x1" d="M120 420 C420 560 760 700 1080 1500" fill="none" stroke="#d8402e" stroke-width="22" stroke-linecap="round"/><path id="x2" d="M1080 420 C760 620 420 900 130 1500" fill="none" stroke="#d8402e" stroke-width="22" stroke-linecap="round"/></svg>
+    <div class="big" id="n300" style="left:250px;top:1000px;font-size:330px">300+</div>
+    <div class="lbl" id="l300" style="left:330px;top:1310px">LOCAL SUN TIMES</div>
+
+    <!-- B: map (centre 600,3000) -->
+    <div class="cut" id="map" style="left:100px;top:2520px;width:1000px"><img src="usmap.png" alt=""></div>
+    <svg class="layer" id="zonefx" style="left:100px;top:2520px;width:1000px;height:620px;-webkit-mask:url(usmap.png) 0 0/100% 100% no-repeat;mask:url(usmap.png) 0 0/100% 100% no-repeat"><g id="zones" opacity="0"></g></svg>
+    <svg class="layer" id="mapfx" style="left:100px;top:2520px;width:1000px;height:620px"></svg>
+    <svg class="layer" id="sun" style="left:0;top:2300px;width:1200px;height:300px"><circle id="sunc" cx="1050" cy="190" r="70" fill="#d8402e" filter="url(#rough)"/></svg>
+    <div class="lbl" id="lchi" style="left:360px;top:2790px;font-size:32px">CHICAGO</div>
+    <div class="lbl" id="lpit" style="left:760px;top:2700px;font-size:32px">PITTSBURGH</div>
+    <svg class="layer" id="clocksB" style="left:0;top:3150px;width:1200px;height:600px"></svg>
+    <div class="stamp" id="stampNov" style="left:330px;top:2250px;font-size:74px;transform:rotate(-5deg)">NOV. 18<br>1883</div>
+    <div class="cut" id="tele" style="left:240px;top:3380px;width:700px"><img src="telegraph.png" alt=""></div>
+    <div class="big" id="n4" style="left:150px;top:2200px;font-size:300px;color:#d8402e">4</div>
+    <div class="lbl" id="l4" style="left:330px;top:2330px">TIME ZONES</div>
+
+    <!-- C: train (centre 1800,3000) -->
+    <svg class="layer" id="track" style="left:1200px;top:2600px;width:1200px;height:900px"></svg>
+    <div class="cut" id="loco" style="left:1300px;top:2700px;width:900px"><img src="loco.png" alt=""></div>
+    <div class="big" id="n7" style="left:1350px;top:3420px;font-size:300px;color:#d8402e">7</div>
+    <div class="lbl" id="l7" style="left:1560px;top:3560px">TIME ZONES</div>
+    <div class="lbl" id="lnp" style="left:1560px;top:3640px;font-size:32px">ON ONE RAILROAD</div>
+
+    <!-- D: newspaper (centre 1800,1000) -->
+    <div class="cut" id="news" style="left:1440px;top:420px;width:720px;transform-origin:50% 50%"><img src="news.png" alt=""></div>
+    <svg class="layer" id="mark" style="left:1440px;top:420px;width:720px;height:900px"><path id="mk" d="M40 250 L680 244 M40 330 L680 324" fill="none" stroke="#d8402e" stroke-opacity=".38" stroke-width="80" stroke-linecap="square" style="mix-blend-mode:multiply"/></svg>
+    <div class="tape" style="left:1700px;top:390px;transform:rotate(-4deg)"></div>
+    <div class="lbl" id="lsrc" style="left:1500px;top:1380px;font-size:30px">INDIANAPOLIS SENTINEL · 17 NOV 1883</div>
+
+    <!-- E: ending (centre 1200,4700) -->
+    <div class="stamp" id="stampLaw" style="left:640px;top:4060px;font-size:120px;transform:rotate(4deg)">LAW<br>1918</div>
+    <div class="cut" id="phone" style="left:980px;top:4240px;width:440px"><img src="phone.png" alt=""></div>
+    <div class="big" id="ptime" style="left:1048px;top:4470px;font-size:120px;color:#f1e6cc">12:00</div>
+    <div class="lbl" id="yes" style="left:800px;top:5060px;font-size:64px;font-family:Oswald;font-weight:700">YES</div>
+    <div class="lbl" id="no" style="left:1390px;top:5060px;font-size:64px;font-family:Oswald;font-weight:700">NO</div>
+  </div>
+  <div class="grainfx"></div><div class="vig"></div>
+  <div id="chip"><b>●</b> ILLUSTRATION · DRAWN IN CODE</div>
+  <div id="cap"></div>
+  <div id="dbg"><button id="dPlay">Pause</button><input id="dScrub" type="range" min="0" max="1000" value="0"><span id="dClock">0.00s</span></div>
+</div>
+<audio id="vo" src="mix.m4a" preload="auto"></audio>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="words.js"></script>
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const W=1080,H=1920,NS='http://www.w3.org/2000/svg';
+function fit(){const s=Math.min(innerWidth/W,innerHeight/H);$('#stage').style.transform=`translate(-50%,-50%) scale(${s})`;}
+addEventListener('resize',fit);fit();
+/* word clock: time the k-th spoken occurrence of a word */
+const norm=w=>w.toLowerCase().replace(/[^a-z0-9']/g,'');
+function sw(word,k=1,edge='t0'){let n=0;for(const x of WORDS){if(norm(x.w)===word&&++n===k)return x[edge];}throw Error('word '+word);}
+const DUR=WORDS[WORDS.length-1].t1+1.2;
+
+/* directional motion blur */
+const defs=$('#filters defs');let fc=0;
+function blurTween(tl,el,at,from,to,dur,{ease='power3.out',ax=1,ay=.08}={}){const id='mb'+(fc++);const f=document.createElementNS(NS,'filter');f.id=id;
+  ['x','y','width','height'].forEach((k,i)=>f.setAttribute(k,['-70%','-70%','240%','240%'][i]));const g=document.createElementNS(NS,'feGaussianBlur');g.setAttribute('stdDeviation','0 0');f.appendChild(g);defs.appendChild(f);
+  const o={v:from};tl.set(el,{filter:`url(#${id})`},at);tl.to(o,{v:to,duration:dur,ease,onUpdate(){g.setAttribute('stdDeviation',`${(o.v*ax).toFixed(2)} ${(o.v*ay).toFixed(2)}`);}},at);tl.set(el,{filter:''},at+dur);}
+const VERT={ax:.1,ay:1},HORZ={ax:1,ay:.1};
+
+/* clocks drawn as SVG so the hands can move */
+function clock(svg,id,x,y,r,h,m){const g=document.createElementNS(NS,'g');g.id=id;g.setAttribute('opacity',0);
+  let s=`<circle cx="${x}" cy="${y+8}" r="${r+6}" fill="rgba(31,27,23,.28)"/><circle cx="${x}" cy="${y}" r="${r+8}" fill="#f7efdc"/><circle cx="${x}" cy="${y}" r="${r}" fill="#f1e6cc" stroke="#1f1b17" stroke-width="${r*.09}"/>`;
+  for(let k=0;k<12;k++){const a=k/12*Math.PI*2,r0=r*.78,r1=r*.9;s+=`<line x1="${x+Math.sin(a)*r0}" y1="${y-Math.cos(a)*r0}" x2="${x+Math.sin(a)*r1}" y2="${y-Math.cos(a)*r1}" stroke="#1f1b17" stroke-width="${r*.05}"/>`;}
+  s+=`<g class="hh"><line x1="${x}" y1="${y}" x2="${x}" y2="${y-r*.5}" stroke="#1f1b17" stroke-width="${r*.1}" stroke-linecap="round"/></g><g class="mh"><line x1="${x}" y1="${y}" x2="${x}" y2="${y-r*.74}" stroke="#d8402e" stroke-width="${r*.06}" stroke-linecap="round"/></g><circle cx="${x}" cy="${y}" r="${r*.07}" fill="#1f1b17"/>`;
+  g.innerHTML=s;svg.appendChild(g);const c={g,x,y,h:(h%12)*30+m*.5,m:m*6};
+  gsap.set(g.querySelector('.hh'),{rotation:c.h,svgOrigin:`${x} ${y}`});gsap.set(g.querySelector('.mh'),{rotation:c.m,svgOrigin:`${x} ${y}`});return c;}
+function setTime(tl,c,at,h,m,dur=.6){const H=(h%12)*30+m*.5,M=m*6+Math.round((c.m-m*6)/360)*0;tl.to(c.g.querySelector('.hh'),{rotation:H,svgOrigin:`${c.x} ${c.y}`,duration:dur,ease:'back.out(1.4)'},at);
+  tl.to(c.g.querySelector('.mh'),{rotation:M+360,svgOrigin:`${c.x} ${c.y}`,duration:dur,ease:'back.out(1.4)'},at);}
+
+const tl=gsap.timeline({paused:true});
+const pop=(el,at,{s=.4,dur=.5}={})=>{tl.fromTo(el,{opacity:0,scale:s,transformOrigin:'50% 50%'},{opacity:1,scale:1,duration:dur,ease:'back.out(1.8)',immediateRender:false},at);};
+const fly=(sel,at,{from={x:0,y:520,rotate:9,scale:.9},dur=.9,float=true}={})=>{const el=$(sel);
+  tl.fromTo(el,{opacity:0,...from},{opacity:1,x:0,y:0,rotate:0,scale:1,duration:dur,ease:'power4.out',immediateRender:false},at);
+  blurTween(tl,el,at,30,0,dur*.7,Math.abs(from.x||0)>Math.abs(from.y||0)?HORZ:VERT);
+  if(float)tl.to(el,{y:-14,rotate:.8,duration:1.7,ease:'sine.inOut',yoyo:true,repeat:Math.ceil((DUR-at)/1.7)},at+dur);};
+const out=(sel,at,{to={y:-500,rotate:-6,opacity:0},dur=.4}={})=>{tl.to(sel,{...to,duration:dur,ease:'power2.in',overwrite:false},at);};
+const big=(sel,at)=>{const el=$(sel);tl.fromTo(el,{opacity:0,yPercent:40,scaleY:1.3},{opacity:1,yPercent:0,scaleY:1,duration:.55,ease:'power4.out',immediateRender:false},at);blurTween(tl,el,at,26,0,.5,VERT);};
+const lbl=(sel,at)=>tl.fromTo($(sel),{opacity:0,y:16},{opacity:1,y:0,duration:.35,ease:'power3.out',immediateRender:false},at);
+const hide=(sels,at)=>tl.to(sels,{opacity:0,duration:.3},at);
+const stamp=(sel,at)=>{tl.fromTo($(sel),{opacity:0,scale:1.9},{opacity:1,scale:1,duration:.28,ease:'power4.in',immediateRender:false},at);};
+const draw=(path,at,dur=.6)=>{const p=$(path),L=p.getTotalLength();tl.set(p,{strokeDasharray:L,strokeDashoffset:L,opacity:1},0);tl.to(p,{strokeDashoffset:0,duration:dur,ease:'power2.inOut'},at);};
+
+/* camera over the paper world */
+const C={x:600,y:1000,z:1.25};const rig=$('#world');
+const applyCam=()=>{rig.style.transform=`translate(${W/2-C.x*C.z}px,${H/2-C.y*C.z}px) scale(${C.z})`;};
+const look=(at,x,y,z,dur=1.2,ease='sine.inOut')=>tl.to(C,{x,y,z,duration:dur,ease,onUpdate:applyCam},at);
+const whip=(at,x,y,z)=>{tl.to(C,{x,y,z,duration:.55,ease:'expo.inOut',onUpdate:applyCam},at);blurTween(tl,'#world',at,0,0,0);};
+const push=(at,x,y,z)=>{tl.to(C,{z:C.z,duration:0},at);tl.to(C,{x,y,z:z*1.25,duration:.7,ease:'power3.in',onUpdate:applyCam},at);tl.to(C,{z,duration:.7,ease:'power3.out',onUpdate:applyCam},at+.7);};
+tl.set(C,{x:600,y:980,z:1.25,onUpdate:applyCam},0);
+
+/* ---------- A: hook ---------- */
+const T={before:sw('before'),to:sw('to'),so:sw('so'),not:sw('not',2),congress:sw('congress')};
+tl.fromTo('#g1883',{opacity:0,x:-60},{opacity:1,x:0,duration:1.2,ease:'power2.out'},.05);
+fly('#watch',0,{from:{x:0,y:300,rotate:-12,scale:.7},dur:.7});
+const WH=clock($('#clocksA'),'wh',600,1005,170,10,8);WH.g.setAttribute('opacity',0);          // hands riding on the drawn watch
+tl.to(WH.g,{attr:{opacity:1},duration:.2},.35);tl.to(WH.g.querySelector('.mh'),{rotation:'+=1440',svgOrigin:'600 1005',duration:3.4,ease:'power1.inOut'},.4);
+tl.to(WH.g.querySelector('.hh'),{rotation:'+=120',svgOrigin:'600 1005',duration:3.4,ease:'power1.inOut'},.4);
+const spots=[[190,470,70],[1010,500,80],[150,830,60],[1060,870,66],[230,1180,78],[980,1230,72],[420,400,54],[800,400,58],[120,1520,64],[1080,1560,60],[600,320,50],[330,1430,52]];
+const CA=spots.map(([x,y,r],i)=>clock($('#clocksA'),'ca'+i,x,y,r,(i*5+3)%12,(i*23)%60));
+CA.forEach((c,i)=>pop(c.g,.5+i*.16));
+look(.2,600,1000,1.0,3.0,'sine.inOut');
+draw('#x1',sw('erased')-.05,.35);draw('#x2',sw('erased')+.2,.35);
+CA.forEach((c,i)=>tl.to(c.g,{opacity:0,duration:.25},sw('300')+.1+i*.05));
+hide(['#watch'],sw('300'));tl.to(WH.g,{attr:{opacity:0},duration:.25},sw('300'));
+tl.to('#x1,#x2',{opacity:0,duration:.3},sw('300')+.6);
+big('#n300',sw('300')-.1);lbl('#l300',sw('local'));
+look(sw('300')-.2,600,1120,1.1,1.6);
+
+/* ---------- B: towns set clocks by the sun ---------- */
+const MX=x=>40+(x+125)/59*920, MY=y=>40+(50-y)/26*540/0.79*0.62;
+const chi=[MX(-87.63),MY(41.88)],pit=[MX(-79.99),MY(40.44)];
+$('#mapfx').innerHTML=`<g id="wires"></g><circle id="dchi" cx="${chi[0]}" cy="${chi[1]}" r="14" fill="#1f1b17" opacity="0"/><circle id="dpit" cx="${pit[0]}" cy="${pit[1]}" r="14" fill="#d8402e" opacity="0"/>`;
+hide(['#n300','#l300','#g1883'],T.before-.3);
+push(T.before-.35,600,2880,1.0);
+fly('#map',T.before,{from:{x:0,y:400,rotate:4,scale:.95},dur:.8});
+tl.fromTo('#sunc',{attr:{cx:1120,cy:230}},{attr:{cx:80,cy:230},duration:sw('sun')-T.before+1.4,ease:'none'},T.before);
+tl.fromTo('#sun',{opacity:0},{opacity:1,duration:.4},T.before+.2);
+tl.to('#sunc',{attr:{cy:120},duration:(sw('sun')-T.before+1.4)/2,ease:'sine.out',yoyo:true,repeat:1},T.before);
+pop('#dchi',sw('chicago'));lbl('#lchi',sw('chicago'));pop('#dpit',sw('pittsburgh'));lbl('#lpit',sw('pittsburgh'));
+const CB1=clock($('#clocksB'),'cb1',380,110,100,12,0),CB2=clock($('#clocksB'),'cb2',820,110,100,12,0);
+pop(CB1.g,sw('chicago'));pop(CB2.g,sw('pittsburgh'));
+setTime(tl,CB2,sw('pittsburgh')+.25,12,30,.7);
+look(sw('chicago')-.2,600,3050,1.0,1.4);
+tl.to('#sun',{opacity:0,duration:.4},T.to-.5);
+
+/* ---------- C: every railroad its own clock ---------- */
+const trk=$('#track');trk.innerHTML=`<path id="rail" d="M0 700 L1300 700" stroke="#1f1b17" stroke-width="10"/>`+[...Array(7)].map((_,i)=>`<g class="tick" opacity="0"><line x1="${120+i*150}" y1="650" x2="${120+i*150}" y2="750" stroke="#d8402e" stroke-width="12" stroke-linecap="round"/></g>`).join('');
+whip(T.to-.1,1800,3050,1.0);
+fly('#loco',T.to+.35,{from:{x:-900,y:0,rotate:0,scale:1},dur:1.3,float:false});
+const ST=[[1380,2540,80,9,15],[1780,2500,90,10,40],[2180,2540,80,11,5]].map(([x,y,r,h,m],i)=>clock($('#clocksA'),'st'+i,x-0,y-0,r,h,m));
+// station clocks live in world coords: move them into a world-sized svg
+const SW=document.createElementNS(NS,'svg');SW.setAttribute('class','layer');SW.style.cssText='left:0;top:0;width:2400px;height:5400px';rig.appendChild(SW);ST.forEach(c=>SW.appendChild(c.g));
+ST.forEach((c,i)=>pop(c.g,sw('clock')-.5+i*.18));
+tl.to('#loco',{x:240,duration:T.so-sw('crossed'),ease:'sine.inOut'},sw('crossed'));
+$$('.tick').forEach((g,i)=>tl.to(g,{attr:{opacity:1},duration:.15},sw('crossed')+i*.16));
+big('#n7',sw('seven'));lbl('#l7',sw('zones'));lbl('#lnp',sw('zones')+.3);
+look(sw('northern')-.3,1800,3150,1.05,1.6);
+
+/* ---------- B again: the telegraph reset ---------- */
+hide(['#n7','#l7','#lnp','.tick'],T.so-.2);ST.forEach(c=>tl.to(c.g,{opacity:0,duration:.2},T.so-.2));
+whip(T.so-.05,600,2900,1.0);
+stamp('#stampNov',sw('november'));
+tl.to([CB1.g,CB2.g],{opacity:0,duration:.25},T.so-.2);
+fly('#tele',sw('telegraph')-.3,{from:{x:0,y:400,rotate:-6,scale:.9},dur:.7});
+const lever=$('#tele img');tl.to('#tele',{y:10,duration:.08,yoyo:true,repeat:7,ease:'none'},sw('signal'));
+const cities=[[-74,40.7],[-71,42.3],[-90.2,38.6],[-95.4,29.8],[-104.9,39.7],[-112,33.4],[-122.4,37.8],[-122.3,47.6],[-84.4,33.7],[-93.3,45]];
+$('#wires').innerHTML=cities.map(([x,y],i)=>`<path class="wire" d="M${pit[0]} ${pit[1]} Q ${(pit[0]+MX(x))/2} ${Math.min(pit[1],MY(y))-120} ${MX(x)} ${MY(y)}" fill="none" stroke="#d8402e" stroke-width="6" stroke-dasharray="4 14" stroke-linecap="round" opacity="0"/>`).join('');
+$$('.wire').forEach((p,i)=>{const L=p.getTotalLength();tl.set(p,{attr:{opacity:1},strokeDasharray:`${L}`,strokeDashoffset:L},sw('signal')+.1+i*.06);tl.to(p,{strokeDashoffset:0,duration:.6,ease:'power2.out'},sw('signal')+.1+i*.06);});
+tl.to('#dpit',{attr:{r:26},duration:.18,yoyo:true,repeat:5},sw('signal'));
+look(sw('signal')-.2,600,2950,.95,1.2);
+/* four zone bands between the 1883 meridians */
+const mer=[-67,-82.5,-97.5,-112.5,-125];const cols=['#d8402e','#e39b3a','#2d5d7b','#6b8f5a'];
+$('#zones').innerHTML=cols.map((c,i)=>`<rect class="zb" x="${MX(mer[i+1])}" y="0" width="${MX(mer[i])-MX(mer[i+1])}" height="620" fill="${c}" opacity="0" style="mix-blend-mode:multiply"/>`).join('');
+tl.set('#zones',{attr:{opacity:1}},sw('four'));
+$$('.zb').forEach((r,i)=>tl.fromTo(r,{attr:{opacity:0}},{attr:{opacity:.42},duration:.3},sw('four')+i*.15));
+hide(['.wire','#tele','#stampNov'],sw('four')-.1);
+big('#n4',sw('four'));lbl('#l4',sw('zones',2));
+look(sw('four')-.2,600,2700,1.0,1.2);
+
+/* ---------- D: the newspaper ---------- */
+push(T.not-.35,1800,980,1.05);
+fly('#news',T.not,{from:{x:500,y:0,rotate:14,scale:.85},dur:.8});
+tl.fromTo('#news',{rotate:14},{rotate:-3,duration:.8,ease:'power4.out',immediateRender:false},T.not);
+tl.set('#mark',{rotation:-3,transformOrigin:'360px 450px'},0);tl.fromTo('#mark',{opacity:0},{opacity:1,duration:.01},sw('marry')-.05);
+draw('#mk',sw('marry')-.05,.7);
+lbl('#lsrc',sw('indianapolis'));
+look(sw('newspaper'),1800,900,1.15,2.2);
+
+/* ---------- E: law, phone, question ---------- */
+push(T.congress-.35,1200,4400,1.0);
+stamp('#stampLaw',sw('1918'));
+fly('#phone',sw('phone')-.5,{from:{x:0,y:600,rotate:-10,scale:.8},dur:.8});
+big('#ptime',sw('phone')-.1);
+look(sw('phone')-.6,1200,4430,1.0,1.4);
+pop('#yes',sw('yes'),{s:.3});pop('#no',sw('no'),{s:.3});
+tl.to('#yes',{backgroundColor:'#d8402e',color:'#fff',duration:.2},sw('yes'));tl.to('#no',{backgroundColor:'#2d5d7b',color:'#fff',duration:.2},sw('no'));
+tl.to({},{duration:.01},DUR);
+
+/* ---------- captions: 2-4 word chunks from the Whisper words ---------- */
+const KEY=new Set(['erased','300','sun','noon','trains','own','seven','telegraph','reset','four','marry','1918','train','yes','no']);
+const chunks=[];let cur=[];WORDS.forEach((w,i)=>{cur.push(w);const n=WORDS[i+1];const brk=/[.,?!]$/.test(w.w)||cur.length>=3||(n&&n.t0-w.t1>.25);if(brk||!n){chunks.push(cur);cur=[];}});
+const cap=$('#cap');
+chunks.forEach((c,i)=>{const box=document.createElement('div');box.style.cssText='position:absolute;left:0;right:0;top:0;opacity:0';
+  c.forEach(w=>{const s=document.createElement('span');s.textContent=w.w.replace(/[.,]$/,'');if(KEY.has(norm(w.w)))s.className='k';box.appendChild(s);
+    tl.fromTo(s,{opacity:0,y:18},{opacity:1,y:0,duration:.14,ease:'power2.out',immediateRender:false},w.t0);});
+  cap.appendChild(box);const end=(chunks[i+1]?chunks[i+1][0].t0:c[c.length-1].t1+.6);
+  tl.set(box,{opacity:1},c[0].t0);tl.set(box,{opacity:0},end);});
+
+/* ---------- controls ---------- */
+const q=new URLSearchParams(location.search),vo=$('#vo');let audioOn=false;
+function start(){tl.play(0);vo.currentTime=0;vo.play().then(()=>audioOn=true).catch(()=>{});}
+tl.eventCallback('onComplete',()=>start());
+gsap.ticker.add(()=>{if(!audioOn||tl.paused())return;if(Math.abs(vo.currentTime-tl.time())>.12)vo.currentTime=tl.time();});
+window.OPENER={W,H,DURATION:DUR,tl,ready:false,seek(t){tl.pause(t,false);applyCam();}};
+addEventListener('keydown',e=>{if(/^[rR]$/.test(e.key))start();if(e.code==='Space'){e.preventDefault();tl.paused()?tl.play():tl.pause();}});
+if(q.has('debug')){const d=$('#dbg');d.style.display='flex';const sc=$('#dScrub'),ck=$('#dClock');let drag=false;
+  gsap.ticker.add(()=>{if(!drag)sc.value=String(tl.time()/DUR*1000);ck.textContent=tl.time().toFixed(2)+'s';});
+  sc.addEventListener('pointerdown',()=>{drag=true;tl.pause();});addEventListener('pointerup',()=>drag=false);sc.addEventListener('input',()=>tl.time(sc.value/1000*DUR));$('#dPlay').onclick=()=>tl.paused()?tl.play():tl.pause();}
+Promise.all([document.fonts.ready,...[...document.images].map(i=>i.decode().catch(()=>{}))]).then(()=>{applyCam();window.OPENER.ready=true;if(q.has('clean'))return;
+  vo.play().then(()=>{audioOn=true;tl.play(0);}).catch(()=>{const go=()=>{removeEventListener('pointerdown',go);start();};addEventListener('pointerdown',go);});});
+</script>
+</body>
+</html>
