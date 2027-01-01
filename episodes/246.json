@@ -1,0 +1,10 @@
+{
+ "title": "What if Earth stopped spinning? (what-if hook test, Vox collage look)",
+ "note": "Voice-only test. Sources: en.wikipedia.org/wiki/Earth%27s_rotation (equator speed 1,040 mph), /Equatorial_bulge (equatorial diameter 27 mi greater), Esri ArcUser 'What would happen if Earth stopped spinning' (Fraczek: oceans to the poles, equatorial megacontinent)",
+ "scenes": [
+  {"vo": [{"text": "What would happen if Earth suddenly stopped spinning? Right now, the ground at the equator moves at over a thousand miles an hour."}]},
+  {"vo": [{"text": "Stop the planet, and everything not bolted down keeps going east at that speed. People, cars, even the oceans."}]},
+  {"vo": [{"text": "But the strangest part comes later. One day would last a whole year. Six months of sun, then six months of night."}]},
+  {"vo": [{"text": "The spin is also why Earth is twenty-seven miles wider at the equator. Without it, the oceans would drain toward the poles, and one giant continent would rise around the middle. Would you live on the day side or the night side? Comment day or night."}]}
+ ]
+}
