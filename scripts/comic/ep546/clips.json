@@ -1,0 +1,28 @@
+{
+ "clips": [
+  {
+   "name": "checkin",
+   "image_prompt": "2D hand-drawn anime style illustration, lonely highway motel at night, red and blue neon, wet asphalt, deep shadows, soft film grain, a driver's license card slid across a motel front desk by a hand in a beige sleeve, a 19-year-old young woman with a dark brown pixie cut, silver hoop earrings and a maroon motel blazer with a brass name badge behind the desk, neon light, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, lonely highway motel at night, red and blue neon, wet asphalt, deep shadows, soft film grain. the hand slides the ID card across the desk toward a 19-year-old young woman with a dark brown pixie cut, silver hoop earrings and a maroon motel blazer with a brass name badge, she looks down at it and freezes, the neon light flickers, camera slowly pushes in Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  },
+  {
+   "name": "walk",
+   "image_prompt": "2D hand-drawn anime style illustration, lonely highway motel at night, red and blue neon, wet asphalt, deep shadows, soft film grain, a woman with a dark brown pixie-cut wig, big black sunglasses and a beige trench coat seen from behind walking down an outdoor motel walkway toward a door marked 7, rain, night, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, lonely highway motel at night, red and blue neon, wet asphalt, deep shadows, soft film grain. a woman with a dark brown pixie-cut wig, big black sunglasses and a beige trench coat walks away from the camera toward door 7, her trench coat sways, rain falls through the neon light, camera still Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  },
+  {
+   "name": "phone",
+   "image_prompt": "2D hand-drawn anime style illustration, lonely highway motel at night, red and blue neon, wet asphalt, deep shadows, soft film grain, a 19-year-old young woman with a dark brown pixie cut, silver hoop earrings and a maroon motel blazer with a brass name badge holding an old beige desk phone receiver to her ear at a motel front desk at night, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, lonely highway motel at night, red and blue neon, wet asphalt, deep shadows, soft film grain. a 19-year-old young woman with a dark brown pixie cut, silver hoop earrings and a maroon motel blazer with a brass name badge presses the phone receiver to her ear, her eyes widen and her free hand grips the desk, red neon pulses behind her, camera slowly pushes in Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  }
+ ]
+}

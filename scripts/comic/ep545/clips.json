@@ -1,0 +1,29 @@
+{
+ "clips": [
+  {
+   "name": "bridge",
+   "image_prompt": "2D hand-drawn anime style illustration, quiet small town in early winter, old stone bridge over a river, golden sunset light, soft film grain, a 17-year-old boy with messy light-brown hair, a dark green parka, ink-stained fingers and a battered sketchbook leaning on an old stone bridge railing at sunset, sketchbook in his hands, river below, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, quiet small town in early winter, old stone bridge over a river, golden sunset light, soft film grain. a 17-year-old boy with messy light-brown hair, a dark green parka, ink-stained fingers and a battered sketchbook closes his sketchbook and straightens up, facing the camera, the river glitters, a few snowflakes drift, camera slowly pushes in Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  },
+  {
+   "name": "june",
+   "image_prompt": "2D hand-drawn anime style illustration, quiet small town in early winter, old stone bridge over a river, golden sunset light, soft film grain, an empty house with a SOLD sign in the front yard, drawn in pencil in an open sketchbook, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, quiet small town in early winter, old stone bridge over a river, golden sunset light, soft film grain. almost still, slow breathing Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61,
+   "still": true
+  },
+  {
+   "name": "letter",
+   "image_prompt": "2D hand-drawn anime style illustration, quiet small town in early winter, old stone bridge over a river, golden sunset light, soft film grain, a cream handwritten letter in a 17-year-old boy with messy light-brown hair, a dark green parka, ink-stained fingers and a battered sketchbook's ink-stained hands, a 17-year-old girl with a short black bob with bangs, a cream turtleneck, a mustard corduroy jacket and a red knit scarf beside him on the bridge, sunset, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, quiet small town in early winter, old stone bridge over a river, golden sunset light, soft film grain. a 17-year-old boy with messy light-brown hair, a dark green parka, ink-stained fingers and a battered sketchbook's hands start to tremble and the letter shakes, a 17-year-old girl with a short black bob with bangs, a cream turtleneck, a mustard corduroy jacket and a red knit scarf leans closer, wind lifts her red scarf, camera slowly pushes in Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  }
+ ]
+}

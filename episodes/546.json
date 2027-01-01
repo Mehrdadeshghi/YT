@@ -1,0 +1,312 @@
+{
+ "ep": 546,
+ "title": "ROOM SEVEN · Part 1",
+ "format": "mini-series",
+ "series": "ROOM SEVEN",
+ "channel": "ome",
+ "engine": "hyperframes",
+ "oneAsk": true,
+ "voice": "gemini",
+ "gemini_voice": "Kore",
+ "gemini_wpm": 145,
+ "speed": 1.0,
+ "mood": "calm",
+ "prog": 0,
+ "langs": [
+  "en",
+  "de",
+  "es",
+  "fr"
+ ],
+ "gemini_style": "tense young woman telling it fast and low, close to the mic, trying to stay calm and failing",
+ "hook": [],
+ "cta": {
+  "q": "Why are the police looking for Mara?"
+ },
+ "vo_open": [
+  {
+   "at": 0.15,
+   "text": "At two a.m., a woman checked into our motel. With my name. And my ID.",
+   "cap": "At 2 a.m., a woman checked into our motel. With *my name.* And *my ID.*",
+   "de": "Um zwei Uhr nachts checkte eine Frau in unser Motel ein. Mit meinem Namen. Und meinem Ausweis.",
+   "es": "A las dos de la madrugada, una mujer se registró en nuestro motel. Con mi nombre. Y mi identificación.",
+   "fr": "À deux heures du matin, une femme a pris une chambre dans notre motel. Avec mon nom. Et ma carte d'identité.",
+   "style": "low, fast, disbelief"
+  }
+ ],
+ "scenes": [
+  {
+   "dur": 1.0,
+   "beat": "stolen",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "My ID. The one that was stolen last week.",
+     "cap": "My ID. The one that was *stolen last week.*",
+     "de": "Mein Ausweis. Der, der letzte Woche gestohlen wurde.",
+     "es": "Mi identificación. La que me robaron la semana pasada.",
+     "fr": "Ma carte. Celle qu'on m'a volée la semaine dernière.",
+     "style": "quiet, cold"
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "stolen"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "key",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "Same haircut as me. Big black sunglasses. She took the key to room seven without a word.",
+     "cap": "Same *haircut* as me. Big black *sunglasses.* She took the key to *room seven* without a word.",
+     "de": "Die gleiche Frisur wie ich. Große schwarze Sonnenbrille. Sie nahm den Schlüssel für Zimmer sieben, ohne ein Wort.",
+     "es": "El mismo corte de pelo que yo. Grandes gafas de sol negras. Tomó la llave de la habitación siete sin decir nada.",
+     "fr": "La même coupe que moi. De grandes lunettes noires. Elle a pris la clé de la chambre sept sans un mot.",
+     "style": "tense, slower"
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "key"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "phone",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "Then the desk phone rang. Room seven. A whisper: Don't call the police, Mara. They're already looking for you.",
+     "cap": "Then the desk phone rang. *Room seven.* A whisper: \"Don't call the police, Mara. They're *already looking for you.*\"",
+     "de": "Dann klingelte das Telefon am Empfang. Zimmer sieben. Ein Flüstern: Ruf nicht die Polizei, Mara. Sie suchen schon nach dir.",
+     "es": "Entonces sonó el teléfono de la recepción. Habitación siete. Un susurro: No llames a la policía, Mara. Ya te están buscando.",
+     "fr": "Puis le téléphone de l'accueil a sonné. Chambre sept. Un murmure : N'appelle pas la police, Mara. Ils te cherchent déjà.",
+     "style": "fast, then the whisper slow and cold",
+     "cta": true
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "phone"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "id": "music",
+   "audio": "File:Ludwig van Beethoven - sonata no. 14 in c sharp minor 'moonlight', op. 27 no. 2 - i. adagio sostenuto.ogg",
+   "from": 0,
+   "len": 60,
+   "gain": 4.0
+  }
+ ],
+ "hf": {
+  "style": "doku",
+  "custom": "hf_real"
+ },
+ "hf_open": {
+  "tpl": "plain",
+  "name": "hook"
+ },
+ "comic": {
+  "dir": "scripts/comic/ep546",
+  "tag": "ROOM SEVEN · PART 1",
+  "title_until": "id",
+  "look": "raw",
+  "next": "PART 2",
+  "next_at": "you+1.3",
+  "events": {
+   "motel": [
+    0,
+    "motel"
+   ],
+   "name": [
+    0,
+    "name"
+   ],
+   "id": [
+    0,
+    "id"
+   ],
+   "stolen": [
+    1,
+    "stolen"
+   ],
+   "week": [
+    1,
+    "week"
+   ],
+   "haircut": [
+    2,
+    "haircut"
+   ],
+   "sunglasses": [
+    2,
+    "sunglasses"
+   ],
+   "key": [
+    2,
+    "key"
+   ],
+   "rang": [
+    3,
+    "rang"
+   ],
+   "whisper": [
+    3,
+    "whisper"
+   ],
+   "police": [
+    3,
+    "police"
+   ],
+   "you": [
+    3,
+    "you"
+   ]
+  },
+  "shots": [
+   {
+    "from": 0,
+    "to": "haircut-0.2",
+    "zoom": [
+     1.0,
+     1.15
+    ],
+    "focus": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.5,
+      0.46
+     ]
+    ],
+    "fx": {
+     "flicker": true,
+     "sign": {
+      "at": "id",
+      "style": "ticket",
+      "txt": "MARA COLE",
+      "sub": "DRIVER LICENSE",
+      "y": 1300
+     },
+     "sting": "stolen"
+    },
+    "vid": "clips/checkin.webm",
+    "rate": 0.5
+   },
+   {
+    "from": "haircut-0.2",
+    "to": "rang-0.2",
+    "zoom": [
+     1.0,
+     1.12
+    ],
+    "focus": [
+     [
+      0.5,
+      0.45
+     ],
+     [
+      0.55,
+      0.42
+     ]
+    ],
+    "fx": {
+     "rain": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "sting": "key"
+    },
+    "vid": "clips/walk.webm",
+    "rate": 0.5
+   },
+   {
+    "from": "rang-0.2",
+    "to": "end",
+    "zoom": [
+     1.0,
+     1.18
+    ],
+    "focus": [
+     [
+      0.5,
+      0.42
+     ],
+     [
+      0.5,
+      0.4
+     ]
+    ],
+    "fx": {
+     "call": {
+      "at": "rang",
+      "name": "ROOM 7"
+     },
+     "heartbeat": true,
+     "sting": "you"
+    },
+    "vid": "clips/phone.webm",
+    "rate": 0.5
+   }
+  ],
+  "cues": [
+   [
+    "motel",
+    0,
+    "thump",
+    0.5
+   ],
+   [
+    "id",
+    0,
+    "hit",
+    0.7
+   ],
+   [
+    "stolen",
+    0,
+    "glitch",
+    0.5
+   ],
+   [
+    "sunglasses",
+    0,
+    "whoosh",
+    0.5
+   ],
+   [
+    "key",
+    0,
+    "ding",
+    0.5
+   ],
+   [
+    "rang",
+    0,
+    "riser",
+    0.5
+   ],
+   [
+    "whisper",
+    0,
+    "hit",
+    0.5
+   ],
+   [
+    "you",
+    0,
+    "boom",
+    0.9
+   ]
+  ]
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "clips": [
+  {
+   "name": "launch",
+   "image_prompt": "2D hand-drawn anime style illustration, small seaside town, windy golden evening, long wooden pier, vivid warm colours, soft film grain, a red kite with a logbook tied to its tail rising through a hole in a wooden roof, a 15-year-old boy with short black hair, round silver glasses, an orange windbreaker and a red backpack below in seawater, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, small seaside town, windy golden evening, long wooden pier, vivid warm colours, soft film grain. a 15-year-old boy with short black hair, round silver glasses, an orange windbreaker and a red backpack lets the string run through his hands and the red kite rises up through the hole in the roof into the golden sky, water ripples, camera tilts up Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  },
+  {
+   "name": "caught",
+   "image_prompt": "2D hand-drawn anime style illustration, small seaside town, windy golden evening, long wooden pier, vivid warm colours, soft film grain, a tall thin man in a long grey coat, a grey flat cap and black leather gloves running along a long wooden pier toward blue police lights at dusk, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, small seaside town, windy golden evening, long wooden pier, vivid warm colours, soft film grain. a tall thin man in a long grey coat, a grey flat cap and black leather gloves runs toward the camera along the pier, his grey coat flapping, blue police lights flash across the planks, camera still Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  },
+  {
+   "name": "home",
+   "image_prompt": "2D hand-drawn anime style illustration, small seaside town, windy golden evening, long wooden pier, vivid warm colours, soft film grain, an old man with a white beard, a navy fisherman's sweater and a captain's cap hugging a 15-year-old boy with short black hair, round silver glasses, an orange windbreaker and a red backpack in a warm lamplit doorway at night, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, small seaside town, windy golden evening, long wooden pier, vivid warm colours, soft film grain. an old man with a white beard, a navy fisherman's sweater and a captain's cap pulls a 15-year-old boy with short black hair, round silver glasses, an orange windbreaker and a red backpack into a tight hug in the doorway, warm light spills out, a few leaves blow past, camera slowly pushes in Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  },
+  {
+   "name": "blue",
+   "image_prompt": "2D hand-drawn anime style illustration, small seaside town, windy golden evening, long wooden pier, vivid warm colours, soft film grain, a blue kite with a folded map tied to its string lying on dark grass in a backyard at night, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, small seaside town, windy golden evening, long wooden pier, vivid warm colours, soft film grain. the blue kite settles on the grass, its string twitches in the wind and the folded map flutters open, moonlight, camera slowly pushes in Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  }
+ ]
+}

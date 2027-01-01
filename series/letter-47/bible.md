@@ -20,3 +20,4 @@ by name. Someone is writing her into a love story that was never hers, and she h
 
 **Published parts:**
 - #542 Part 1: 46 love letters under Rosa's new bedroom floor, all to "the girl in the yellow house", signed E.; the boy across the street sees her at the window and pulls his curtain shut; that night a 47th letter drops through her mailbox — with her name on it. ?: Who knows Rosa's name?
+- #545 Part 2: letter 47 said only "The bridge. At sunset."; Eli, the boy from across the street, was there: he wrote the 46 for a girl called June, who moved away last summer without a word; then he saw letter 47 and went pale: "I didn't write this. That's her handwriting." ?: Why is June writing to Rosa?

@@ -1,0 +1,290 @@
+{
+ "ep": 545,
+ "title": "LETTER 47 · Part 2",
+ "format": "mini-series",
+ "series": "LETTER 47",
+ "channel": "ome",
+ "engine": "hyperframes",
+ "oneAsk": true,
+ "voice": "gemini",
+ "gemini_voice": "Leda",
+ "gemini_wpm": 145,
+ "speed": 1.0,
+ "mood": "calm",
+ "prog": 0,
+ "langs": [
+  "en",
+  "de",
+  "es",
+  "fr"
+ ],
+ "gemini_style": "warm, nervous teenage girl telling it fast and soft, close to the mic, half smiling and half scared",
+ "hook": [],
+ "cta": {
+  "q": "Why is June writing to Rosa?"
+ },
+ "vo_open": [
+  {
+   "at": 0.15,
+   "text": "Letter forty-seven said only: The bridge. At sunset.",
+   "cap": "Letter 47 said only: *The bridge.* At *sunset.*",
+   "de": "In Brief siebenundvierzig stand nur: Die Brücke. Bei Sonnenuntergang.",
+   "es": "La carta cuarenta y siete solo decía: El puente. Al atardecer.",
+   "fr": "La lettre quarante-sept disait seulement : Le pont. Au coucher du soleil.",
+   "style": "breathless whisper, fast"
+  }
+ ],
+ "scenes": [
+  {
+   "dur": 1.0,
+   "beat": "eli",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "He was there. The boy from across the street. Eli. He wrote the letters for a girl called June.",
+     "cap": "He was there. The boy from across the street. *Eli.* He wrote the letters for a girl called *June.*",
+     "de": "Er war da. Der Junge von gegenüber. Eli. Er hat die Briefe für ein Mädchen namens June geschrieben.",
+     "es": "Él estaba allí. El chico de enfrente. Eli. Escribió las cartas para una chica llamada June.",
+     "fr": "Il était là. Le garçon d'en face. Eli. Il avait écrit les lettres pour une fille appelée June.",
+     "style": "soft, heart racing, a little smile on 'Eli'"
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "eli"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "gone",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "She moved away last summer. Without a single word.",
+     "cap": "She moved away *last summer.* Without a *single word.*",
+     "de": "Sie ist letzten Sommer weggezogen. Ohne ein einziges Wort.",
+     "es": "Ella se mudó el verano pasado. Sin decir ni una palabra.",
+     "fr": "Elle a déménagé l'été dernier. Sans un seul mot.",
+     "style": "slower, sad"
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "gone"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "pale",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "Then he saw my letter and went pale. I didn't write this. That's her handwriting.",
+     "cap": "Then he saw my letter and went *pale.* \"I *didn't* write this. That's *her handwriting.*\"",
+     "de": "Dann sah er meinen Brief und wurde blass. Den hab ich nicht geschrieben. Das ist ihre Handschrift.",
+     "es": "Entonces vio mi carta y se puso pálido. Yo no escribí esto. Es su letra.",
+     "fr": "Puis il a vu ma lettre et il a pâli. Je n'ai pas écrit ça. C'est son écriture.",
+     "style": "hushed, the last words almost breathless",
+     "cta": true
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "pale"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "id": "music",
+   "audio": "File:Chopin - Nocturne-op-55-no-1.ogg",
+   "from": 40,
+   "len": 60,
+   "gain": 4.0
+  }
+ ],
+ "hf": {
+  "style": "doku",
+  "custom": "hf_real"
+ },
+ "hf_open": {
+  "tpl": "plain",
+  "name": "hook"
+ },
+ "comic": {
+  "dir": "scripts/comic/ep545",
+  "tag": "LETTER 47 · PART 2",
+  "title_until": "sunset",
+  "look": "raw",
+  "next": "PART 3",
+  "next_at": "handwriting+1.3",
+  "events": {
+   "bridge": [
+    0,
+    "bridge"
+   ],
+   "sunset": [
+    0,
+    "sunset"
+   ],
+   "there": [
+    1,
+    "there"
+   ],
+   "eli": [
+    1,
+    "eli"
+   ],
+   "june": [
+    1,
+    "june"
+   ],
+   "moved": [
+    2,
+    "moved"
+   ],
+   "summer": [
+    2,
+    "summer"
+   ],
+   "word": [
+    2,
+    "word"
+   ],
+   "saw": [
+    3,
+    "saw"
+   ],
+   "pale": [
+    3,
+    "pale"
+   ],
+   "handwriting": [
+    3,
+    "handwriting"
+   ]
+  },
+  "shots": [
+   {
+    "from": 0,
+    "to": "moved-0.2",
+    "zoom": [
+     1.0,
+     1.15
+    ],
+    "focus": [
+     [
+      0.5,
+      0.42
+     ],
+     [
+      0.5,
+      0.4
+     ]
+    ],
+    "fx": {
+     "glow": [
+      0.5,
+      0.3,
+      170,
+      "#ffc27a"
+     ],
+     "sting": "eli"
+    },
+    "vid": "clips/bridge.webm",
+    "rate": 0.5
+   },
+   {
+    "from": "moved-0.2",
+    "to": "saw-0.2",
+    "zoom": [
+     1.0,
+     1.12
+    ],
+    "focus": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.5,
+      0.46
+     ]
+    ],
+    "fx": {
+     "heartbeat": true
+    },
+    "img": "june.jpg"
+   },
+   {
+    "from": "saw-0.2",
+    "to": "end",
+    "zoom": [
+     1.0,
+     1.18
+    ],
+    "focus": [
+     [
+      0.5,
+      0.48
+     ],
+     [
+      0.5,
+      0.45
+     ]
+    ],
+    "fx": {
+     "note": {
+      "at": "pale",
+      "lines": [
+       "ROSA —",
+       "THE BRIDGE. SUNSET.",
+       "— J."
+      ]
+     },
+     "sting": "handwriting"
+    },
+    "vid": "clips/letter.webm",
+    "rate": 0.5
+   }
+  ],
+  "cues": [
+   [
+    "bridge",
+    0,
+    "paper",
+    0.6
+   ],
+   [
+    "sunset",
+    0,
+    "hit",
+    0.5
+   ],
+   [
+    "eli",
+    0,
+    "riser",
+    0.4
+   ],
+   [
+    "word",
+    0,
+    "thump",
+    0.5
+   ],
+   [
+    "pale",
+    0,
+    "hit",
+    0.7
+   ],
+   [
+    "handwriting",
+    0,
+    "boom",
+    0.9
+   ]
+  ]
+ }
+}
