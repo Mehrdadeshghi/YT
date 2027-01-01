@@ -1,0 +1,10 @@
+{
+ "title": "Test: the Sunday America's railroads reset time (vox/drawing/bang-motion test)",
+ "note": "Voice-only test episode for the Vox explainer + code drawing + Bang Motion test. Sources: en.wikipedia.org/wiki/Standard_time, /Time_in_the_United_States, /Railway_time",
+ "scenes": [
+  {"vo": [{"text": "One Sunday in eighteen eighty-three, America's railroads erased more than three hundred local times. Before that, every town set its clocks by the sun. Noon in Chicago was not noon in Pittsburgh."}]},
+  {"vo": [{"text": "To see why that became a problem, you have to look at the trains. Each railroad ran on its own clock. The Northern Pacific alone crossed seven time zones."}]},
+  {"vo": [{"text": "So the railroads fixed it themselves. On November eighteenth, at noon, a telegraph signal from Pittsburgh reset their clocks. Four time zones replaced the chaos. Not everyone agreed. A newspaper in Indianapolis complained that people would have to marry by railroad time."}]},
+  {"vo": [{"text": "Congress made it law only in nineteen eighteen. The time on your phone began as a train schedule. Should America stop changing its clocks? Comment yes or no."}]}
+ ]
+}
