@@ -1,0 +1,318 @@
+{
+ "ep": 550,
+ "title": "BROKEN SKY · Part 1",
+ "format": "mini-series",
+ "series": "BROKEN SKY",
+ "channel": "ome",
+ "engine": "hyperframes",
+ "oneAsk": true,
+ "voice": "gemini",
+ "gemini_voice": "Aoede",
+ "gemini_wpm": 145,
+ "speed": 1.0,
+ "mood": "calm",
+ "prog": 0,
+ "langs": [
+  "en",
+  "de",
+  "es",
+  "fr"
+ ],
+ "gemini_style": "curious, breathless teenage girl telling it fast and low, close to the mic, wonder turning into unease",
+ "hook": [],
+ "cta": {
+  "q": "Why can only Nika see the hole in the sky?"
+ },
+ "vo_open": [
+  {
+   "at": 0.15,
+   "text": "This morning, a piece of the sky fell into our backyard.",
+   "cap": "This morning, a *piece of the sky* fell into our backyard.",
+   "de": "Heute Morgen fiel ein Stück vom Himmel in unseren Garten.",
+   "es": "Esta mañana, un trozo del cielo cayó en nuestro jardín.",
+   "fr": "Ce matin, un morceau du ciel est tombé dans notre jardin.",
+   "style": "breathless, fast, disbelief"
+  }
+ ],
+ "scenes": [
+  {
+   "dur": 1.0,
+   "beat": "tile",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "A blue tile. Still warm. With half a cloud painted on it.",
+     "cap": "A *blue tile.* Still *warm.* With half a *cloud* painted on it.",
+     "de": "Eine blaue Kachel. Noch warm. Mit einer halben Wolke darauf gemalt.",
+     "es": "Una baldosa azul. Todavía caliente. Con media nube pintada.",
+     "fr": "Une tuile bleue. Encore chaude. Avec un demi-nuage peint dessus.",
+     "style": "quiet wonder"
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "tile"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "hole",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "I looked up. A black hole in the sky. And through it, stars. In broad daylight.",
+     "cap": "I looked up. A *black hole* in the sky. And through it, *stars.* In broad *daylight.*",
+     "de": "Ich sah nach oben. Ein schwarzes Loch im Himmel. Und dahinter Sterne. Am helllichten Tag.",
+     "es": "Miré hacia arriba. Un agujero negro en el cielo. Y a través de él, estrellas. A plena luz del día.",
+     "fr": "J'ai levé les yeux. Un trou noir dans le ciel. Et à travers, des étoiles. En plein jour.",
+     "style": "slower, awe"
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "hole"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "stamp",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "Stamped on the back: Habitat Ark. Do not remove. And my neighbors just kept mowing their lawns.",
+     "cap": "Stamped on the back: *HABITAT ARK. DO NOT REMOVE.* And my neighbors just kept *mowing their lawns.*",
+     "de": "Auf der Rückseite gestempelt: Habitat Arche. Nicht entfernen. Und meine Nachbarn mähten einfach weiter ihren Rasen.",
+     "es": "En el reverso, un sello: Hábitat Arca. No retirar. Y mis vecinos seguían cortando el césped.",
+     "fr": "Tamponné au dos : Habitat Arche. Ne pas retirer. Et mes voisins continuaient de tondre leur pelouse.",
+     "style": "reading the stamp flat, then an uneasy whisper",
+     "cta": true
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "stamp"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "id": "music",
+   "audio": "File:Antonin Dvorak - symphony no. 9 in e minor 'from the new world', op. 95 - ii. largo.ogg",
+   "from": 0,
+   "len": 60,
+   "gain": 4.0
+  }
+ ],
+ "hf": {
+  "style": "doku",
+  "custom": "hf_real"
+ },
+ "hf_open": {
+  "tpl": "plain",
+  "name": "hook"
+ },
+ "comic": {
+  "dir": "scripts/comic/ep550",
+  "tag": "BROKEN SKY · PART 1",
+  "title_until": "backyard",
+  "look": "raw",
+  "next": "PART 2",
+  "next_at": "lawns+1.3",
+  "events": {
+   "sky": [
+    0,
+    "sky"
+   ],
+   "backyard": [
+    0,
+    "backyard"
+   ],
+   "tile": [
+    1,
+    "tile"
+   ],
+   "warm": [
+    1,
+    "warm"
+   ],
+   "cloud": [
+    1,
+    "cloud"
+   ],
+   "looked": [
+    2,
+    "looked"
+   ],
+   "hole": [
+    2,
+    "hole"
+   ],
+   "stars": [
+    2,
+    "stars"
+   ],
+   "daylight": [
+    2,
+    "daylight"
+   ],
+   "stamped": [
+    3,
+    "stamped"
+   ],
+   "remove": [
+    3,
+    "remove"
+   ],
+   "neighbors": [
+    3,
+    "neighbors"
+   ],
+   "lawns": [
+    3,
+    "lawns"
+   ]
+  },
+  "shots": [
+   {
+    "from": 0,
+    "to": "looked-0.2",
+    "zoom": [
+     1.0,
+     1.15
+    ],
+    "focus": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.5,
+      0.46
+     ]
+    ],
+    "fx": {
+     "glow": [
+      0.5,
+      0.55,
+      160,
+      "#8fd3ff"
+     ],
+     "sting": "tile"
+    },
+    "vid": "clips/tile.webm",
+    "rate": 0.5
+   },
+   {
+    "from": "looked-0.2",
+    "to": "stamped-0.2",
+    "zoom": [
+     1.0,
+     1.16
+    ],
+    "focus": [
+     [
+      0.5,
+      0.38
+     ],
+     [
+      0.5,
+      0.32
+     ]
+    ],
+    "fx": {
+     "glitch": "hole",
+     "sting": "stars"
+    },
+    "vid": "clips/hole.webm",
+    "rate": 0.5
+   },
+   {
+    "from": "stamped-0.2",
+    "to": "end",
+    "zoom": [
+     1.0,
+     1.18
+    ],
+    "focus": [
+     [
+      0.5,
+      0.45
+     ],
+     [
+      0.5,
+      0.42
+     ]
+    ],
+    "fx": {
+     "sign": {
+      "at": "stamped",
+      "style": "ticket",
+      "txt": "HABITAT ARK",
+      "sub": "SECTOR 4 · DO NOT REMOVE",
+      "y": 1300
+     },
+     "heartbeat": true,
+     "sting": "lawns"
+    },
+    "vid": "clips/stamp.webm",
+    "rate": 0.5
+   }
+  ],
+  "cues": [
+   [
+    "sky",
+    0,
+    "whoosh",
+    0.6
+   ],
+   [
+    "backyard",
+    0,
+    "thump",
+    0.7
+   ],
+   [
+    "tile",
+    0,
+    "hit",
+    0.6
+   ],
+   [
+    "looked",
+    0,
+    "riser",
+    0.4
+   ],
+   [
+    "hole",
+    0,
+    "glitch",
+    0.7
+   ],
+   [
+    "stars",
+    0,
+    "hit",
+    0.6
+   ],
+   [
+    "stamped",
+    0,
+    "stamp",
+    0.7
+   ],
+   [
+    "neighbors",
+    0,
+    "riser",
+    0.4
+   ],
+   [
+    "lawns",
+    0,
+    "boom",
+    0.9
+   ]
+  ]
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "clips": [
+  {
+   "name": "envelope",
+   "image_prompt": "2D hand-drawn anime style illustration, quiet small town in early winter, yellow wooden house, soft snow, warm window light, soft film grain, a blue airmail envelope in a 17-year-old girl with a short black bob with bangs, a cream turtleneck, a mustard corduroy jacket and a red knit scarf's hands at a window seat, snowy morning light, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, quiet small town in early winter, yellow wooden house, soft snow, warm window light, soft film grain. a 17-year-old girl with a short black bob with bangs, a cream turtleneck, a mustard corduroy jacket and a red knit scarf tears the envelope open and unfolds the letter inside, snowflakes drift past the window, camera slowly pushes in Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  },
+  {
+   "name": "june",
+   "image_prompt": "2D hand-drawn anime style illustration, quiet small town in early winter, yellow wooden house, soft snow, warm window light, soft film grain, an old instant photo of a 17-year-old girl with a long blonde braid and a blue raincoat lying on a handwritten letter, warm lamp light, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, quiet small town in early winter, yellow wooden house, soft snow, warm window light, soft film grain. almost still, slow breathing Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61,
+   "still": true
+  },
+  {
+   "name": "gate",
+   "image_prompt": "2D hand-drawn anime style illustration, quiet small town in early winter, yellow wooden house, soft snow, warm window light, soft film grain, a 17-year-old boy with messy light-brown hair, a dark green parka, ink-stained fingers and a battered sketchbook standing at a snowy garden gate in front of a yellow house, sketchbook under his arm, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, quiet small town in early winter, yellow wooden house, soft snow, warm window light, soft film grain. a 17-year-old boy with messy light-brown hair, a dark green parka, ink-stained fingers and a battered sketchbook lets go of the gate and steps backward, his shoulders drop, snow falls harder, camera slowly pushes in Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  }
+ ]
+}

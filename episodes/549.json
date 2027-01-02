@@ -1,0 +1,368 @@
+{
+ "ep": 549,
+ "title": "ROOM SEVEN · Part 2",
+ "format": "mini-series",
+ "series": "ROOM SEVEN",
+ "channel": "ome",
+ "engine": "hyperframes",
+ "oneAsk": true,
+ "voice": "gemini",
+ "gemini_voice": "Kore",
+ "gemini_wpm": 145,
+ "speed": 1.0,
+ "mood": "calm",
+ "prog": 0,
+ "langs": [
+  "en",
+  "de",
+  "es",
+  "fr"
+ ],
+ "gemini_style": "tense young woman telling it fast and low, close to the mic, panic rising, breath catching at the end",
+ "hook": [],
+ "cta": {
+  "q": "How can Mara prove it wasn't her?"
+ },
+ "vo_open": [
+  {
+   "at": 0.15,
+   "text": "The lobby TV told me why. A jewelry store, robbed tonight. The thief? Me.",
+   "cap": "The lobby TV told me why. A *jewelry store,* robbed tonight. The thief? *Me.*",
+   "de": "Der Fernseher in der Lobby sagte mir, warum. Ein Juweliergeschäft, heute Nacht ausgeraubt. Die Diebin? Ich.",
+   "es": "La tele del vestíbulo me dijo por qué. Una joyería, robada esta noche. ¿La ladrona? Yo.",
+   "fr": "La télé du hall m'a dit pourquoi. Une bijouterie, braquée cette nuit. La voleuse ? Moi.",
+   "style": "low, fast, then the last word flat with shock"
+  }
+ ],
+ "scenes": [
+  {
+   "dur": 1.0,
+   "beat": "photo",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "My haircut. My sunglasses. And my name under the photo.",
+     "cap": "My *haircut.* My *sunglasses.* And *my name* under the photo.",
+     "de": "Meine Frisur. Meine Sonnenbrille. Und mein Name unter dem Foto.",
+     "es": "Mi corte de pelo. Mis gafas de sol. Y mi nombre bajo la foto.",
+     "fr": "Ma coupe. Mes lunettes de soleil. Et mon nom sous la photo.",
+     "style": "cold, quiet"
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "photo"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "room",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "I ran to room seven. Empty. The window wide open.",
+     "cap": "I ran to *room seven.* Empty. The window *wide open.*",
+     "de": "Ich rannte zu Zimmer sieben. Leer. Das Fenster sperrangelweit offen.",
+     "es": "Corrí a la habitación siete. Vacía. La ventana abierta de par en par.",
+     "fr": "J'ai couru à la chambre sept. Vide. La fenêtre grande ouverte.",
+     "style": "fast, out of breath"
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "room"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "pillow",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "On the pillow, my stolen wallet. And an empty ring box.",
+     "cap": "On the pillow, my *stolen wallet.* And an *empty ring box.*",
+     "de": "Auf dem Kissen: mein gestohlenes Portemonnaie. Und eine leere Ringschachtel.",
+     "es": "Sobre la almohada, mi cartera robada. Y una caja de anillo vacía.",
+     "fr": "Sur l'oreiller, mon portefeuille volé. Et un écrin à bague vide.",
+     "style": "slow, horrified"
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "pillow"
+   }
+  },
+  {
+   "dur": 1.0,
+   "beat": "lights",
+   "vo": [
+    {
+     "at": 0.15,
+     "text": "Then blue lights swept across the parking lot.",
+     "cap": "Then *blue lights* swept across the parking lot.",
+     "de": "Dann fegte blaues Licht über den Parkplatz.",
+     "es": "Entonces unas luces azules barrieron el aparcamiento.",
+     "fr": "Puis des lumières bleues ont balayé le parking.",
+     "style": "whisper, breath catching",
+     "cta": true
+    }
+   ],
+   "hf": {
+    "tpl": "plain",
+    "name": "lights"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "id": "music",
+   "audio": "File:Ludwig van Beethoven - sonata no. 14 in c sharp minor 'moonlight', op. 27 no. 2 - i. adagio sostenuto.ogg",
+   "from": 40,
+   "len": 60,
+   "gain": 4.0
+  }
+ ],
+ "hf": {
+  "style": "doku",
+  "custom": "hf_real"
+ },
+ "hf_open": {
+  "tpl": "plain",
+  "name": "hook"
+ },
+ "comic": {
+  "dir": "scripts/comic/ep549",
+  "tag": "ROOM SEVEN · PART 2",
+  "title_until": "me",
+  "look": "raw",
+  "next": "PART 3",
+  "next_at": "lot+1.3",
+  "events": {
+   "tv": [
+    0,
+    "tv"
+   ],
+   "robbed": [
+    0,
+    "robbed"
+   ],
+   "me": [
+    0,
+    "me"
+   ],
+   "haircut": [
+    1,
+    "haircut"
+   ],
+   "name": [
+    1,
+    "name"
+   ],
+   "photo": [
+    1,
+    "photo"
+   ],
+   "ran": [
+    2,
+    "ran"
+   ],
+   "empty": [
+    2,
+    "empty"
+   ],
+   "window": [
+    2,
+    "window"
+   ],
+   "pillow": [
+    3,
+    "pillow"
+   ],
+   "wallet": [
+    3,
+    "wallet"
+   ],
+   "box": [
+    3,
+    "box"
+   ],
+   "blue": [
+    4,
+    "blue"
+   ],
+   "lot": [
+    4,
+    "lot"
+   ]
+  },
+  "shots": [
+   {
+    "from": 0,
+    "to": "ran-0.2",
+    "zoom": [
+     1.0,
+     1.15
+    ],
+    "focus": [
+     [
+      0.5,
+      0.45
+     ],
+     [
+      0.5,
+      0.42
+     ]
+    ],
+    "fx": {
+     "flicker": true,
+     "sign": {
+      "at": "robbed",
+      "txt": "ROBBERY ON MAIN ST",
+      "sub": "SUSPECT: MARA COLE",
+      "y": 1350
+     },
+     "glitch": "me"
+    },
+    "vid": "clips/tv.webm",
+    "rate": 0.5
+   },
+   {
+    "from": "ran-0.2",
+    "to": "pillow-0.2",
+    "zoom": [
+     1.0,
+     1.12
+    ],
+    "focus": [
+     [
+      0.5,
+      0.45
+     ],
+     [
+      0.5,
+      0.42
+     ]
+    ],
+    "fx": {
+     "rain": [
+      0.3,
+      0.1,
+      0.7,
+      0.6
+     ],
+     "sting": "window"
+    },
+    "vid": "clips/room.webm",
+    "rate": 0.5
+   },
+   {
+    "from": "pillow-0.2",
+    "to": "blue-0.2",
+    "zoom": [
+     1.0,
+     1.14
+    ],
+    "focus": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.5,
+      0.47
+     ]
+    ],
+    "fx": {
+     "heartbeat": true,
+     "sting": "box"
+    },
+    "img": "pillow.jpg"
+   },
+   {
+    "from": "blue-0.2",
+    "to": "end",
+    "zoom": [
+     1.0,
+     1.18
+    ],
+    "focus": [
+     [
+      0.5,
+      0.42
+     ],
+     [
+      0.5,
+      0.4
+     ]
+    ],
+    "fx": {
+     "glow": [
+      0.5,
+      0.35,
+      180,
+      "#3d7bff"
+     ],
+     "flicker": true
+    },
+    "vid": "clips/lights.webm",
+    "rate": 0.5
+   }
+  ],
+  "cues": [
+   [
+    "tv",
+    0,
+    "thump",
+    0.5
+   ],
+   [
+    "robbed",
+    0,
+    "hit",
+    0.6
+   ],
+   [
+    "me",
+    0,
+    "glitch",
+    0.7
+   ],
+   [
+    "name",
+    0,
+    "hit",
+    0.6
+   ],
+   [
+    "ran",
+    0,
+    "whoosh",
+    0.6
+   ],
+   [
+    "window",
+    0,
+    "thump",
+    0.5
+   ],
+   [
+    "box",
+    0,
+    "hit",
+    0.7
+   ],
+   [
+    "blue",
+    0,
+    "riser",
+    0.5
+   ],
+   [
+    "lot",
+    0,
+    "boom",
+    0.9
+   ]
+  ]
+ }
+}

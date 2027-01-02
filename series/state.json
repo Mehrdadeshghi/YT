@@ -1,5 +1,5 @@
 {
- "next_ep": 548,
+ "next_ep": 551,
  "genres_done": [
   "sci-fi thriller (SENT TOMORROW, #229-#233)",
   "horror (LAST STOP, #234-#238)",
@@ -10,29 +10,30 @@
   "sci-fi (SECOND MOON, #517-#528)",
   "comedy-mystery (NINE LIVES, #518-#532)",
   "horror (SAME VOICE, #527-#539)",
-  "mystery (DUE DATE, #531-#543)"
+  "mystery (DUE DATE, #531-#543)",
+  "adventure (KITE MAP, #535-#547)"
  ],
  "slots": [
   {
    "current": "letter-47",
    "series": "LETTER 47",
    "genre": "love story",
-   "part": 2,
-   "last_ep": 545
+   "part": 3,
+   "last_ep": 548
   },
   {
    "current": "room-seven",
    "series": "ROOM SEVEN",
    "genre": "thriller",
-   "part": 1,
-   "last_ep": 546
+   "part": 2,
+   "last_ep": 549
   },
   {
-   "current": "kite-map",
-   "series": "KITE MAP",
-   "genre": "adventure",
-   "part": 5,
-   "last_ep": 547
+   "current": "broken-sky",
+   "series": "BROKEN SKY",
+   "genre": "sci-fi",
+   "part": 1,
+   "last_ep": 550
   }
  ]
 }

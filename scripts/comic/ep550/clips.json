@@ -1,0 +1,28 @@
+{
+ "clips": [
+  {
+   "name": "tile",
+   "image_prompt": "2D hand-drawn anime style illustration, sunny desert suburb, pastel houses, bright blue sky, cinematic lighting, soft film grain, a glowing blue hexagon tile in the grass of a sunny backyard, a 16-year-old girl with long dark curly hair in a high ponytail, round glasses and a bright yellow windbreaker kneeling beside it, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, sunny desert suburb, pastel houses, bright blue sky, cinematic lighting, soft film grain. a 16-year-old girl with long dark curly hair in a high ponytail, round glasses and a bright yellow windbreaker kneels down and lifts the glowing tile with both hands, steam rises from the grass, camera slowly pushes in Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  },
+  {
+   "name": "hole",
+   "image_prompt": "2D hand-drawn anime style illustration, sunny desert suburb, pastel houses, bright blue sky, cinematic lighting, soft film grain, a black hexagon hole in a bright blue daytime sky, stars inside it, suburban rooftops below, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, sunny desert suburb, pastel houses, bright blue sky, cinematic lighting, soft film grain. the edges of the hole flicker and spark, tiny blue pieces of sky crumble away, clouds drift past, camera slowly tilts up Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  },
+  {
+   "name": "stamp",
+   "image_prompt": "2D hand-drawn anime style illustration, sunny desert suburb, pastel houses, bright blue sky, cinematic lighting, soft film grain, a 16-year-old girl with long dark curly hair in a high ponytail, round glasses and a bright yellow windbreaker holding a blue hexagon tile in a sunny backyard, a lawn mower in the yard behind the fence, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, sunny desert suburb, pastel houses, bright blue sky, cinematic lighting, soft film grain. a 16-year-old girl with long dark curly hair in a high ponytail, round glasses and a bright yellow windbreaker turns the tile over in her hands and stares at it, behind the fence the lawn mower rolls on by itself, camera slowly pushes in Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  }
+ ]
+}

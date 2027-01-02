@@ -1,0 +1,252 @@
+{
+ "ep": 548,
+ "series": "LETTER 47",
+ "slug": "letter-47",
+ "part": 3,
+ "parts": 5,
+ "genre": "love story",
+ "voice": "Leda",
+ "voice_style": "warm, nervous teenage girl telling it fast and soft, close to the mic, moved, then heartbroken at the end",
+ "wpm": 145,
+ "music": "File:Chopin - Nocturne-op-55-no-1.ogg",
+ "music_from": 80,
+ "music_gain": 4.0,
+ "music_credit": "Frédéric Chopin, Nocturne Op. 55 No. 1 (public domain recording)",
+ "style": "2D hand-drawn anime style illustration, quiet small town in early winter, yellow wooden house, soft snow, warm window light, soft film grain",
+ "chars": {
+  "rosa": "a 17-year-old girl with a short black bob with bangs, a cream turtleneck, a mustard corduroy jacket and a red knit scarf",
+  "eli": "a 17-year-old boy with messy light-brown hair, a dark green parka, ink-stained fingers and a battered sketchbook",
+  "june": "a 17-year-old girl with a long blonde braid and a blue raincoat"
+ },
+ "title": "The girl he loved wrote me one line: Answer him 💌 (Part 3)",
+ "alt": "LETTER 47 · Part 3: June's answer #shorts",
+ "title_de": "Das Mädchen, das er liebte, schrieb mir nur: Antworte ihm 💌 (Teil 3)",
+ "title_es": "La chica que él amaba me escribió: Respóndele 💌 (Parte 3)",
+ "title_fr": "La fille qu'il aimait m'a écrit : Réponds-lui 💌 (Partie 3)",
+ "desc": "Why is June writing to Rosa? Rosa wrote back to June, and her answer came two days later: she read all forty-six letters and hid them under the floor. She never felt the same. He deserves someone who answers. Answer him, Rosa. Then Rosa looked up: Eli was at her gate, staring at June's letter in her hand. And he walked away.",
+ "q": "Will Eli ever trust Rosa again?",
+ "pin": "Will Eli ever trust Rosa again? 💌 Part 4 tomorrow.",
+ "tags": "#shorts #story #animation #lovestory",
+ "open": {
+  "text": "June wrote to me for one reason. So that I would answer him.",
+  "cap": "June wrote to me for one reason. So that I would *answer him.*",
+  "de": "June schrieb mir aus einem einzigen Grund. Damit ich ihm antworte.",
+  "es": "June me escribió por una sola razón. Para que yo le respondiera a él.",
+  "fr": "June m'a écrit pour une seule raison. Pour que je lui réponde, à lui.",
+  "style": "soft, fast, still amazed"
+ },
+ "scenes": [
+  {
+   "beat": "read",
+   "text": "I wrote back. Two days later, her answer. She read every letter. She hid them under my floor.",
+   "cap": "I wrote back. Two days later, her answer. She *read every letter.* She *hid them* under my floor.",
+   "de": "Ich schrieb zurück. Zwei Tage später ihre Antwort. Sie hat jeden Brief gelesen. Sie hat sie unter meinem Boden versteckt.",
+   "es": "Le respondí. Dos días después, su respuesta. Leyó cada carta. Las escondió bajo mi suelo.",
+   "fr": "Je lui ai répondu. Deux jours plus tard, sa réponse. Elle avait lu chaque lettre. Elle les avait cachées sous mon plancher.",
+   "style": "quick, curious"
+  },
+  {
+   "beat": "same",
+   "text": "But she never felt the same. He deserves someone who answers. Answer him, Rosa.",
+   "cap": "But she *never felt the same.* \"He deserves someone who *answers.* Answer him, Rosa.\"",
+   "de": "Aber sie hat nie dasselbe gefühlt. Er verdient jemanden, der antwortet. Antworte ihm, Rosa.",
+   "es": "Pero ella nunca sintió lo mismo. Él merece a alguien que responda. Respóndele, Rosa.",
+   "fr": "Mais elle n'a jamais ressenti la même chose. Il mérite quelqu'un qui répond. Réponds-lui, Rosa.",
+   "style": "slower, tender, reading the letter aloud"
+  },
+  {
+   "beat": "gate",
+   "text": "Then I looked up. Eli was at my gate, staring at her letter in my hand. And he walked away.",
+   "cap": "Then I looked up. *Eli* was at my gate, staring at *her letter* in my hand. And he *walked away.*",
+   "de": "Dann sah ich auf. Eli stand an meinem Tor und starrte auf ihren Brief in meiner Hand. Und er ging weg.",
+   "es": "Entonces levanté la vista. Eli estaba en mi puerta, mirando su carta en mi mano. Y se fue.",
+   "fr": "Puis j'ai levé les yeux. Eli était à mon portail, fixant sa lettre dans ma main. Et il est parti.",
+   "style": "hushed, the last words broken"
+  }
+ ],
+ "events": {
+  "reason": [
+   0,
+   "reason"
+  ],
+  "answer": [
+   0,
+   "answer"
+  ],
+  "wrote": [
+   1,
+   "wrote"
+  ],
+  "read": [
+   1,
+   "read"
+  ],
+  "floor": [
+   1,
+   "floor"
+  ],
+  "same": [
+   2,
+   "same"
+  ],
+  "answers": [
+   2,
+   "answers"
+  ],
+  "rosa": [
+   2,
+   "rosa"
+  ],
+  "looked": [
+   3,
+   "looked"
+  ],
+  "gate": [
+   3,
+   "gate"
+  ],
+  "hand": [
+   3,
+   "hand"
+  ],
+  "away": [
+   3,
+   "away"
+  ]
+ },
+ "until": "answer",
+ "end": "away+1.3",
+ "shots": [
+  {
+   "name": "envelope",
+   "from": 0,
+   "to": "same-0.2",
+   "draw": "a blue airmail envelope in {rosa}'s hands at a window seat, snowy morning light",
+   "move": "{rosa} tears the envelope open and unfolds the letter inside, snowflakes drift past the window, camera slowly pushes in",
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "focus": [
+    [
+     0.5,
+     0.48
+    ],
+    [
+     0.5,
+     0.45
+    ]
+   ],
+   "fx": {
+    "glow": [
+     0.5,
+     0.35,
+     170,
+     "#ffe2b0"
+    ],
+    "sting": "read"
+   }
+  },
+  {
+   "name": "june",
+   "from": "same-0.2",
+   "to": "looked-0.2",
+   "draw": "an old instant photo of {june} lying on a handwritten letter, warm lamp light",
+   "still": true,
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "focus": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.46
+    ]
+   ],
+   "fx": {
+    "note": {
+     "at": "answers",
+     "lines": [
+      "HE DESERVES",
+      "SOMEONE WHO ANSWERS.",
+      "ANSWER HIM, ROSA.",
+      "— J."
+     ]
+    },
+    "heartbeat": true
+   }
+  },
+  {
+   "name": "gate",
+   "from": "looked-0.2",
+   "to": "end",
+   "draw": "{eli} standing at a snowy garden gate in front of a yellow house, sketchbook under his arm",
+   "move": "{eli} lets go of the gate and steps backward, his shoulders drop, snow falls harder, camera slowly pushes in",
+   "zoom": [
+    1.0,
+    1.18
+   ],
+   "focus": [
+    [
+     0.5,
+     0.42
+    ],
+    [
+     0.5,
+     0.4
+    ]
+   ],
+   "fx": {
+    "sting": "gate"
+   }
+  }
+ ],
+ "cues": [
+  [
+   "reason",
+   0,
+   "paper",
+   0.6
+  ],
+  [
+   "answer",
+   0,
+   "hit",
+   0.5
+  ],
+  [
+   "read",
+   0,
+   "riser",
+   0.4
+  ],
+  [
+   "floor",
+   0,
+   "thump",
+   0.5
+  ],
+  [
+   "answers",
+   0,
+   "hit",
+   0.6
+  ],
+  [
+   "gate",
+   0,
+   "riser",
+   0.5
+  ],
+  [
+   "away",
+   0,
+   "boom",
+   0.9
+  ]
+ ]
+}

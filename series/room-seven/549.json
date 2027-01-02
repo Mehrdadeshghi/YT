@@ -1,0 +1,309 @@
+{
+ "ep": 549,
+ "series": "ROOM SEVEN",
+ "slug": "room-seven",
+ "part": 2,
+ "parts": 5,
+ "genre": "thriller",
+ "voice": "Kore",
+ "voice_style": "tense young woman telling it fast and low, close to the mic, panic rising, breath catching at the end",
+ "wpm": 145,
+ "music": "File:Ludwig van Beethoven - sonata no. 14 in c sharp minor 'moonlight', op. 27 no. 2 - i. adagio sostenuto.ogg",
+ "music_from": 40,
+ "music_gain": 4.0,
+ "music_credit": "Ludwig van Beethoven, Piano Sonata No. 14 \"Moonlight\", I. Adagio sostenuto (public domain recording)",
+ "style": "2D hand-drawn anime style illustration, lonely highway motel at night, red and blue neon, wet asphalt, deep shadows, soft film grain",
+ "chars": {
+  "mara": "a 19-year-old young woman with a dark brown pixie cut, silver hoop earrings and a maroon motel blazer with a brass name badge",
+  "impostor": "a woman with a dark brown pixie-cut wig, big black sunglasses and a beige trench coat"
+ },
+ "title": "The robber on the news had my face. And my name 🔑 (Part 2)",
+ "alt": "ROOM SEVEN · Part 2: The news #shorts",
+ "title_de": "Die Räuberin in den Nachrichten hatte mein Gesicht. Und meinen Namen 🔑 (Teil 2)",
+ "title_es": "La ladrona de las noticias tenía mi cara. Y mi nombre 🔑 (Parte 2)",
+ "title_fr": "La voleuse aux infos avait mon visage. Et mon nom 🔑 (Partie 2)",
+ "desc": "Why are the police looking for Mara? The lobby TV showed it: a jewelry store on Main Street, robbed tonight, and the camera photo shows her haircut, her sunglasses, her name. She ran to room seven: empty, window open, on the pillow her stolen wallet and an empty ring box. Then blue lights swept across the parking lot.",
+ "q": "How can Mara prove it wasn't her?",
+ "pin": "How can Mara prove it wasn't her? 🔑 Part 3 tomorrow.",
+ "tags": "#shorts #story #animation #thriller",
+ "open": {
+  "text": "The lobby TV told me why. A jewelry store, robbed tonight. The thief? Me.",
+  "cap": "The lobby TV told me why. A *jewelry store,* robbed tonight. The thief? *Me.*",
+  "de": "Der Fernseher in der Lobby sagte mir, warum. Ein Juweliergeschäft, heute Nacht ausgeraubt. Die Diebin? Ich.",
+  "es": "La tele del vestíbulo me dijo por qué. Una joyería, robada esta noche. ¿La ladrona? Yo.",
+  "fr": "La télé du hall m'a dit pourquoi. Une bijouterie, braquée cette nuit. La voleuse ? Moi.",
+  "style": "low, fast, then the last word flat with shock"
+ },
+ "scenes": [
+  {
+   "beat": "photo",
+   "text": "My haircut. My sunglasses. And my name under the photo.",
+   "cap": "My *haircut.* My *sunglasses.* And *my name* under the photo.",
+   "de": "Meine Frisur. Meine Sonnenbrille. Und mein Name unter dem Foto.",
+   "es": "Mi corte de pelo. Mis gafas de sol. Y mi nombre bajo la foto.",
+   "fr": "Ma coupe. Mes lunettes de soleil. Et mon nom sous la photo.",
+   "style": "cold, quiet"
+  },
+  {
+   "beat": "room",
+   "text": "I ran to room seven. Empty. The window wide open.",
+   "cap": "I ran to *room seven.* Empty. The window *wide open.*",
+   "de": "Ich rannte zu Zimmer sieben. Leer. Das Fenster sperrangelweit offen.",
+   "es": "Corrí a la habitación siete. Vacía. La ventana abierta de par en par.",
+   "fr": "J'ai couru à la chambre sept. Vide. La fenêtre grande ouverte.",
+   "style": "fast, out of breath"
+  },
+  {
+   "beat": "pillow",
+   "text": "On the pillow, my stolen wallet. And an empty ring box.",
+   "cap": "On the pillow, my *stolen wallet.* And an *empty ring box.*",
+   "de": "Auf dem Kissen: mein gestohlenes Portemonnaie. Und eine leere Ringschachtel.",
+   "es": "Sobre la almohada, mi cartera robada. Y una caja de anillo vacía.",
+   "fr": "Sur l'oreiller, mon portefeuille volé. Et un écrin à bague vide.",
+   "style": "slow, horrified"
+  },
+  {
+   "beat": "lights",
+   "text": "Then blue lights swept across the parking lot.",
+   "cap": "Then *blue lights* swept across the parking lot.",
+   "de": "Dann fegte blaues Licht über den Parkplatz.",
+   "es": "Entonces unas luces azules barrieron el aparcamiento.",
+   "fr": "Puis des lumières bleues ont balayé le parking.",
+   "style": "whisper, breath catching"
+  }
+ ],
+ "events": {
+  "tv": [
+   0,
+   "tv"
+  ],
+  "robbed": [
+   0,
+   "robbed"
+  ],
+  "me": [
+   0,
+   "me"
+  ],
+  "haircut": [
+   1,
+   "haircut"
+  ],
+  "name": [
+   1,
+   "name"
+  ],
+  "photo": [
+   1,
+   "photo"
+  ],
+  "ran": [
+   2,
+   "ran"
+  ],
+  "empty": [
+   2,
+   "empty"
+  ],
+  "window": [
+   2,
+   "window"
+  ],
+  "pillow": [
+   3,
+   "pillow"
+  ],
+  "wallet": [
+   3,
+   "wallet"
+  ],
+  "box": [
+   3,
+   "box"
+  ],
+  "blue": [
+   4,
+   "blue"
+  ],
+  "lot": [
+   4,
+   "lot"
+  ]
+ },
+ "until": "me",
+ "end": "lot+1.3",
+ "shots": [
+  {
+   "name": "tv",
+   "from": 0,
+   "to": "ran-0.2",
+   "draw": "a grainy security camera photo of {impostor} on an old lobby TV screen, motel lobby at night",
+   "move": "the TV screen flickers, static lines roll across the photo, the neon light behind it pulses, camera slowly pushes in",
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "focus": [
+    [
+     0.5,
+     0.45
+    ],
+    [
+     0.5,
+     0.42
+    ]
+   ],
+   "fx": {
+    "flicker": true,
+    "sign": {
+     "at": "robbed",
+     "txt": "ROBBERY ON MAIN ST",
+     "sub": "SUSPECT: MARA COLE",
+     "y": 1350
+    },
+    "glitch": "me"
+   }
+  },
+  {
+   "name": "room",
+   "from": "ran-0.2",
+   "to": "pillow-0.2",
+   "draw": "an open motel window with curtains blowing into an empty dark room, rain outside, night",
+   "move": "the curtains blow into the room, rain falls outside the open window, camera slowly moves into the room",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "focus": [
+    [
+     0.5,
+     0.45
+    ],
+    [
+     0.5,
+     0.42
+    ]
+   ],
+   "fx": {
+    "rain": [
+     0.3,
+     0.1,
+     0.7,
+     0.6
+    ],
+    "sting": "window"
+   }
+  },
+  {
+   "name": "pillow",
+   "from": "pillow-0.2",
+   "to": "blue-0.2",
+   "draw": "an empty open velvet ring box and a brown leather wallet on a white motel pillow",
+   "still": true,
+   "zoom": [
+    1.0,
+    1.14
+   ],
+   "focus": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.47
+    ]
+   ],
+   "fx": {
+    "heartbeat": true,
+    "sting": "box"
+   }
+  },
+  {
+   "name": "lights",
+   "from": "blue-0.2",
+   "to": "end",
+   "draw": "{mara} standing at a motel window at night, blue police lights on her face",
+   "move": "{mara} steps back from the window, blue and red lights sweep across her face, her hand covers her mouth, camera slowly pushes in",
+   "zoom": [
+    1.0,
+    1.18
+   ],
+   "focus": [
+    [
+     0.5,
+     0.42
+    ],
+    [
+     0.5,
+     0.4
+    ]
+   ],
+   "fx": {
+    "glow": [
+     0.5,
+     0.35,
+     180,
+     "#3d7bff"
+    ],
+    "flicker": true
+   }
+  }
+ ],
+ "cues": [
+  [
+   "tv",
+   0,
+   "thump",
+   0.5
+  ],
+  [
+   "robbed",
+   0,
+   "hit",
+   0.6
+  ],
+  [
+   "me",
+   0,
+   "glitch",
+   0.7
+  ],
+  [
+   "name",
+   0,
+   "hit",
+   0.6
+  ],
+  [
+   "ran",
+   0,
+   "whoosh",
+   0.6
+  ],
+  [
+   "window",
+   0,
+   "thump",
+   0.5
+  ],
+  [
+   "box",
+   0,
+   "hit",
+   0.7
+  ],
+  [
+   "blue",
+   0,
+   "riser",
+   0.5
+  ],
+  [
+   "lot",
+   0,
+   "boom",
+   0.9
+  ]
+ ]
+}

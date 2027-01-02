@@ -1,0 +1,37 @@
+{
+ "clips": [
+  {
+   "name": "tv",
+   "image_prompt": "2D hand-drawn anime style illustration, lonely highway motel at night, red and blue neon, wet asphalt, deep shadows, soft film grain, a grainy security camera photo of a woman with a dark brown pixie-cut wig, big black sunglasses and a beige trench coat on an old lobby TV screen, motel lobby at night, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, lonely highway motel at night, red and blue neon, wet asphalt, deep shadows, soft film grain. the TV screen flickers, static lines roll across the photo, the neon light behind it pulses, camera slowly pushes in Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  },
+  {
+   "name": "room",
+   "image_prompt": "2D hand-drawn anime style illustration, lonely highway motel at night, red and blue neon, wet asphalt, deep shadows, soft film grain, an open motel window with curtains blowing into an empty dark room, rain outside, night, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, lonely highway motel at night, red and blue neon, wet asphalt, deep shadows, soft film grain. the curtains blow into the room, rain falls outside the open window, camera slowly moves into the room Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  },
+  {
+   "name": "pillow",
+   "image_prompt": "2D hand-drawn anime style illustration, lonely highway motel at night, red and blue neon, wet asphalt, deep shadows, soft film grain, an empty open velvet ring box and a brown leather wallet on a white motel pillow, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, lonely highway motel at night, red and blue neon, wet asphalt, deep shadows, soft film grain. almost still, slow breathing Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61,
+   "still": true
+  },
+  {
+   "name": "lights",
+   "image_prompt": "2D hand-drawn anime style illustration, lonely highway motel at night, red and blue neon, wet asphalt, deep shadows, soft film grain, a 19-year-old young woman with a dark brown pixie cut, silver hoop earrings and a maroon motel blazer with a brass name badge standing at a motel window at night, blue police lights on her face, vertical composition, no text",
+   "prompts": [
+    "2D hand-drawn anime style illustration, lonely highway motel at night, red and blue neon, wet asphalt, deep shadows, soft film grain. a 19-year-old young woman with a dark brown pixie cut, silver hoop earrings and a maroon motel blazer with a brass name badge steps back from the window, blue and red lights sweep across her face, her hand covers her mouth, camera slowly pushes in Faces, hair, clothes and bodies keep exactly the same look and identity as in the first frame; no head turning away, no new faces, the character stays in frame."
+   ],
+   "frames": 61
+  }
+ ]
+}
